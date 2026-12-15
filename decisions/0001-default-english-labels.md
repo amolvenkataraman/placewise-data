@@ -8,6 +8,9 @@ views: [de_facto]
 labels:
   de_facto: "CLDR en, ' & ' → ' and ', 'St.' → 'Saint' (e.g. Saint Lucia, Antigua and Barbuda)"
 focus: {lat: 13.909, lon: -60.978, zoom: 2}
+points:
+  - {name: "Saint Lucia", lat: 13.909, lon: -60.978}
+  - {name: "Antigua and Barbuda", lat: 17.07, lon: -61.8}
 proposed: 2026-12-15
 approved: null
 approved_by: null

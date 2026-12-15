@@ -16,6 +16,12 @@ labels:
   CN: "China / Tibet: Zangnan"
   TW: "Taiwan: Arunachal Pradesh"
 focus: {lat: 28.0, lon: 94.0, zoom: 6}
+points:
+  - {name: "Arunachal Pradesh (Daporijo)", lat: 28.0, lon: 94.0}
+  - {name: "Demchok", lat: 32.887, lon: 79.318}
+  - {name: "Samdu Valleys", lat: 32.0683, lon: 78.5873}
+  - {name: "Tirpani Valleys", lat: 31.2541, lon: 79.1208}
+  - {name: "Bara Hotii Valleys", lat: 30.7213, lon: 80.1167}
 proposed: 2026-12-15
 approved: null
 approved_by: null

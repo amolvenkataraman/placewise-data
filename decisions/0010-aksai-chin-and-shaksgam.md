@@ -13,6 +13,9 @@ labels:
   IN: "India / Ladakh: Aksai Chin, Shaksgam Valley"
   TW: "Taiwan: Aksai Chin, Shaksgam Valley"
 focus: {lat: 35.4, lon: 78.5, zoom: 6}
+points:
+  - {name: "Aksai Chin", lat: 35.2, lon: 79.4}
+  - {name: "Shaksgam Valley", lat: 36.05, lon: 76.6}
 proposed: 2026-12-15
 approved: null
 approved_by: null

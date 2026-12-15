@@ -15,6 +15,10 @@ labels:
   AR: "Argentina / Tierra del Fuego: Malvinas Islands"
   GB: "Falkland Islands / Falkland Islands: Falkland Islands"
 focus: {lat: -51.75, lon: -59.0, zoom: 6}
+points:
+  - {name: "Falkland Islands (Stanley)", lat: -51.6977, lon: -57.8517}
+  - {name: "South Georgia (Grytviken)", lat: -54.2811, lon: -36.5092}
+  - {name: "South Sandwich Islands", lat: -58.4367, lon: -26.3247}
 proposed: 2026-12-15
 approved: null
 approved_by: null

@@ -13,6 +13,10 @@ labels:
   PK: "Pakistan: Jammu and Kashmir"
   TR: "Pakistan: Jammu and Kashmir"
 focus: {lat: 33.9, lon: 76.0, zoom: 6}
+points:
+  - {name: "Jammu and Kashmir (Srinagar)", lat: 34.0837, lon: 74.7973}
+  - {name: "Ladakh (Leh)", lat: 34.1526, lon: 77.5771}
+  - {name: "Junagadh and Manavadar (Junagadh)", lat: 21.5222, lon: 70.4579}
 proposed: 2026-12-15
 approved: null
 approved_by: null

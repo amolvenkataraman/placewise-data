@@ -18,6 +18,10 @@ labels:
   VN: "Vietnam / Khánh Hòa, Da Nang: Truong Sa Islands, Hoang Sa Islands"
   TW: "Taiwan / Kaohsiung: Nansha Islands, Xisha Islands"
 focus: {lat: 10.3722, lon: 114.3637, zoom: 5}
+points:
+  - {name: "Spratly Islands (Itu Aba)", lat: 10.3722, lon: 114.3637}
+  - {name: "Paracel Islands (Woody Island)", lat: 16.8315, lon: 112.3318}
+  - {name: "Scarborough Shoal", lat: 15.152, lon: 117.7534}
 proposed: 2026-12-15
 approved: null
 approved_by: null

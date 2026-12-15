@@ -12,6 +12,11 @@ labels:
   JP: "Japan / Hokkaido: Northern Territories"
   RU: "Russia / Sakhalin: Southern Kuril Islands"
 focus: {lat: 44.03, lon: 145.86, zoom: 6}
+points:
+  - {name: "Iturup (Kurilsk)", lat: 45.0288, lon: 147.7536}
+  - {name: "Kunashir (Yuzhno-Kurilsk)", lat: 44.03, lon: 145.86}
+  - {name: "Shikotan", lat: 43.7929, lon: 146.7759}
+  - {name: "Habomai Islands", lat: 43.5094, lon: 146.1626}
 proposed: 2026-12-15
 approved: null
 approved_by: null

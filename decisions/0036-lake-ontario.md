@@ -9,6 +9,9 @@ labels:
   de_facto: "Lake Ontario"
   US: "Lake America"
 focus: {lat: 43.7, lon: -77.9, zoom: 7}
+points:
+  - {name: "Lake Ontario, Canadian waters", lat: 43.7, lon: -77.9}
+  - {name: "Lake Ontario, US waters", lat: 43.45, lon: -77.9}
 proposed: 2026-12-15
 approved: null
 approved_by: null

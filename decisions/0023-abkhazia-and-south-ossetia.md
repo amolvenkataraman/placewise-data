@@ -12,6 +12,9 @@ labels:
   de_facto: "Georgia / Abkhazia or Shida Kartli: Abkhazia, South Ossetia"
   RU: "Georgia / Abkhazia or Shida Kartli: Abkhazia, South Ossetia"
 focus: {lat: 42.85, lon: 41.68, zoom: 7}
+points:
+  - {name: "Abkhazia (Sukhumi)", lat: 43.0015, lon: 41.0234}
+  - {name: "South Ossetia (Tskhinvali)", lat: 42.2257, lon: 43.9701}
 proposed: 2026-12-15
 approved: null
 approved_by: null

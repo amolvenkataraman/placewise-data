@@ -12,7 +12,18 @@
         "lon": -60.978,
         "zoom": 2
       },
-      "points": [],
+      "points": [
+        {
+          "name": "Saint Lucia",
+          "lat": 13.909,
+          "lon": -60.978
+        },
+        {
+          "name": "Antigua and Barbuda",
+          "lat": 17.07,
+          "lon": -61.8
+        }
+      ],
       "views": [
         "de_facto"
       ],
@@ -30,7 +41,18 @@
         "lon": 35.69,
         "zoom": 2
       },
-      "points": [],
+      "points": [
+        {
+          "name": "Golan Heights (Katzrin)",
+          "lat": 32.99,
+          "lon": 35.69
+        },
+        {
+          "name": "Southern Kurils (Yuzhno-Kurilsk)",
+          "lat": 44.03,
+          "lon": 145.86
+        }
+      ],
       "views": [
         "de_facto",
         "CN",
@@ -53,7 +75,78 @@
         "lon": 93.61,
         "zoom": 4
       },
-      "points": [],
+      "points": [
+        {
+          "name": "Arunachal Pradesh (Itanagar)",
+          "lat": 27.08,
+          "lon": 93.61
+        },
+        {
+          "name": "Jammu and Kashmir (Srinagar)",
+          "lat": 34.0837,
+          "lon": 74.7973
+        },
+        {
+          "name": "Demchok",
+          "lat": 32.887,
+          "lon": 79.318
+        },
+        {
+          "name": "Samdu Valleys",
+          "lat": 32.0683,
+          "lon": 78.5873
+        },
+        {
+          "name": "Tirpani Valleys",
+          "lat": 31.2541,
+          "lon": 79.1208
+        },
+        {
+          "name": "Bara Hotii Valleys",
+          "lat": 30.7213,
+          "lon": 80.1167
+        },
+        {
+          "name": "Near Om Parvat (Kalapani)",
+          "lat": 30.2167,
+          "lon": 80.99
+        },
+        {
+          "name": "Junagadh and Manavadar (Junagadh)",
+          "lat": 21.5222,
+          "lon": 70.4579
+        },
+        {
+          "name": "Abkhazia (Sukhumi)",
+          "lat": 43.0015,
+          "lon": 41.0234
+        },
+        {
+          "name": "South Ossetia (Tskhinvali)",
+          "lat": 42.2257,
+          "lon": 43.9701
+        },
+        {
+          "name": "Transnistria (Tiraspol)",
+          "lat": 46.8403,
+          "lon": 29.6433
+        },
+        {
+          "name": "West of Essequibo River",
+          "lat": 6.0,
+          "lon": -59.5
+        },
+        {
+          "name": "Halayib Triangle (Hala'ib)",
+          "lat": 22.22,
+          "lon": 36.64
+        },
+        {
+          "name": "Abyei",
+          "lat": 9.596,
+          "lon": 28.436
+        }
+      ],
       "views": [
         "de_facto",
         "CN",
@@ -76,7 +169,23 @@
         "lon": 120.67,
         "zoom": 6
       },
-      "points": [],
+      "points": [
+        {
+          "name": "Taiwan (Taipei)",
+          "lat": 25.033,
+          "lon": 121.5654
+        },
+        {
+          "name": "Kinmen",
+          "lat": 24.44,
+          "lon": 118.35
+        },
+        {
+          "name": "Matsu (Nangan)",
+          "lat": 26.1582,
+          "lon": 119.9329
+        }
+      ],
       "views": [
         "de_facto",
         "CN",
@@ -141,7 +250,23 @@
         "lon": 76.0,
         "zoom": 6
       },
-      "points": [],
+      "points": [
+        {
+          "name": "Jammu and Kashmir (Srinagar)",
+          "lat": 34.0837,
+          "lon": 74.7973
+        },
+        {
+          "name": "Ladakh (Leh)",
+          "lat": 34.1526,
+          "lon": 77.5771
+        },
+        {
+          "name": "Junagadh and Manavadar (Junagadh)",
+          "lat": 21.5222,
+          "lon": 70.4579
+        }
+      ],
       "views": [
         "de_facto",
         "PK",
@@ -214,7 +339,18 @@
         "lon": 78.5,
         "zoom": 6
       },
-      "points": [],
+      "points": [
+        {
+          "name": "Aksai Chin",
+          "lat": 35.2,
+          "lon": 79.4
+        },
+        {
+          "name": "Shaksgam Valley",
+          "lat": 36.05,
+          "lon": 76.6
+        }
+      ],
       "views": [
         "de_facto",
         "IN",
@@ -262,7 +398,33 @@
         "lon": 94.0,
         "zoom": 6
       },
-      "points": [],
+      "points": [
+        {
+          "name": "Arunachal Pradesh (Daporijo)",
+          "lat": 28.0,
+          "lon": 94.0
+        },
+        {
+          "name": "Demchok",
+          "lat": 32.887,
+          "lon": 79.318
+        },
+        {
+          "name": "Samdu Valleys",
+          "lat": 32.0683,
+          "lon": 78.5873
+        },
+        {
+          "name": "Tirpani Valleys",
+          "lat": 31.2541,
+          "lon": 79.1208
+        },
+        {
+          "name": "Bara Hotii Valleys",
+          "lat": 30.7213,
+          "lon": 80.1167
+        }
+      ],
       "views": [
         "de_facto",
         "CN",
@@ -306,7 +468,38 @@
         "lon": 34.102,
         "zoom": 5
       },
-      "points": [],
+      "points": [
+        {
+          "name": "Crimea (Simferopol)",
+          "lat": 44.952,
+          "lon": 34.102
+        },
+        {
+          "name": "Sevastopol",
+          "lat": 44.6,
+          "lon": 33.52
+        },
+        {
+          "name": "Donetsk People's Republic (Donetsk)",
+          "lat": 48.0159,
+          "lon": 37.8028
+        },
+        {
+          "name": "Luhansk People's Republic (Luhansk)",
+          "lat": 48.574,
+          "lon": 39.3078
+        },
+        {
+          "name": "Zaporizhzhia, occupied (Melitopol)",
+          "lat": 46.8489,
+          "lon": 35.3675
+        },
+        {
+          "name": "Kherson, occupied (Nova Kakhovka)",
+          "lat": 46.755,
+          "lon": 33.348
+        }
+      ],
       "views": [
         "de_facto",
         "RU",
@@ -352,7 +545,23 @@
         "lon": 33.5,
         "zoom": 8
       },
-      "points": [],
+      "points": [
+        {
+          "name": "Northern Cyprus (North Nicosia)",
+          "lat": 35.2,
+          "lon": 33.5
+        },
+        {
+          "name": "Cyprus U.N. Buffer Zone",
+          "lat": 35.1205,
+          "lon": 33.2816
+        },
+        {
+          "name": "Republic of Cyprus (Limassol)",
+          "lat": 34.68,
+          "lon": 33.04
+        }
+      ],
       "views": [
         "de_facto",
         "TR",
@@ -375,7 +584,23 @@
         "lon": -13.0,
         "zoom": 5
       },
-      "points": [],
+      "points": [
+        {
+          "name": "W. Sahara, Moroccan-held (Laayoune)",
+          "lat": 27.1536,
+          "lon": -13.2033
+        },
+        {
+          "name": "W. Sahara, Moroccan-held (Dakhla)",
+          "lat": 23.7136,
+          "lon": -15.9355
+        },
+        {
+          "name": "W. Sahara, east of the berm (Tifariti)",
+          "lat": 26.158,
+          "lon": -10.567
+        }
+      ],
       "views": [
         "de_facto",
         "MA",
@@ -400,7 +625,23 @@
         "lon": 35.75,
         "zoom": 9
       },
-      "points": [],
+      "points": [
+        {
+          "name": "Golan Heights",
+          "lat": 33.0,
+          "lon": 35.75
+        },
+        {
+          "name": "UNDOF Zone (Quneitra)",
+          "lat": 33.1427,
+          "lon": 35.8496
+        },
+        {
+          "name": "Shebaa Farms",
+          "lat": 33.2897,
+          "lon": 35.6749
+        }
+      ],
       "views": [
         "de_facto",
         "US",
@@ -425,7 +666,43 @@
         "lon": 35.232,
         "zoom": 7
       },
-      "points": [],
+      "points": [
+        {
+          "name": "East Jerusalem (Sheikh Jarrah)",
+          "lat": 31.795,
+          "lon": 35.232
+        },
+        {
+          "name": "West Bank (Ramallah)",
+          "lat": 31.9038,
+          "lon": 35.2034
+        },
+        {
+          "name": "Gaza (Gaza City)",
+          "lat": 31.5017,
+          "lon": 34.4668
+        },
+        {
+          "name": "No Man's Land (Jerusalem)",
+          "lat": 31.7673,
+          "lon": 35.2292
+        },
+        {
+          "name": "No Man's Land (Fort Latrun)",
+          "lat": 31.8678,
+          "lon": 35.0155
+        },
+        {
+          "name": "Mount Scopus",
+          "lat": 31.7935,
+          "lon": 35.2462
+        },
+        {
+          "name": "Natural Earth's area \"Israel\" (Tel Aviv)",
+          "lat": 32.0853,
+          "lon": 34.7818
+        }
+      ],
       "views": [
         "de_facto",
         "PS",
@@ -512,7 +789,18 @@
         "lon": 41.68,
         "zoom": 7
       },
-      "points": [],
+      "points": [
+        {
+          "name": "Abkhazia (Sukhumi)",
+          "lat": 43.0015,
+          "lon": 41.0234
+        },
+        {
+          "name": "South Ossetia (Tskhinvali)",
+          "lat": 42.2257,
+          "lon": 43.9701
+        }
+      ],
       "views": [
         "de_facto",
         "RU"
@@ -533,7 +821,23 @@
         "lon": -59.0,
         "zoom": 6
       },
-      "points": [],
+      "points": [
+        {
+          "name": "Falkland Islands (Stanley)",
+          "lat": -51.6977,
+          "lon": -57.8517
+        },
+        {
+          "name": "South Georgia (Grytviken)",
+          "lat": -54.2811,
+          "lon": -36.5092
+        },
+        {
+          "name": "South Sandwich Islands",
+          "lat": -58.4367,
+          "lon": -26.3247
+        }
+      ],
       "views": [
         "de_facto",
         "AR",
@@ -574,7 +878,18 @@
         "lon": 34.6,
         "zoom": 7
       },
-      "points": [],
+      "points": [
+        {
+          "name": "Halayib Triangle (Hala'ib)",
+          "lat": 22.22,
+          "lon": 36.64
+        },
+        {
+          "name": "Bir Tawil",
+          "lat": 21.8876,
+          "lon": 33.6465
+        }
+      ],
       "views": [
         "de_facto"
       ],
@@ -615,7 +930,18 @@
         "lon": 35.4,
         "zoom": 8
       },
-      "points": [],
+      "points": [
+        {
+          "name": "Ilemi Triangle, Kenya-held",
+          "lat": 4.9,
+          "lon": 35.4
+        },
+        {
+          "name": "Ilemi Triangle, South Sudan-held strip",
+          "lat": 4.6093,
+          "lon": 35.6761
+        }
+      ],
       "views": [
         "de_facto",
         "RU",
@@ -642,7 +968,23 @@
         "lon": 123.5294,
         "zoom": 9
       },
-      "points": [],
+      "points": [
+        {
+          "name": "Uotsuri-jima / Diaoyu Dao",
+          "lat": 25.7672,
+          "lon": 123.5294
+        },
+        {
+          "name": "Kuba-jima / Huangwei Yu",
+          "lat": 25.9233,
+          "lon": 123.6806
+        },
+        {
+          "name": "Taisho-jima / Chiwei Yu",
+          "lat": 25.8966,
+          "lon": 124.5671
+        }
+      ],
       "views": [
         "de_facto",
         "CN",
@@ -690,7 +1032,28 @@
         "lon": 145.86,
         "zoom": 6
       },
-      "points": [],
+      "points": [
+        {
+          "name": "Iturup (Kurilsk)",
+          "lat": 45.0288,
+          "lon": 147.7536
+        },
+        {
+          "name": "Kunashir (Yuzhno-Kurilsk)",
+          "lat": 44.03,
+          "lon": 145.86
+        },
+        {
+          "name": "Shikotan",
+          "lat": 43.7929,
+          "lon": 146.7759
+        },
+        {
+          "name": "Habomai Islands",
+          "lat": 43.5094,
+          "lon": 146.1626
+        }
+      ],
       "views": [
         "de_facto",
         "JP",
@@ -713,7 +1076,23 @@
         "lon": 114.3637,
         "zoom": 5
       },
-      "points": [],
+      "points": [
+        {
+          "name": "Spratly Islands (Itu Aba)",
+          "lat": 10.3722,
+          "lon": 114.3637
+        },
+        {
+          "name": "Paracel Islands (Woody Island)",
+          "lat": 16.8315,
+          "lon": 112.3318
+        },
+        {
+          "name": "Scarborough Shoal",
+          "lat": 15.152,
+          "lon": 117.7534
+        }
+      ],
       "views": [
         "de_facto",
         "CN",
@@ -803,7 +1182,18 @@
         "lon": -77.9,
         "zoom": 7
       },
-      "points": [],
+      "points": [
+        {
+          "name": "Lake Ontario, Canadian waters",
+          "lat": 43.7,
+          "lon": -77.9
+        },
+        {
+          "name": "Lake Ontario, US waters",
+          "lat": 43.45,
+          "lon": -77.9
+        }
+      ],
       "views": [
         "de_facto",
         "US"
@@ -932,7 +1322,38 @@
         "lon": 34.102,
         "zoom": 5
       },
-      "points": [],
+      "points": [
+        {
+          "name": "Crimea (Simferopol)",
+          "lat": 44.952,
+          "lon": 34.102
+        },
+        {
+          "name": "Sevastopol",
+          "lat": 44.6,
+          "lon": 33.52
+        },
+        {
+          "name": "Donetsk People's Republic (Donetsk)",
+          "lat": 48.0159,
+          "lon": 37.8028
+        },
+        {
+          "name": "Luhansk People's Republic (Luhansk)",
+          "lat": 48.574,
+          "lon": 39.3078
+        },
+        {
+          "name": "Zaporizhzhia, occupied (Melitopol)",
+          "lat": 46.8489,
+          "lon": 35.3675
+        },
+        {
+          "name": "Kherson, occupied (Nova Kakhovka)",
+          "lat": 46.755,
+          "lon": 33.348
+        }
+      ],
       "views": [
         "de_facto",
         "RU",

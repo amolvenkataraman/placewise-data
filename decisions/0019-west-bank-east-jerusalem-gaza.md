@@ -18,6 +18,14 @@ labels:
   PK: "Palestine, including Natural Earth's area \"Israel\""
   IL: "West Bank, Gaza: Palestine; East Jerusalem: Israel / Jerusalem District"
 focus: {lat: 31.795, lon: 35.232, zoom: 7}
+points:
+  - {name: "East Jerusalem (Sheikh Jarrah)", lat: 31.795, lon: 35.232}
+  - {name: "West Bank (Ramallah)", lat: 31.9038, lon: 35.2034}
+  - {name: "Gaza (Gaza City)", lat: 31.5017, lon: 34.4668}
+  - {name: "No Man's Land (Jerusalem)", lat: 31.7673, lon: 35.2292}
+  - {name: "No Man's Land (Fort Latrun)", lat: 31.8678, lon: 35.0155}
+  - {name: "Mount Scopus", lat: 31.7935, lon: 35.2462}
+  - {name: "Natural Earth's area \"Israel\" (Tel Aviv)", lat: 32.0853, lon: 34.7818}
 proposed: 2026-12-15
 approved: null
 approved_by: null

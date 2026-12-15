@@ -14,6 +14,10 @@ labels:
   US: "Morocco: Western Sahara (corrected per Proclamation 10126)"
   ES: "Western Sahara: Western Sahara"
 focus: {lat: 24.5, lon: -13.0, zoom: 5}
+points:
+  - {name: "W. Sahara, Moroccan-held (Laayoune)", lat: 27.1536, lon: -13.2033}
+  - {name: "W. Sahara, Moroccan-held (Dakhla)", lat: 23.7136, lon: -15.9355}
+  - {name: "W. Sahara, east of the berm (Tifariti)", lat: 26.158, lon: -10.567}
 proposed: 2026-12-15
 approved: null
 approved_by: null

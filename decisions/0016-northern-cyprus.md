@@ -13,6 +13,10 @@ labels:
   TR: "Northern Cyprus / Northern Cyprus: Northern Cyprus"
   GB: "Cyprus: Northern Cyprus"
 focus: {lat: 35.2, lon: 33.5, zoom: 8}
+points:
+  - {name: "Northern Cyprus (North Nicosia)", lat: 35.2, lon: 33.5}
+  - {name: "Cyprus U.N. Buffer Zone", lat: 35.1205, lon: 33.2816}
+  - {name: "Republic of Cyprus (Limassol)", lat: 34.68, lon: 33.04}
 proposed: 2026-12-15
 approved: null
 approved_by: null

@@ -15,6 +15,10 @@ labels:
   RU: "Syria / Quneitra: Golan Heights"
   FR: "Israel / Northern District: Golan Heights (B16 falls back to de facto)"
 focus: {lat: 33.0, lon: 35.75, zoom: 9}
+points:
+  - {name: "Golan Heights", lat: 33.0, lon: 35.75}
+  - {name: "UNDOF Zone (Quneitra)", lat: 33.1427, lon: 35.8496}
+  - {name: "Shebaa Farms", lat: 33.2897, lon: 35.6749}
 proposed: 2026-12-15
 approved: null
 approved_by: null
