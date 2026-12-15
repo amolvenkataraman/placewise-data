@@ -3014,6 +3014,18 @@
       "archived": true
     },
     {
+      "source": "ghsl-pop",
+      "download": "pop",
+      "file": "pop/GHS_POP_E2020_GLOBE_R2023A_54009_1000_V1_0.zip",
+      "kind": "file",
+      "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_POP_GLOBE_R2023A/GHS_POP_E2020_GLOBE_R2023A_54009_1000/V1-0/GHS_POP_E2020_GLOBE_R2023A_54009_1000_V1_0.zip",
+      "sha256": "846c03076da12d9d998e6b9946a0774ca134ea76b0731d11483058a7f9185bbf",
+      "size": 322293568,
+      "retrieved": "2026-12-15",
+      "licence": "CC-BY-4.0",
+      "archived": true
+    },
+    {
       "source": "hydrolakes",
       "download": "polygons",
       "file": "polygons/HydroLAKES_polys_v10_shp.zip",

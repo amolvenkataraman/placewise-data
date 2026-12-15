@@ -148,6 +148,16 @@ which meets item (i) and the copyright notice. Fix: have the renderer print the 
 each licence id and add a one-line "modified" statement for each source, or one for the whole
 file.
 
+## Derived statistics (coverage reports)
+
+`ghsl-pop` reaches no pack: placewise-data's `coverage/computed/<version>.json` publishes per-country
+shares computed with it as a weight, and per-country population and land totals summed from it.
+Totals summed from the grid reproduce, at country level, a small part of its contents, so the
+reports are treated as Adapted Material and carry the same notice: each report's `inputs` and its
+Markdown summary give the credit line, the DOI, the licence and its URL, and the change ("summed
+into blocks; only per-country totals and shares published"). The repository's own CC BY 4.0
+licence for its datasets passes the notice on (section 3(a)(4)).
+
 ## Compatibility
 
 - **Attribution-only packs:** compatible. CC BY material can be combined with public-domain and
@@ -168,6 +178,7 @@ The no-downstream-restrictions rule does not limit how placewise ships open pack
 |---|---|
 | `geonames` | cities, alternate names; credit lacks a licence link |
 | `ghsl` | GHS-SMOD; credit carries the EU copyright notice and DOI |
+| `ghsl-pop` | GHS-POP; not in any pack: weights the coverage reports (below) |
 | `hydrolakes` | publisher's requested paper citation |
 | `gdw` | Global Dam Watch; publisher's requested citation |
 | `eea-natda` | EEA nationally designated areas; DOI |
