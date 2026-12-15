@@ -4,12 +4,12 @@
   "country": "CH",
   "sources": {
     "ch-geonv": {
-      "title": "Ordinance on Geographical Names (GeoNV, SR 510.625), article 3: names follow the local language and usage",
-      "url": "https://www.fedlex.admin.ch/eli/cc/2008/390/en"
+      "title": "Ordinance on Geographical Names (GeoNV, SR 510.625), article 4(2): names follow the written language of the linguistic region",
+      "url": "https://www.fedlex.admin.ch/eli/cc/2008/393/en"
     },
     "ch-cantonal-languages": {
-      "title": "Federal Statistical Office, Languages: the official languages of the cantons and the main language per canton (structural survey)",
-      "url": "https://www.bfs.admin.ch/bfs/en/home/statistics/population/languages-religions/languages.html"
+      "title": "Federal Statistical Office, main languages of the permanent resident population by canton (structural survey); the cantons' official languages are set by their constitutions (Federal Constitution article 70)",
+      "url": "https://www.bfs.admin.ch/asset/en/24205454"
     }
   },
   "subdivisions": {

@@ -11,8 +11,8 @@
       "licence": "Unicode-3.0"
     },
     "cn-language-law": {
-      "title": "Law of the People's Republic of China on the Standard Spoken and Written Chinese Language (2000), articles 2, 3, 8 and 17: standardised (simplified) characters are the national written standard; minority languages are used under the Constitution and the autonomy law",
-      "url": "https://www.gov.cn/english/laws/2005-09/19/content_64906.htm"
+      "title": "Law of the People's Republic of China on the Standard Spoken and Written Chinese Language (2000, revised 2025, in force 1 January 2026), articles 2, 3, 9 and 19 of the revised text (8 and 17 of the 2000 text): standardised (simplified) characters are the national written standard; minority languages are used under the Constitution and the autonomy law",
+      "url": "https://subsites.chinadaily.com.cn/npc/2025-12/28/c_1151056.htm"
     },
     "hk-basic-law": {
       "title": "Basic Law of the Hong Kong Special Administrative Region, article 9: English may be used as an official language besides Chinese",
@@ -32,7 +32,7 @@
     },
     "in-constitution": {
       "title": "Constitution of India, Part XVII (articles 343-351) and the Eighth Schedule; Official Languages Act, 1963: Hindi in Devanagari the official language of the Union, English continuing; each state adopts its own",
-      "url": "https://www.indiacode.nic.in/handle/123456789/15240"
+      "url": "https://legislative.gov.in/constitution-of-india"
     },
     "af-constitution": {
       "title": "Constitution of Afghanistan (2004), article 16: Pashto and Dari the official languages",
@@ -48,10 +48,10 @@
     },
     "mk-languages-law": {
       "title": "Law on the Use of Languages (North Macedonia, Official Gazette 7/2019): Albanian an official language besides Macedonian",
-      "url": "https://www.slvesnik.com.mk/Issues/4b9d4cfa4dcb45da8c86bf5a1b62e2b6.pdf"
+      "url": "https://www.coe.int/en/web/venice-commission/-/cdl-ref-2019-019-e"
     },
     "kz-languages-law": {
-      "title": "Law of the Republic of Kazakhstan on Languages (1997), articles 4, 7 and 21: Kazakh the state language, Russian used officially beside it; visual information in both",
+      "title": "Law of the Republic of Kazakhstan on Languages (1997), articles 4, 5 and 21: Kazakh the state language, Russian used officially on a par with it; visual information in both",
       "url": "https://adilet.zan.kz/eng/docs/Z970000151_"
     },
     "kz-latin-alphabet": {
@@ -59,7 +59,7 @@
       "url": "https://adilet.zan.kz/rus/docs/U1700000569"
     },
     "za-constitution": {
-      "title": "Constitution of the Republic of South Africa, 1996, section 6: the official languages; provinces use at least two",
+      "title": "Constitution of the Republic of South Africa, 1996, section 6(1) and 6(3)(b): the eleven spoken official languages (South African Sign Language the twelfth since the 18th Amendment, 2023); provinces use at least two",
       "url": "https://www.gov.za/documents/constitution/chapter-1-founding-provisions"
     },
     "ug-constitution": {
@@ -75,8 +75,9 @@
       "url": "https://www.constituteproject.org/constitution/Iraq_2005"
     },
     "az-alphabet": {
-      "title": "Law of the Republic of Azerbaijan on the State Language (2002), and the 2001 decree completing the move to the Latin alphabet",
-      "url": "https://www.constituteproject.org/constitution/Azerbaijan_2016"
+      "title": "Constitution of the Republic of Azerbaijan, article 21: Azerbaijani the state language; the Law on the State Language (30 September 2002) and the decree of 18 June 2001 completing the move to the Latin alphabet (text of the law: secondary copy, CEFAN, Université Laval)",
+      "url": "https://www.constituteproject.org/constitution/Azerbaijan_2016",
+      "notes": "The 2002 law and the 2001 decree: https://axl.cefan.ulaval.ca/asie/azerbaidjan-loi2002.htm"
     },
     "ch-constitution": {
       "title": "Federal Constitution of the Swiss Confederation, articles 4 and 70: German, French, Italian and Romansh the national languages; the cantons designate their official languages",
@@ -84,11 +85,12 @@
     },
     "ru-constitution": {
       "title": "Constitution of the Russian Federation, article 68: Russian the state language; republics may establish their own state languages",
-      "url": "http://www.constitution.ru/en/10003000-03.htm"
+      "url": "http://www.constitution.ru/en/10003000-04.htm",
+      "notes": "Unofficial English text from before the 2020 amendments, which reworded article 68(1) (Russian as the language of the state-forming people) without changing the republics' right"
     },
     "ng-constitution": {
       "title": "Constitution of the Federal Republic of Nigeria, 1999, sections 55 and 97: English, with Hausa, Igbo and Yoruba in the National Assembly and other languages in state Houses of Assembly",
-      "url": "https://nigerian-constitution.com/"
+      "url": "https://www.constituteproject.org/constitution/Nigeria_2023"
     },
     "ca-ola": {
       "title": "Official Languages Act (Canada, R.S.C. 1985, c. 31 (4th Supp.)): English and French the official languages",

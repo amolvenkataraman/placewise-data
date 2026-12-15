@@ -4,12 +4,12 @@
   "country": "FI",
   "sources": {
     "fi-language-act": {
-      "title": "Language Act (Finland, 423/2003), sections 5 and 33: bilingual municipalities, names in the majority language first",
-      "url": "https://www.finlex.fi/en/laki/kaannokset/2003/en20030423"
+      "title": "Language Act (Finland, 423/2003), sections 5 and 33: bilingual municipalities (8% or 3,000 speakers of the minority language) and signs in both languages; the majority language first on signs follows the road traffic rules section 33(2) refers to",
+      "url": "https://www.finlex.fi/en/legislation/translations/2003/eng/423"
     },
     "fi-language-statistics": {
       "title": "Statistics Finland, population by language and region (StatFin)",
-      "url": "https://stat.fi/en/topic/population"
+      "url": "https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__vaerak/"
     }
   },
   "subdivisions": {
