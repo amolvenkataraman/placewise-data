@@ -135,6 +135,7 @@ or meets a block. Signing off is removing the block in a commit that says why.
 |---|---|---|
 | `ocha-cod-ab` `chn/chn_admin_boundaries.shp.zip` | all | FAO GAUL provenance unclear (`research/china-family.md`) |
 | `ocha-cod-ab` `global_admin2/global_admin2.gdb.zip` | CHN, CUB, MAR, TJK | the same, for the four FAO-contributed countries (`research/admin2-sources.md`) |
+| `lgd-directory`, all six reports | all | lgdirectory.gov.in's own terms are refused; GODL covers the data.gov.in copies, not shown to be these bytes (`research/sources/lgd-directory.md`) |
 
 The commands below run in a placewise checkout beside this one (`../placewise`, with this
 repository at `../placewise-data`; otherwise set `$PACKBUILD_LOCKFILE`).
