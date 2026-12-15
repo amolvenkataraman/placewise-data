@@ -1,0 +1,41 @@
+{
+  "_comment": "China's autonomous regions whose titular language is co-official on place-name signs, ordered by the share of people using it (2020 census). Hong Kong, Macao and Taiwan are ISO 3166-1 entries of their own. Part of the language policy (CC BY 4.0); see world.json and research/languages.md.",
+  "schema": 1,
+  "country": "CN",
+  "sources": {
+    "cn-autonomy-law": {
+      "title": "Law of the People's Republic of China on Regional National Autonomy (1984), article 21: autonomous areas use one or more of their languages",
+      "url": "https://www.gov.cn/test/2005-07/29/content_18338.htm"
+    },
+    "cn-census-2020": {
+      "title": "National Bureau of Statistics of China, Seventh National Population Census (2020): population by nationality and province",
+      "url": "https://www.stats.gov.cn/sj/pcsj/rkpc/7rp/indexce.htm"
+    }
+  },
+  "subdivisions": {
+    "iso:CN-XZ": {
+      "languages": ["bo", "zh-Hans"],
+      "sources": ["cldr", "cn-language-law", "cn-autonomy-law", "cn-census-2020"],
+      "decision": "0046",
+      "notes": "Tibet: about nine in ten are Tibetan; signs carry Tibetan above Chinese."
+    },
+    "iso:CN-XJ": {
+      "languages": ["ug", "zh-Hans"],
+      "sources": ["cldr", "cn-language-law", "cn-autonomy-law", "cn-census-2020"],
+      "decision": "0046",
+      "notes": "Xinjiang: Uyghurs are the largest group (about 45%, Han about 42%); signs are in Uyghur and Chinese. Kazakh, Kyrgyz and Mongolian prefectures lie below the first level."
+    },
+    "iso:CN-NM": {
+      "languages": ["zh-Hans", "mn-Mong"],
+      "sources": ["cldr", "cn-language-law", "cn-autonomy-law", "cn-census-2020"],
+      "decision": "0046",
+      "notes": "Inner Mongolia: Han are about four in five; signs carry Mongolian script beside Chinese."
+    },
+    "iso:CN-GX": {
+      "languages": ["zh-Hans", "za"],
+      "sources": ["cldr", "cn-language-law", "cn-autonomy-law", "cn-census-2020"],
+      "decision": "0046",
+      "notes": "Guangxi: Zhuang are about a third; official Zhuang (Latin script) appears on signs."
+    }
+  }
+}

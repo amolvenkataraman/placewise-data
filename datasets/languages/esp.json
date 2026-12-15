@@ -1,0 +1,133 @@
+{
+  "_comment": "Spain's provinces (Natural Earth admin-1) in the communities with a co-official or protected language. Part of the language policy (CC BY 4.0); see world.json and research/languages.md.",
+  "schema": 1,
+  "country": "ES",
+  "sources": {
+    "es-constitution": {
+      "title": "Spanish Constitution (1978), article 3: Castilian the official language of the State; the other languages official in their communities under their statutes",
+      "url": "https://www.boe.es/eli/es/c/1978/12/27/(1)/con"
+    },
+    "es-ct": {
+      "title": "Catalonia, Law 1/1998 on language policy, article 18: Catalan the only official form of Catalonia's place names (Aranese in Aran)",
+      "url": "https://www.boe.es/eli/es-ct/l/1998/01/07/1/con"
+    },
+    "es-pv": {
+      "title": "Basque Country, Law 10/1982 on the normalisation of Basque, article 10: official place names set respecting the original Basque",
+      "url": "https://www.boe.es/eli/es-pv/l/1982/11/24/10/con"
+    },
+    "es-ga": {
+      "title": "Galicia, Law 3/1983 on linguistic normalisation, article 10: Galician the only official form of Galicia's place names",
+      "url": "https://www.boe.es/eli/es-ga/l/1983/06/15/3/con"
+    },
+    "es-nc": {
+      "title": "Navarre, Foral Law 18/1986 on Basque, article 8: place names official in Castilian and, in the Basque-speaking zone, Basque",
+      "url": "https://www.boe.es/eli/es-nc/lf/1986/12/15/18/con"
+    },
+    "es-vc": {
+      "title": "Valencian Community, Law 4/1983 on the use and teaching of Valencian, article 15: official place names set by the Generalitat",
+      "url": "https://www.boe.es/eli/es-vc/l/1983/11/23/4/con"
+    },
+    "es-ib": {
+      "title": "Balearic Islands, Law 3/1986 on linguistic normalisation, article 14: Catalan the only official form of the islands' place names",
+      "url": "https://www.boe.es/eli/es-ib/l/1986/04/29/3/con"
+    },
+    "es-as": {
+      "title": "Asturias, Law 1/1998 on the use and promotion of Asturian, article 15: traditional Asturian place names official",
+      "url": "https://www.boe.es/eli/es-as/l/1998/03/23/1/con"
+    }
+  },
+  "subdivisions": {
+    "iso:ES-B": {
+      "languages": ["ca", "es"],
+      "sources": ["cldr", "es-constitution", "es-ct"],
+      "notes": "Catalonia: Catalan is the official form of place names."
+    },
+    "iso:ES-GI": {
+      "languages": ["ca", "es"],
+      "sources": ["cldr", "es-constitution", "es-ct"],
+      "notes": "Catalonia: Catalan is the official form of place names."
+    },
+    "iso:ES-T": {
+      "languages": ["ca", "es"],
+      "sources": ["cldr", "es-constitution", "es-ct"],
+      "notes": "Catalonia: Catalan is the official form of place names."
+    },
+    "iso:ES-L": {
+      "languages": ["ca", "es", "oc"],
+      "sources": ["cldr", "es-constitution", "es-ct"],
+      "notes": "Catalonia: Catalan, and Aranese (Occitan) in the Val d'Aran, which lies below the first level."
+    },
+    "iso:ES-PM": {
+      "languages": ["ca", "es"],
+      "sources": ["cldr", "es-constitution", "es-ib"],
+      "notes": "Balearic Islands: Catalan is the official form of place names."
+    },
+    "iso:ES-BI": {
+      "languages": ["eu", "es"],
+      "sources": ["cldr", "es-constitution", "es-pv"],
+      "decision": "0047",
+      "notes": "Basque Country: official names are Basque or bilingual (Vitoria-Gasteiz)."
+    },
+    "iso:ES-SS": {
+      "languages": ["eu", "es"],
+      "sources": ["cldr", "es-constitution", "es-pv"],
+      "decision": "0047",
+      "notes": "Basque Country: official names are Basque or bilingual (Vitoria-Gasteiz)."
+    },
+    "iso:ES-VI": {
+      "languages": ["eu", "es"],
+      "sources": ["cldr", "es-constitution", "es-pv"],
+      "decision": "0047",
+      "notes": "Basque Country: official names are Basque or bilingual (Vitoria-Gasteiz)."
+    },
+    "iso:ES-NA": {
+      "languages": ["es", "eu"],
+      "sources": ["cldr", "es-constitution", "es-nc"],
+      "decision": "0047",
+      "notes": "Navarre: Castilian everywhere, Basque official in the Basque-speaking north."
+    },
+    "iso:ES-C": {
+      "languages": ["gl", "es"],
+      "sources": ["cldr", "es-constitution", "es-ga"],
+      "notes": "Galicia: Galician is the only official form of place names."
+    },
+    "iso:ES-LU": {
+      "languages": ["gl", "es"],
+      "sources": ["cldr", "es-constitution", "es-ga"],
+      "notes": "Galicia: Galician is the only official form of place names."
+    },
+    "iso:ES-OR": {
+      "languages": ["gl", "es"],
+      "sources": ["cldr", "es-constitution", "es-ga"],
+      "notes": "Galicia: Galician is the only official form of place names."
+    },
+    "iso:ES-PO": {
+      "languages": ["gl", "es"],
+      "sources": ["cldr", "es-constitution", "es-ga"],
+      "notes": "Galicia: Galician is the only official form of place names."
+    },
+    "iso:ES-V": {
+      "languages": ["es", "ca"],
+      "sources": ["cldr", "es-constitution", "es-vc"],
+      "decision": "0047",
+      "notes": "Valencian Community: Valencian (Catalan) is co-official, but the inland districts speak Castilian and Castilian is the more used; official names are Valencian, Castilian or both by municipality."
+    },
+    "iso:ES-A": {
+      "languages": ["es", "ca"],
+      "sources": ["cldr", "es-constitution", "es-vc"],
+      "decision": "0047",
+      "notes": "Valencian Community: Valencian (Catalan) is co-official, but the inland districts speak Castilian and Castilian is the more used; official names are Valencian, Castilian or both by municipality."
+    },
+    "iso:ES-CS": {
+      "languages": ["es", "ca"],
+      "sources": ["cldr", "es-constitution", "es-vc"],
+      "decision": "0047",
+      "notes": "Valencian Community: Valencian (Catalan) is co-official, but the inland districts speak Castilian and Castilian is the more used; official names are Valencian, Castilian or both by municipality."
+    },
+    "iso:ES-O": {
+      "languages": ["es", "ast"],
+      "sources": ["cldr", "es-constitution", "es-as"],
+      "notes": "Asturias: Asturian place names are being made official one council at a time (Xixón, Uviéu)."
+    }
+  }
+}

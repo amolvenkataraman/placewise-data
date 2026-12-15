@@ -1,0 +1,18 @@
+{
+  "_comment": "US states with an official language besides English. Part of the language policy (CC BY 4.0); see world.json and research/languages.md.",
+  "schema": 1,
+  "country": "US",
+  "sources": {
+    "hi-constitution": {
+      "title": "Constitution of the State of Hawaii, article XV, section 4: English and Hawaiian the official languages",
+      "url": "https://lrb.hawaii.gov/constitution"
+    }
+  },
+  "subdivisions": {
+    "iso:US-HI": {
+      "languages": ["en", "haw"],
+      "sources": ["cldr", "hi-constitution"],
+      "notes": "Hawaiian place names keep the ʻokina and kahakō in Hawaiian (Oʻahu); English forms drop them."
+    }
+  }
+}

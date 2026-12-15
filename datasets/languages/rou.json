@@ -1,0 +1,34 @@
+{
+  "_comment": "Romania's counties where Hungarian is in official local use (20% or more of a municipality). Part of the language policy (CC BY 4.0); see world.json and research/languages.md.",
+  "schema": 1,
+  "country": "RO",
+  "sources": {
+    "ro-administrative-code": {
+      "title": "Romanian Administrative Code (Emergency Ordinance 57/2019), articles 92-94: minority languages in local administration and on signs where a minority is 20% or more",
+      "url": "https://legislatie.just.ro/Public/DetaliiDocument/215925"
+    },
+    "ro-census-2021": {
+      "title": "National Institute of Statistics, 2021 Population and Housing Census: population by ethnicity and mother tongue, by county",
+      "url": "https://www.recensamantromania.ro/"
+    }
+  },
+  "subdivisions": {
+    "iso:RO-HR": {
+      "languages": ["hu", "ro"],
+      "sources": ["cldr", "ro-administrative-code", "ro-census-2021"],
+      "decision": "0047",
+      "notes": "Harghita: about 85% Hungarian."
+    },
+    "iso:RO-CV": {
+      "languages": ["hu", "ro"],
+      "sources": ["cldr", "ro-administrative-code", "ro-census-2021"],
+      "decision": "0047",
+      "notes": "Covasna: about 70% Hungarian."
+    },
+    "iso:RO-MS": {
+      "languages": ["ro", "hu"],
+      "sources": ["cldr", "ro-administrative-code", "ro-census-2021"],
+      "notes": "Mureș: about a third Hungarian."
+    }
+  }
+}

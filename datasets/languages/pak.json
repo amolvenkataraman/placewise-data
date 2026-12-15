@@ -1,0 +1,22 @@
+{
+  "_comment": "Pakistan's provinces with a provincial official language. Part of the language policy (CC BY 4.0); see world.json and research/languages.md.",
+  "schema": 1,
+  "country": "PK",
+  "sources": {
+    "pk-sindhi-act": {
+      "title": "Sindh (Teaching, Promotion and Use of Sindhi Language) Act, 1972",
+      "url": "http://www.pas.gov.pk/"
+    },
+    "pk-constitution": {
+      "title": "Constitution of Pakistan, article 251: Urdu the national language, English used officially; provincial languages may be promoted",
+      "url": "https://www.na.gov.pk/uploads/documents/1333523681_951.pdf"
+    }
+  },
+  "subdivisions": {
+    "iso:PK-SD": {
+      "languages": ["sd", "ur", "en"],
+      "sources": ["cldr", "pk-constitution", "pk-sindhi-act"],
+      "notes": "Sindhi is Sindh's official language (1972 Act) and its majority language; Karachi speaks Urdu more."
+    }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "_comment": "Switzerland's cantons: their official languages in order of speakers (every canton listed, since the country's own order fits none of them). Part of the language policy (CC BY 4.0); see world.json and research/languages.md.",
+  "schema": 1,
+  "country": "CH",
+  "sources": {
+    "ch-geonv": {
+      "title": "Ordinance on Geographical Names (GeoNV, SR 510.625), article 3: names follow the local language and usage",
+      "url": "https://www.fedlex.admin.ch/eli/cc/2008/390/en"
+    },
+    "ch-cantonal-languages": {
+      "title": "Federal Statistical Office, Languages: the official languages of the cantons and the main language per canton (structural survey)",
+      "url": "https://www.bfs.admin.ch/bfs/en/home/statistics/population/languages-religions/languages.html"
+    }
+  },
+  "subdivisions": {
+    "iso:CH-ZH": {
+      "languages": ["de"],
+      "sources": ["cldr", "ch-constitution", "ch-geonv", "ch-cantonal-languages"],
+      "notes": "German-speaking canton."
+    },
+    "iso:CH-LU": {
+      "languages": ["de"],
+      "sources": ["cldr", "ch-constitution", "ch-geonv", "ch-cantonal-languages"],
+      "notes": "German-speaking canton."
+    },
+    "iso:CH-UR": {
+      "languages": ["de"],
+      "sources": ["cldr", "ch-constitution", "ch-geonv", "ch-cantonal-languages"],
+      "notes": "German-speaking canton."
+    },
+    "iso:CH-SZ": {
+      "languages": ["de"],
+      "sources": ["cldr", "ch-constitution", "ch-geonv", "ch-cantonal-languages"],
+      "notes": "German-speaking canton."
+    },
+    "iso:CH-OW": {
+      "languages": ["de"],
+      "sources": ["cldr", "ch-constitution", "ch-geonv", "ch-cantonal-languages"],
+      "notes": "German-speaking canton."
+    },
+    "iso:CH-NW": {
+      "languages": ["de"],
+      "sources": ["cldr", "ch-constitution", "ch-geonv", "ch-cantonal-languages"],
+      "notes": "German-speaking canton."
+    },
+    "iso:CH-GL": {
+      "languages": ["de"],
+      "sources": ["cldr", "ch-constitution", "ch-geonv", "ch-cantonal-languages"],
+      "notes": "German-speaking canton."
+    },
+    "iso:CH-ZG": {
+      "languages": ["de"],
+      "sources": ["cldr", "ch-constitution", "ch-geonv", "ch-cantonal-languages"],
+      "notes": "German-speaking canton."
+    },
+    "iso:CH-SO": {
+      "languages": ["de"],
+      "sources": ["cldr", "ch-constitution", "ch-geonv", "ch-cantonal-languages"],
+      "notes": "German-speaking canton."
+    },
+    "iso:CH-BS": {
+      "languages": ["de"],
+      "sources": ["cldr", "ch-constitution", "ch-geonv", "ch-cantonal-languages"],
+      "notes": "German-speaking canton."
+    },
+    "iso:CH-BL": {
+      "languages": ["de"],
+      "sources": ["cldr", "ch-constitution", "ch-geonv", "ch-cantonal-languages"],
+      "notes": "German-speaking canton."
+    },
+    "iso:CH-SH": {
+      "languages": ["de"],
+      "sources": ["cldr", "ch-constitution", "ch-geonv", "ch-cantonal-languages"],
+      "notes": "German-speaking canton."
+    },
+    "iso:CH-AR": {
+      "languages": ["de"],
+      "sources": ["cldr", "ch-constitution", "ch-geonv", "ch-cantonal-languages"],
+      "notes": "German-speaking canton."
+    },
+    "iso:CH-AI": {
+      "languages": ["de"],
+      "sources": ["cldr", "ch-constitution", "ch-geonv", "ch-cantonal-languages"],
+      "notes": "German-speaking canton."
+    },
+    "iso:CH-SG": {
+      "languages": ["de"],
+      "sources": ["cldr", "ch-constitution", "ch-geonv", "ch-cantonal-languages"],
+      "notes": "German-speaking canton."
+    },
+    "iso:CH-AG": {
+      "languages": ["de"],
+      "sources": ["cldr", "ch-constitution", "ch-geonv", "ch-cantonal-languages"],
+      "notes": "German-speaking canton."
+    },
+    "iso:CH-TG": {
+      "languages": ["de"],
+      "sources": ["cldr", "ch-constitution", "ch-geonv", "ch-cantonal-languages"],
+      "notes": "German-speaking canton."
+    },
+    "iso:CH-VD": {
+      "languages": ["fr"],
+      "sources": ["cldr", "ch-constitution", "ch-geonv", "ch-cantonal-languages"],
+      "notes": "French-speaking canton."
+    },
+    "iso:CH-NE": {
+      "languages": ["fr"],
+      "sources": ["cldr", "ch-constitution", "ch-geonv", "ch-cantonal-languages"],
+      "notes": "French-speaking canton."
+    },
+    "iso:CH-GE": {
+      "languages": ["fr"],
+      "sources": ["cldr", "ch-constitution", "ch-geonv", "ch-cantonal-languages"],
+      "notes": "French-speaking canton."
+    },
+    "iso:CH-JU": {
+      "languages": ["fr"],
+      "sources": ["cldr", "ch-constitution", "ch-geonv", "ch-cantonal-languages"],
+      "notes": "French-speaking canton."
+    },
+    "iso:CH-TI": {
+      "languages": ["it"],
+      "sources": ["cldr", "ch-constitution", "ch-geonv", "ch-cantonal-languages"],
+      "notes": "Italian-speaking canton."
+    },
+    "iso:CH-BE": {
+      "languages": ["de", "fr"],
+      "sources": ["cldr", "ch-constitution", "ch-geonv", "ch-cantonal-languages"],
+      "notes": "Bilingual canton, German-speaking majority; the Bernese Jura and Biel/Bienne use French."
+    },
+    "iso:CH-FR": {
+      "languages": ["fr", "de"],
+      "sources": ["cldr", "ch-constitution", "ch-geonv", "ch-cantonal-languages"],
+      "decision": "0047",
+      "notes": "Bilingual canton, French-speaking majority."
+    },
+    "iso:CH-VS": {
+      "languages": ["fr", "de"],
+      "sources": ["cldr", "ch-constitution", "ch-geonv", "ch-cantonal-languages"],
+      "decision": "0047",
+      "notes": "Bilingual canton: French in the Lower Valais (the majority), German in the Upper Valais."
+    },
+    "iso:CH-GR": {
+      "languages": ["de", "rm", "it"],
+      "sources": ["cldr", "ch-constitution", "ch-geonv", "ch-cantonal-languages"],
+      "decision": "0047",
+      "notes": "Trilingual canton: German the majority, Romansh and Italian official; many municipalities' names are Romansh or Italian."
+    }
+  }
+}

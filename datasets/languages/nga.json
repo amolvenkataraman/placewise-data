@@ -1,0 +1,148 @@
+{
+  "_comment": "Nigeria's states where one of the three major languages is the common one; elsewhere English alone. Part of the language policy (CC BY 4.0); see world.json and research/languages.md.",
+  "schema": 1,
+  "country": "NG",
+  "sources": {},
+  "subdivisions": {
+    "iso:NG-KN": {
+      "languages": ["en", "ha"],
+      "sources": ["cldr", "ng-constitution"],
+      "notes": "English, and the main language of the north, where Hausa is the common language (Hausa names are written in Latin script, Boko)."
+    },
+    "iso:NG-KD": {
+      "languages": ["en", "ha"],
+      "sources": ["cldr", "ng-constitution"],
+      "notes": "English, and the main language of the north, where Hausa is the common language (Hausa names are written in Latin script, Boko)."
+    },
+    "iso:NG-KT": {
+      "languages": ["en", "ha"],
+      "sources": ["cldr", "ng-constitution"],
+      "notes": "English, and the main language of the north, where Hausa is the common language (Hausa names are written in Latin script, Boko)."
+    },
+    "iso:NG-JI": {
+      "languages": ["en", "ha"],
+      "sources": ["cldr", "ng-constitution"],
+      "notes": "English, and the main language of the north, where Hausa is the common language (Hausa names are written in Latin script, Boko)."
+    },
+    "iso:NG-SO": {
+      "languages": ["en", "ha"],
+      "sources": ["cldr", "ng-constitution"],
+      "notes": "English, and the main language of the north, where Hausa is the common language (Hausa names are written in Latin script, Boko)."
+    },
+    "iso:NG-ZA": {
+      "languages": ["en", "ha"],
+      "sources": ["cldr", "ng-constitution"],
+      "notes": "English, and the main language of the north, where Hausa is the common language (Hausa names are written in Latin script, Boko)."
+    },
+    "iso:NG-KE": {
+      "languages": ["en", "ha"],
+      "sources": ["cldr", "ng-constitution"],
+      "notes": "English, and the main language of the north, where Hausa is the common language (Hausa names are written in Latin script, Boko)."
+    },
+    "iso:NG-BA": {
+      "languages": ["en", "ha"],
+      "sources": ["cldr", "ng-constitution"],
+      "notes": "English, and the main language of the north, where Hausa is the common language (Hausa names are written in Latin script, Boko)."
+    },
+    "iso:NG-GO": {
+      "languages": ["en", "ha"],
+      "sources": ["cldr", "ng-constitution"],
+      "notes": "English, and the main language of the north, where Hausa is the common language (Hausa names are written in Latin script, Boko)."
+    },
+    "iso:NG-YO": {
+      "languages": ["en", "ha"],
+      "sources": ["cldr", "ng-constitution"],
+      "notes": "English, and the main language of the north, where Hausa is the common language (Hausa names are written in Latin script, Boko)."
+    },
+    "iso:NG-BO": {
+      "languages": ["en", "ha"],
+      "sources": ["cldr", "ng-constitution"],
+      "notes": "English, and the main language of the north, where Hausa is the common language (Hausa names are written in Latin script, Boko)."
+    },
+    "iso:NG-AD": {
+      "languages": ["en", "ha"],
+      "sources": ["cldr", "ng-constitution"],
+      "notes": "English, and the main language of the north, where Hausa is the common language (Hausa names are written in Latin script, Boko)."
+    },
+    "iso:NG-TA": {
+      "languages": ["en", "ha"],
+      "sources": ["cldr", "ng-constitution"],
+      "notes": "English, and the main language of the north, where Hausa is the common language (Hausa names are written in Latin script, Boko)."
+    },
+    "iso:NG-NI": {
+      "languages": ["en", "ha"],
+      "sources": ["cldr", "ng-constitution"],
+      "notes": "English, and the main language of the north, where Hausa is the common language (Hausa names are written in Latin script, Boko)."
+    },
+    "iso:NG-PL": {
+      "languages": ["en", "ha"],
+      "sources": ["cldr", "ng-constitution"],
+      "notes": "English, and the main language of the north, where Hausa is the common language (Hausa names are written in Latin script, Boko)."
+    },
+    "iso:NG-NA": {
+      "languages": ["en", "ha"],
+      "sources": ["cldr", "ng-constitution"],
+      "notes": "English, and the main language of the north, where Hausa is the common language (Hausa names are written in Latin script, Boko)."
+    },
+    "iso:NG-LA": {
+      "languages": ["en", "yo"],
+      "sources": ["cldr", "ng-constitution"],
+      "notes": "English, and the main language of the Yoruba-speaking south-west (Hausa names are written in Latin script, Boko)."
+    },
+    "iso:NG-OG": {
+      "languages": ["en", "yo"],
+      "sources": ["cldr", "ng-constitution"],
+      "notes": "English, and the main language of the Yoruba-speaking south-west (Hausa names are written in Latin script, Boko)."
+    },
+    "iso:NG-OY": {
+      "languages": ["en", "yo"],
+      "sources": ["cldr", "ng-constitution"],
+      "notes": "English, and the main language of the Yoruba-speaking south-west (Hausa names are written in Latin script, Boko)."
+    },
+    "iso:NG-OS": {
+      "languages": ["en", "yo"],
+      "sources": ["cldr", "ng-constitution"],
+      "notes": "English, and the main language of the Yoruba-speaking south-west (Hausa names are written in Latin script, Boko)."
+    },
+    "iso:NG-ON": {
+      "languages": ["en", "yo"],
+      "sources": ["cldr", "ng-constitution"],
+      "notes": "English, and the main language of the Yoruba-speaking south-west (Hausa names are written in Latin script, Boko)."
+    },
+    "iso:NG-EK": {
+      "languages": ["en", "yo"],
+      "sources": ["cldr", "ng-constitution"],
+      "notes": "English, and the main language of the Yoruba-speaking south-west (Hausa names are written in Latin script, Boko)."
+    },
+    "iso:NG-KW": {
+      "languages": ["en", "yo"],
+      "sources": ["cldr", "ng-constitution"],
+      "notes": "English, and the main language of the Yoruba-speaking south-west (Hausa names are written in Latin script, Boko)."
+    },
+    "iso:NG-AB": {
+      "languages": ["en", "ig"],
+      "sources": ["cldr", "ng-constitution"],
+      "notes": "English, and the main language of the Igbo-speaking south-east (Hausa names are written in Latin script, Boko)."
+    },
+    "iso:NG-AN": {
+      "languages": ["en", "ig"],
+      "sources": ["cldr", "ng-constitution"],
+      "notes": "English, and the main language of the Igbo-speaking south-east (Hausa names are written in Latin script, Boko)."
+    },
+    "iso:NG-EB": {
+      "languages": ["en", "ig"],
+      "sources": ["cldr", "ng-constitution"],
+      "notes": "English, and the main language of the Igbo-speaking south-east (Hausa names are written in Latin script, Boko)."
+    },
+    "iso:NG-EN": {
+      "languages": ["en", "ig"],
+      "sources": ["cldr", "ng-constitution"],
+      "notes": "English, and the main language of the Igbo-speaking south-east (Hausa names are written in Latin script, Boko)."
+    },
+    "iso:NG-IM": {
+      "languages": ["en", "ig"],
+      "sources": ["cldr", "ng-constitution"],
+      "notes": "English, and the main language of the Igbo-speaking south-east (Hausa names are written in Latin script, Boko)."
+    }
+  }
+}

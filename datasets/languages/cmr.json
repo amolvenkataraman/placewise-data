@@ -1,0 +1,23 @@
+{
+  "_comment": "Cameroon's English-speaking regions. Part of the language policy (CC BY 4.0); see world.json and research/languages.md.",
+  "schema": 1,
+  "country": "CM",
+  "sources": {
+    "cm-constitution": {
+      "title": "Constitution of Cameroon, article 1(3): English and French equal; Law 2019/024, the special status of the North-West and South-West regions",
+      "url": "https://www.constituteproject.org/constitution/Cameroon_2008"
+    }
+  },
+  "subdivisions": {
+    "iso:CM-NW": {
+      "languages": ["en", "fr"],
+      "sources": ["cldr", "cm-constitution"],
+      "notes": "North-West: English-speaking."
+    },
+    "iso:CM-SW": {
+      "languages": ["en", "fr"],
+      "sources": ["cldr", "cm-constitution"],
+      "notes": "South-West: English-speaking."
+    }
+  }
+}

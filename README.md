@@ -13,6 +13,7 @@ The repository's git does hold the small **curated datasets** placewise maintain
 | `datasets/regions/` | Metro and vernacular regions per country (GTA, GTHA, Bay Area, Delhi NCR ...) with official member units and cited definitions |
 | `datasets/names/` | Names people type: city aliases, airport codes, nicknames and former names (YYZ, Philly, Bangalore, Madras ...) in `aliases.json`; India names and renames in `ind.json` |
 | `datasets/airports/` | The city each major airport serves (YYZ → Toronto, not Mississauga) |
+| `datasets/languages/` | The languages people use for place names, in order of local use, per ISO 3166-1 country (`world.json`), first-level region whose order differs (`<alpha-3>.json`) and disputed area; BCP-47 tags, each entry sourced ([`research/languages.md`](research/languages.md)) |
 
 Beside the datasets, [`research/`](research/) holds the written record of every raw source the
 packs are built from (`research/sources/<id>.md`: what it is, its terms quoted with links,

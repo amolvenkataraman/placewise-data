@@ -1,0 +1,73 @@
+{
+  "_comment": "Belgium's provinces and Brussels (Natural Earth admin-1): the language region each lies in (Constitution, article 4). Part of the language policy (CC BY 4.0); see world.json and research/languages.md.",
+  "schema": 1,
+  "country": "BE",
+  "sources": {
+    "be-constitution": {
+      "title": "Constitution of Belgium, article 4: four linguistic regions (Dutch, French, bilingual Brussels-Capital, German)",
+      "url": "https://www.dekamer.be/kvvcr/pdf_sections/publications/constitution/GrondwetUK.pdf"
+    },
+    "be-language-laws": {
+      "title": "Laws on the use of languages in administrative matters, coordinated 18 July 1966",
+      "url": "https://www.ejustice.just.fgov.be/eli/loi/1966/07/18/1966071803/justel"
+    }
+  },
+  "subdivisions": {
+    "iso:BE-VAN": {
+      "languages": ["nl"],
+      "sources": ["cldr", "be-constitution", "be-language-laws"],
+      "notes": "Dutch language region (Flanders); municipalities with facilities for French speakers keep Dutch names first."
+    },
+    "iso:BE-VLI": {
+      "languages": ["nl"],
+      "sources": ["cldr", "be-constitution", "be-language-laws"],
+      "notes": "Dutch language region (Flanders); municipalities with facilities for French speakers keep Dutch names first."
+    },
+    "iso:BE-VOV": {
+      "languages": ["nl"],
+      "sources": ["cldr", "be-constitution", "be-language-laws"],
+      "notes": "Dutch language region (Flanders); municipalities with facilities for French speakers keep Dutch names first."
+    },
+    "iso:BE-VWV": {
+      "languages": ["nl"],
+      "sources": ["cldr", "be-constitution", "be-language-laws"],
+      "notes": "Dutch language region (Flanders); municipalities with facilities for French speakers keep Dutch names first."
+    },
+    "iso:BE-VBR": {
+      "languages": ["nl"],
+      "sources": ["cldr", "be-constitution", "be-language-laws"],
+      "notes": "Dutch language region (Flanders); municipalities with facilities for French speakers keep Dutch names first."
+    },
+    "iso:BE-WHT": {
+      "languages": ["fr"],
+      "sources": ["cldr", "be-constitution", "be-language-laws"],
+      "notes": "French language region (Wallonia)."
+    },
+    "iso:BE-WNA": {
+      "languages": ["fr"],
+      "sources": ["cldr", "be-constitution", "be-language-laws"],
+      "notes": "French language region (Wallonia)."
+    },
+    "iso:BE-WLX": {
+      "languages": ["fr"],
+      "sources": ["cldr", "be-constitution", "be-language-laws"],
+      "notes": "French language region (Wallonia)."
+    },
+    "iso:BE-WBR": {
+      "languages": ["fr"],
+      "sources": ["cldr", "be-constitution", "be-language-laws"],
+      "notes": "French language region (Wallonia)."
+    },
+    "iso:BE-WLG": {
+      "languages": ["fr", "de"],
+      "sources": ["cldr", "be-constitution", "be-language-laws"],
+      "notes": "French language region, with the German language region (the East Cantons, nine municipalities) inside the province."
+    },
+    "iso:BE-BRU": {
+      "languages": ["fr", "nl"],
+      "sources": ["cldr", "be-constitution", "be-language-laws"],
+      "decision": "0047",
+      "notes": "The bilingual Brussels-Capital region: every public name is in French and Dutch. French first as the more used, a call recorded in 0047."
+    }
+  }
+}
