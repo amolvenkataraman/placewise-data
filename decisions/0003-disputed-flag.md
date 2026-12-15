@@ -1,0 +1,104 @@
+---
+id: "0003"
+title: When `disputed` is set (India's unflagged holdings, and areas no view moves)
+status: proposed
+places:
+  - "area:*"
+  - area:Jammu and Kashmir
+  - area:Arunachal Pradesh
+  - area:Demchok
+  - area:Near Om Parvat
+  - area:Samdu Valleys
+  - area:Tirpani Valleys
+  - area:Bara Hotii Valleys
+  - area:Junagadh and Manavadar
+  - area:Abkhazia
+  - area:South Ossetia
+  - area:Transnistria
+  - area:West of Essequibo River
+  - area:Halayib Triangle
+  - area:Abyei
+views: ["*"]
+proposed: 2026-12-15
+approved: null
+approved_by: null
+supersedes: []
+superseded_by: null
+---
+
+# 0003: When `disputed` is set
+
+## Question
+
+`Result.disputed` tells a caller that a point lies in contested ground. Should it be set for every
+Natural Earth disputed area, whoever holds it and whatever view is applied? Today it is not, for
+two reasons: India's holdings are exempt by policy (`UNFLAGGED_HOLDERS`), and an area that every
+view gives to the same country carries no flag.
+
+## Places affected
+
+- `area:*`: all 99 Natural Earth disputed areas; listed above are those unflagged today.
+- Quick-links: Kashmir, Arunachal, Kalapani/Lipulekh (India-held); Abkhazia/S. Ossetia,
+  Transnistria, Essequibo, Hala'ib, Abyei (no view moves them).
+
+## Current behaviour
+
+- `UNFLAGGED_HOLDERS = frozenset({"IND"})`: "Disputed areas held by these units carry no
+  `disputed` flag (owner policy: India-held areas are not reported as disputed; see
+  docs/worldviews.md, open question)". Measured on the 2026.11 packs, this holds **even under a
+  view that moves the area**: Itanagar under `CN` answers China with `disputed` unset.
+- An area whose every view gives the same unit (or a Natural Earth unit that is not a country, so
+  the lookup falls back to the country polygon) has no disagreement to report: Sukhumi (Abkhazia),
+  Tiraspol (Transnistria), the Essequibo, Hala'ib and Abyei answer Georgia, Moldova, Guyana,
+  Egypt and Sudan with `disputed` unset.
+- Areas held by anyone else are flagged in every view (Gilgit, Muzaffarabad, Aksai Chin, Crimea,
+  Kosovo, Western Sahara, Taiwan ...).
+
+## Options considered
+
+1. **Keep both exemptions**: India-held areas are never flagged, nor are areas no view moves.
+   Asymmetric: Pakistan- and China-held parts of the same Kashmir dispute are flagged, India-held
+   parts are not.
+2. **Flag every Natural Earth disputed area, in every view** (proposed). `disputed.claimants` lists
+   the claimants Natural Earth's `NOTE_BRK` names even where no view column differs ("Admin. by
+   Guyana; Claimed by Venezuela"), and `administered_by` the de facto holder.
+3. **Flag only when the applied view's answer differs from de facto**: hides the dispute from
+   default callers everywhere, which defeats the flag's purpose.
+
+## Sources
+
+- placewise `src/placewise/constants/worldviews.py` (`UNFLAGGED_HOLDERS`) and
+  `docs/worldviews.md` ("`disputed`" section) at master `5fc97ae`; lookups against the 2026.11
+  packs on 2026-12-15.
+- Natural Earth 1:10m disputed areas, archived
+  `naturalearth/2026-12-15/disputed_areas/ne_10m_admin_0_disputed_areas.zip` (SHA-256
+  `a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438`): `NOTE_BRK` per area,
+  e.g. Arunachal Pradesh "Admin. by India; Claimed by China", Near Om Parvat "Admin. by India;
+  Claimed by Nepal", Abkhazia "Self admin.; Claimed by Georgia", Transnistria "Self admin.;
+  Claimed by Moldova", West of Essequibo River "Admin. by Guyana; Claimed by Venezuela", Halayib
+  Triangle "Admin. by Egypt; Claimed by Sudan", Abyei "Admin. by Sudan; Claimed by South Sudan".
+
+## Rule chosen
+
+`disputed` is set for every point in a Natural Earth disputed area (and any area an entry here
+adds), in every view, with the area's name in the applied view, its claimants and its de facto
+administrator. The holder does not matter. `UNFLAGGED_HOLDERS` is retired.
+
+## Rationale
+
+The flag is a fact about the ground ("someone contests this"), not a judgement on who is right; a
+neutral library reports it the same way for every holder. Flagging India-held Kashmir does not
+change India's answer: under the `IN` view and de facto the country and admin-1 stay India and
+Ladakh / Jammu and Kashmir / Arunachal Pradesh. The current exemption is recorded as "owner policy"
+with an open question; this entry asks for it to be settled.
+
+## Per-view answers
+
+| View | Country | Admin-1 | Name shown | `disputed` |
+|---|---|---|---|---|
+| every view | unchanged | unchanged | unchanged | set in every disputed area |
+
+## Open questions
+
+- Retire `UNFLAGGED_HOLDERS` (proposed), or keep it as a deliberate exception? If kept, it should
+  at least not apply under a view that moves the area (Itanagar under `CN` today: China, unflagged).

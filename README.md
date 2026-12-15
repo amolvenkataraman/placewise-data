@@ -19,6 +19,11 @@ packs are built from (`research/sources/<id>.md`: what it is, its terms quoted w
 coverage, quirks, the hashes of what was archived) and an analysis of every licence in use
 (`research/licences/<id>.md`), which placewise's licence gate relies on. No raw data is kept here.
 
+[`decisions/`](decisions/) is the decision register: one written record per contested call (a
+disputed area's country or subdivision under each worldview, a contested name, a choice between
+sources), proposed in batches and approved by the maintainer before anything citing it ships.
+[`decisions/INDEX.md`](decisions/INDEX.md) lists them.
+
 placewise's `packbuild` reads them from a checkout of this repository beside the placewise one
 (`../placewise-data/datasets`, or `$PACKBUILD_DATASETS`), validates them, and generates the offline
 copies placewise ships and the packs' curated layers. Changes to them are ordinary pull requests.
