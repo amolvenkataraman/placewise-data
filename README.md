@@ -14,6 +14,11 @@ The repository's git does hold the small **curated datasets** placewise maintain
 | `datasets/names/` | Names people type: city aliases, airport codes, nicknames and former names (YYZ, Philly, Bangalore, Madras ...) in `aliases.json`; India names and renames in `ind.json` |
 | `datasets/airports/` | The city each major airport serves (YYZ → Toronto, not Mississauga) |
 
+Beside the datasets, [`research/`](research/) holds the written record of every raw source the
+packs are built from (`research/sources/<id>.md`: what it is, its terms quoted with links,
+coverage, quirks, the hashes of what was archived) and an analysis of every licence in use
+(`research/licences/<id>.md`), which placewise's licence gate relies on. No raw data is kept here.
+
 placewise's `packbuild` reads them from a checkout of this repository beside the placewise one
 (`../placewise-data/datasets`, or `$PACKBUILD_DATASETS`), validates them, and generates the offline
 copies placewise ships and the packs' curated layers. Changes to them are ordinary pull requests.

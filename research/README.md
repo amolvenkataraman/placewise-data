@@ -1,0 +1,47 @@
+# Research: sources and licences
+
+The written record behind every raw input of the packs. Nothing raw is kept in this repository:
+the raw files live only in the maintainer's local archive (see the README's "Sources lockfile"
+section), and this folder holds citations, quoted terms and hashes.
+
+| Folder | One file per | Read by |
+|---|---|---|
+| `sources/<source-id>.md` | source id of placewise's registry (`src/placewise/sources/*.json`) | reviewers; `packbuild sources check` (every `sources.lock.json` entry needs its source's doc, and the doc lists the entry's SHA-256) |
+| `licences/<licence-id>.md` | licence id used in the registry (SPDX, or `LicenseRef-...`) | placewise's licence gate (`packbuild sources check` reads the front matter) |
+
+## A licence analysis (`licences/<licence-id>.md`)
+
+Starts with front matter the gate reads, then the analysis:
+
+```
+---
+id: CC-BY-4.0
+family: attribution
+verdict: accepted
+---
+```
+
+- `family` is one of:
+  - `public-domain`: no conditions at all (a dedication, a waiver, or a work outside copyright);
+  - `attribution`: the only conditions are attribution, notices (keep a licence or copyright
+    notice, say that changes were made, link the licence) or non-endorsement;
+  - `share-alike`: derivatives must be offered under the same terms (ODbL, CC BY-SA);
+  - `non-commercial`, `no-derivatives`: as in the Creative Commons licences;
+  - `restricted`: any other condition (no redistribution, registration, field-of-use limits);
+  - `none`: no licence found.
+- `verdict` is `accepted` or `refused`. placewise's rule (placewise#28): `public-domain` and
+  `attribution` are accepted once this analysis exists; `share-alike` is accepted for `-sa` packs
+  only; `non-commercial`, `no-derivatives`, `restricted` and `none` are always refused.
+
+Sections: **Text** (the licence's canonical URL and retrieval date), **Conditions** (quoted, with
+the clause they come from), **Attribution-only?**, **Share-alike?**, **Other conditions**,
+**Required notice** (the text an app or a pack must carry), **Compatibility** (with
+attribution-only packs and with `-sa` packs), **Verdict and reasoning**, **Sources using it**.
+
+## A source record (`sources/<source-id>.md`)
+
+Sections: **What it is** (publisher, dataset, edition), **Where it comes from** (landing page and
+the download URLs packbuild uses), **Terms** (the licence id, and the terms quoted with a link and
+retrieval date), **Coverage** (countries, levels, languages, vintage), **Quirks and how packbuild
+uses it**, and **Archived inputs**, a table generated from `sources.lock.json` between the
+`<!-- lock:begin -->` and `<!-- lock:end -->` markers (`packbuild sources lock` rewrites it).

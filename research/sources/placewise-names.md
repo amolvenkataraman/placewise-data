@@ -1,0 +1,83 @@
+# placewise-names: placewise curated datasets, names and airports
+
+## What it is
+
+Curated data made by the placewise project itself and kept in this repository (placewise-data):
+the names people use for places beyond each place's own name, India's official and former names,
+English admin-1 names where Natural Earth's are wrong, and the city each major airport serves.
+There is no raw upstream: the files are the source.
+
+Files (in `datasets/`):
+
+- `names/aliases.json`: names people type for places (IATA airport and metro codes, short forms,
+  nicknames, former names with the year of the rename, exonyms), and GeoNames alternate names to
+  drop; each code cites its OurAirports page and each former name a page on the rename.
+- `names/ind.json`: Indian states, districts and urban local bodies keyed by Local Government
+  Directory (LGD) code: the name placewise shows, former names with the year of the rename and other
+  names in use, each citing the notification or a page citing it; cities LGD's PIN table does not
+  draw (Bengaluru as the former BBMP area, Delhi's reunified corporation); words that make a
+  post-office name an institution (`not_neighbourhoods`).
+- `names/admin1.json`: English names of first-level subdivisions where Natural Earth's `name_en`
+  is wrong or misleading.
+- `airports/served.json`: the city each major airport serves (YYZ -> Toronto, not Mississauga):
+  every OurAirports large airport with an IATA code and the medium airports with scheduled service
+  in India, the US and Canada.
+
+## Where it comes from
+
+- Landing page: https://github.com/amolvenkataraman/placewise-data/tree/main/datasets
+- Folders: `datasets/names/` and `datasets/airports/` in the placewise-data repository.
+- No download: packbuild reads the files from a placewise-data checkout beside the placewise
+  repository, or from `$PACKBUILD_DATASETS` (`packbuild/datasets.py`).
+
+**Pinning.** These files are pinned by placewise-data's git commit, not by a lockfile hash: a
+pack's provenance for this source is the placewise-data commit it was built from (at the time of
+writing, `bc2fa30`, 2026-11-19, on `main`). They have no entry in `sources.lock.json`, so the
+archived-inputs table below stays empty.
+
+## Terms
+
+Registry licence id: `CC-BY-4.0`. Registry credit line: "placewise curated datasets, CC BY 4.0".
+Both match the repository's licence notice:
+
+> The datasets in this folder (`regions/`, `names/`, `airports/`, `country_groups/`, `timezones/`
+> and any added later) are curated by the placewise project and licensed under the Creative Commons
+> Attribution 4.0 International licence (CC BY 4.0).
+
+> You may share and adapt them for any purpose, including commercially, as long as you give
+> appropriate credit, link to the licence and say whether you made changes. Credit line:
+>
+> > placewise curated datasets, CC BY 4.0
+
+`datasets/LICENSE.md` in placewise-data (read 2026-12-15 at commit `bc2fa30`)
+
+The facts the entries record (that a city was renamed in a given year, which city an airport
+serves) come from the public sources each entry cites. Airport codes are checked against
+OurAirports (public domain) and names against GeoNames (CC BY 4.0, credited separately where its
+data is used).
+
+## Coverage
+
+- Aliases: 198 entries, worldwide but weighted to the US, Canada and India.
+- India: 99 units, 5 extra cities, 42 institution words.
+- Admin-1 English names: 5 corrections.
+- Airports: 1,702 served-city entries.
+
+(Counts at commit `bc2fa30`.)
+
+## Quirks and how packbuild uses it
+
+From the registry (`sources/places.json`, `boundaries.json`) and packbuild's README:
+
+- `world/cities`, `world/admin1` and `world/countries` alias columns, with GeoNames
+  alternateNamesV2; historic names only where this dataset confirms them (`packbuild.world_aliases`).
+- `world/admin1` English names from `names/admin1.json`, else Natural Earth's `name_en`.
+- `world/airports` `served_city` from `airports/served.json`.
+- The generated `src/placewise/constants/countries/city_aliases.py` in the placewise package.
+- India pack (`ind/states`, `ind/districts`, `ind/cities`): names from `names/ind.json`
+  (`packbuild.ind.names`).
+
+## Archived inputs
+
+<!-- lock:begin -->
+<!-- lock:end -->
