@@ -1,0 +1,271 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0024"
+title = "Falkland Islands / Islas Malvinas (and South Georgia, South Sandwich Islands)"
+heading = "Falkland Islands / Islas Malvinas"
+status = "proposed"
+proposed = "2026-12-15"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn { "0001" "0043" }
+inputs {
+  new {
+    source = "naturalearth"
+    download = "disputed_areas"
+    file = "disputed_areas/ne_10m_admin_0_disputed_areas.zip"
+    sha256 = "a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438"
+  }
+  new {
+    source = "naturalearth"
+    download = "countries"
+    file = "countries/ne_10m_admin_0_countries.zip"
+    sha256 = "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6"
+  }
+  new {
+    source = "naturalearth"
+    download = "admin1"
+    file = "admin1/ne_10m_admin_1_states_provinces.zip"
+    sha256 = "efc59726337323058f9446210adc96673179cd344e053666ee3d28cb58ba2b05"
+  }
+  new {
+    source = "cldr"
+    download = "common"
+    file = "common/cldr-common-49.zip"
+    sha256 = "78403d8d6fb1fed6e208bf9001bf5be00bb5abfd9f8110dae062bf49309d6a89"
+  }
+}
+datasets {
+}
+
+// ----- index -----
+
+group = "Americas"
+summary {
+  title = "Falkland Islands / Islas Malvinas"
+  defaultAnswer = "Falkland Islands (G1)"
+  differences = #"AR: Argentina / Tierra del Fuego, "Malvinas Islands" (G1)"#
+  questions = "AR-view admin-1 needs Argentina's provincial law cited"
+}
+closerLook = null
+
+// ----- where the Sandbox looks -----
+
+focus { lat = -51.75; lon = -59.0; zoom = 6 }
+points {
+  new { name = "Falkland Islands (Stanley)"; lat = -51.6977; lon = -57.8517 }
+  new { name = "South Georgia (Grytviken)"; lat = -54.2811; lon = -36.5092 }
+  new { name = "South Sandwich Islands"; lat = -58.4367; lon = -26.3247 }
+}
+
+// ----- the question -----
+
+question = #"""
+  What are the Falkland Islands called, by default and under the AR view, and what do they (and
+  South Georgia and the South Sandwich Islands) answer under AR?
+  """#
+
+places {
+  new Places.Country { code = "FK"; name = "Falkland Islands" }
+  new Places.DisputedArea { name = "Falkland Is." }
+  new Places.Country { code = "GS"; name = "South Georgia and South Sandwich Islands" }
+  new Places.DisputedArea { name = "S. Georgia" }
+  new Places.DisputedArea { name = "S. Sandwich Is." }
+  new Places.Subdivision { code = "AR-V"; name = "Tierra del Fuego" }
+}
+
+placesNote = #"""
+  - `iso:FK` (Natural Earth `FLK`), `area:Falkland Is.`; `iso:GS`, `area:S. Georgia`,
+    `area:S. Sandwich Is.`; Argentina's admin-1 `iso:AR-V` (Tierra del Fuego, which Argentina's
+    claim attaches them to). Quick-link: Falklands/Malvinas.
+  """#
+
+currentBehaviour = #"""
+  - De facto (2026.11 packs, Stanley -51.69, -57.86): Falkland Islands / Falkland Islands, `disputed`
+    "Falkland Is.".
+  - `AR`: **Argentina** / Falkland Islands (the territory's own admin-1 under Argentina), with the
+    English name.
+  """#
+
+options {
+  new {
+    heading = "Default name"
+    number = "1"
+    title = #""Falkland Islands""#
+    colon = false
+    text = #"""
+      (chosen at G1): CLDR `en` default, the administering power's and the
+      islanders' name.
+      """#
+  }
+  new {
+    number = "2"
+    title = #""Falkland Islands (Malvinas)""#
+    text = #"""
+      UN M49 and UN usage; CLDR's variant is "Falkland Islands
+      (Islas Malvinas)". A dual name, as for contested seas.
+      """#
+  }
+  new {
+    heading = "AR-view name"
+    number = "3"
+    title = #""Malvinas Islands""#
+    colon = false
+    text = "(chosen at G1): the English form Argentina's government uses."
+  }
+  new {
+    number = "4"
+    title = #""Islas Malvinas""#
+    text = "the Spanish name, also used in English text."
+  }
+}
+
+sources {
+  new {
+    text = #"""
+      Unicode CLDR 49 `en` territories (see [0001](0001-default-english-labels.pkl#sources)): `FK`
+      "Falkland Islands", `FK-alt-variant` "Falkland Islands (Islas Malvinas)". CLDR 49 subdivisions:
+      `arv` "Tierra del Fuego".
+      """#
+    urls {}
+    quotes {
+      "Falkland Islands"
+      "Falkland Islands (Islas Malvinas)"
+      "Tierra del Fuego"
+    }
+  }
+  new {
+    text = #"""
+      UN Statistics Division, M49, https://unstats.un.org/unsd/methodology/m49/ (retrieved
+      2026-12-15): 238 "Falkland Islands (Malvinas)".
+      """#
+    urls {
+      "https://unstats.un.org/unsd/methodology/m49/"
+    }
+    retrieved = "2026-12-15"
+    quotes {
+      "Falkland Islands (Malvinas)"
+    }
+  }
+  new {
+    text = #"""
+      UN Special Committee on Decolonization, report for 2024 (A/79/23),
+      https://documents.un.org/doc/undoc/gen/n24/203/12/pdf/n2420312.pdf (retrieved 2026-12-15):
+      chapter "XII. Falkland Islands (Malvinas)".
+      """#
+    urls {
+      "https://documents.un.org/doc/undoc/gen/n24/203/12/pdf/n2420312.pdf"
+    }
+    retrieved = "2026-12-15"
+    quotes {
+      "XII. Falkland Islands (Malvinas)"
+    }
+  }
+  new {
+    text = #"""
+      Consulate General of Argentina in New York, *The Question of the Malvinas Islands in the United
+      Nations*, https://cnyor.cancilleria.gob.ar/en/node/4742 (retrieved 2026-12-15): "The Malvinas
+      Islands case is one of the forms of colonialism that must be ended."
+      """#
+    urls {
+      "https://cnyor.cancilleria.gob.ar/en/node/4742"
+    }
+    retrieved = "2026-12-15"
+    quotes {
+      "The Malvinas Islands case is one of the forms of colonialism that must be ended."
+    }
+  }
+  new {
+    text = #"""
+      Natural Earth 1:10m countries and disputed areas, archived (SHA-256 in 0001): `FLK` `NAME_LONG`
+      "Falkland Islands / Malvinas", `NOTE_ADM0` "U.K."; areas Falkland Is., S. Georgia, S. Sandwich
+      Is. `NOTE_BRK` "Admin. by U.K.; Claimed by Argentina", `ARG` under AR only.
+      """#
+    urls {}
+    quotes {
+      "Falkland Islands / Malvinas"
+      "U.K."
+      "Admin. by U.K.; Claimed by Argentina"
+    }
+  }
+}
+
+rule = #"""
+  [0001](0001-default-english-labels.pkl) rule 1 (CLDR `en` default) and rule 7 (the view's
+  government's official geographic name under its view, G1 answer 3, which names "Malvinas Islands"
+  as its example); rule 5 (islands take the administrator's name by default, G1 answer 4). Islands
+  are not water bodies: the dual-name rule (6) does not apply.
+  [0043](0043-default-assignment-of-disputed-areas.pkl): stable de facto control (British
+  administration since 1833, restored in 1982), so de facto the Falkland Islands.
+  """#
+
+rationale = #"""
+  CLDR's default is the name used by the islands' administration and population and by nearly all
+  English text; the Argentine name is shown to callers who ask for Argentina's view, in the English
+  form Argentina's government uses, and is an alias everywhere. Under AR, the admin-1 is the
+  Argentine province the claim attaches the islands to.
+  """#
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = "Falkland Islands / Falkland Islands: Falkland Islands"
+    country = "Falkland Islands"
+    admin1 = "Falkland Islands"
+    name = "Falkland Islands"
+    disputed = "set"
+  }
+  ["AR"] {
+    label = "Argentina / Tierra del Fuego: Malvinas Islands"
+    country = "Argentina"
+    admin1 = "Tierra del Fuego (`iso:AR-V`)"
+    name = "Malvinas Islands"
+    disputed = "set"
+  }
+  ["GB"] {
+    label = "Falkland Islands / Falkland Islands: Falkland Islands"
+  }
+}
+
+perView {
+  new {
+    rows {
+      new {
+        view = "`de_facto`"
+        views { "de_facto" }
+        country = "Falkland Islands"
+        admin1 = "Falkland Islands"
+        name = "Falkland Islands"
+        disputed = "set"
+      }
+      new {
+        view = "`AR`"
+        views { "AR" }
+        country = "Argentina"
+        admin1 = "Tierra del Fuego (`iso:AR-V`)"
+        name = "Malvinas Islands"
+        disputed = "set"
+      }
+    }
+  }
+}
+perViewNote = #"""
+  South Georgia and the South Sandwich Islands: de facto `iso:GS`, CLDR name "South Georgia & South
+  Sandwich Islands" normalised by 0001 to "South Georgia and South Sandwich Islands"; under AR:
+  Argentina / Tierra del Fuego, names "South Georgia" / "South Sandwich Islands" (Argentina's
+  "Georgias del Sur" / "Sandwich del Sur" as aliases).
+  """#
+
+openQuestions {
+  #"Default and AR-view labels: settled at G1 ("Falkland Islands"; AR "Malvinas Islands")."#
+  #"""
+    AR-view admin-1 Tierra del Fuego: proposed from Argentina's provincial law; that law was not
+    fetched for this batch. Cite before approval, or answer none?
+    """#
+}

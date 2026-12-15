@@ -1,0 +1,322 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0048"
+title = "Local languages of disputed areas, and the views that change them"
+heading = "Local languages of disputed areas, and the views that change them"
+status = "proposed"
+proposed = "2026-12-15"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn { "0044" }
+inputs {
+  new {
+    source = "naturalearth"
+    download = "disputed_areas"
+    file = "disputed_areas/ne_10m_admin_0_disputed_areas.zip"
+    sha256 = "a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438"
+  }
+  new {
+    source = "cldr"
+    download = "territory_info"
+    file = "territory_info/territoryInfo.json"
+    sha256 = "c8aa7654c87de234118f14ada0e1466eb09467bed4048da7eab3e7e63ffe335d"
+  }
+}
+datasets {
+  new { path = "datasets/languages/world.json"; sha256 = "ea1630269b105f1668ba3d3f170e38583a97572834121d80f64f4451b2dce736" }
+}
+
+// ----- index -----
+
+group = "Language policy"
+summary {
+  title = "Disputed areas"
+  defaultAnswer = "The people's own list, holder recorded (Crimea ru, uk, crh)"
+  differences = "A claimant's own view puts its official naming language first: CN (Arunachal, SCS islands), IN, JP, UA, RU, AR, VN, TW, NP, PK, MA, ES, PT"
+  questions = #"Occupied Donetsk/Luhansk de facto order; the two "W. Sahara" areas; Northern Cyprus Turkish only"#
+}
+closerLook = null
+
+// ----- where the Sandbox looks -----
+
+focus { lat = 44.9521; lon = 34.1024; zoom = 2 }
+points {
+  new { name = "Crimea (Simferopol)"; lat = 44.9521; lon = 34.1024 }
+  new { name = "Donetsk"; lat = 48.0159; lon = 37.8029 }
+  new { name = "Arunachal Pradesh (Itanagar)"; lat = 27.0844; lon = 93.6053 }
+  new { name = "Aksai Chin"; lat = 35.2; lon = 79.3 }
+  new { name = "Kunashir (Yuzhno-Kurilsk)"; lat = 44.0306; lon = 145.8556 }
+  new { name = "Dokdo"; lat = 37.2417; lon = 131.8667 }
+  new { name = "Uotsuri-jima"; lat = 25.743; lon = 123.473 }
+  new { name = "Falklands (Stanley)"; lat = -51.6977; lon = -57.8517 }
+  new { name = "Woody Island (Paracels)"; lat = 16.8336; lon = 112.3385 }
+  new { name = "Itu Aba (Spratlys)"; lat = 10.3768; lon = 114.3657 }
+}
+
+// ----- the question -----
+
+question = #"""
+  Which local-use list does each Natural Earth disputed area get (`world.json` `areas`), and when
+  does a worldview change it?
+  """#
+
+places {
+  new Places.DisputedArea { name = "*" }
+  new Places.DisputedArea { name = "Crimea" }
+  new Places.DisputedArea { name = "Donetsk People's Republic" }
+  new Places.DisputedArea { name = "Luhansk People's Republic" }
+  new Places.DisputedArea { name = "Arunachal Pradesh" }
+  new Places.DisputedArea { name = "Aksai Chin" }
+  new Places.DisputedArea { name = "Shaksgam Valley" }
+  new Places.DisputedArea { name = "Kuril Is." }
+  new Places.DisputedArea { name = "Dokdo" }
+  new Places.DisputedArea { name = "Pinnacle Is." }
+  new Places.DisputedArea { name = "Falkland Is." }
+  new Places.DisputedArea { name = "Paracel Is." }
+  new Places.DisputedArea { name = "Spratly Is." }
+}
+
+placesNote = #"""
+  Every `area:<name>` of the world pack's `worldviews` layer and every Natural Earth admin-0 unit
+  without an ISO code (`ne:SOL`, `ne:CYN`, `ne:KAS`, `ne:PGA`, `ne:SCR`, `ne:BRT` ...): 116 entries,
+  each naming its `holder` (the de facto answer of [0043](0043-default-assignment-of-disputed-areas.pkl)
+  and the place's own entry) and, where one covers it, its `decision`. Quick-links: every group.
+  """#
+
+currentBehaviour = #"""
+  English only; no area has a language of its own, so an area would inherit its country's list by
+  accident (Crimea would get Russia's, Arunachal Pradesh India's, Northern Cyprus none).
+  """#
+
+options {
+  new {
+    number = "1"
+    title = "The holder's country list"
+    text = #"""
+      inherits by accident, the thing the locked decisions forbid, and
+      is wrong where the people use another language than the holder's state (Transnistria,
+      Abkhazia, Northern Cyprus, East Jerusalem).
+      """#
+  }
+  new {
+    number = "2"
+    title = "The claimant's language under every view that gives the claimant the area"
+    text = #"""
+      turns the
+      language of a place into a statement on sovereignty, and changes names for readers of views
+      (GB, US ...) whose governments name nothing.
+      """#
+  }
+  new {
+    number = "3"
+    title = "The people's own list, with the de facto holder recorded; a view changes it only where the claimant's own government names the place in a language the people there do not use"
+    colon = false
+    text = #"""
+      (proposed). Views keyed by the claimant's own Natural Earth view: China's names for Arunachal
+      Pradesh (`CN`), India's for Aksai Chin and the Shaksgam Valley (`IN`), Japan's for the Kurils and
+      Dokdo (`JP`), Argentina's for the Falklands (`AR`), Ukraine's for Crimea (`UA`), Russia's for the
+      areas occupied since 2022 (`RU`), Nepal's for Kalapani (`NP`), Pakistan's for Junagadh and
+      Siachen (`PK`), Morocco's for Ceuta, Melilla and the plazas (`MA`), Spain's for Gibraltar
+      (`ES`), Portugal's for Olivenza (`PT`), the claimants' for the South China Sea islands (`CN`,
+      `VN`, `TW`).
+      """#
+  }
+}
+
+sources {
+  new {
+    text = #"""
+      Natural Earth 1:10m breakaway and disputed areas (source `natural-earth-areas`): each area's
+      administrator and claimants (`NOTE_BRK`).
+      """#
+    urls {}
+    quotes {}
+  }
+  new {
+    text = "The decision register's entries per area ([0004](0004-taiwan.pkl), [0007](0007-jammu-and-kashmir.pkl)-[0032](0032-south-china-sea-islands.pkl), [0043](0043-default-assignment-of-disputed-areas.pkl))."
+    urls {}
+    quotes {}
+  }
+  new {
+    text = "CLDR 49 territoryInfo for the holders' and claimants' languages; the `notes` of each entry."
+    urls {}
+    quotes {}
+  }
+}
+
+rule = "[0044](0044-local-languages-rule.pkl) rules 2 and 6, with option 3."
+
+rationale = #"""
+  A reader of the de facto view in Simferopol sees the names the people there use; a reader who
+  chose Ukraine's view sees Ukraine's official names first, which is what choosing a government's
+  view asks for. Views of governments that name nothing keep the people's list. Recording the holder
+  beside the list ties each entry to the assignment the register already approved.
+  """#
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = "The people's own list, with the de facto holder (Crimea: ru, uk, crh; Arunachal Pradesh: en, hi; Kurils: ru)"
+    country = "as [0043](0043-default-assignment-of-disputed-areas.pkl)"
+    admin1 = "as today"
+    name = "the first name in the area's list"
+    disputed = "set"
+  }
+  ["CN"] {
+    label = "Arunachal Pradesh and the Senkaku, Paracel and Spratly Islands: zh-Hans"
+    country = "as each entry"
+    admin1 = "as each entry"
+    name = "Arunachal Pradesh, Senkaku, Paracel, Spratly: the zh-Hans name first"
+    disputed = "set"
+  }
+  ["IN"] {
+    label = "Aksai Chin, Shaksgam Valley: en, hi; Azad Kashmir, Gilgit-Baltistan: en, hi, ur"
+    country = "as each entry"
+    admin1 = "as each entry"
+    name = "Aksai Chin, Shaksgam: en, hi; Azad Kashmir, Gilgit-Baltistan: en, hi, ur"
+    disputed = "set"
+  }
+  ["JP"] {
+    label = "Kuril Islands, Dokdo: ja"
+    country = "as each entry"
+    admin1 = "as each entry"
+    name = "Kurils, Dokdo: the Japanese name first"
+    disputed = "set"
+  }
+  ["UA"] {
+    label = "Crimea: uk, crh, ru"
+    country = "Ukraine"
+    admin1 = "Crimea"
+    name = "Crimea: uk, crh, ru"
+    disputed = "set"
+  }
+  ["RU"] {
+    label = "Occupied areas of Donetsk and Luhansk: ru, uk"
+    country = "Russia"
+    admin1 = "as [0014](0014-crimea.pkl)"
+    name = "occupied Donetsk and Luhansk: ru, uk"
+    disputed = "set"
+  }
+  ["AR"] {
+    label = "Falkland Islands, South Georgia, South Sandwich Islands: es"
+    country = "Argentina"
+    admin1 = "Tierra del Fuego"
+    name = "Falklands, South Georgia, South Sandwich: the Spanish name first"
+    disputed = "set"
+  }
+  ["VN"] {
+    label = "Paracel and Spratly Islands: vi"
+    country = "as [0032](0032-south-china-sea-islands.pkl)"
+    admin1 = "as 0032"
+    name = "Paracel, Spratly: vi"
+    disputed = "set"
+  }
+  ["TW"] {
+    label = "Senkaku, Paracel, Spratly Islands and Scarborough Shoal: zh-Hant-TW"
+    country = "as each entry"
+    admin1 = "as each entry"
+    name = "Senkaku, Paracel, Spratly, Scarborough: zh-Hant-TW"
+    disputed = "set"
+  }
+}
+
+perView {
+  new {
+    rows {
+      new {
+        view = "`de_facto`"
+        views { "de_facto" }
+        country = "as [0043](0043-default-assignment-of-disputed-areas.pkl)"
+        admin1 = "as today"
+        name = "the first name in the area's list"
+        disputed = "set"
+      }
+      new {
+        view = "`CN`"
+        views { "CN" }
+        country = "as each entry"
+        admin1 = "as each entry"
+        name = "Arunachal Pradesh, Senkaku, Paracel, Spratly: the zh-Hans name first"
+        disputed = "set"
+      }
+      new {
+        view = "`IN`"
+        views { "IN" }
+        country = "as each entry"
+        admin1 = "as each entry"
+        name = "Aksai Chin, Shaksgam: en, hi; Azad Kashmir, Gilgit-Baltistan: en, hi, ur"
+        disputed = "set"
+      }
+      new {
+        view = "`JP`"
+        views { "JP" }
+        country = "as each entry"
+        admin1 = "as each entry"
+        name = "Kurils, Dokdo: the Japanese name first"
+        disputed = "set"
+      }
+      new {
+        view = "`UA`"
+        views { "UA" }
+        country = "Ukraine"
+        admin1 = "Crimea"
+        name = "Crimea: uk, crh, ru"
+        disputed = "set"
+      }
+      new {
+        view = "`RU`"
+        views { "RU" }
+        country = "Russia"
+        admin1 = "as [0014](0014-crimea.pkl)"
+        name = "occupied Donetsk and Luhansk: ru, uk"
+        disputed = "set"
+      }
+      new {
+        view = "`AR`"
+        views { "AR" }
+        country = "Argentina"
+        admin1 = "Tierra del Fuego"
+        name = "Falklands, South Georgia, South Sandwich: the Spanish name first"
+        disputed = "set"
+      }
+      new {
+        view = "`VN`"
+        views { "VN" }
+        country = "as [0032](0032-south-china-sea-islands.pkl)"
+        admin1 = "as 0032"
+        name = "Paracel, Spratly: vi"
+        disputed = "set"
+      }
+      new {
+        view = "`TW`"
+        views { "TW" }
+        country = "as each entry"
+        admin1 = "as each entry"
+        name = "Senkaku, Paracel, Spratly, Scarborough: zh-Hant-TW"
+        disputed = "set"
+      }
+    }
+  }
+}
+perViewNote = null
+
+openQuestions {
+  #"""
+    The areas of Donetsk and Luhansk occupied since 2022: Ukrainian first de facto (proposed, as the
+    holder under 0043's fragile-dispute rule) even though Russian is the language most residents
+    speak?
+    """#
+  #"""
+    Natural Earth draws two areas named "W. Sahara" (west and east of the berm) under one id; the
+    entry gives Morocco's list to both until placewise-data#8 gives stable ids. The east of the berm
+    uses Arabic and Spanish.
+    """#
+  "Northern Cyprus: Turkish only (proposed), or Turkish and Greek (the pre-1974 names)?"
+}

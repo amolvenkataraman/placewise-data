@@ -1,0 +1,180 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0022"
+title = "Transnistria"
+heading = "Transnistria"
+status = "proposed"
+proposed = "2026-12-15"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn { "0001" "0003" "0043" }
+inputs {
+  new {
+    source = "naturalearth"
+    download = "disputed_areas"
+    file = "disputed_areas/ne_10m_admin_0_disputed_areas.zip"
+    sha256 = "a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438"
+  }
+  new {
+    source = "naturalearth"
+    download = "admin1"
+    file = "admin1/ne_10m_admin_1_states_provinces.zip"
+    sha256 = "efc59726337323058f9446210adc96673179cd344e053666ee3d28cb58ba2b05"
+  }
+  new {
+    source = "cldr"
+    download = "common"
+    file = "common/cldr-common-49.zip"
+    sha256 = "78403d8d6fb1fed6e208bf9001bf5be00bb5abfd9f8110dae062bf49309d6a89"
+  }
+}
+datasets {
+}
+
+// ----- index -----
+
+group = "Europe, Middle East, Africa"
+summary {
+  title = "Transnistria"
+  defaultAnswer = "Moldova; flag (new)"
+  differences = "None"
+  questions = "Keep NE's distinction from N. Cyprus and Somaliland (de facto units)?"
+}
+closerLook = null
+
+// ----- where the Sandbox looks -----
+
+focus { lat = 47.2; lon = 29.4; zoom = 8 }
+points {
+}
+
+// ----- the question -----
+
+question = "What does Transnistria (the self-administered left bank of the Dniester) answer?"
+
+places {
+  new Places.DisputedArea { name = "Transnistria" }
+  new Places.Subdivision { code = "MD-SN"; name = "Transnistria" }
+}
+
+placesNote = "- `area:Transnistria`, admin-1 `iso:MD-SN`. Quick-link: Transnistria."
+
+currentBehaviour = #"""
+  - Every view (2026.11 packs, Tiraspol 46.84, 29.63): Moldova / **Bender** (the point falls in
+    Natural Earth's Bender admin-1 polygon), `disputed` **not set**: Natural Earth's area has
+    `ADM0_A3` MDA in every view, so no view disagrees ([0003](0003-disputed-flag.pkl)).
+  """#
+
+options {
+  new {
+    number = "1"
+    title = "Moldova, flagged"
+    colon = false
+    text = #"""
+      (proposed): country Moldova in every view, as Natural Earth and every
+      government (Russia included) have it; `disputed` set, administrator "self-administered".
+      """#
+  }
+  new {
+    number = "2"
+    title = #"A de facto unit "Transnistria""#
+    text = #"""
+      Natural Earth's default does not draw one (unlike Northern
+      Cyprus or Somaliland), and no state recognises it.
+      """#
+  }
+}
+
+sources {
+  new {
+    text = #"""
+      Natural Earth 1:10m disputed areas, archived (SHA-256 in
+      [0001](0001-default-english-labels.pkl#sources)): Transnistria `ADM0_A3` MDA, `NOTE_BRK` "Self
+      admin.; Claimed by Moldova"; no view differs.
+      """#
+    urls {}
+    quotes {
+      "Self admin.; Claimed by Moldova"
+    }
+  }
+  new {
+    text = #"""
+      OSCE Mission to Moldova, https://moldova.osce.org/mission-to-moldova (retrieved 2026-12-15): the
+      mission's mandate is "to facilitate the achievement of a lasting, comprehensive political
+      settlement of the Transdniestrian conflict".
+      """#
+    urls {
+      "https://moldova.osce.org/mission-to-moldova"
+    }
+    retrieved = "2026-12-15"
+    quotes {
+      "to facilitate the achievement of a lasting, comprehensive political settlement of the Transdniestrian conflict"
+    }
+  }
+  new {
+    text = #"""
+      Unicode CLDR 49 `en` subdivisions (see 0001): `mdsn` "Transnistria" (Moldova's
+      administrative-territorial units of the left bank of the Dniester).
+      """#
+    urls {}
+    quotes {
+      "Transnistria"
+    }
+  }
+}
+
+rule = #"""
+  Natural Earth's de facto country; [0003](0003-disputed-flag.pkl) for the flag;
+  [0001](0001-default-english-labels.pkl) rule 3 for the admin-1 name.
+
+  [0043](0043-default-assignment-of-disputed-areas.pkl): stable de facto control (Transnistria's own
+  administration since 1992); placewise has no Transnistria unit (Natural Earth draws none), so the
+  country falls back to the recognised claimant, Moldova, flagged. Outcome unchanged.
+  """#
+
+rationale = #"""
+  placewise follows Natural Earth's de facto drawing, which keeps Transnistria in Moldova; the flag
+  tells the caller the ground is not under Moldova's control. Natural Earth's admin-1 splits the area
+  into Moldovan districts and Bender; the CLDR subdivision "Transnistria" (`MD-SN`) is the unit
+  Moldova itself uses for the left bank.
+  """#
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = "Moldova / the polygon's: Transnistria"
+  }
+  ["RU"] {
+    label = "Moldova / the polygon's: Transnistria"
+  }
+}
+
+perView {
+  new {
+    rows {
+      new {
+        view = "every view"
+        views {}
+        country = "Moldova"
+        admin1 = "as Natural Earth's polygon (Bender, `MD-SN` ...)"
+        name = "Transnistria"
+        disputed = "set"
+      }
+    }
+  }
+}
+perViewNote = null
+
+openQuestions {
+  #"""
+    Consistency with Northern Cyprus and Somaliland, which Natural Earth draws as de facto units: keep
+    Natural Earth's distinction (proposed), or make all self-administered areas de facto units?
+    """#
+}

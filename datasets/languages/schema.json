@@ -37,7 +37,7 @@
       "languages": {"$ref": "#/$defs/languages"},
       "sources": {"type": "array", "items": {"type": "string"}, "minItems": 1, "uniqueItems": true},
       "notes": {"type": "string", "minLength": 1},
-      "decision": {"type": "string", "pattern": "^[0-9]{4}$", "description": "the decision register entry (decisions/NNNN-*.md) that records this contested list"},
+      "decision": {"type": "string", "pattern": "^[0-9]{4}$", "description": "the decision register entry (decisions/NNNN-*.pkl) that records this contested list"},
       "alternates": {
         "description": "A tag of `languages` -> other forms of the same language (another script or variant) that some readers prefer; the resolver may substitute one when asked, the default order stays as written.",
         "type": "object",

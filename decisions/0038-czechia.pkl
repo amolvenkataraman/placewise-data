@@ -1,0 +1,156 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0038"
+title = "Czechia"
+heading = "Czechia"
+status = "proposed"
+proposed = "2026-12-15"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn { "0001" }
+inputs {
+  new {
+    source = "naturalearth"
+    download = "countries"
+    file = "countries/ne_10m_admin_0_countries.zip"
+    sha256 = "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6"
+  }
+  new {
+    source = "cldr"
+    download = "common"
+    file = "common/cldr-common-49.zip"
+    sha256 = "78403d8d6fb1fed6e208bf9001bf5be00bb5abfd9f8110dae062bf49309d6a89"
+  }
+}
+datasets {
+}
+
+// ----- index -----
+
+group = "Country names"
+summary {
+  title = "Czechia"
+  defaultAnswer = "Czechia"
+  differences = "None"
+  questions = "None"
+}
+closerLook = null
+
+// ----- where the Sandbox looks -----
+
+focus { lat = 49.8; lon = 15.5; zoom = 6 }
+points {
+}
+
+// ----- the question -----
+
+question = "What is `iso:CZ`'s default English label: Czechia or Czech Republic?"
+
+places {
+  new Places.Country { code = "CZ"; name = "Czechia" }
+}
+
+placesNote = "- `iso:CZ`. Sandbox: naming questions."
+
+currentBehaviour = #""Czechia" (placewise `COUNTRIES`, replacing Natural Earth's `NAME_EN` "Czech Republic"; alias "Czech Republic")."#
+
+options {
+  new {
+    number = "1"
+    title = #""Czechia""#
+    colon = false
+    text = "(proposed): CLDR `en`, UN M49, the short name the Czech government registered with the UN in 2016."
+  }
+  new {
+    number = "2"
+    title = #""Czech Republic""#
+    text = "CLDR's variant and the formal name; still common in English."
+  }
+}
+
+sources {
+  new {
+    text = #"Unicode CLDR 49 `en` territories (see [0001](0001-default-english-labels.pkl#sources)): `CZ` "Czechia", `CZ-alt-variant` "Czech Republic"."#
+    urls {}
+    quotes {
+      "Czechia"
+      "Czech Republic"
+    }
+  }
+  new {
+    text = #"""
+      UN Statistics Division, M49, https://unstats.un.org/unsd/methodology/m49/ (retrieved
+      2026-12-15): 203 "Czechia".
+      """#
+    urls {
+      "https://unstats.un.org/unsd/methodology/m49/"
+    }
+    retrieved = "2026-12-15"
+    quotes {
+      "Czechia"
+    }
+  }
+  new {
+    text = #"""
+      Ministry of Foreign Affairs of the Czech Republic, *Short country name "Česko"/"Czechia" to be
+      entered in UN databases* (21 April 2016),
+      https://mzv.gov.cz/jnp/en/issues_and_press/factsheets/x2016_04_21_the_completion_of_translations_of_the.html
+      (retrieved 2026-12-15): "it will be entered in the UN databases of country names."
+      """#
+    urls {
+      "https://mzv.gov.cz/jnp/en/issues_and_press/factsheets/x2016_04_21_the_completion_of_translations_of_the.html"
+    }
+    retrieved = "2026-12-15"
+    quotes {
+      "Česko"
+      "Czechia"
+      "it will be entered in the UN databases of country names."
+    }
+  }
+  new {
+    text = #"Natural Earth 1:10m countries, archived (SHA-256 in 0001): `CZE` `NAME` "Czechia", `NAME_EN` "Czech Republic"."#
+    urls {}
+    quotes {
+      "Czechia"
+      "Czech Republic"
+    }
+  }
+}
+
+rule = "[0001](0001-default-english-labels.pkl) rule 1."
+
+rationale = #"CLDR's default is the country's own registered short name, and today's label already. "Czech Republic" stays an alias."#
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = "Czechia"
+  }
+}
+
+perView {
+  new {
+    rows {
+      new {
+        view = "every view"
+        views {}
+        country = "n/a"
+        admin1 = "n/a"
+        name = "Czechia"
+        disputed = "n/a"
+      }
+    }
+  }
+}
+perViewNote = null
+
+openQuestions {
+  "None."
+}

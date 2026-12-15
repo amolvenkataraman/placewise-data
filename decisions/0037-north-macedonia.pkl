@@ -1,0 +1,155 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0037"
+title = "North Macedonia"
+heading = "North Macedonia"
+status = "proposed"
+proposed = "2026-12-15"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn { "0001" }
+inputs {
+  new {
+    source = "naturalearth"
+    download = "countries"
+    file = "countries/ne_10m_admin_0_countries.zip"
+    sha256 = "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6"
+  }
+  new {
+    source = "cldr"
+    download = "common"
+    file = "common/cldr-common-49.zip"
+    sha256 = "78403d8d6fb1fed6e208bf9001bf5be00bb5abfd9f8110dae062bf49309d6a89"
+  }
+}
+datasets {
+}
+
+// ----- index -----
+
+group = "Country names"
+summary {
+  title = "North Macedonia"
+  defaultAnswer = "North Macedonia"
+  differences = "None"
+  questions = "None"
+}
+closerLook = null
+
+// ----- where the Sandbox looks -----
+
+focus { lat = 41.6; lon = 21.7; zoom = 7 }
+points {
+}
+
+// ----- the question -----
+
+question = "What is `iso:MK`'s default English label?"
+
+places {
+  new Places.Country { code = "MK"; name = "North Macedonia" }
+}
+
+placesNote = "- `iso:MK`. Sandbox: naming questions."
+
+currentBehaviour = #""North Macedonia" (Natural Earth `NAME_EN` "North Macedonia"; placewise `COUNTRIES` "North Macedonia", alias "Macedonia")."#
+
+options {
+  new {
+    number = "1"
+    title = #""North Macedonia""#
+    colon = false
+    text = "(proposed): CLDR `en`, UN M49, the name both parties agreed in 2018."
+  }
+  new {
+    number = "2"
+    title = #""Macedonia""#
+    text = "the former short name; an alias only (Greece objected to it for 27 years, and it is also the name of a Greek region)."
+  }
+}
+
+sources {
+  new {
+    text = #"Unicode CLDR 49 `en` territories (see [0001](0001-default-english-labels.pkl#sources)): `MK` "North Macedonia", no alternative forms."#
+    urls {}
+    quotes {
+      "North Macedonia"
+    }
+  }
+  new {
+    text = #"""
+      UN Statistics Division, M49, https://unstats.un.org/unsd/methodology/m49/ (retrieved
+      2026-12-15): 807 "North Macedonia".
+      """#
+    urls {
+      "https://unstats.un.org/unsd/methodology/m49/"
+    }
+    retrieved = "2026-12-15"
+    quotes {
+      "North Macedonia"
+    }
+  }
+  new {
+    text = #"""
+      *Final Agreement for the settlement of the differences as described in the United Nations
+      Security Council resolutions 817 (1993) and 845 (1993) ...* (the Prespa Agreement), signed 17
+      June 2018, UNTS registration No. 55707,
+      https://treaties.un.org/doc/Publication/UNTS/No%20Volume/55707/Part/I-55707-0800000280544ac1.pdf
+      (retrieved 2026-12-15; the English pages are scanned images, quoted from the French text): "Le
+      nom officiel de la deuxième Partie est « République de Macédoine du Nord »".
+      """#
+    urls {
+      "https://treaties.un.org/doc/Publication/UNTS/No%20Volume/55707/Part/I-55707-0800000280544ac1.pdf"
+    }
+    retrieved = "2026-12-15"
+    quotes {
+      "Le nom officiel de la deuxième Partie est « République de Macédoine du Nord »"
+    }
+  }
+  new {
+    text = #"Natural Earth 1:10m countries, archived (SHA-256 in 0001): `MKD` `NAME_EN` "North Macedonia", `FORMAL_EN` "Republic of North Macedonia"."#
+    urls {}
+    quotes {
+      "North Macedonia"
+      "Republic of North Macedonia"
+    }
+  }
+}
+
+rule = "[0001](0001-default-english-labels.pkl) rule 1."
+
+rationale = "CLDR, the UN, Natural Earth and both governments concerned agree; no view-specific name is needed, since Greece, the party that objected to the old name, uses the new one under the agreement. Recorded because it was a naming dispute until 2019 and is a Sandbox quick-link question."
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = "North Macedonia"
+  }
+}
+
+perView {
+  new {
+    rows {
+      new {
+        view = "every view"
+        views {}
+        country = "n/a"
+        admin1 = "n/a"
+        name = "North Macedonia"
+        disputed = "n/a"
+      }
+    }
+  }
+}
+perViewNote = null
+
+openQuestions {
+  "None."
+}

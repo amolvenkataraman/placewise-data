@@ -1,0 +1,302 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0017"
+title = "Western Sahara"
+heading = "Western Sahara"
+status = "proposed"
+proposed = "2026-12-15"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn { "0002" "0015" "0043" }
+inputs {
+  new {
+    source = "naturalearth"
+    download = "disputed_areas"
+    file = "disputed_areas/ne_10m_admin_0_disputed_areas.zip"
+    sha256 = "a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438"
+  }
+  new {
+    source = "naturalearth"
+    download = "countries"
+    file = "countries/ne_10m_admin_0_countries.zip"
+    sha256 = "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6"
+  }
+  new {
+    source = "naturalearth"
+    download = "admin1"
+    file = "admin1/ne_10m_admin_1_states_provinces.zip"
+    sha256 = "efc59726337323058f9446210adc96673179cd344e053666ee3d28cb58ba2b05"
+  }
+  new {
+    source = "cldr"
+    download = "common"
+    file = "common/cldr-common-49.zip"
+    sha256 = "78403d8d6fb1fed6e208bf9001bf5be00bb5abfd9f8110dae062bf49309d6a89"
+  }
+}
+datasets {
+}
+
+// ----- index -----
+
+group = "Europe, Middle East, Africa"
+summary {
+  title = "Western Sahara"
+  defaultAnswer = #"West of the berm Morocco, east "Western Sahara"; name Western Sahara"#
+  differences = "FR IN PS SA MA TR ID PL NL and US (corrected per Proclamation 10126): Morocco; 21 views: Western Sahara"
+  questions = "Approve the US correction? 2015 Moroccan regions need a source"
+}
+closerLook {
+  order = 7
+  title = "Western Sahara under US"
+  why = "Corrects Natural Earth's view data (→ Morocco, per Proclamation 10126)"
+}
+
+// ----- where the Sandbox looks -----
+
+focus { lat = 24.5; lon = -13.0; zoom = 5 }
+points {
+  new { name = "W. Sahara, Moroccan-held (Laayoune)"; lat = 27.1536; lon = -13.2033 }
+  new { name = "W. Sahara, Moroccan-held (Dakhla)"; lat = 23.7136; lon = -15.9355 }
+  new { name = "W. Sahara, east of the berm (Tifariti)"; lat = 26.158; lon = -10.567 }
+}
+
+// ----- the question -----
+
+question = #"""
+  What is Western Sahara called and what do its two parts (the Moroccan-administered west of the
+  berm, the Polisario-administered east) answer by default and per view?
+  """#
+
+places {
+  new Places.Country { code = "EH"; name = "Western Sahara" }
+  new Places.DisputedArea { name = "W. Sahara" }
+  new Places.Subdivision { code = "MA-15"; name = "Laâyoune-Boujdour-Sakia El Hamra" }
+  new Places.Subdivision { code = "MA-16"; name = "Oued Ed-Dahab-Lagouira" }
+}
+
+placesNote = #"""
+  - `iso:EH` (Natural Earth `SAH`, the eastern part), the two `area:W. Sahara` polygons (`MAR` west
+    and `SAH` east), Moroccan admin-1 `iso:MA-15` and `iso:MA-16` (Natural Earth's pre-2015 regions).
+    Quick-link: Western Sahara.
+  """#
+
+currentBehaviour = #"""
+  - West of the berm (2026.11 packs, Laayoune 27.15, -13.2), de facto: **Morocco** / Laâyoune -
+    Boujdour - Sakia El Hamra, `disputed` "W. Sahara". Under the views that give `SAH` (US RU ES CN
+    TW NP PK DE GB BR IL EG PT AR JP KO VN GR IT SE BD UA): **Western Sahara** / the same Moroccan
+    admin-1.
+  - East of the berm (26.0, -10.5), de facto: Western Sahara; under FR IN PS SA MA TR ID PL NL:
+    Morocco.
+  - Under `US`: **Western Sahara**, although the United States recognised Moroccan sovereignty over
+    the whole territory in December 2020. Natural Earth 5.1.1 (2022) did not follow.
+  """#
+
+options {
+  new {
+    number = "1"
+    title = #"Name "Western Sahara""#
+    colon = false
+    text = #"""
+      everywhere (proposed): CLDR `EH`, UN M49, both parties' English
+      usage of the territory's name ("Sahrawi Arab Democratic Republic" and "Moroccan Sahara" /
+      "Southern Provinces" are each side's terms and become aliases).
+      """#
+  }
+  new {
+    number = "2"
+    title = "De facto split along the berm"
+    colon = false
+    text = "(current, kept)."
+  }
+  new {
+    number = "3"
+    title = "US view: Morocco for the whole territory"
+    colon = false
+    text = "(proposed correction)."
+  }
+}
+
+sources {
+  new {
+    text = #"""
+      Unicode CLDR 49 `en` territories (see [0001](0001-default-english-labels.pkl#sources)): `EH`
+      "Western Sahara". CLDR 49 subdivisions: `ma15` "Laâyoune-Boujdour-Sakia El Hamra", `ma16`
+      "Oued Ed-Dahab-Lagouira".
+      """#
+    urls {}
+    quotes {
+      "Western Sahara"
+      "Laâyoune-Boujdour-Sakia El Hamra"
+      "Oued Ed-Dahab-Lagouira"
+    }
+  }
+  new {
+    text = #"""
+      UN Statistics Division, M49, https://unstats.un.org/unsd/methodology/m49/ (retrieved
+      2026-12-15): 732 "Western Sahara".
+      """#
+    urls {
+      "https://unstats.un.org/unsd/methodology/m49/"
+    }
+    retrieved = "2026-12-15"
+    quotes {
+      "Western Sahara"
+    }
+  }
+  new {
+    text = #"""
+      Natural Earth 1:10m countries and disputed areas, archived (SHA-256 in 0001): `SAH` `NAME`
+      "W. Sahara", `FORMAL_EN` "Sahrawi Arab Democratic Republic", `TYPE` "Indeterminate"; area
+      W. Sahara (`MAR`) `NOTE_BRK` "Admin. by Morocco; Claimed by Western Sahara", `SAH` in 22 views
+      including US; area W. Sahara (`SAH`) "Self admin.; Claimed by Morocco", `MAR` in FR IN PS SA MA
+      TR ID PL NL.
+      """#
+    urls {}
+    quotes {
+      "W. Sahara"
+      "Sahrawi Arab Democratic Republic"
+      "Indeterminate"
+      "Admin. by Morocco; Claimed by Western Sahara"
+      "Self admin.; Claimed by Morocco"
+    }
+  }
+  new {
+    text = #"""
+      Proclamation 10126 of December 4, 2020, *Recognizing the Sovereignty of the Kingdom of Morocco
+      Over the Western Sahara*, 85 FR 81329 (December 15, 2020),
+      https://www.govinfo.gov/content/pkg/DCPD-202000886/html/DCPD-202000886.htm (retrieved
+      2026-12-15): "the United States recognizes Moroccan sovereignty over the entire Western Sahara
+      territory".
+      """#
+    urls {
+      "https://www.govinfo.gov/content/pkg/DCPD-202000886/html/DCPD-202000886.htm"
+    }
+    retrieved = "2026-12-15"
+    quotes {
+      "the United States recognizes Moroccan sovereignty over the entire Western Sahara territory"
+    }
+  }
+  new {
+    text = #"""
+      UN Special Committee on Decolonization, report for 2024 (A/79/23),
+      https://documents.un.org/doc/undoc/gen/n24/203/12/pdf/n2420312.pdf (retrieved 2026-12-15):
+      Western Sahara is one of "the 17 Non-Self-Governing Territories on its agenda" (chapter VIII,
+      "Gibraltar and Western Sahara").
+      """#
+    urls {
+      "https://documents.un.org/doc/undoc/gen/n24/203/12/pdf/n2420312.pdf"
+    }
+    retrieved = "2026-12-15"
+    quotes {
+      "the 17 Non-Self-Governing Territories on its agenda"
+      "Gibraltar and Western Sahara"
+    }
+  }
+}
+
+rule = #"""
+  De facto; views from Natural Earth, corrected where a view contradicts the government's own
+  published act ([0015](0015-kosovo.pkl)); [0002](0002-views-and-admin1-under-a-view.pkl) for the
+  admin-1.
+
+  [0043](0043-default-assignment-of-disputed-areas.pkl): stable de facto control (the berm has not
+  moved since the 1991 ceasefire, though the Polisario Front declared the ceasefire over in 2020), so
+  de facto Morocco west of the berm and Western Sahara east of it. Outcome unchanged; the nearest case
+  to the stable/fragile line after Scarborough (see 0043's open question).
+  """#
+
+rationale = #"""
+  The berm is the de facto line; Natural Earth draws it and placewise keeps it. Under a view that
+  answers "Western Sahara" for the Moroccan-held west, a Moroccan admin-1 is a contradiction, so it
+  is dropped (0002). The US view is corrected from a primary US act that Natural Earth has not
+  caught up with; the correction is an assignment only (whole Natural Earth polygons), not new
+  geometry.
+  """#
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = "west of the berm Morocco / the region, east Western Sahara: Western Sahara"
+    country = "west: Morocco; east: Western Sahara"
+    admin1 = "west: the Moroccan region; east: none"
+    name = "Western Sahara"
+    disputed = "set"
+  }
+  ["MA"] {
+    label = "Morocco: Western Sahara"
+    country = "Morocco (whole territory)"
+    admin1 = "the Moroccan region (west); none (east)"
+    name = "Western Sahara"
+    disputed = "set"
+  }
+  ["US"] {
+    label = "Morocco: Western Sahara (corrected per Proclamation 10126)"
+    country = "Morocco (whole territory)"
+    admin1 = "as above"
+    name = "Western Sahara"
+    disputed = "set"
+  }
+  ["ES"] {
+    label = "Western Sahara: Western Sahara"
+  }
+}
+
+perView {
+  new {
+    rows {
+      new {
+        view = "`de_facto`"
+        views { "de_facto" }
+        country = "west: Morocco; east: Western Sahara"
+        admin1 = "west: the Moroccan region; east: none"
+        name = "Western Sahara"
+        disputed = "set"
+      }
+      new {
+        view = "FR IN PS SA MA TR ID PL NL"
+        views { "FR" "IN" "PS" "SA" "MA" "TR" "ID" "PL" "NL" }
+        country = "Morocco (whole territory)"
+        admin1 = "the Moroccan region (west); none (east)"
+        name = "Western Sahara"
+        disputed = "set"
+      }
+      new {
+        view = "`US` (corrected)"
+        views { "US" }
+        country = "Morocco (whole territory)"
+        admin1 = "as above"
+        name = "Western Sahara"
+        disputed = "set"
+      }
+      new {
+        view = "the other views"
+        views {}
+        country = "Western Sahara (whole territory)"
+        admin1 = "none"
+        name = "Western Sahara"
+        disputed = "set"
+      }
+    }
+  }
+}
+perViewNote = null
+
+openQuestions {
+  #"""
+    Approve the US-view correction (Proclamation 10126)? Several other governments have since moved
+    towards Morocco's autonomy plan (France is already `MAR` in Natural Earth); others are not
+    re-checked in this batch.
+    """#
+  #"""
+    Natural Earth's Moroccan admin-1 are the pre-2015 regions; the 2015 regions (Laâyoune-Sakia El
+    Hamra, Dakhla-Oued Ed-Dahab) need an admin-1 source (amolvenkataraman/placewise-data#9).
+    """#
+}

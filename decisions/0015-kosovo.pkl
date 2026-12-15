@@ -1,0 +1,244 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0015"
+title = "Kosovo"
+heading = "Kosovo"
+status = "proposed"
+proposed = "2026-12-15"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn { "0001" "0043" }
+inputs {
+  new {
+    source = "naturalearth"
+    download = "disputed_areas"
+    file = "disputed_areas/ne_10m_admin_0_disputed_areas.zip"
+    sha256 = "a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438"
+  }
+  new {
+    source = "naturalearth"
+    download = "countries"
+    file = "countries/ne_10m_admin_0_countries.zip"
+    sha256 = "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6"
+  }
+  new {
+    source = "naturalearth"
+    download = "admin1"
+    file = "admin1/ne_10m_admin_1_states_provinces.zip"
+    sha256 = "efc59726337323058f9446210adc96673179cd344e053666ee3d28cb58ba2b05"
+  }
+  new {
+    source = "cldr"
+    download = "common"
+    file = "common/cldr-common-49.zip"
+    sha256 = "78403d8d6fb1fed6e208bf9001bf5be00bb5abfd9f8110dae062bf49309d6a89"
+  }
+}
+datasets {
+  new { path = "datasets/languages/world.json"; sha256 = "ea1630269b105f1668ba3d3f170e38583a97572834121d80f64f4451b2dce736" }
+}
+
+// ----- index -----
+
+group = "Europe, Middle East, Africa"
+summary {
+  title = "Kosovo"
+  defaultAnswer = "Kosovo"
+  differences = "RU ES CN IN NP PS MA AR VN ID GR UA: Serbia / Kosovo-Metohija; GB corrected to Kosovo"
+  questions = "Approve the GB correction (NE says Serbia; the UK recognised Kosovo in 2008)?"
+}
+closerLook {
+  order = 6
+  title = "Kosovo under GB"
+  why = "Corrects Natural Earth's view data (Serbia → Kosovo; the UK recognised Kosovo in 2008)"
+}
+
+// ----- where the Sandbox looks -----
+
+focus { lat = 42.6; lon = 20.9; zoom = 8 }
+points {
+}
+
+// ----- the question -----
+
+question = #"""
+  What is Kosovo called, which country does it answer by default and per view, and which admin-1
+  under the views that give it to Serbia?
+  """#
+
+places {
+  new Places.Country { code = "XK"; name = "Kosovo" }
+  new Places.DisputedArea { name = "Kosovo" }
+  new Places.Subdivision { code = "RS-KM"; name = "Kosovo-Metohija" }
+}
+
+placesNote = #"""
+  - `iso:XK` (Natural Earth `KOS`, `ISO_A2_EH` "XK": a user-assigned code, not ISO's), `area:Kosovo`;
+    under Serbia, `iso:RS-KM`. Quick-link: Kosovo.
+  """#
+
+currentBehaviour = #"""
+  - De facto (2026.11 packs, Pristina 42.66, 21.16): Kosovo / Priština, `disputed` "Kosovo".
+  - Natural Earth gives Serbia under RU ES CN IN NP **GB** PS MA AR VN ID GR UA: placewise answers
+    Serbia / Priština (the Kosovar admin-1 under Serbia).
+  """#
+
+options {
+  new {
+    number = "1"
+    title = #""Kosovo""#
+    colon = false
+    text = #"""
+      , de facto Kosovo, Natural Earth's views (proposed), with Serbia's admin-1 under the
+      views that give Serbia.
+      """#
+  }
+  new {
+    number = "2"
+    title = #""Kosovo (under UNSCR 1244)""#
+    text = #"""
+      the UN's and the EU's status-neutral designation; a footnote
+      rather than a name, and not CLDR's.
+      """#
+  }
+}
+
+sources {
+  new {
+    text = #"""
+      Unicode CLDR 49 `en` territories (see [0001](0001-default-english-labels.pkl#sources)): `XK`
+      "Kosovo". CLDR 49 `en` subdivisions: `rskm` "Kosovo-Metohija".
+      """#
+    urls {}
+    quotes {
+      "Kosovo"
+      "Kosovo-Metohija"
+    }
+  }
+  new {
+    text = #"""
+      Natural Earth 1:10m countries and disputed areas, archived (SHA-256 in 0001): `KOS` `TYPE`
+      "Disputed", `FORMAL_EN` "Republic of Kosovo"; `ADM0_A3_XX` `SRB` in RU ES CN IN NP GB PS MA AR VN
+      ID GR UA.
+      """#
+    urls {}
+    quotes {
+      "Disputed"
+      "Republic of Kosovo"
+    }
+  }
+  new {
+    text = #"""
+      UN Security Council resolution 1244 (1999), 10 June 1999,
+      https://documents.un.org/api/symbol/access?s=S/RES/1244(1999)&l=en&t=pdf (retrieved
+      2026-12-15): "Reaffirming the call in previous resolutions for substantial autonomy and
+      meaningful self-administration for Kosovo".
+      """#
+    urls {
+      "https://documents.un.org/api/symbol/access?s=S/RES/1244(1999"
+    }
+    retrieved = "2026-12-15"
+    quotes {
+      "Reaffirming the call in previous resolutions for substantial autonomy and meaningful self-administration for Kosovo"
+    }
+  }
+  new {
+    text = #"""
+      UK Parliament, Lords Hansard, written ministerial statement of 19 February 2008,
+      https://publications.parliament.uk/pa/ld200708/ldhansrd/text/80219-wms0009.htm (found by search
+      on 2026-12-15, not fetched): the Prime Minister wrote to Kosovo's President on 18 February 2008
+      confirming the UK's recognition.
+      """#
+    urls {
+      "https://publications.parliament.uk/pa/ld200708/ldhansrd/text/80219-wms0009.htm"
+    }
+    quotes {}
+  }
+}
+
+rule = #"""
+  [0001](0001-default-english-labels.pkl) rule 1; de facto; views from Natural Earth, except where a
+  view's column contradicts that government's documented position (then the entry corrects it).
+
+  [0043](0043-default-assignment-of-disputed-areas.pkl): stable de facto control (Kosovo's own
+  administration since 1999, independence declared 2008), so de facto Kosovo. Outcome unchanged.
+  """#
+
+rationale = #"""
+  Kosovo governs itself and has its own (user-assigned) code in ISO-based systems; CLDR, placewise
+  and Natural Earth all call it "Kosovo". The views that do not recognise it answer Serbia, with
+  Serbia's own admin-1 ("Kosovo-Metohija" in CLDR) rather than a Kosovar municipality-level unit.
+  Natural Earth's `GB` column gives Serbia, but the United Kingdom recognised Kosovo on 18 February
+  2008; that column looks wrong and is corrected here.
+  """#
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = "Kosovo / the district: Kosovo"
+    country = "Kosovo"
+    admin1 = "the district (Priština ...)"
+    name = "Kosovo"
+    disputed = "set"
+  }
+  ["RU"] {
+    label = "Serbia / Kosovo-Metohija: Kosovo"
+    country = "Serbia"
+    admin1 = "Kosovo-Metohija (`iso:RS-KM`)"
+    name = "Kosovo"
+    disputed = "set"
+  }
+  ["GB"] {
+    label = "Kosovo / the district: Kosovo (corrected from Serbia)"
+    country = "Kosovo (corrected from Natural Earth's Serbia)"
+    admin1 = "the district"
+    name = "Kosovo"
+    disputed = "set"
+  }
+}
+
+perView {
+  new {
+    rows {
+      new {
+        view = "`de_facto`"
+        views { "de_facto" }
+        country = "Kosovo"
+        admin1 = "the district (Priština ...)"
+        name = "Kosovo"
+        disputed = "set"
+      }
+      new {
+        view = "RU ES CN IN NP PS MA AR VN ID GR UA"
+        views { "RU" "ES" "CN" "IN" "NP" "PS" "MA" "AR" "VN" "ID" "GR" "UA" }
+        country = "Serbia"
+        admin1 = "Kosovo-Metohija (`iso:RS-KM`)"
+        name = "Kosovo"
+        disputed = "set"
+      }
+      new {
+        view = "`GB`"
+        views { "GB" }
+        country = "Kosovo (corrected from Natural Earth's Serbia)"
+        admin1 = "the district"
+        name = "Kosovo"
+        disputed = "set"
+      }
+    }
+  }
+}
+perViewNote = null
+
+openQuestions {
+  #"""
+    Approve the `GB` correction (Natural Earth's column says Serbia)? If yes, report it upstream to
+    Natural Earth.
+    """#
+}

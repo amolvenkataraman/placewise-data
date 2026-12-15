@@ -1,0 +1,206 @@
+/// decisions/index.json: every record of the register, with its status computed.
+///
+///     pkl eval -f json -o decisions/index.json decisions/index.pkl
+///
+/// (`python3 scripts/decisions.py build` runs it with the pinned Pkl and writes INDEX.md too.)
+///
+/// A record's `status` here is the computed one: an approved record is `expired` when any input or
+/// dataset file it depends on no longer has the hash its approval snapshot holds, or when a decision
+/// it depends on is no longer approved (expired, superseded, rejected, back to proposed) or was
+/// approved again since. Expiry so runs down the `dependsOn` chain: when Natural Earth's disputed
+/// areas change, 0043 expires, and with it every approved record that depends on 0043.
+module placewise.decisions.index
+
+import "schema/Decision.pkl"
+import "schema/Views.pkl"
+import "register.pkl" as text
+
+local files: Mapping<String, Decision> = import*("[0-9][0-9][0-9][0-9]-*.pkl")
+
+/// Records by id.
+local byId: Map<String, Decision> = files.toMap().values.toMap((r) -> r.id, (r) -> r)
+
+local ids: List<String> = byId.keys.toList().sort()
+
+local sandboxUrl = "http://127.0.0.1:8771/#decision="
+
+// ----- the dependency chain -----
+
+/// Why the approved record `id` has expired; empty while its approval holds.
+local function expiryReasons(id: String): List<String> =
+  let (r = byId[id])
+    if (r.approval == null || r.status != "approved") List()
+    else
+      let (snapshot = r.approval.snapshot)
+        (r.inputs.toList() + r.datasets.toList())
+          .filter((d) -> d.current != snapshot.getOrNull(d.key))
+          .map((d) -> "\(d.key) changed since approval (approved \(snapshot.getOrNull(d.key) ?? "nothing"), now \(d.current ?? "missing"))")
+        + r.dependsOn.toList().flatMap((d) ->
+          let (s = effective(d))
+            if (s != "approved") List("decision \(d) is \(s)")
+            else if (byId[d].approval.fingerprint != snapshot.getOrNull("decision \(d)"))
+              List("decision \(d) was approved again since")
+            else List()
+        )
+
+/// The computed status: the recorded one, except that an approved record whose approval no longer
+/// holds is `expired`.
+local function effective(id: String): Decision.Status =
+  let (r = byId[id]) if (r.status == "approved" && !expiryReasons(id).isEmpty) "expired" else r.status
+
+/// Fails on a cycle through `id` (the chain must be a DAG).
+local function walk(id: String, path: List<String>): Boolean =
+  if (path.contains(id)) throw("dependsOn cycle: \((path + List(id)).join(" -> "))")
+  else byId[id].dependsOn.toList().every((d) -> walk(d, path + List(id)))
+
+// ----- the register's own consistency -----
+
+local problems: List<String> =
+  files.toMap().entries
+    .filter((e) -> !e.first.startsWith("\(e.second.id)-"))
+    .map((e) -> "\(e.first): id \(e.second.id) does not match the file name")
+  + (if (files.length != byId.length) List("two records share an id") else List())
+  + ids.flatMap((id) ->
+    let (r = byId[id])
+      r.dependsOn.toList().filter((d) -> !byId.containsKey(d)).map((d) -> "\(id): dependsOn \(d), which is not in the register")
+      + r.supersedes.toList().filter((d) -> byId.getOrNull(d)?.supersededBy != id).map((d) -> "\(id) supersedes \(d), which does not name it in supersededBy")
+      + (if (r.supersededBy != null && !(byId.getOrNull(r.supersededBy)?.supersedes?.toList()?.contains(id) ?? false))
+          List("\(id) is supersededBy \(r.supersededBy), which does not name it in supersedes")
+        else List())
+      + (if (r.status == "approved")
+          r.dependsOn.toList()
+            .filter((d) -> byId.containsKey(d) && byId[d].approval == null)
+            .map((d) -> "\(id) is approved but depends on \(d), which has no approval")
+        else List())
+  )
+
+local valid: Boolean =
+  if (!problems.isEmpty) throw("decision register:\n  " + problems.join("\n  "))
+  else ids.every((id) -> walk(id, List()))
+
+// ----- index.json -----
+
+schema_version = 2
+
+generator = "decisions/index.pkl"
+
+/// Every view code with its full name (and ISO 3166-1 code), for the Sandbox's hover titles.
+view_codes: Mapping<String, Dynamic> = new {
+  for (code, view in Views.codes) {
+    [code] { name = view.name; iso = view.iso }
+  }
+}
+
+/// The register's text around INDEX.md's tables.
+register: Dynamic = new {
+  title = text.title
+  intro = text.intro
+  settled = text.settled
+  closer_look = text.closerLook
+  groups = new Listing {
+    for (key, section in text.groups) {
+      new Dynamic { id = key; heading = section.heading; intro = section.intro }
+    }
+  }
+  changes_heading = text.changesHeading
+  changes = text.changes
+}
+
+decisions: Listing<Dynamic> = new {
+  for (id in if (valid) ids else List()) {
+    entry(byId[id])
+  }
+}
+
+local function entry(r: Decision): Dynamic =
+  let (st = effective(r.id))
+  let (snapshot = r.approval?.snapshot)
+    new Dynamic {
+      id = r.id
+      title = r.title
+      heading = r.heading
+      status = st
+      recorded_status = r.status
+      file = "decisions/\(files.toMap().entries.find((e) -> e.second.id == r.id).first)"
+      sandbox = sandboxUrl + r.id
+      group = r.group
+      summary {
+        title = r.summary.title
+        ["default"] = r.summary.defaultAnswer
+        differences = r.summary.differences
+        questions = r.summary.questions
+      }
+      closer_look = if (r.closerLook == null) null else new Dynamic { order = r.closerLook.order; title = r.closerLook.title; why = r.closerLook.why }
+      focus { lat = r.focus.lat; lon = r.focus.lon; zoom = r.focus.zoom }
+      points = new Listing { for (p in r.points) { new Dynamic { name = p.name; lat = p.lat; lon = p.lon } } }
+      views = r.answers.keys.toListing()
+      label = r.answers["de_facto"].label
+      view_labels = new Mapping { for (code, a in r.answers) { when (code != "de_facto") { [code] = a.label } } }
+      answers = new Mapping {
+        for (code, a in r.answers) {
+          [code] { label = a.label; country = a.country; admin1 = a.admin1; name = a.name; disputed = a.disputed }
+        }
+      }
+      places = new Listing { for (p in r.places) { new Dynamic { id = p.id; kind = p.kind; name = p.name } } }
+      proposed = r.proposed
+      approval =
+        if (r.approval == null) null
+        else new Dynamic { by = r.approval.by; date = r.approval.date; fingerprint = r.approval.fingerprint }
+      expiry {
+        expired = st == "expired"
+        reasons = expiryReasons(r.id).toListing()
+      }
+      depends_on = r.dependsOn
+      supersedes = r.supersedes
+      superseded_by = r.supersededBy
+      dependencies = new Listing {
+        for (d in r.inputs) {
+          new Dynamic {
+            kind = "input"
+            key = d.key
+            ref = "\(d.source)/\(d.file)"
+            pinned = d.sha256
+            current = d.current
+            approved = snapshot?.getOrNull(d.key)
+            changed = d.changed
+            changed_since_approval = snapshot != null && snapshot.getOrNull(d.key) != d.current
+          }
+        }
+        for (d in r.datasets) {
+          new Dynamic {
+            kind = "dataset"
+            key = d.key
+            ref = d.path
+            pinned = d.sha256
+            current = d.current
+            approved = snapshot?.getOrNull(d.key)
+            changed = d.changed
+            changed_since_approval = snapshot != null && snapshot.getOrNull(d.key) != d.current
+          }
+        }
+        for (d in r.dependsOn) {
+          new Dynamic {
+            kind = "decision"
+            key = "decision \(d)"
+            ref = d
+            status = effective(d)
+            pinned = null
+            current = byId[d].approval?.fingerprint
+            approved = snapshot?.getOrNull("decision \(d)")
+            changed = false
+            changed_since_approval =
+              snapshot != null && (effective(d) != "approved" || snapshot.getOrNull("decision \(d)") != byId[d].approval?.fingerprint)
+          }
+        }
+      }
+      sources = new Listing {
+        for (c in r.sources) {
+          new Dynamic { urls = c.urls; retrieved = c.retrieved; sha256 = c.sha256; archived = c.archived }
+        }
+      }
+      markdown = r.markdown
+    }
+
+output {
+  renderer = new JsonRenderer { omitNullProperties = false }
+}

@@ -1,0 +1,224 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0008"
+title = "Gilgit-Baltistan"
+heading = "Gilgit-Baltistan"
+status = "proposed"
+proposed = "2026-12-15"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn { "0001" "0002" "0043" }
+inputs {
+  new {
+    source = "naturalearth"
+    download = "disputed_areas"
+    file = "disputed_areas/ne_10m_admin_0_disputed_areas.zip"
+    sha256 = "a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438"
+  }
+  new {
+    source = "naturalearth"
+    download = "admin1"
+    file = "admin1/ne_10m_admin_1_states_provinces.zip"
+    sha256 = "efc59726337323058f9446210adc96673179cd344e053666ee3d28cb58ba2b05"
+  }
+  new {
+    source = "cldr"
+    download = "common"
+    file = "common/cldr-common-49.zip"
+    sha256 = "78403d8d6fb1fed6e208bf9001bf5be00bb5abfd9f8110dae062bf49309d6a89"
+  }
+}
+datasets {
+  new { path = "datasets/names/admin1.json"; sha256 = "2f9993c709c87516b3bcb3a6ac19dc3948fd7b9f5a94a9f612e8c6dde35e19f8" }
+}
+
+// ----- index -----
+
+group = "South Asia"
+summary {
+  title = "Gilgit-Baltistan"
+  defaultAnswer = #"Pakistan / Gilgit-Baltistan (admin-1 renamed from NE's pre-2009 "Northern Areas")"#
+  differences = "IN, RU, NP: India / Ladakh"
+  questions = "None"
+}
+closerLook = null
+
+// ----- where the Sandbox looks -----
+
+focus { lat = 35.8; lon = 74.6; zoom = 6 }
+points {
+}
+
+// ----- the question -----
+
+question = #"""
+  What does Gilgit-Baltistan answer by default and under the views that give it to India, and what
+  is its admin-1 called? Records the existing `VIEW_ADMIN1["IN"]` row.
+  """#
+
+places {
+  new Places.DisputedArea { name = "Gilgit-Baltistan" }
+  new Places.Subdivision { code = "PK-GB"; name = "Gilgit-Baltistan" }
+  new Places.Subdivision { code = "IN-LA"; name = "Ladakh" }
+}
+
+placesNote = #"""
+  - `area:Gilgit-Baltistan`, admin-1 `iso:PK-GB` (de facto) and `iso:IN-LA` (IN view). Quick-link:
+    South Asia, Kashmir.
+  """#
+
+currentBehaviour = #"""
+  - De facto (2026.11 packs, Gilgit 35.92, 74.31): Pakistan / **"Northern Areas"**, `disputed`
+    "Gilgit-Baltistan". "Northern Areas" is Natural Earth's admin-1 `name_en`, the region's name
+    before 2009.
+  - `IN`: India / Ladakh (`VIEW_ADMIN1["IN"]`), `disputed` "Gilgit-Baltistan".
+  - `RU`, `NP` (Natural Earth gives `IND`): India / "Northern Areas" (the Pakistani admin-1 under
+    India).
+  """#
+
+options {
+  new {
+    number = "1"
+    title = #"Admin-1 "Gilgit-Baltistan""#
+    colon = false
+    text = #"""
+      (proposed): CLDR `en` subdivision `pkgb`, and the region's
+      official name since 2009.
+      """#
+  }
+  new {
+    number = "2"
+    title = #"Keep "Northern Areas""#
+    text = "out of date by 17 years."
+  }
+}
+
+sources {
+  new {
+    text = #"""
+      Unicode CLDR 49 `en` subdivisions (see [0001](0001-default-english-labels.pkl#sources)): `pkgb`
+      "Gilgit-Baltistan".
+      """#
+    urls {}
+    quotes {
+      "Gilgit-Baltistan"
+    }
+  }
+  new {
+    text = #"""
+      Natural Earth 1:10m disputed areas, archived (SHA-256 in 0001): "Gilgit-Baltistan",
+      `ADM0_A3` PAK, `NOTE_BRK` "Admin. by Pakistan; Claimed by India", `IND` in RU, IN and NP.
+      """#
+    urls {}
+    quotes {
+      "Gilgit-Baltistan"
+      "Admin. by Pakistan; Claimed by India"
+    }
+  }
+  new {
+    text = #"""
+      *Gilgit-Baltistan (Empowerment and Self-Governance) Order, 2009*, Gazette text from the Ministry of
+      Kashmir Affairs and Northern Areas (9 September 2009), Government of Gilgit-Baltistan copy via the
+      Internet Archive,
+      https://web.archive.org/web/20221205122602/https://gilgitbaltistan.gov.pk/system/files/GovernanceOrder-converted.pdf
+      (retrieved 2026-12-15), Art. 96(2)(b): "a reference to the expression "Northern Areas" shall mean
+      and be construed as reference to "Gilgit-Baltistan.""
+      """#
+    urls {
+      "https://web.archive.org/web/20221205122602/https://gilgitbaltistan.gov.pk/system/files/GovernanceOrder-converted.pdf"
+    }
+    retrieved = "2026-12-15"
+    quotes {
+      "a reference to the expression "
+      " shall mean and be construed as reference to "
+    }
+  }
+  new {
+    text = "placewise `src/placewise/constants/worldviews.py` (`VIEW_ADMIN1`) at master `5fc97ae`."
+    urls {}
+    quotes {}
+  }
+}
+
+rule = #"""
+  [0001](0001-default-english-labels.pkl) rule 3 (CLDR `en` subdivision names) and
+  [0002](0002-views-and-admin1-under-a-view.pkl) (a view that agrees with another answers the same
+  admin-1).
+
+  [0043](0043-default-assignment-of-disputed-areas.pkl): stable de facto control (Pakistani
+  administration since 1947-48, Line of Control since 1972), so de facto Pakistan. Outcome unchanged.
+  """#
+
+rationale = #"""
+  The admin-1 rename is a correction, not a contested call: Pakistan renamed the region, and CLDR
+  follows. India's view puts the area in Ladakh (India's 2019 map), which the existing table does;
+  RU and NP, which Natural Earth gives to India, should answer the same admin-1 rather than a
+  Pakistani one.
+  """#
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = "Pakistan / Gilgit-Baltistan: Gilgit-Baltistan"
+    country = "Pakistan"
+    admin1 = "Gilgit-Baltistan (`iso:PK-GB`)"
+    name = "Gilgit-Baltistan"
+    disputed = "set"
+  }
+  ["IN"] {
+    label = "India / Ladakh: Gilgit-Baltistan"
+    country = "India"
+    admin1 = "Ladakh (`iso:IN-LA`)"
+    name = "Gilgit-Baltistan"
+    disputed = "set"
+  }
+  ["RU"] {
+    label = "India / Ladakh: Gilgit-Baltistan"
+    country = "India"
+    admin1 = "Ladakh (`iso:IN-LA`)"
+    name = "Gilgit-Baltistan"
+    disputed = "set"
+  }
+  ["NP"] {
+    label = "India / Ladakh: Gilgit-Baltistan"
+    country = "India"
+    admin1 = "Ladakh (`iso:IN-LA`)"
+    name = "Gilgit-Baltistan"
+    disputed = "set"
+  }
+}
+
+perView {
+  new {
+    rows {
+      new {
+        view = "`de_facto`"
+        views { "de_facto" }
+        country = "Pakistan"
+        admin1 = "Gilgit-Baltistan (`iso:PK-GB`)"
+        name = "Gilgit-Baltistan"
+        disputed = "set"
+      }
+      new {
+        view = "`IN`, `RU`, `NP`"
+        views { "IN" "RU" "NP" }
+        country = "India"
+        admin1 = "Ladakh (`iso:IN-LA`)"
+        name = "Gilgit-Baltistan"
+        disputed = "set"
+      }
+    }
+  }
+}
+perViewNote = null
+
+openQuestions {
+  "None. (The admin-1 rename goes in `datasets/names/admin1.json` citing this entry.)"
+}

@@ -1,0 +1,185 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0020"
+title = "Palestine (the country label)"
+heading = "Palestine (the country label)"
+status = "proposed"
+proposed = "2026-12-15"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn { "0001" }
+inputs {
+  new {
+    source = "naturalearth"
+    download = "countries"
+    file = "countries/ne_10m_admin_0_countries.zip"
+    sha256 = "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6"
+  }
+  new {
+    source = "cldr"
+    download = "common"
+    file = "common/cldr-common-49.zip"
+    sha256 = "78403d8d6fb1fed6e208bf9001bf5be00bb5abfd9f8110dae062bf49309d6a89"
+  }
+}
+datasets {
+}
+
+// ----- index -----
+
+group = "Europe, Middle East, Africa"
+summary {
+  title = "Palestine (label)"
+  defaultAnswer = #"Palestine (CLDR short; not "Palestinian Territories" or "State of Palestine")"#
+  differences = "None"
+  questions = "None"
+}
+closerLook = null
+
+// ----- where the Sandbox looks -----
+
+focus { lat = 31.9; lon = 35.2; zoom = 7 }
+points {
+}
+
+// ----- the question -----
+
+question = "What is the default English label of `iso:PS`?"
+
+places {
+  new Places.Country { code = "PS"; name = "Palestine" }
+}
+
+placesNote = "- `iso:PS` (Natural Earth `PSX`). Quick-link: Golan / West Bank / East Jerusalem / Gaza."
+
+currentBehaviour = #"""
+  "Palestine" (Natural Earth `NAME_EN` "Palestine"; placewise's ISO-derived `COUNTRIES` row is
+  "Palestine" with "Palestine, State of" and "the State of Palestine" as aliases).
+  """#
+
+options {
+  new {
+    number = "1"
+    title = #""Palestine""#
+    colon = false
+    text = #"""
+      (proposed): CLDR's `-alt-short`, ISO 3166-1's short name in natural order,
+      Natural Earth, today's label.
+      """#
+  }
+  new {
+    number = "2"
+    title = #""Palestinian Territories""#
+    text = #"""
+      CLDR's default value; a status descriptor (territories, not a
+      state) and the CLDR form that takes the clearer position of the two.
+      """#
+  }
+  new {
+    number = "3"
+    title = #""State of Palestine""#
+    text = #"""
+      UN M49 and UN usage since 2012; formal, and a position in the other
+      direction.
+      """#
+  }
+}
+
+sources {
+  new {
+    text = #"""
+      Unicode CLDR 49 `en` territories (see [0001](0001-default-english-labels.pkl#sources)): `PS`
+      "Palestinian Territories", `PS-alt-short` "Palestine".
+      """#
+    urls {}
+    quotes {
+      "Palestinian Territories"
+      "Palestine"
+    }
+  }
+  new {
+    text = #"""
+      UN Statistics Division, M49, https://unstats.un.org/unsd/methodology/m49/ (retrieved
+      2026-12-15): 275 "State of Palestine".
+      """#
+    urls {
+      "https://unstats.un.org/unsd/methodology/m49/"
+    }
+    retrieved = "2026-12-15"
+    quotes {
+      "State of Palestine"
+    }
+  }
+  new {
+    text = #"""
+      UN General Assembly resolution 67/19 (29 November 2012),
+      https://documents.un.org/api/symbol/access?s=A/RES/67/19&l=en&t=pdf (retrieved 2026-12-15):
+      "Decides to accord to Palestine non-member observer State status in the United Nations".
+      """#
+    urls {
+      "https://documents.un.org/api/symbol/access?s=A/RES/67/19&l=en&t=pdf"
+    }
+    retrieved = "2026-12-15"
+    quotes {
+      "Decides to accord to Palestine non-member observer State status in the United Nations"
+    }
+  }
+  new {
+    text = #"""
+      Natural Earth 1:10m countries, archived (SHA-256 in 0001): `PSX` `NAME` and `NAME_EN`
+      "Palestine".
+      """#
+    urls {}
+    quotes {
+      "Palestine"
+    }
+  }
+}
+
+rule = #"""
+  [0001](0001-default-english-labels.pkl) rule 2a: CLDR's `-alt-short` form where the default carries a
+  status descriptor.
+  """#
+
+rationale = #"""
+  "Palestine" is the name; "Palestinian Territories" and "State of Palestine" each add a status, in
+  opposite directions. The short form is neutral between them, is already what placewise shows, and is
+  CLDR's own short form. Both long forms are aliases.
+  """#
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = "Palestine"
+  }
+}
+
+perView {
+  new {
+    rows {
+      new {
+        view = "every view"
+        views {}
+        country = "n/a"
+        admin1 = "n/a"
+        name = "Palestine"
+        disputed = "n/a"
+      }
+    }
+  }
+}
+perViewNote = #"""
+  No view-specific label is proposed (the IL view's government uses neither long form as a map
+  label; not researched further).
+  """#
+
+openQuestions {
+  "None."
+}

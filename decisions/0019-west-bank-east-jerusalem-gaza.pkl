@@ -1,0 +1,239 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0019"
+title = "West Bank, East Jerusalem and Gaza"
+heading = "West Bank, East Jerusalem and Gaza"
+status = "proposed"
+proposed = "2026-12-15"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn { "0002" "0003" "0043" }
+inputs {
+  new {
+    source = "naturalearth"
+    download = "disputed_areas"
+    file = "disputed_areas/ne_10m_admin_0_disputed_areas.zip"
+    sha256 = "a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438"
+  }
+  new {
+    source = "naturalearth"
+    download = "countries"
+    file = "countries/ne_10m_admin_0_countries.zip"
+    sha256 = "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6"
+  }
+}
+datasets {
+}
+
+// ----- index -----
+
+group = "Europe, Middle East, Africa"
+summary {
+  title = "West Bank, East Jerusalem, Gaza"
+  defaultAnswer = "West Bank, Gaza: Palestine; East Jerusalem: Israel; all flagged"
+  differences = #"PS, ID: East Jerusalem Palestine; PK, SA, BD: also NE's area "Israel" to Palestine"#
+  questions = "Accept NE's 1:10m line (no Area C, nothing after 2023)?"
+}
+closerLook = null
+
+// ----- where the Sandbox looks -----
+
+focus { lat = 31.795; lon = 35.232; zoom = 7 }
+points {
+  new { name = "East Jerusalem (Sheikh Jarrah)"; lat = 31.795; lon = 35.232 }
+  new { name = "West Bank (Ramallah)"; lat = 31.9038; lon = 35.2034 }
+  new { name = "Gaza (Gaza City)"; lat = 31.5017; lon = 34.4668 }
+  new { name = "No Man's Land (Jerusalem)"; lat = 31.7673; lon = 35.2292 }
+  new { name = "No Man's Land (Fort Latrun)"; lat = 31.8678; lon = 35.0155 }
+  new { name = "Mount Scopus"; lat = 31.7935; lon = 35.2462 }
+  new { name = #"Natural Earth's area "Israel" (Tel Aviv)"#; lat = 32.0853; lon = 34.7818 }
+}
+
+// ----- the question -----
+
+question = #"""
+  What do the West Bank, Gaza and East Jerusalem answer by default and per view? (The country's
+  name is [0020](0020-palestine-name.pkl).)
+  """#
+
+places {
+  new Places.Country { code = "PS"; name = "Palestine" }
+  new Places.DisputedArea { name = "West Bank" }
+  new Places.DisputedArea { name = "Gaza" }
+  new Places.DisputedArea { name = "East Jerusalem" }
+  new Places.DisputedArea { name = "No Man's Land (Jerusalem)" }
+  new Places.DisputedArea { name = "No Man's Land (Fort Latrun)" }
+  new Places.DisputedArea { name = "Mount Scopus" }
+  new Places.DisputedArea { name = "Israel" }
+}
+
+placesNote = #"""
+  - `iso:PS` (Natural Earth `PSX`), `area:West Bank`, `area:Gaza`, `area:East Jerusalem`, the
+    Jerusalem no man's land, Latrun and Mount Scopus areas, and Natural Earth's area "Israel" (which
+    PK SA ID BD give to Palestine). Quick-link: Golan / West Bank / East Jerusalem / Gaza.
+  """#
+
+currentBehaviour = #"""
+  - De facto (2026.11 packs): Ramallah → Palestine / West Bank; Gaza → Palestine / Gaza Strip; East
+    Jerusalem (31.78, 35.235) → **Israel** / Jerusalem, `disputed` "East Jerusalem". The West Bank and
+    Gaza points carry no `disputed` flag.
+  - `PK`, `PS`, `SA`, `ID`, `BD` (Natural Earth `PSX` for East Jerusalem): Palestine / Jerusalem
+    (the Israeli district under Palestine). Under PK, SA and BD, Natural Earth also gives `PSX` for
+    its whole "Israel" area.
+  """#
+
+options {
+  new {
+    number = "1"
+    title = "De facto as Natural Earth draws it"
+    colon = false
+    text = #"""
+      (proposed): West Bank and Gaza in Palestine, East
+      Jerusalem in Israel (Israel administers it as part of its Jerusalem District); the views that
+      give Palestine answer Palestine with no admin-1 (0002).
+      """#
+  }
+  new {
+    number = "2"
+    title = "De facto Israel for Area C of the West Bank"
+    text = #"""
+      closer to who administers the ground, but
+      Natural Earth's 1:10m data has no Oslo-area polygons; not possible without a new source.
+      """#
+  }
+  new {
+    number = "3"
+    title = "East Jerusalem de facto Palestine"
+    text = "contradicts who administers it."
+  }
+}
+
+sources {
+  new {
+    text = #"""
+      Natural Earth 1:10m countries and disputed areas, archived (SHA-256 in
+      [0001](0001-default-english-labels.pkl#sources)): `PSX` `NAME` "Palestine", `FORMAL_EN` "West Bank
+      and Gaza", `SOVEREIGNT` "Israel", `TYPE` "Indeterminate"; areas West Bank and Gaza `ADM0_A3`
+      PSX (UN and WB columns only differ); East Jerusalem, No Man's Land (Jerusalem), No Man's Land
+      (Fort Latrun) `ADM0_A3` ISR, `NOTE_BRK` "Admin. By Israel; Claimed by Palestine", `PSX` in PK PS
+      SA ID BD; Mount Scopus `PSX` in PK ID BD; area "Israel" `PSX` in PK SA ID BD.
+      """#
+    urls {}
+    quotes {
+      "Palestine"
+      "West Bank and Gaza"
+      "Israel"
+      "Indeterminate"
+      "Admin. By Israel; Claimed by Palestine"
+      "Israel"
+    }
+  }
+  new {
+    text = #"""
+      UN General Assembly resolution 67/19 (29 November 2012),
+      https://documents.un.org/api/symbol/access?s=A/RES/67/19&l=en&t=pdf (retrieved 2026-12-15):
+      "Decides to accord to Palestine non-member observer State status in the United Nations".
+      """#
+    urls {
+      "https://documents.un.org/api/symbol/access?s=A/RES/67/19&l=en&t=pdf"
+    }
+    retrieved = "2026-12-15"
+    quotes {
+      "Decides to accord to Palestine non-member observer State status in the United Nations"
+    }
+  }
+}
+
+rule = #"""
+  De facto as Natural Earth draws it; Natural Earth's views; [0002](0002-views-and-admin1-under-a-view.pkl);
+  [0003](0003-disputed-flag.pkl) (West Bank and Gaza are Natural Earth disputed areas, so they are
+  flagged).
+
+  [0043](0043-default-assignment-of-disputed-areas.pkl): the West Bank and East Jerusalem are stable
+  (the 1967 line of control; Palestinian administration of Areas A and B since the 1990s); Gaza is
+  fragile since 2023, and Palestine is the only claimant of sovereignty there, so the longer claim
+  gives Palestine too. Outcome unchanged.
+  """#
+
+rationale = #"""
+  Natural Earth's de facto drawing is the most defensible answer available at 1:10m: the West Bank
+  and Gaza as Palestine, East Jerusalem as Israel, which administers it. Under the views that give
+  the whole of Israel to Palestine (PK SA BD, Natural Earth's area "Israel"), placewise follows
+  Natural Earth but answers no admin-1, since it has no Palestinian subdivision for that ground.
+  """#
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = "West Bank, Gaza: Palestine; East Jerusalem: Israel / Jerusalem District"
+    country = "West Bank, Gaza: Palestine; East Jerusalem: Israel"
+    admin1 = "West Bank / Gaza Strip; Jerusalem District"
+    name = "West Bank / Gaza / East Jerusalem"
+    disputed = "set"
+  }
+  ["PS"] {
+    label = "West Bank, Gaza, East Jerusalem: Palestine"
+    country = "Palestine for East Jerusalem too"
+    admin1 = "none for East Jerusalem"
+    name = "as above"
+    disputed = "set"
+  }
+  ["PK"] {
+    label = #"Palestine, including Natural Earth's area "Israel""#
+    country = #"Palestine, including Natural Earth's area "Israel""#
+    admin1 = "none outside West Bank and Gaza"
+    name = "as above"
+    disputed = "set"
+  }
+  ["IL"] {
+    label = "West Bank, Gaza: Palestine; East Jerusalem: Israel / Jerusalem District"
+  }
+}
+
+perView {
+  new {
+    rows {
+      new {
+        view = "`de_facto`"
+        views { "de_facto" }
+        country = "West Bank, Gaza: Palestine; East Jerusalem: Israel"
+        admin1 = "West Bank / Gaza Strip; Jerusalem District"
+        name = "West Bank / Gaza / East Jerusalem"
+        disputed = "set"
+      }
+      new {
+        view = "`PS`, `ID`"
+        views { "PS" "ID" }
+        country = "Palestine for East Jerusalem too"
+        admin1 = "none for East Jerusalem"
+        name = "as above"
+        disputed = "set"
+      }
+      new {
+        view = "`PK`, `SA`, `BD`"
+        views { "PK" "SA" "BD" }
+        country = #"Palestine, including Natural Earth's area "Israel""#
+        admin1 = "none outside West Bank and Gaza"
+        name = "as above"
+        disputed = "set"
+      }
+    }
+  }
+}
+perViewNote = null
+
+openQuestions {
+  #"""
+    Natural Earth draws the West Bank and Gaza as `PSX` de facto, though Israel controls Area C and
+    the situation in Gaza since 2023 is not reflected in any 1:10m source. Accept Natural Earth's
+    line for 0.3.0 (proposed)?
+    """#
+  "The `disputed` flag for the whole West Bank and Gaza follows from 0003; confirm."
+}

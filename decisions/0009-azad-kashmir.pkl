@@ -1,0 +1,248 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0009"
+title = "Azad Kashmir"
+heading = "Azad Kashmir"
+status = "proposed"
+proposed = "2026-12-15"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn { "0001" "0043" }
+inputs {
+  new {
+    source = "naturalearth"
+    download = "disputed_areas"
+    file = "disputed_areas/ne_10m_admin_0_disputed_areas.zip"
+    sha256 = "a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438"
+  }
+  new {
+    source = "naturalearth"
+    download = "admin1"
+    file = "admin1/ne_10m_admin_1_states_provinces.zip"
+    sha256 = "efc59726337323058f9446210adc96673179cd344e053666ee3d28cb58ba2b05"
+  }
+  new {
+    source = "cldr"
+    download = "common"
+    file = "common/cldr-common-49.zip"
+    sha256 = "78403d8d6fb1fed6e208bf9001bf5be00bb5abfd9f8110dae062bf49309d6a89"
+  }
+}
+datasets {
+}
+
+// ----- index -----
+
+group = "South Asia"
+summary {
+  title = "Azad Kashmir"
+  defaultAnswer = "Pakistan / Azad Kashmir"
+  differences = #"IN, RU, NP: India / Jammu and Kashmir, name "Azad Kashmir" (IN's "Pakistan-occupied Kashmir" removed, G1)"#
+  questions = "None"
+}
+closerLook = null
+
+// ----- where the Sandbox looks -----
+
+focus { lat = 34.2; lon = 73.7; zoom = 7 }
+points {
+}
+
+// ----- the question -----
+
+question = #"""
+  What do the Pakistan-administered parts of Kashmir outside Gilgit-Baltistan answer by default and
+  per view, and what is the area called? Records the existing `VIEW_ADMIN1["IN"]` and
+  `VIEW_AREA_NAMES["IN"]` rows.
+  """#
+
+places {
+  new Places.DisputedArea { name = "Azad Kashmir" }
+  new Places.Subdivision { code = "PK-JK"; name = "Azad Kashmir" }
+  new Places.Subdivision { code = "IN-JK"; name = "Jammu and Kashmir" }
+}
+
+placesNote = #"""
+  - `area:Azad Kashmir`, admin-1 `iso:PK-JK` (de facto) and `iso:IN-JK` (IN view). Quick-link:
+    South Asia, Kashmir.
+  """#
+
+currentBehaviour = #"""
+  - De facto (2026.11 packs, Muzaffarabad 34.37, 73.47): Pakistan / Azad Kashmir, `disputed`
+    "Azad Kashmir".
+  - `IN`: India / Jammu and Kashmir, `disputed` **"Pakistan-occupied Kashmir"**
+    (`VIEW_AREA_NAMES = {"IN": {"Azad Kashmir": "Pakistan-occupied Kashmir"}}`).
+  - `RU`, `NP` (Natural Earth gives `IND`): India / Azad Kashmir (the Pakistani admin-1 under India).
+  """#
+
+options {
+  new {
+    heading = "Default name"
+    number = "1"
+    title = #""Azad Kashmir""#
+    colon = false
+    text = #"""
+      (chosen at G1): the administering authority's name (Azad Jammu and Kashmir, short
+      form), CLDR `en` (`pkjk`) and Natural Earth.
+      """#
+  }
+  new {
+    number = "2"
+    title = #""Pakistan-administered Kashmir""#
+    text = "the neutral descriptor in international media."
+  }
+  new {
+    number = "3"
+    title = #""Azad Jammu and Kashmir""#
+    text = "the full official name."
+  }
+  new {
+    heading = "IN-view name"
+    number = "4"
+    title = #""Pakistan-occupied Kashmir""#
+    colon = false
+    text = #"""
+      (current): the Government of India's official term. Removed at
+      G1: "occupied" is a characterising term, which no view shows
+      ([0001](0001-default-english-labels.pkl) rule 7).
+      """#
+  }
+  new {
+    number = "5"
+    title = #""Azad Kashmir""#
+    colon = false
+    text = "under IN too (chosen at G1): the default name, as in every other view."
+  }
+}
+
+sources {
+  new {
+    text = #"""
+      Unicode CLDR 49 `en` subdivisions (see [0001](0001-default-english-labels.pkl#sources)): `pkjk`
+      "Azad Kashmir", `injk` "Jammu and Kashmir".
+      """#
+    urls {}
+    quotes {
+      "Azad Kashmir"
+      "Jammu and Kashmir"
+    }
+  }
+  new {
+    text = #"""
+      Natural Earth 1:10m disputed areas, archived (SHA-256 in 0001): "Azad Kashmir", `ADM0_A3` PAK,
+      `NOTE_BRK` "Admin. by Pakistan; Claimed by India", `IND` in RU, IN and NP.
+      """#
+    urls {}
+    quotes {
+      "Azad Kashmir"
+      "Admin. by Pakistan; Claimed by India"
+    }
+  }
+  new {
+    text = #"""
+      India's "Pakistan-occupied Kashmir" is the existing `VIEW_AREA_NAMES` row, removed by this entry
+      (no source needed for a term the register no longer shows).
+      """#
+    urls {}
+    quotes {
+      "Pakistan-occupied Kashmir"
+    }
+  }
+  new {
+    text = #"""
+      placewise `src/placewise/constants/worldviews.py` (`VIEW_ADMIN1`, `VIEW_AREA_NAMES`) at master
+      `5fc97ae`.
+      """#
+    urls {}
+    quotes {}
+  }
+}
+
+rule = #"""
+  [0001](0001-default-english-labels.pkl) rules 3, 4 and 7 (no characterising terms under any view);
+  [0043](0043-default-assignment-of-disputed-areas.pkl): stable de facto control (Line of Control
+  since 1972), so de facto Pakistan.
+  """#
+
+rationale = #"""
+  "Azad" ("free") is the administering side's own word, and so not strictly neutral; but it is the
+  name of the administrative unit (as with "Northern Cyprus" being the de facto unit's name, a unit
+  is called what it is officially called by whoever runs it, unless that name asserts statehood or
+  sovereignty, which "Azad Kashmir" does not). The maintainer ruled at G1 (answer 3) that a view
+  may use its government's official geographic name but never a characterising term: "Pakistan-
+  occupied Kashmir" qualifies the other side's presence instead of naming the place, so the IN view
+  drops it (the `VIEW_AREA_NAMES["IN"]` row is removed) and shows "Azad Kashmir" like every other
+  view; [0007](0007-jammu-and-kashmir.pkl) adds no PK-view term in return. The IN view still answers
+  India / Jammu and Kashmir: the assignment is India's position, the name is the place's. RU and NP
+  answer India's admin-1, as in [0008](0008-gilgit-baltistan.pkl).
+  """#
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = "Pakistan / Azad Kashmir: Azad Kashmir"
+    country = "Pakistan"
+    admin1 = "Azad Kashmir (`iso:PK-JK`)"
+    name = "Azad Kashmir"
+    disputed = "set"
+  }
+  ["IN"] {
+    label = "India / Jammu and Kashmir: Azad Kashmir"
+    country = "India"
+    admin1 = "Jammu and Kashmir (`iso:IN-JK`)"
+    name = "Azad Kashmir"
+    disputed = "set"
+  }
+  ["RU"] {
+    label = "India / Jammu and Kashmir: Azad Kashmir"
+    country = "India"
+    admin1 = "Jammu and Kashmir (`iso:IN-JK`)"
+    name = "Azad Kashmir"
+    disputed = "set"
+  }
+  ["NP"] {
+    label = "India / Jammu and Kashmir: Azad Kashmir"
+    country = "India"
+    admin1 = "Jammu and Kashmir (`iso:IN-JK`)"
+    name = "Azad Kashmir"
+    disputed = "set"
+  }
+}
+
+perView {
+  new {
+    rows {
+      new {
+        view = "`de_facto`"
+        views { "de_facto" }
+        country = "Pakistan"
+        admin1 = "Azad Kashmir (`iso:PK-JK`)"
+        name = "Azad Kashmir"
+        disputed = "set"
+      }
+      new {
+        view = "`IN`, `RU`, `NP`"
+        views { "IN" "RU" "NP" }
+        country = "India"
+        admin1 = "Jammu and Kashmir (`iso:IN-JK`)"
+        name = "Azad Kashmir"
+        disputed = "set"
+      }
+    }
+  }
+}
+perViewNote = null
+
+openQuestions {
+  #"""
+    None. (Settled at G1: "Azad Kashmir" in every view; no characterising term in either direction,
+    with [0007](0007-jammu-and-kashmir.pkl).)
+    """#
+}

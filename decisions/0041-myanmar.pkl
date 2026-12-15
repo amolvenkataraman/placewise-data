@@ -1,0 +1,162 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0041"
+title = "Myanmar / Burma"
+heading = "Myanmar / Burma"
+status = "proposed"
+proposed = "2026-12-15"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn { "0001" }
+inputs {
+  new {
+    source = "naturalearth"
+    download = "countries"
+    file = "countries/ne_10m_admin_0_countries.zip"
+    sha256 = "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6"
+  }
+  new {
+    source = "cldr"
+    download = "common"
+    file = "common/cldr-common-49.zip"
+    sha256 = "78403d8d6fb1fed6e208bf9001bf5be00bb5abfd9f8110dae062bf49309d6a89"
+  }
+}
+datasets {
+}
+
+// ----- index -----
+
+group = "Country names"
+summary {
+  title = "Myanmar / Burma"
+  defaultAnswer = #"Myanmar (CLDR short; not "Myanmar (Burma)")"#
+  differences = "None proposed"
+  questions = #"US view "Burma"? (would widen 0001's rule 7)"#
+}
+closerLook = null
+
+// ----- where the Sandbox looks -----
+
+focus { lat = 21.0; lon = 96.0; zoom = 5 }
+points {
+}
+
+// ----- the question -----
+
+question = #"What is `iso:MM`'s default English label: Myanmar, Burma, or CLDR's "Myanmar (Burma)"? Does the US view say "Burma"?"#
+
+places {
+  new Places.Country { code = "MM"; name = "Myanmar" }
+}
+
+placesNote = "- `iso:MM`. Sandbox: naming questions."
+
+currentBehaviour = #""Myanmar" (placewise `COUNTRIES` and Natural Earth `NAME_EN`; aliases "Republic of Myanmar", "Burma")."#
+
+options {
+  new {
+    number = "1"
+    title = #""Myanmar""#
+    colon = false
+    text = "(proposed): CLDR's `-alt-short`, UN M49, ISO 3166-1, Natural Earth, today's label."
+  }
+  new {
+    number = "2"
+    title = #""Myanmar (Burma)""#
+    text = "CLDR's default; a disambiguating gloss, not a name."
+  }
+  new {
+    number = "3"
+    title = #""Burma""#
+    text = "the US government's usage; a US-view name?"
+  }
+}
+
+sources {
+  new {
+    text = #"Unicode CLDR 49 `en` territories (see [0001](0001-default-english-labels.pkl#sources)): `MM` "Myanmar (Burma)", `MM-alt-short` "Myanmar"."#
+    urls {}
+    quotes {
+      "Myanmar (Burma)"
+      "Myanmar"
+    }
+  }
+  new {
+    text = #"""
+      UN Statistics Division, M49, https://unstats.un.org/unsd/methodology/m49/ (retrieved
+      2026-12-15): 104 "Myanmar".
+      """#
+    urls {
+      "https://unstats.un.org/unsd/methodology/m49/"
+    }
+    retrieved = "2026-12-15"
+    quotes {
+      "Myanmar"
+    }
+  }
+  new {
+    text = #"""
+      US Department of State, Office of the Historian, *Burma*, https://history.state.gov/countries/burma
+      (retrieved 2026-12-15): the US government's country page uses "Burma" (the State Department's
+      main site refused automated fetches).
+      """#
+    urls {
+      "https://history.state.gov/countries/burma"
+    }
+    retrieved = "2026-12-15"
+    quotes {
+      "Burma"
+    }
+  }
+  new {
+    text = #"Natural Earth 1:10m countries, archived (SHA-256 in 0001): `MMR` `NAME_EN` "Myanmar", `FORMAL_EN` "Republic of the Union of Myanmar"."#
+    urls {}
+    quotes {
+      "Myanmar"
+      "Republic of the Union of Myanmar"
+    }
+  }
+}
+
+rule = "[0001](0001-default-english-labels.pkl) rule 2a (CLDR's `-alt-short` where the default carries a gloss); rule 7 limits view names to places a view's government contests or renamed."
+
+rationale = #""Myanmar" is the country's official English name, used by the UN, ISO and most references; CLDR's parenthesis is a pointer for readers who know the old name, which search gives through the alias. A US-view "Burma" is not proposed: it is a stylistic choice of one government for an uncontested country, and view names are reserved for contested places (0001 rule 6); allowing it would open every exonym preference of every view."#
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = "Myanmar"
+  }
+}
+
+perView {
+  new {
+    rows {
+      new {
+        view = "every view"
+        views {}
+        country = "n/a"
+        admin1 = "n/a"
+        name = "Myanmar"
+        disputed = "n/a"
+      }
+    }
+  }
+}
+perViewNote = null
+
+openQuestions {
+  #"""
+    US view "Burma" (not proposed)? G1 answer 3 lets a view use its government's official
+    geographic name, but its examples are all places that government contests or renamed, and 0001
+    rule 7 keeps that limit; "Burma" would widen it to a country the US neither contests nor renamed.
+    """#
+}

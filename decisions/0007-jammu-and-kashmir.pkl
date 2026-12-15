@@ -1,0 +1,253 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0007"
+title = "Indian-administered Jammu and Kashmir and Ladakh (and Junagadh)"
+heading = "Indian-administered Jammu and Kashmir and Ladakh"
+status = "proposed"
+proposed = "2026-12-15"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn { "0001" "0043" }
+inputs {
+  new {
+    source = "naturalearth"
+    download = "disputed_areas"
+    file = "disputed_areas/ne_10m_admin_0_disputed_areas.zip"
+    sha256 = "a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438"
+  }
+  new {
+    source = "naturalearth"
+    download = "admin1"
+    file = "admin1/ne_10m_admin_1_states_provinces.zip"
+    sha256 = "efc59726337323058f9446210adc96673179cd344e053666ee3d28cb58ba2b05"
+  }
+  new {
+    source = "cldr"
+    download = "common"
+    file = "common/cldr-common-49.zip"
+    sha256 = "78403d8d6fb1fed6e208bf9001bf5be00bb5abfd9f8110dae062bf49309d6a89"
+  }
+}
+datasets {
+}
+
+// ----- index -----
+
+group = "South Asia"
+summary {
+  title = "Indian-administered J&K and Ladakh (and Junagadh)"
+  defaultAnswer = #"India; area "Jammu and Kashmir"; flag (new)"#
+  differences = #"PK, TR: Pakistan, no admin-1; name "Jammu and Kashmir" in every view (Pakistan's "Indian Illegally Occupied ..." not used, G1)"#
+  questions = "None"
+}
+closerLook = null
+
+// ----- where the Sandbox looks -----
+
+focus { lat = 33.9; lon = 76.0; zoom = 6 }
+points {
+  new { name = "Jammu and Kashmir (Srinagar)"; lat = 34.0837; lon = 74.7973 }
+  new { name = "Ladakh (Leh)"; lat = 34.1526; lon = 77.5771 }
+  new { name = "Junagadh and Manavadar (Junagadh)"; lat = 21.5222; lon = 70.4579 }
+}
+
+// ----- the question -----
+
+question = #"""
+  What do the Indian-administered parts of Kashmir answer by default and under the views that give
+  them to Pakistan, and what is the area called under each? (Natural Earth's `Junagadh and
+  Manavadar` area, which the same views give to Pakistan, is decided here too.)
+  """#
+
+places {
+  new Places.DisputedArea { name = "Jammu and Kashmir" }
+  new Places.DisputedArea { name = "Junagadh and Manavadar" }
+  new Places.Subdivision { code = "IN-JK"; name = "Jammu and Kashmir" }
+  new Places.Subdivision { code = "IN-LA"; name = "Ladakh" }
+}
+
+placesNote = #"""
+  - `area:Jammu and Kashmir` (Natural Earth `BRK_NAME` "Jammu and Kashmir", `NAME_EN` "Kashmir"),
+    admin-1 `iso:IN-JK` and `iso:IN-LA`; `area:Junagadh and Manavadar` (Gujarat). Quick-link: South
+    Asia, Kashmir (IN/PK/CN).
+  """#
+
+currentBehaviour = #"""
+  - De facto: India / Jammu and Kashmir or Ladakh; `disputed` **not set** (India holds it,
+    `UNFLAGGED_HOLDERS`; see [0003](0003-disputed-flag.pkl)).
+  - `PK` and `TR` (Natural Earth `PAK`): Pakistan, with the Indian admin-1 under it.
+  """#
+
+options {
+  new {
+    heading = "Name of the area"
+    number = "1"
+    title = #""Jammu and Kashmir""#
+    colon = false
+    text = #"""
+      in every view (chosen at G1): the name of the former princely state
+      that the dispute is about, and of the Indian union territory.
+      """#
+  }
+  new {
+    number = "2"
+    title = #"Under PK, "Indian Illegally Occupied Jammu and Kashmir""#
+    text = #"""
+      the term Pakistan's government
+      uses officially. Rejected at G1: "illegally occupied" is a characterising term, which no view
+      shows ([0001](0001-default-english-labels.pkl) rule 7).
+      """#
+  }
+  new {
+    number = "3"
+    title = #""Indian-administered Kashmir""#
+    text = #"""
+      the neutral descriptor of international media; no view's
+      government uses it.
+      """#
+  }
+  new {
+    heading = "Admin-1 under PK and TR"
+    number = "4"
+    title = "None"
+    colon = false
+    text = #"""
+      ([0002](0002-views-and-admin1-under-a-view.pkl); proposed): Pakistan has no
+      administrative unit for the area.
+      """#
+  }
+}
+
+sources {
+  new {
+    text = #"""
+      Natural Earth 1:10m disputed areas, archived (SHA-256 in
+      [0001](0001-default-english-labels.pkl#sources)): "Jammu and Kashmir", `ADM0_A3` IND, `NOTE_BRK`
+      "Admin. by India; Claimed by Pakistan", `PAK` in PK and TR; "Junagadh and Manavadar" (`NAME_EN`
+      "Junagadh State"), `NOTE_BRK` "Admin. by India; Claimed by Pakistan", `PAK` in PK and TR.
+      """#
+    urls {}
+    quotes {
+      "Jammu and Kashmir"
+      "Admin. by India; Claimed by Pakistan"
+      "Junagadh and Manavadar"
+      "Junagadh State"
+      "Admin. by India; Claimed by Pakistan"
+    }
+  }
+  new {
+    text = #"Unicode CLDR 49 `en` subdivisions (see 0001): `injk` "Jammu and Kashmir", `inla` "Ladakh"."#
+    urls {}
+    quotes {
+      "Jammu and Kashmir"
+      "Ladakh"
+    }
+  }
+  new {
+    text = #"""
+      Ministry of Foreign Affairs of Pakistan, *Pakistan reiterates its firm opposition to Indian illegal
+      actions in IIOJK* (7 June 2021),
+      https://mofa.gov.pk/press-releases/pakistan-reiterates-its-firm-opposition-to-indian-illegal-actions-in-iiojk
+      (retrieved 2026-12-15): "the Indian Illegally Occupied Jammu and Kashmir (IIOJK)".
+      """#
+    urls {
+      "https://mofa.gov.pk/press-releases/pakistan-reiterates-its-firm-opposition-to-indian-illegal-actions-in-iiojk"
+    }
+    retrieved = "2026-12-15"
+    quotes {
+      "the Indian Illegally Occupied Jammu and Kashmir (IIOJK)"
+    }
+  }
+  new {
+    text = "placewise `src/placewise/constants/worldviews.py` at master `5fc97ae`."
+    urls {}
+    quotes {}
+  }
+}
+
+rule = #"""
+  [0001](0001-default-english-labels.pkl) rules 4 and 7: an area's own name by default; a view's
+  government's official geographic name under that view, never a characterising term;
+  [0043](0043-default-assignment-of-disputed-areas.pkl): stable de facto control (the Line of Control
+  has held since 1972), so de facto India.
+  """#
+
+rationale = #"""
+  Under the views that give India the area (every view but PK and TR) there is nothing to rename.
+  Under PK, Pakistan's official term "Indian Illegally Occupied Jammu and Kashmir" characterises the
+  other side's presence rather than naming the place. The maintainer ruled at G1 (answer 3) that no
+  view shows such a term, in either direction: India's "Pakistan-occupied Kashmir" is removed from
+  the IN view ([0009](0009-azad-kashmir.pkl)) and no PK-view term is added here. "Jammu and Kashmir"
+  is shown under every view.
+  """#
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = "India / Jammu and Kashmir or Ladakh: Jammu and Kashmir"
+    country = "India"
+    admin1 = "Jammu and Kashmir / Ladakh"
+    name = "Jammu and Kashmir"
+    disputed = "set ([0003](0003-disputed-flag.pkl))"
+  }
+  ["PK"] {
+    label = "Pakistan: Jammu and Kashmir"
+    country = "Pakistan"
+    admin1 = "none"
+    name = "Jammu and Kashmir"
+    disputed = "set"
+  }
+  ["TR"] {
+    label = "Pakistan: Jammu and Kashmir"
+    country = "Pakistan"
+    admin1 = "none"
+    name = "Jammu and Kashmir"
+    disputed = "set"
+  }
+}
+
+perView {
+  new {
+    rows {
+      new {
+        view = "`de_facto`"
+        views { "de_facto" }
+        country = "India"
+        admin1 = "Jammu and Kashmir / Ladakh"
+        name = "Jammu and Kashmir"
+        disputed = "set ([0003](0003-disputed-flag.pkl))"
+      }
+      new {
+        view = "`PK`"
+        views { "PK" }
+        country = "Pakistan"
+        admin1 = "none"
+        name = "Jammu and Kashmir"
+        disputed = "set"
+      }
+      new {
+        view = "`TR`"
+        views { "TR" }
+        country = "Pakistan"
+        admin1 = "none"
+        name = "Jammu and Kashmir"
+        disputed = "set"
+      }
+    }
+  }
+}
+perViewNote = #"""
+  Junagadh and Manavadar: India / Gujarat by default and in every view but PK and TR (Pakistan, no
+  admin-1, name "Junagadh and Manavadar"); `disputed` set.
+  """#
+
+openQuestions {
+  "None. (Settled at G1 with 0009: neutral names in every view, no characterising terms.)"
+}

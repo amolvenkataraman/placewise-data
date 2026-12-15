@@ -1,0 +1,94 @@
+/// The register's own text: what INDEX.md says around the tables scripts/decisions.py makes
+/// from the records (index.json's `register`).
+module placewise.decisions.register
+
+import "schema/Decision.pkl"
+
+class Section {
+  /// The INDEX.md heading.
+  heading: String(!isBlank)
+  /// The text above the section's table.
+  intro: String?
+}
+
+title: String = "Decision register: index"
+
+intro: String = #"""
+  All entries, with the default label proposed, the views whose answer differs from `de_facto`, and
+  the questions the maintainer must settle. Status of every entry in this first batch (proposed
+  2026-12-15, for gate G1, revised the same day to the maintainer's G1 answers): **proposed**.
+  Format: [README.md](README.md). Each row's Sandbox link opens the entry's place and views
+  (`http://127.0.0.1:8771/#decision=<id>`, from [index.json](index.json)).
+
+  View codes are Natural Earth's (`KO` is South Korea). "Flag" means `Result.disputed` is set.
+  """#
+
+/// What the maintainer's answers at gate G1 settled.
+settled: String = #"""
+  1. Default English labels: CLDR `en`, with " & " → " and " and "St." → "Saint" ([0001](0001-default-english-labels.pkl)).
+  2. Every disputed area is flagged, whoever holds it; `UNFLAGGED_HOLDERS` is retired ([0003](0003-disputed-flag.pkl)).
+  3. A view may show its government's official geographic name (US "Gulf of America", "Lake America";
+     AR "Malvinas Islands"; CN "Zangnan"), never a characterising term: IN loses "Pakistan-occupied
+     Kashmir", PK gets no term, "Azad Kashmir" everywhere ([0001](0001-default-english-labels.pkl) rule 7,
+     [0007](0007-jammu-and-kashmir.pkl), [0009](0009-azad-kashmir.pkl)).
+  4. Islands take the administrator's name (Dokdo, Senkaku Islands, Southern Kuril Islands); Sea of
+     Japan (East Sea) and Persian Gulf (Arabian Gulf) are dual; Gulf of Mexico and Lake Ontario
+     single, US names under US.
+  5. **Stable de facto control; the longer claim for fragile disputes**
+     ([0043](0043-default-assignment-of-disputed-areas.pkl)). It changed three outcomes: 0014 (post-2022
+     Ukraine), 0027 (Abyei), 0032 (Scarborough Shoal); every other assignment entry was checked and
+     keeps its answer.
+  """#
+
+/// The text above the "Needs a closer look" table (records with a `closerLook`).
+closerLook: String = "The entries the register is least sure of; each is also in its section below."
+
+/// The sections records are grouped in (`group`), in INDEX.md's order.
+groups: Mapping<Decision.Group, Section> = new {
+  ["Rules"] {
+    heading = "Rules"
+  }
+  ["South Asia"] {
+    heading = "South Asia"
+  }
+  ["China, SARs, Taiwan and seas"] {
+    heading = "China, SARs, Taiwan and seas"
+  }
+  ["Europe, Middle East, Africa"] {
+    heading = "Europe, Middle East, Africa"
+  }
+  ["Americas"] {
+    heading = "Americas"
+  }
+  ["Country names"] {
+    heading = "Country names"
+  }
+  ["Language policy"] {
+    heading = "Language policy (proposed 2026-12-15, placewise-data#1)"
+    intro = #"""
+      The local-use lists of `datasets/languages/` ([research/languages.md](../research/languages.md)).
+      Nothing here changes a label today: placewise names places in English until #14 lands; the lists
+      decide which name `local` gives then, and what coverage counts as local now.
+      """#
+  }
+}
+
+changesHeading: String = "Labels that change from today if this batch is approved"
+
+/// The labels that change from today if the proposed batch is approved.
+changes: String = #"""
+  - Countries: Spratly Islands unit no longer "Wake Island" (no country); Scarborough no longer a
+    pseudo-country (China); Bir Tawil no longer a pseudo-country (no country); Abyei stays Sudan,
+    now with no admin-1 (was South Kordufan) and flagged; "Turkish Republic of Northern Cyprus" →
+    "Northern Cyprus"; with 0001's normalisation, eight ISO names (BQ, CV, GS, PN, ST, TF, UM, VC).
+  - Admin-1: "Northern Areas" → "Gilgit-Baltistan"; Macao's "Macau" → "Macao"; Israel's "HaZafon" →
+    "Northern District"; under views that move an area, no more admin-1 of another country.
+  - Disputed-area names: Natural Earth's abbreviations ("W. Sahara", "N. Cyprus", "Pinnacle Is.",
+    "Near Om Parvat") → "Western Sahara", "Northern Cyprus", "Senkaku Islands", "Kalapani"; the
+    claimant state names "Donetsk People's Republic", "Luhansk People's Republic" → "Donetsk",
+    "Luhansk".
+  - Water: "Sea of Japan" → "Sea of Japan (East Sea)"; "Persian Gulf" → "Persian Gulf (Arabian Gulf)".
+  - Disputed-area names under views: IN no longer shows "Pakistan-occupied Kashmir" ("Azad Kashmir").
+  - Flags: India-held disputed areas, the areas no view moves, and the whole of Donetsk, Luhansk,
+    Zaporizhzhia and Kherson oblasts are flagged.
+  """#

@@ -1,0 +1,238 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0016"
+title = "Northern Cyprus and the UN buffer zone"
+heading = "Northern Cyprus and the UN buffer zone"
+status = "proposed"
+proposed = "2026-12-15"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn { "0001" "0043" }
+inputs {
+  new {
+    source = "naturalearth"
+    download = "disputed_areas"
+    file = "disputed_areas/ne_10m_admin_0_disputed_areas.zip"
+    sha256 = "a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438"
+  }
+  new {
+    source = "naturalearth"
+    download = "countries"
+    file = "countries/ne_10m_admin_0_countries.zip"
+    sha256 = "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6"
+  }
+  new {
+    source = "cldr"
+    download = "common"
+    file = "common/cldr-common-49.zip"
+    sha256 = "78403d8d6fb1fed6e208bf9001bf5be00bb5abfd9f8110dae062bf49309d6a89"
+  }
+}
+datasets {
+}
+
+// ----- index -----
+
+group = "Europe, Middle East, Africa"
+summary {
+  title = "Northern Cyprus and the buffer zone"
+  defaultAnswer = #"Northern Cyprus (today "Turkish Republic of Northern Cyprus")"#
+  differences = "All views but TR: Cyprus"
+  questions = "Cypriot district under the 30 Cyprus views"
+}
+closerLook = null
+
+// ----- where the Sandbox looks -----
+
+focus { lat = 35.2; lon = 33.5; zoom = 8 }
+points {
+  new { name = "Northern Cyprus (North Nicosia)"; lat = 35.2; lon = 33.5 }
+  new { name = "Cyprus U.N. Buffer Zone"; lat = 35.1205; lon = 33.2816 }
+  new { name = "Republic of Cyprus (Limassol)"; lat = 34.68; lon = 33.04 }
+}
+
+// ----- the question -----
+
+question = #"""
+  What does placewise call the self-administered north of Cyprus, which country does it answer by
+  default and per view, and what about the UN buffer zone (the Green Line)?
+  """#
+
+places {
+  new Places.NaturalEarthUnit { adm0a3 = "CYN"; name = "Northern Cyprus" }
+  new Places.DisputedArea { name = "N. Cyprus" }
+  new Places.DisputedArea { name = "Cyprus U.N. Buffer Zone" }
+  new Places.Country { code = "CY"; name = "Cyprus" }
+}
+
+placesNote = #"""
+  - `ne:CYN` (Natural Earth's unit "N. Cyprus", no ISO code), `area:N. Cyprus`,
+    `area:Cyprus U.N. Buffer Zone` (`CNM`), `iso:CY`. Quick-link: Cyprus Green Line.
+  """#
+
+currentBehaviour = #"""
+  - De facto (2026.11 packs, North Nicosia 35.2, 33.36): country **"Turkish Republic of Northern
+    Cyprus"** (Natural Earth's `NAME_EN`; no ISO code, so no ISO short name replaces it), admin-1
+    "Northern Cyprus", `disputed` "N. Cyprus". Under `TR` the same.
+  - Every other view: Cyprus.
+  """#
+
+options {
+  new {
+    number = "1"
+    title = #""Northern Cyprus""#
+    colon = false
+    text = #"""
+      as the unit's name (proposed): Natural Earth's `NAME_LONG`, a geographic
+      descriptor used by most English references.
+      """#
+  }
+  new {
+    number = "2"
+    title = #""Turkish Republic of Northern Cyprus""#
+    colon = false
+    text = #"""
+      (current): the self-proclaimed state's formal name,
+      recognised by Türkiye alone; using it as a default label takes a position that the default view
+      should not take.
+      """#
+  }
+  new {
+    number = "3"
+    title = #""Turkish-occupied Cyprus"** / **"occupied areas""#
+    text = #"""
+      the Republic of Cyprus's terms; a claim
+      in the other direction.
+      """#
+  }
+}
+
+sources {
+  new {
+    text = #"""
+      Natural Earth 1:10m countries and disputed areas, archived (SHA-256 in
+      [0001](0001-default-english-labels.pkl#sources)): unit `CYN`, `NAME` "N. Cyprus", `NAME_LONG`
+      "Northern Cyprus", `NAME_EN` and `FORMAL_EN` "Turkish Republic of Northern Cyprus", `NOTE_ADM0`
+      "Self admin.", `NOTE_BRK` "Self admin.; Claimed by Cyprus"; `ADM0_A3_XX` = `CYP` in every view but
+      TR. Buffer zone unit `CNM` ("Cyprus U.N. Buffer Zone"), `CYP` in every view including TR.
+      """#
+    urls {}
+    quotes {
+      "N. Cyprus"
+      "Northern Cyprus"
+      "Turkish Republic of Northern Cyprus"
+      "Self admin."
+      "Self admin.; Claimed by Cyprus"
+      "Cyprus U.N. Buffer Zone"
+    }
+  }
+  new {
+    text = #"""
+      UN Security Council resolution 541 (1983), 18 November 1983,
+      https://documents.un.org/api/symbol/access?s=S/RES/541(1983)&l=en&t=pdf (retrieved 2026-12-15):
+      "Considers the declaration referred to above as legally invalid and calls for its withdrawal";
+      the attempt to create a "Turkish Republic of Northern Cyprus" "is invalid".
+      """#
+    urls {
+      "https://documents.un.org/api/symbol/access?s=S/RES/541(1983"
+    }
+    retrieved = "2026-12-15"
+    quotes {
+      "Considers the declaration referred to above as legally invalid and calls for its withdrawal"
+      "Turkish Republic of Northern Cyprus"
+      "is invalid"
+    }
+  }
+  new {
+    text = #"Unicode CLDR 49 `en` (see 0001): `CY` "Cyprus"; CLDR has no code for Northern Cyprus."#
+    urls {}
+    quotes {
+      "Cyprus"
+    }
+  }
+}
+
+rule = #"""
+  [0001](0001-default-english-labels.pkl) rule 2b (a unit with no CLDR code gets a curated name) and
+  rule 4 (a geographic descriptor where the formal name is itself a claim).
+
+  [0043](0043-default-assignment-of-disputed-areas.pkl): stable de facto control (the north's
+  administration since 1974), so de facto Northern Cyprus. Outcome unchanged.
+  """#
+
+rationale = #"""
+  De facto, the north is administered separately from the Republic of Cyprus, which is why Natural
+  Earth's default (and placewise's) draws it as its own unit; that is kept. What changes is the
+  label: the formal name of an entity recognised by one state is a position, while "Northern
+  Cyprus" describes the place and is the common English name.
+  The formal name stays an alias. The buffer zone is Cyprus in every Natural Earth view; placewise
+  answers it as Cyprus with `disputed` set ("Cyprus U.N. Buffer Zone").
+  """#
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = "Northern Cyprus / Northern Cyprus: Northern Cyprus"
+    country = "Northern Cyprus (`ne:CYN`)"
+    admin1 = "Northern Cyprus (Natural Earth's one admin-1 polygon, as today)"
+    name = "Northern Cyprus"
+    disputed = "set"
+  }
+  ["TR"] {
+    label = "Northern Cyprus / Northern Cyprus: Northern Cyprus"
+    country = "Northern Cyprus"
+    admin1 = "Northern Cyprus"
+    name = "Northern Cyprus"
+    disputed = "set"
+  }
+  ["GB"] {
+    label = "Cyprus: Northern Cyprus"
+  }
+}
+
+perView {
+  new {
+    rows {
+      new {
+        view = "`de_facto`"
+        views { "de_facto" }
+        country = "Northern Cyprus (`ne:CYN`)"
+        admin1 = "Northern Cyprus (Natural Earth's one admin-1 polygon, as today)"
+        name = "Northern Cyprus"
+        disputed = "set"
+      }
+      new {
+        view = "`TR`"
+        views { "TR" }
+        country = "Northern Cyprus"
+        admin1 = "Northern Cyprus"
+        name = "Northern Cyprus"
+        disputed = "set"
+      }
+      new {
+        view = "every other view"
+        views {}
+        country = "Cyprus"
+        admin1 = "none ([0002](0002-views-and-admin1-under-a-view.pkl))"
+        name = "Northern Cyprus"
+        disputed = "set"
+      }
+    }
+  }
+}
+perViewNote = null
+
+openQuestions {
+  #"""
+    Under the 30 views that give Cyprus, which Cypriot admin-1 (district: Nicosia, Kyrenia,
+    Famagusta) should the north answer? Natural Earth's admin-1 has a single "Northern Cyprus"
+    polygon; proposed none until a district source is sourced (amolvenkataraman/placewise-data#9).
+    """#
+}

@@ -1,0 +1,241 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0013"
+title = "Kalapani, Lipulekh and Limpiyadhura"
+heading = "Kalapani, Lipulekh and Limpiyadhura"
+status = "proposed"
+proposed = "2026-12-15"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn { "0001" "0043" }
+inputs {
+  new {
+    source = "naturalearth"
+    download = "disputed_areas"
+    file = "disputed_areas/ne_10m_admin_0_disputed_areas.zip"
+    sha256 = "a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438"
+  }
+  new {
+    source = "naturalearth"
+    download = "admin1"
+    file = "admin1/ne_10m_admin_1_states_provinces.zip"
+    sha256 = "efc59726337323058f9446210adc96673179cd344e053666ee3d28cb58ba2b05"
+  }
+  new {
+    source = "cldr"
+    download = "common"
+    file = "common/cldr-common-49.zip"
+    sha256 = "78403d8d6fb1fed6e208bf9001bf5be00bb5abfd9f8110dae062bf49309d6a89"
+  }
+}
+datasets {
+  new { path = "datasets/names/admin1.json"; sha256 = "2f9993c709c87516b3bcb3a6ac19dc3948fd7b9f5a94a9f612e8c6dde35e19f8" }
+}
+
+// ----- index -----
+
+group = "South Asia"
+summary {
+  title = "Kalapani, Lipulekh, Limpiyadhura"
+  defaultAnswer = #"India / Uttarakhand; "Kalapani" (NE: "Near Om Parvat"); flag (new)"#
+  differences = #"NP: Nepal / Sudurpashchim (CLDR still "Province 7")"#
+  questions = "NE polygon may not cover all of Nepal's claim; Sudurpashchim rename needs a source"
+}
+closerLook = null
+
+// ----- where the Sandbox looks -----
+
+focus { lat = 30.2; lon = 80.9; zoom = 9 }
+points {
+}
+
+// ----- the question -----
+
+question = #"""
+  What does the India-administered area Nepal claims (Kalapani, the Lipulekh pass and
+  Limpiyadhura) answer by default and per view, and what is it called?
+  """#
+
+places {
+  new Places.DisputedArea { name = "Near Om Parvat" }
+  new Places.Subdivision { code = "IN-UT"; name = "Uttarakhand" }
+  new Places.Subdivision { code = "NP-P7"; name = "Province 7" }
+}
+
+placesNote = #"""
+  - `area:Near Om Parvat` (Natural Earth's name for the area), admin-1 `iso:IN-UT` Uttarakhand and,
+    under NP, `iso:NP-P7` (Sudurpashchim Province). Quick-link: South Asia, Kalapani/Lipulekh.
+  """#
+
+currentBehaviour = #"""
+  - De facto (2026.11 packs, 30.2, 80.98): India / Uttarakhand, `disputed` **not set**
+    (`UNFLAGGED_HOLDERS`, [0003](0003-disputed-flag.pkl)).
+  - Natural Earth's NP column gives Nepal; its GB column gives an "indeterminate" unit `B88` (placewise
+    falls back to India).
+  """#
+
+options {
+  new {
+    heading = "Name"
+    number = "1"
+    title = #""Kalapani""#
+    colon = false
+    text = #"""
+      (proposed): the name both governments use for the area in their statements and
+      the name in English reporting; "Lipulekh" (the pass) and "Limpiyadhura" are aliases.
+      """#
+  }
+  new {
+    number = "2"
+    title = #""Near Om Parvat""#
+    text = "Natural Earth's cartographer's descriptor; nobody's name."
+  }
+  new {
+    heading = "NP-view admin-1"
+    number = "3"
+    title = "Sudurpashchim Province"
+    colon = false
+    text = #"""
+      (proposed): Nepal's 2020 map places the area in Darchula district of
+      that province. CLDR 49 still calls `NP-P7` "Province 7", its pre-2022 placeholder name.
+      """#
+  }
+}
+
+sources {
+  new {
+    text = #"""
+      Natural Earth 1:10m disputed areas, archived (SHA-256 in
+      [0001](0001-default-english-labels.pkl#sources)): "Near Om Parvat" (`NAME_EN` "Om Parvat"),
+      `ADM0_A3` IND, `NOTE_BRK` "Admin. by India; Claimed by Nepal", `NPL` in NP, `B88` in GB.
+      """#
+    urls {}
+    quotes {
+      "Near Om Parvat"
+      "Om Parvat"
+      "Admin. by India; Claimed by Nepal"
+    }
+  }
+  new {
+    text = #"Unicode CLDR 49 `en` subdivisions (see 0001): `inut` "Uttarakhand", `npp7` "Province 7"."#
+    urls {}
+    quotes {
+      "Uttarakhand"
+      "Province 7"
+    }
+  }
+  new {
+    text = #"""
+      Office of the President of Nepal, *The Right Honourable President's Message on the Occasion of New
+      Year 2078 BS* (April 2021),
+      https://president.gov.np/the-right-honourable-presidents-message-on-the-occasion-of-new-year-2078-bs/
+      (retrieved 2026-12-15): "amending the constitution to change the emblem of Nepal incorporating
+      the new political map consisting of the country's Kalapani, Lipulek, and Limpiyadhura
+      territories." (Nepal's MoFA and Survey Department pages could not be read.)
+      """#
+    urls {
+      "https://president.gov.np/the-right-honourable-presidents-message-on-the-occasion-of-new-year-2078-bs/"
+    }
+    retrieved = "2026-12-15"
+    quotes {
+      "amending the constitution to change the emblem of Nepal incorporating the new political map consisting of the country's Kalapani, Lipulek, and Limpiyadhura territories."
+    }
+  }
+  new {
+    text = #"""
+      Ministry of External Affairs of India, *Official Spokesperson's response to media queries on the
+      revised map of Nepal* (20 May 2020), https://www.mea.gov.in/response-to-queries.htm?dtl/32697/
+      (retrieved 2026-12-15): "Such artificial enlargement of territorial claims will not be accepted
+      by India."
+      """#
+    urls {
+      "https://www.mea.gov.in/response-to-queries.htm?dtl/32697/"
+    }
+    retrieved = "2026-12-15"
+    quotes {
+      "Such artificial enlargement of territorial claims will not be accepted by India."
+    }
+  }
+}
+
+rule = #"""
+  De facto; Natural Earth's views; [0001](0001-default-english-labels.pkl) rule 4 for the area's name,
+  rule 2c (CLDR out of date) for the Nepali province's name.
+
+  [0043](0043-default-assignment-of-disputed-areas.pkl): stable de facto control (Indian
+  administration; Nepal's 2020 map did not change control), so de facto India. Outcome unchanged.
+  """#
+
+rationale = #"""
+  India administers the area. Nepal's claim, formalised in its 2020 map, is what the NP view answers.
+  "Kalapani" is the name in both governments' statements, so it is neutral as a label. The province
+  name is an out-of-date CLDR value, corrected in `datasets/names/admin1.json` citing this entry.
+  """#
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = "India / Uttarakhand: Kalapani"
+    country = "India"
+    admin1 = "Uttarakhand (`iso:IN-UT`)"
+    name = "Kalapani"
+    disputed = "set ([0003](0003-disputed-flag.pkl))"
+  }
+  ["NP"] {
+    label = "Nepal / Sudurpashchim: Kalapani"
+    country = "Nepal"
+    admin1 = "Sudurpashchim (`iso:NP-P7`)"
+    name = "Kalapani"
+    disputed = "set"
+  }
+}
+
+perView {
+  new {
+    rows {
+      new {
+        view = "`de_facto`"
+        views { "de_facto" }
+        country = "India"
+        admin1 = "Uttarakhand (`iso:IN-UT`)"
+        name = "Kalapani"
+        disputed = "set ([0003](0003-disputed-flag.pkl))"
+      }
+      new {
+        view = "`NP`"
+        views { "NP" }
+        country = "Nepal"
+        admin1 = "Sudurpashchim (`iso:NP-P7`)"
+        name = "Kalapani"
+        disputed = "set"
+      }
+      new {
+        view = "`GB` (`B88`)"
+        views { "GB" }
+        country = "as `de_facto`"
+        admin1 = "as `de_facto`"
+        name = "Kalapani"
+        disputed = "set"
+      }
+    }
+  }
+}
+perViewNote = null
+
+openQuestions {
+  #"""
+    Natural Earth's polygon "Near Om Parvat" may not cover all of what Nepal's 2020 map claims
+    (Limpiyadhura lies further west); the geometry is Natural Earth's at 1:10m. Accept for 0.3.0?
+    """#
+  #"""
+    The Sudurpashchim rename (2022) is not sourced in this batch; cite Nepal's provincial assembly
+    decision before approval.
+    """#
+}

@@ -1,0 +1,147 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0039"
+title = "Türkiye"
+heading = "Türkiye"
+status = "proposed"
+proposed = "2026-12-15"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn { "0001" }
+inputs {
+  new {
+    source = "naturalearth"
+    download = "countries"
+    file = "countries/ne_10m_admin_0_countries.zip"
+    sha256 = "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6"
+  }
+  new {
+    source = "cldr"
+    download = "common"
+    file = "common/cldr-common-49.zip"
+    sha256 = "78403d8d6fb1fed6e208bf9001bf5be00bb5abfd9f8110dae062bf49309d6a89"
+  }
+}
+datasets {
+}
+
+// ----- index -----
+
+group = "Country names"
+summary {
+  title = "Türkiye"
+  defaultAnswer = "Türkiye (alias Turkey)"
+  differences = "None"
+  questions = #"CLDR's "Türkiye" or "Turkey" by common usage?"#
+}
+closerLook = null
+
+// ----- where the Sandbox looks -----
+
+focus { lat = 39.0; lon = 35.2; zoom = 5 }
+points {
+}
+
+// ----- the question -----
+
+question = "What is `iso:TR`'s default English label: Türkiye or Turkey?"
+
+places {
+  new Places.Country { code = "TR"; name = "Türkiye" }
+}
+
+placesNote = "- `iso:TR`. Sandbox: naming questions."
+
+currentBehaviour = #""Türkiye" (placewise `COUNTRIES`, following ISO's 2022 change, replacing Natural Earth's `NAME_EN` "Turkey"; aliases "Turkey", "Republic of Turkey", "Republic of Türkiye")."#
+
+options {
+  new {
+    number = "1"
+    title = #""Türkiye""#
+    colon = false
+    text = "(proposed): CLDR `en` default, UN M49, ISO 3166-1, the government's requested English name since 2022."
+  }
+  new {
+    number = "2"
+    title = #""Turkey""#
+    text = "CLDR's variant; still the more common form in general English text and in Natural Earth."
+  }
+}
+
+sources {
+  new {
+    text = #"Unicode CLDR 49 `en` territories (see [0001](0001-default-english-labels.pkl#sources)): `TR` "Türkiye", `TR-alt-variant` "Turkey"."#
+    urls {}
+    quotes {
+      "Türkiye"
+      "Turkey"
+    }
+  }
+  new {
+    text = #"""
+      UN Statistics Division, M49, https://unstats.un.org/unsd/methodology/m49/ (retrieved
+      2026-12-15): 792 "Türkiye".
+      """#
+    urls {
+      "https://unstats.un.org/unsd/methodology/m49/"
+    }
+    retrieved = "2026-12-15"
+    quotes {
+      "Türkiye"
+    }
+  }
+  new {
+    text = #"""
+      The UN's own notice of the change (2022) could not be fetched (un.org returned 403); M49 above
+      shows the result.
+      """#
+    urls {}
+    quotes {}
+  }
+  new {
+    text = #"Natural Earth 1:10m countries, archived (SHA-256 in 0001): `TUR` `NAME` and `NAME_EN` "Turkey", `FORMAL_EN` "Republic of Turkey"."#
+    urls {}
+    quotes {
+      "Turkey"
+      "Republic of Turkey"
+    }
+  }
+}
+
+rule = "[0001](0001-default-english-labels.pkl) rule 1."
+
+rationale = #"CLDR's default, the UN and ISO all use "Türkiye", and so does placewise today. The maintainer's "standard usage" principle could argue for "Turkey", which remains common in English prose; but the locked rule takes CLDR's default unless it carries a descriptor, and "Türkiye" is a name, not a descriptor. "Turkey" stays an alias, and search folds "ü" so "Turkiye" matches too."#
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = "Türkiye"
+  }
+}
+
+perView {
+  new {
+    rows {
+      new {
+        view = "every view"
+        views {}
+        country = "n/a"
+        admin1 = "n/a"
+        name = "Türkiye"
+        disputed = "n/a"
+      }
+    }
+  }
+}
+perViewNote = null
+
+openQuestions {
+  #""Türkiye" (CLDR, proposed) or an override to "Turkey" (common usage)? Proposed: no override."#
+}
