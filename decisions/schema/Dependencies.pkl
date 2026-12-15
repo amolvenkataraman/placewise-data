@@ -1,0 +1,57 @@
+/// The inputs a decision depends on, each pinned to the SHA-256 of the bytes it was written (and
+/// approved) against, and each compared with what the repository holds now.
+///
+/// - [LockedInput]: an entry of `sources.lock.json` (source, download, file). Its current hash is
+///   the lockfile's: the lockfile is what every build reads its raw bytes through
+///   (placewise's packbuild.lockfile refuses any other bytes).
+/// - [DatasetFile]: a file under `datasets/`, hashed as it is in the checkout.
+///
+/// A third kind, other decisions, is a record's `dependsOn` (Decision.pkl).
+module placewise.decisions.Dependencies
+
+import "pkl:json"
+
+typealias Sha256 = String(matches(Regex("[0-9a-f]{64}")))
+
+/// sources.lock.json, parsed once per evaluation.
+const lockfile: Dynamic = new json.Parser {}.parse(read("../../sources.lock.json"))
+
+/// The lockfile's entries by `<source>/<file>`.
+const locked: Map<String, Dynamic> =
+  lockfile.inputs.toList().toMap((e) -> "\(e.source)/\(e.file)", (e) -> e)
+
+/// The lockfile's archived entries by SHA-256 (to recognise an archived copy a citation names).
+const lockedBySha: Map<String, Dynamic> =
+  lockfile.inputs.toList().filter((e) -> e.sha256 != null).toMap((e) -> e.sha256, (e) -> e)
+
+abstract class Dependency {
+  /// The key the dependency has in an approval's snapshot: `input <source>/<file>`,
+  /// `dataset <path>`.
+  fixed key: String
+
+  /// The SHA-256 the record was written against.
+  sha256: Sha256
+
+  /// The SHA-256 the repository holds now; null when the input is gone.
+  fixed current: Sha256?
+
+  /// Whether [current] differs from the pin.
+  fixed changed: Boolean = current != sha256
+}
+
+/// An entry of sources.lock.json.
+class LockedInput extends Dependency {
+  source: String(!isBlank)
+  download: String(!isBlank)
+  /// The entry's `file`, which starts with its download (`countries/ne_10m_admin_0_countries.zip`).
+  file: String(startsWith("\(download)/"))
+  fixed key = "input \(source)/\(file)"
+  fixed current = locked.getOrNull("\(source)/\(file)")?.sha256
+}
+
+/// A file of the datasets folder, by its path from the repository root.
+class DatasetFile extends Dependency {
+  path: String(matches(Regex(#"datasets/[A-Za-z0-9_./-]+"#)), !contains(".."))
+  fixed key = "dataset \(path)"
+  fixed current = read?("../../\(path)")?.bytes?.sha256
+}
