@@ -169,6 +169,9 @@ offered) to recipients, so it cannot enter attribution-only packs.
 
 ## Sources using it
 
-None yet. Candidates: OpenStreetMap (planet and regional extracts, admin boundaries via
-`boundary=administrative`), geoBoundaries layers released under ODbL (India ADM2, per
-packbuild/README.md), and Overture themes that include OSM-derived data.
+- `openstreetmap` (`../sources/openstreetmap.md`): country extracts, measured only, in no pack, for
+  the OpenStreetMap study (data#10, `../osm-sa-study.md`), which sets out how a `-sa` pack meets
+  each clause above.
+
+Other candidates: geoBoundaries layers released under ODbL (India ADM2, per packbuild/README.md),
+and Overture themes that include OSM-derived data.
