@@ -40,7 +40,14 @@ HDX's file store. The registry has the exact ones.
 
 ## Terms
 
-Registry licence id: `CC-BY-3.0-IGO`. Every dataset fetched here states, in its HDX metadata:
+Registry licence id: `CC-BY-3.0-IGO`. Registry credit (since 2026-12-15, with the URIs of the works
+that CC BY 3.0 IGO section 4(b) asks for): "OCHA, Common Operational Datasets - Administrative
+Boundaries (COD-AB), Humanitarian Data Exchange: https://data.humdata.org/dataset/cod-ab-global
+(global admin 2) and https://data.humdata.org/dataset/cod-ab-<ISO 3166-1 alpha-3 code> (each
+country's file), CC BY 3.0 IGO; each country's original source is named in the dataset's
+metadata."
+
+Every dataset fetched here states, in its HDX metadata:
 
 > license_id: cc-by-igo
 > license_title: Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
@@ -59,9 +66,9 @@ The global metadata table names each country's upstream, and placewise reads it 
 - **OpenStreetMap upstream** (7 countries: AND, BMU, DZA, IRN, MCO, MNE, SMR): ODbL, share-alike,
   so `-sa` packs only, and not through this source id.
 - **UN SALB upstream** (13: ASM, BEN, BRN, CPV, EGY, GEO, GNB, JOR, MNP, NZL, PRI, TKM, UMI): the
-  SALB terms of use could not
-  be read (salb.un.org redirects to un.org/geospatial, which answered HTTP 403 on 2026-12-15).
-  These are not used until someone reads the terms.
+  SALB terms of use allow non-commercial use only and forbid changing the geometry without the
+  contributor's consent (`licences/LicenseRef-UN-SALB-Terms-of-Use.md`, refused). OCHA's label
+  can't add rights SALB did not give, so these are never used from COD-AB.
 - **"HDX COD-AB (OCHA)"** (CHN, CUB, GHA, JPN, MAR, TJK, UZB): contributed by FAO, with the
   methodology "Boundaries from HDX COD-AB (OCHA), published by Food and Agriculture Organization
   of the United Nations (FAO), edge-matched to the FAO GAUL admin 0 layer". FAO's GAUL 2024 in
@@ -69,6 +76,13 @@ The global metadata table names each country's upstream, and placewise reads it 
   Licence: CC BY-IGO", GAUL 2024 L2 metadata workbook). Neither names a national original. The
   dataset `cod-ab-chn` was first created on 2018-01-11. Its provenance is the open question for
   the maintainer (`research/china-family.md`).
+  **Release block:** the maintainer decided on 2026-12-15 that CHN, CUB, MAR and TJK must not
+  reach a published pack until the maintainer signs off. `sources.lock.json` carries a `publish`
+  block on `chn/chn_admin_boundaries.shp.zip` (whole file) and on
+  `global_admin2/global_admin2.gdb.zip` (those four countries only), and packbuild.release
+  refuses any pack built from them. Local builds and coverage may read them. (GHA, JPN and UZB
+  carry the same methodology line; the decision named only the four, and the per-country table in
+  `admin2-sources.md` takes JPN and the others from national sources.)
 
 ## Coverage
 

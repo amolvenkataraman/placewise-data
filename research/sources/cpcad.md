@@ -27,8 +27,9 @@ The database itself is published as a File Geodatabase
 ## Terms
 
 Registry licence id: `OGL-Canada-2.0`. Registry credit: "Contains information licensed under the
-Open Government Licence - Canada. Environment and Climate Change Canada, Canadian Protected and
-Conserved Areas Database (CPCAD), December 2025."
+Open Government Licence – Canada. Environment and Climate Change Canada, Canadian Protected and
+Conserved Areas Database (CPCAD), December 2025." (The en dash, as in the licence's own statement,
+replaced a hyphen on 2026-12-15.)
 
 Portal record (CKAN API):
 

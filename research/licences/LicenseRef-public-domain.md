@@ -136,10 +136,11 @@ Made with Natural Earth. Free vector and raster map data @ naturalearthdata.com.
 Licence: Public domain (dedicated to the public domain by the publisher, https://www.naturalearthdata.com/about/terms-of-use/), no conditions.
 ```
 
-Today `attribution.render_markdown` prints `Licence: LicenseRef-public-domain`. That is enough
-because nothing is required, but it does not tell a reader which basis applies. Adding the basis
-would help. The Natural Earth credit line in the registry is the publisher's own suggested "long
-text" and is correct.
+`attribution.render_markdown` prints the credit line and "Public domain (no copyright
+conditions)" for these sources, and its Licences section says that each source's record cites its
+basis. It does not print the basis per source; adding it would help readers but nothing requires
+it. The Natural Earth credit line in the registry is the publisher's own suggested "long text"
+and is correct.
 
 ## Compatibility
 

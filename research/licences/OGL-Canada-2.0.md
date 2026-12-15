@@ -118,15 +118,13 @@ The registry credit lines already open with the default statement:
 
 - `nrcan-cgndb`: "Contains information licensed under the Open Government Licence – Canada
   (Canadian Geographical Names Database, Natural Resources Canada)."
-- `cpcad`: "Contains information licensed under the Open Government Licence - Canada. Environment
+- `cpcad`: "Contains information licensed under the Open Government Licence – Canada. Environment
   and Climate Change Canada, Canadian Protected and Conserved Areas Database (CPCAD), December
   2025."
 
-Both are acceptable. `cpcad` uses a hyphen where the licence has an en dash ("Licence – Canada");
-matching the licence's wording exactly is safer. Neither credit links the licence, and today's
-`attribution.render_markdown` prints only `Licence: OGL-Canada-2.0` with no URL. The licence asks
-for the link "where possible", and in a Markdown file it is possible, so the renderer should add
-it.
+Both are acceptable. `cpcad` used a hyphen where the licence has an en dash; it has the en dash
+since 2026-12-15, and placewise's tests check every OGL-Canada credit for the statement with the
+en dash. `attribution.render_markdown` links the licence for every source ("where possible").
 
 ## Compatibility
 

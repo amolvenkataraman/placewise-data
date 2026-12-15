@@ -64,13 +64,14 @@ Points to note:
 
 - The condition is the whole "copyright and permission notice", not only a credit line. The
   registry credit line names the licence but is not the notice: the full text of the licence
-  (from the 49.0.0 `LICENSE` file) must go with the packs or in their documentation (for example
-  ATTRIBUTION.md). The same applies to the placewise package itself: the generated
-  `src/placewise/constants/countries/currency_codes.py` is derived from CLDR `currencyData`, and
-  on 2026-12-15 neither that file nor anything else in placewise's `src/` or `packbuild/` carried
-  the Unicode permission notice (a search for "Permission is hereby granted" found only placewise's
-  own MIT licence). A country-to-currency-code table may be too factual to attract copyright, but
-  the safe course is to ship the notice.
+  (from the 49.0.0 `LICENSE` file) must go with the packs or in their documentation. Until
+  2026-12-15 nothing in placewise carried it: neither ATTRIBUTION.md nor the generated
+  `src/placewise/constants/countries/currency_codes.py`, which is derived from CLDR
+  `currencyData` and ships in the package. Since then ATTRIBUTION.md prints the full notice
+  wherever a CLDR source is listed, and packbuild.currency_codes writes it into the generated
+  module as a comment (a country-to-currency-code table may be too factual to attract copyright,
+  but the safe course is to ship the notice). No other file placewise ships holds CLDR data; the
+  world pack's country facts are covered by the pack's ATTRIBUTION.md.
 - Non-endorsement clause: Unicode's name may not be used to promote placewise.
 - The licence opens with a click-wrap style "NOTICE TO USER" (acceptance by use); it adds no
   further condition.

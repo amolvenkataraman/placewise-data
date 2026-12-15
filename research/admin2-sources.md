@@ -5,7 +5,7 @@ For each country or territory in Natural Earth's admin 0 (the countries placewis
 ## How a source is chosen
 
 1. **A national portal** under an analysed attribution-only licence, for the large markets and wherever placewise already ships one (USA, CAN, IND). These are the newest and most detailed, and they have local names.
-2. **OCHA COD-AB** (`ocha-cod-ab`, CC BY 3.0 IGO), when its upstream (the metadata `source` column) is a national agency, an IGO or an NGO. It is **not** used where the upstream is GADM (non-commercial), OpenStreetMap (ODbL) or UN SALB (terms unreadable on 2026-12-15).
+2. **OCHA COD-AB** (`ocha-cod-ab`, CC BY 3.0 IGO), when its upstream (the metadata `source` column) is a national agency, an IGO or an NGO. It is **not** used where the upstream is GADM (non-commercial), OpenStreetMap (ODbL) or UN SALB (non-commercial: `licences/LicenseRef-UN-SALB-Terms-of-Use.md`).
 3. **geoBoundaries gbOpen** (`geoboundaries`) when its stated licence for that country's ADM2 is analysed and in an accepted family, and its source is credible. It is not used where the source is Wikipedia, Wikimedia Commons, citypopulation.de or Pixabay, or for the CHN ADM2 'PDDL' (see `china-family.md`).
 4. **COD-AB with unattested provenance** (FAO contributions citing only "HDX COD-AB (OCHA)": CHN, CUB, MAR, TJK) is listed as *flagged*: usable on OCHA's licence statement if the maintainer accepts that (`china-family.md`).
 5. Otherwise a **gap**, with the reason. `gap-sa` means only share-alike data (OSM via COD-AB or geoBoundaries) exists, which suits a `-sa` pack (D10).
@@ -25,7 +25,7 @@ Population is Natural Earth 10m admin 0 `POP_EST`. Area is the geodesic area of 
 | share-alike only (`-sa`) | 13 | 3.7% | 16.0% |
 | nothing licensable | 69 | 0.8% | 2.2% |
 
-So **76.6% of the world's population and 74.2% of its land area** have an admin 2 from a source that passes the gate without caveat. With China's COD-AB accepted, that becomes **95.5% and 81.8%**. The largest remaining holes are Russia (GADM- or OSM-derived only), Iran and Algeria (OSM only), Hong Kong (licence refused), Greenland (no admin 2) and the SALB-sourced countries (Jordan, Georgia), until the SALB terms are read.
+So **76.6% of the world's population and 74.2% of its land area** have an admin 2 from a source that passes the gate without caveat. With China's COD-AB accepted, that becomes **95.5% and 81.8%**. The largest remaining holes are Russia (GADM- or OSM-derived only), Iran and Algeria (OSM only), Hong Kong (licence refused), Greenland (no admin 2) and the SALB-sourced countries (Jordan, Georgia), whose SALB terms are non-commercial.
 
 ## Large markets
 
@@ -59,7 +59,7 @@ Columns: population (millions, NE), the chosen source, its licence and family, t
 | ARE | United Arab Emirates | 9.8 | *none* | - | - | - | - | COD-AB: no admin2; geoBoundaries: no ADM2 |
 | ARG | Argentina | 44.9 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 24, adm2 526 | 2020-05-04 | cod-ab-arg, 38.7 MB; upstream: Instituto Geografico Nacional and UNHCR |
 | ARM | Armenia | 3.0 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 11, adm2 39 | 2014-10-01 | cod-ab-arm, 0.5 MB; upstream: Government of Armenia (various agencies - see metadata) |
-| ASM | American Samoa | 0.1 | *none* | - | - | - | - | COD-AB: UN SALB upstream, terms unverified; geoBoundaries: no ADM2 |
+| ASM | American Samoa | 0.1 | *none* | - | - | - | - | COD-AB: UN SALB upstream, refused (non-commercial, `licences/LicenseRef-UN-SALB-Terms-of-Use.md`); geoBoundaries: no ADM2 |
 | ATA | Antarctica | 0.0 | *none* | - | - | - | - | COD-AB: none; geoBoundaries: no ADM2 |
 | ATF | Fr. S. Antarctic Lands | 0.0 | *none* | - | - | - | - | COD-AB: none; geoBoundaries: no ADM2 |
 | ATG | Antigua and Barb. | 0.1 | *none* | - | - | - | - | COD-AB: non-commercial upstream (GADM); geoBoundaries: no ADM2 |
@@ -83,7 +83,7 @@ Columns: population (millions, NE), the chosen source, its licence and family, t
 | BOL | Bolivia | 11.5 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 9, adm2 112, adm3 342 | 2023-01-01 | cod-ab-bol, 19.0 MB; upstream: Ministry of Development Planning |
 | BRA | Brazil | 211.0 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 27, adm2 5572 | 2020-09-30 | cod-ab-bra, 21.8 MB; upstream: Instituto Brasileiro de Geografia e Estatística (IBGE) |
 | BRB | Barbados | 0.3 | *none* | - | - | - | - | COD-AB: non-commercial upstream (GADM); geoBoundaries: no ADM2 |
-| BRN | Brunei | 0.4 | *none* | - | - | - | - | COD-AB: UN SALB upstream, terms unverified; geoBoundaries: LicenseRef-public-domain (public-domain, doubtful provenance: geoBoundaries, Wikimedia Commons; credit to user 'Rarelibra') |
+| BRN | Brunei | 0.4 | *none* | - | - | - | - | COD-AB: UN SALB upstream, refused (non-commercial, `licences/LicenseRef-UN-SALB-Terms-of-Use.md`); geoBoundaries: LicenseRef-public-domain (public-domain, doubtful provenance: geoBoundaries, Wikimedia Commons; credit to user 'Rarelibra') |
 | BRT | Bir Tawil | 0.0 | *none* | - | - | - | - | COD-AB: none; geoBoundaries: no ADM2 |
 | BTN | Bhutan | 0.8 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 20, adm2 205 | 2020-01-01 | cod-ab-btn, 2.8 MB; upstream: OCHA ROAP |
 | BWA | Botswana | 2.3 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 17, adm2 28, adm3 519 | 2021-05-18 | cod-ab-bwa, 1.0 MB; upstream: UNFPA |
@@ -130,13 +130,13 @@ Columns: population (millions, NE), the chosen source, its licence and family, t
 | FSM | Micronesia | 0.1 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 4, adm2 75 | 2019-06-17 | cod-ab-fsm, 2.2 MB; upstream: Federated States of Micronesia Division of Statistics,  2010 Census of Population and Housing and Secretariat of the Pacific Community, Statistics for Development Division |
 | GAB | Gabon | 2.2 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 9, adm2 48 | 2026-06-01 | cod-ab-gab, 1.4 MB; upstream: INC Gabon (Institut National de Cartographie) |
 | GBR | United Kingdom | 66.8 | `ons-lad` | OGL-UK-3.0 | attribution | local authority districts (361) | 2025-12 | ONS hub item 54b2a8f8... GeoJSON (14 MB) |
-| GEO | Georgia | 3.7 | *none* | - | - | - | - | COD-AB: UN SALB upstream, terms unverified; geoBoundaries: LicenseRef-public-domain (public-domain, doubtful provenance: geoBoundaries, Wikimedia Commons) |
+| GEO | Georgia | 3.7 | *none* | - | - | - | - | COD-AB: UN SALB upstream, refused (non-commercial, `licences/LicenseRef-UN-SALB-Terms-of-Use.md`); geoBoundaries: LicenseRef-public-domain (public-domain, doubtful provenance: geoBoundaries, Wikimedia Commons) |
 | GGY | Guernsey | 0.1 | *none* | - | - | - | - | COD-AB: no admin2; geoBoundaries: no ADM2 |
 | GHA | Ghana | 30.4 | `geoboundaries` | CC-BY-4.0 | attribution | adm2 260 | 2019 | geoBoundaries gbOpen ADM2, 23.7 MB; upstream: USAID Ghana HPNO, Ghana Statistical Service |
 | GIB | Gibraltar | 0.0 | *none* | - | - | - | - | COD-AB: none; geoBoundaries: no ADM2 |
 | GIN | Guinea | 12.8 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 8, adm2 34, adm3 340 | 2017-08-03 | cod-ab-gin, 1.8 MB; upstream: World Food Programme |
 | GMB | Gambia | 2.3 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 8, adm2 49, adm3 115 | 2022-08-17 | cod-ab-gmb, 0.6 MB; upstream: Gambia National Disaster Management Agency (NDMA) |
-| GNB | Guinea-Bissau | 1.9 | *share-alike only* | - | - | - | - | COD-AB: UN SALB upstream, terms unverified; geoBoundaries: ODbL-1.0 (share-alike) |
+| GNB | Guinea-Bissau | 1.9 | *share-alike only* | - | - | - | - | COD-AB: UN SALB upstream, refused (non-commercial, `licences/LicenseRef-UN-SALB-Terms-of-Use.md`); geoBoundaries: ODbL-1.0 (share-alike) |
 | GNQ | Eq. Guinea | 1.4 | `geoboundaries` | CC-BY-4.0 | attribution | adm2 31 | 2013 | geoBoundaries gbOpen ADM2, 0.6 MB; upstream: World Resources Institute, Congo Forest Basin Atlas |
 | GRC | Greece | 10.7 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 8, adm2 14, adm3 333 | 2022-01-01 | cod-ab-grc, 20.4 MB; upstream: Hellenic Military Geographical Service |
 | GRD | Grenada | 0.1 | *none* | - | - | - | - | COD-AB: no admin2; geoBoundaries: no ADM2 |
@@ -162,7 +162,7 @@ Columns: population (millions, NE), the chosen source, its licence and family, t
 | ITA | Italy | 60.3 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 20, adm2 107, adm3 7896 | 2024-12-10 | cod-ab-ita, 62.4 MB; upstream: Italian Military Geographic Institute |
 | JAM | Jamaica | 2.9 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 14, adm2 131, adm3 775 | 2017-09-09 | cod-ab-jam, 3.0 MB; upstream: Jamaica Social Development Commission (sdc.gov.jm) |
 | JEY | Jersey | 0.1 | *none* | - | - | - | - | COD-AB: no admin2; geoBoundaries: no ADM2 |
-| JOR | Jordan | 10.1 | *none* | - | - | - | - | COD-AB: UN SALB upstream, terms unverified; geoBoundaries: LicenseRef-public-domain (public-domain, doubtful provenance: geoBoundaries, Wikimedia Commons) |
+| JOR | Jordan | 10.1 | *none* | - | - | - | - | COD-AB: UN SALB upstream, refused (non-commercial, `licences/LicenseRef-UN-SALB-Terms-of-Use.md`); geoBoundaries: LicenseRef-public-domain (public-domain, doubtful provenance: geoBoundaries, Wikimedia Commons) |
 | JPN | Japan | 126.3 | `mlit-ksj-n03` | CC-BY-4.0 | attribution | prefectures, municipalities (1,900+ incl. wards) | 2026-01-01 | nlftp.mlit.go.jp N03-20260101_GML.zip (632 MB 2025 / 766 MB 2026) |
 | KAS | Siachen Glacier | 0.0 | *none* | - | - | - | - | COD-AB: none; geoBoundaries: no ADM2 |
 | KAZ | Kazakhstan | 18.6 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 20, adm2 218 | 2023-01-05 | cod-ab-kaz, 5.7 MB; upstream: UNHCR from Open Street Map |
@@ -272,7 +272,7 @@ Columns: population (millions, NE), the chosen source, its licence and family, t
 | TGO | Togo | 8.1 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 5, adm2 40, adm3 373 | 2020-01-12 | cod-ab-tgo, 0.9 MB; upstream: Global Administrative Unit Layers (GAUL) |
 | THA | Thailand | 69.6 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 77, adm2 928, adm3 7425 | 2022-01-01 | cod-ab-tha, 373.0 MB; upstream: Royal Thai Survey Department |
 | TJK | Tajikistan | 9.3 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 5, adm2 65 | 2022-05-31 | cod-ab-tjk, 1.1 MB; upstream: HDX COD-AB (OCHA) (**provenance flagged**) |
-| TKM | Turkmenistan | 5.9 | *share-alike only* | - | - | - | - | COD-AB: UN SALB upstream, terms unverified; geoBoundaries: CC-BY-SA-3.0 (share-alike) |
+| TKM | Turkmenistan | 5.9 | *share-alike only* | - | - | - | - | COD-AB: UN SALB upstream, refused (non-commercial, `licences/LicenseRef-UN-SALB-Terms-of-Use.md`); geoBoundaries: CC-BY-SA-3.0 (share-alike) |
 | TLS | Timor-Leste | 1.3 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 13, adm2 65, adm3 442 | 2020-01-01 | cod-ab-tls, 6.1 MB; upstream: WHO |
 | TON | Tonga | 0.1 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 5, adm2 23, adm3 166 | 2023-01-17 | cod-ab-ton, 0.8 MB; upstream: OCHA (TDoS) |
 | TTO | Trinidad and Tobago | 1.4 | *none* | - | - | - | - | COD-AB: non-commercial upstream (GADM); geoBoundaries: no ADM2 |
@@ -283,7 +283,7 @@ Columns: population (millions, NE), the chosen source, its licence and family, t
 | TZA | Tanzania | 58.0 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 31, adm2 170, adm3 3643 | 2018-10-19 | cod-ab-tza, 28.4 MB; upstream: Tanzania National Bureau of Statistics / UN OCHA ROSA |
 | UGA | Uganda | 44.3 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 4, adm2 135, adm3 203, adm4 1520 | 2020-06-11 | cod-ab-uga, 31.2 MB; upstream: Uganda Bureau of Statistics with support from WHO |
 | UKR | Ukraine | 44.4 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 27, adm2 139, adm3 1769 | 2025-09-01 | cod-ab-ukr, 38.0 MB; upstream: State Scientific Production Enterprise "Kartographia" |
-| UMI | U.S. Minor Outlying Is. | 0.0 | *none* | - | - | - | - | COD-AB: UN SALB upstream, terms unverified; geoBoundaries: no ADM2 |
+| UMI | U.S. Minor Outlying Is. | 0.0 | *none* | - | - | - | - | COD-AB: UN SALB upstream, refused (non-commercial, `licences/LicenseRef-UN-SALB-Terms-of-Use.md`); geoBoundaries: no ADM2 |
 | URY | Uruguay | 3.5 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 19, adm2 203 | 2023-04-15 | cod-ab-ury, 1.2 MB; upstream: Instituto Nacional de Estadistica |
 | USA | United States of America | 328.2 | `uscensus` | LicenseRef-public-domain | public-domain | states, counties (3,144) - already shipped | 2025 | already in usa pack |
 | USG | USNB Guantanamo Bay | 0.0 | *none* | - | - | - | - | COD-AB: none; geoBoundaries: no ADM2 |
@@ -311,7 +311,7 @@ Not fetched (URL, licence and size in the table): the other COD-AB country files
 
 ## Open items
 
-- **SALB terms**: read UN SALB's terms of use (salb.un.org now redirects to un.org/geospatial, which refused scripts). If they are attribution-only, EGY, GEO, JOR, NZL, TKM, BRN and others move to COD-AB.
+- **SALB terms**: read on 2026-12-15 (`licences/LicenseRef-UN-SALB-Terms-of-Use.md`): non-commercial use only and no changes to the geometry without the contributor's consent, so refused. COD-AB's CC BY 3.0 IGO label can't add rights SALB did not give: EGY, GEO, JOR, NZL, TKM, BRN and the other SALB countries stay without a COD-AB admin 2.
 - **Licences not yet analysed** that would open better national sources: KOGL Type 1 (KOR, plus registration), IBGE terms (BRA), INEGI Términos de Libre Uso (MEX), CC BY 3.0 unported and CC BY 2.5 generic (geoBoundaries ALB and others), Singapore ODL, swisstopo.
 - **RUS**: no licensable admin 2. Rosstat's municipal boundaries are not published as open geodata; COD-AB RUS is GADM and geoBoundaries RUS is OSM. Only a `-sa` pack can have it.
 - **COD-AB provenance** for CHN, CUB, MAR and TJK (FAO contributions): ask OCHA FISS.

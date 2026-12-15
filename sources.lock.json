@@ -3179,7 +3179,12 @@
       "size": 10693,
       "retrieved": "2026-12-15",
       "licence": "LicenseRef-GODL-India",
-      "archived": true
+      "archived": true,
+      "publish": {
+        "status": "blocked",
+        "reason": "The bytes are lgdirectory.gov.in's own reports, scraped through its captcha by a third-party mirror (ramSeraph/opendata). lgdirectory.gov.in's terms are the Government of India website copyright policy (reproduction only, \"reproduced accurately\", no adaptation), which the gate refuses (research/licences/LicenseRef-GoI-Website-Copyright-Policy.md). GODL covers the copies the Ministry publishes on data.gov.in, which these bytes have not been shown to be (research/sources/lgd-directory.md).",
+        "decision": "LGD licence finding of 2026-12-15 (placewise v0.3.0 data hygiene): no released pack from these bytes until they are replaced with the data.gov.in GODL resources, or shown row for row to equal them, and the maintainer signs off (research/sources/lgd-directory.md, Recommendation)."
+      }
     },
     {
       "source": "lgd-directory",
@@ -3191,7 +3196,12 @@
       "size": 100982,
       "retrieved": "2026-12-15",
       "licence": "LicenseRef-GODL-India",
-      "archived": true
+      "archived": true,
+      "publish": {
+        "status": "blocked",
+        "reason": "The bytes are lgdirectory.gov.in's own reports, scraped through its captcha by a third-party mirror (ramSeraph/opendata). lgdirectory.gov.in's terms are the Government of India website copyright policy (reproduction only, \"reproduced accurately\", no adaptation), which the gate refuses (research/licences/LicenseRef-GoI-Website-Copyright-Policy.md). GODL covers the copies the Ministry publishes on data.gov.in, which these bytes have not been shown to be (research/sources/lgd-directory.md).",
+        "decision": "LGD licence finding of 2026-12-15 (placewise v0.3.0 data hygiene): no released pack from these bytes until they are replaced with the data.gov.in GODL resources, or shown row for row to equal them, and the maintainer signs off (research/sources/lgd-directory.md, Recommendation)."
+      }
     },
     {
       "source": "lgd-directory",
@@ -3203,7 +3213,12 @@
       "size": 6777191,
       "retrieved": "2026-12-15",
       "licence": "LicenseRef-GODL-India",
-      "archived": true
+      "archived": true,
+      "publish": {
+        "status": "blocked",
+        "reason": "The bytes are lgdirectory.gov.in's own reports, scraped through its captcha by a third-party mirror (ramSeraph/opendata). lgdirectory.gov.in's terms are the Government of India website copyright policy (reproduction only, \"reproduced accurately\", no adaptation), which the gate refuses (research/licences/LicenseRef-GoI-Website-Copyright-Policy.md). GODL covers the copies the Ministry publishes on data.gov.in, which these bytes have not been shown to be (research/sources/lgd-directory.md).",
+        "decision": "LGD licence finding of 2026-12-15 (placewise v0.3.0 data hygiene): no released pack from these bytes until they are replaced with the data.gov.in GODL resources, or shown row for row to equal them, and the maintainer signs off (research/sources/lgd-directory.md, Recommendation)."
+      }
     },
     {
       "source": "lgd-directory",
@@ -3215,7 +3230,12 @@
       "size": 1357,
       "retrieved": "2026-12-15",
       "licence": "LicenseRef-GODL-India",
-      "archived": true
+      "archived": true,
+      "publish": {
+        "status": "blocked",
+        "reason": "The bytes are lgdirectory.gov.in's own reports, scraped through its captcha by a third-party mirror (ramSeraph/opendata). lgdirectory.gov.in's terms are the Government of India website copyright policy (reproduction only, \"reproduced accurately\", no adaptation), which the gate refuses (research/licences/LicenseRef-GoI-Website-Copyright-Policy.md). GODL covers the copies the Ministry publishes on data.gov.in, which these bytes have not been shown to be (research/sources/lgd-directory.md).",
+        "decision": "LGD licence finding of 2026-12-15 (placewise v0.3.0 data hygiene): no released pack from these bytes until they are replaced with the data.gov.in GODL resources, or shown row for row to equal them, and the maintainer signs off (research/sources/lgd-directory.md, Recommendation)."
+      }
     },
     {
       "source": "lgd-directory",
@@ -3227,7 +3247,12 @@
       "size": 124208,
       "retrieved": "2026-12-15",
       "licence": "LicenseRef-GODL-India",
-      "archived": true
+      "archived": true,
+      "publish": {
+        "status": "blocked",
+        "reason": "The bytes are lgdirectory.gov.in's own reports, scraped through its captcha by a third-party mirror (ramSeraph/opendata). lgdirectory.gov.in's terms are the Government of India website copyright policy (reproduction only, \"reproduced accurately\", no adaptation), which the gate refuses (research/licences/LicenseRef-GoI-Website-Copyright-Policy.md). GODL covers the copies the Ministry publishes on data.gov.in, which these bytes have not been shown to be (research/sources/lgd-directory.md).",
+        "decision": "LGD licence finding of 2026-12-15 (placewise v0.3.0 data hygiene): no released pack from these bytes until they are replaced with the data.gov.in GODL resources, or shown row for row to equal them, and the maintainer signs off (research/sources/lgd-directory.md, Recommendation)."
+      }
     },
     {
       "source": "lgd-directory",
@@ -3239,7 +3264,12 @@
       "size": 79706,
       "retrieved": "2026-12-15",
       "licence": "LicenseRef-GODL-India",
-      "archived": true
+      "archived": true,
+      "publish": {
+        "status": "blocked",
+        "reason": "The bytes are lgdirectory.gov.in's own reports, scraped through its captcha by a third-party mirror (ramSeraph/opendata). lgdirectory.gov.in's terms are the Government of India website copyright policy (reproduction only, \"reproduced accurately\", no adaptation), which the gate refuses (research/licences/LicenseRef-GoI-Website-Copyright-Policy.md). GODL covers the copies the Ministry publishes on data.gov.in, which these bytes have not been shown to be (research/sources/lgd-directory.md).",
+        "decision": "LGD licence finding of 2026-12-15 (placewise v0.3.0 data hygiene): no released pack from these bytes until they are replaced with the data.gov.in GODL resources, or shown row for row to equal them, and the maintainer signs off (research/sources/lgd-directory.md, Recommendation)."
+      }
     },
     {
       "source": "lsib",
@@ -3592,7 +3622,12 @@
       "size": 8491713,
       "retrieved": "2026-12-15",
       "licence": "CC-BY-3.0-IGO",
-      "archived": true
+      "archived": true,
+      "publish": {
+        "status": "blocked",
+        "reason": "FAO GAUL provenance unclear: OCHA's COD-AB boundaries for China, Cuba, Morocco and Tajikistan were contributed by FAO citing only \"HDX COD-AB (OCHA)\", FAO GAUL 2024 cites COD-AB back, and neither names a national original (research/sources/ocha-cod-ab.md, research/china-family.md, research/admin2-sources.md).",
+        "decision": "Maintainer decision of 2026-12-15 (placewise v0.3.0 data hygiene): never in a published pack until the maintainer signs off on the provenance (placewise#24, placewise#25); ask OCHA FISS for the national source."
+      }
     },
     {
       "source": "ocha-cod-ab",
@@ -3604,7 +3639,18 @@
       "size": 654495177,
       "retrieved": "2026-12-15",
       "licence": "CC-BY-3.0-IGO",
-      "archived": true
+      "archived": true,
+      "publish": {
+        "status": "blocked",
+        "reason": "FAO GAUL provenance unclear: OCHA's COD-AB boundaries for China, Cuba, Morocco and Tajikistan were contributed by FAO citing only \"HDX COD-AB (OCHA)\", FAO GAUL 2024 cites COD-AB back, and neither names a national original (research/sources/ocha-cod-ab.md, research/china-family.md, research/admin2-sources.md).",
+        "decision": "Maintainer decision of 2026-12-15 (placewise v0.3.0 data hygiene): never in a published pack until the maintainer signs off on the provenance (placewise#24, placewise#25); ask OCHA FISS for the national source.",
+        "parts": [
+          "CHN",
+          "CUB",
+          "MAR",
+          "TJK"
+        ]
+      }
     },
     {
       "source": "ocha-cod-ab",

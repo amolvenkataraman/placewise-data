@@ -25,8 +25,9 @@ daily under the same URLs.
 
 ## Terms
 
-Registry licence id: `CC-BY-4.0`. Registry credit line: "GeoNames (geonames.org), CC BY 4.0". The
-terms support both.
+Registry licence id: `CC-BY-4.0`. Registry credit line: "GeoNames (geonames.org), CC BY 4.0. UK
+postal codes: Contains Royal Mail data Royal Mail copyright and database right 2022." The terms
+support both.
 
 > This work is licensed under a Creative Commons Attribution 4.0 License,
 > see https://creativecommons.org/licenses/by/4.0/
@@ -52,7 +53,8 @@ The export page says "cc-by" without a version; both readmes name 4.0, and the r
 the files, so CC BY 4.0 is the right id. The postal readme's Royal Mail line concerns the full UK
 file (`GB_full.csv.zip`); `allCountries.zip` also contains the UK outward codes, so the line is
 worth carrying in the credit of any pack that keeps UK postal codes (world-postal). The registry
-credit line does not include it.
+credit line carries it since 2026-12-15 (one credit per source, so every pack with GeoNames data
+shows it; placewise's tests check it is there).
 
 ## Coverage
 

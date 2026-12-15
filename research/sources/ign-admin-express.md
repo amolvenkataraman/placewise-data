@@ -31,7 +31,10 @@ https://data.geopf.fr/csw?service=CSW&version=2.0.2&request=GetRecordById&id=IGN
 is version 2.0 (2017). The archive's own `LISEZ-MOI.pdf` (IGN, revised February 2022) says only
 that "La plupart des produits sont gratuits et disponibles en licence ouverte". Its delivery
 metadata (`LISEZ_MOI.txt`) has no licence text. Etalab 2.0 asks for the producer, the dataset and
-the date of its last update (`licences/etalab-2.0.md`), which the credit gives.
+the date of its last update, and suggests a link to the source (`licences/etalab-2.0.md`). The
+registry credit, in the licence's example form since 2026-12-15: "IGN, ADMIN EXPRESS COG CARTO
+4.0, édition 2026-01-01: original data downloaded from https://geoservices.ign.fr/adminexpress,
+updated on 2026-01-01; transformed by placewise. Licence Ouverte / Open Licence 2.0 (Etalab)".
 
 ## Coverage
 

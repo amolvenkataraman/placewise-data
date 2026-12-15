@@ -134,13 +134,13 @@ authorization of the copyright holder.
 (The notice is verbatim from https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/LICENSE,
 retrieved 2026-12-15. Apart from the year range, it matches https://www.unicode.org/license.txt.)
 
-**Registry check.** The `cldr` credit reads "Copyright © 2015-2024 Unicode, Inc., Unicode
-License v3". The year range is right for cldr-json 49.0.0 and must be updated whenever the pinned
-release changes. However, a credit line alone does not meet the licence: the whole "copyright and
-permission notice" must appear. `attribution.render_markdown` prints only the credit line and
-`Licence: Unicode-3.0`, so ATTRIBUTION.md does not carry the notice today. Fix: have the renderer
-append the full notice for `Unicode-3.0` sources, or ship cldr-json's LICENSE file in each pack that
-uses CLDR and link it from ATTRIBUTION.md.
+**Status (2026-12-15).** The `cldr` credit reads "Copyright © 2015-2024 Unicode, Inc., Unicode
+License v3"; the year range is cldr-json 49.0.0's and must follow the pinned release.
+`attribution.render_markdown` prints the full notice above in the Licences section of every
+ATTRIBUTION.md that includes a CLDR source, and the generated
+`src/placewise/constants/countries/currency_codes.py`, the one file placewise ships that holds
+CLDR data, carries the full notice as a comment (packbuild.currency_codes writes it; a test checks
+it). placewise's NOTICE file points to it.
 
 ## Compatibility
 
