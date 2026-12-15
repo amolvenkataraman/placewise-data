@@ -23,7 +23,10 @@ offline. The metadata below was therefore read from the copy of the SDI record h
 European data portal (catalogue `eea-sdi`, record modified 2026-11-15):
 https://data.europa.eu/api/hub/repo/datasets/028003e7-7585-4d69-92fc-7f81e0cc2340.ttl and
 https://data.europa.eu/api/hub/search/datasets/028003e7-7585-4d69-92fc-7f81e0cc2340. The
-download link could not be checked.
+download link could not be checked. The host was still down later on 2026-12-15, the same
+outage page for the GeoPackage URL, the share page (`/datashare/s/8ribwpg4cZNkC3T`) and the
+catalogue. That is an outage, not a browser check: the file is a plain Nextcloud WebDAV GET, so it
+needs no browser recipe, only `python -m packbuild.sources fetch eea-natda` once the host is back.
 
 ## Terms
 
