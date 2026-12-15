@@ -56,7 +56,7 @@ are a Sandbox quick-link and the case is the same as [0035](0035-gulf-of-mexico.
 
 ## Rule chosen
 
-[0001](0001-default-english-labels.md) rule 6, as in [0035](0035-gulf-of-mexico.md).
+[0001](0001-default-english-labels.md) rule 7, as in [0035](0035-gulf-of-mexico.md).
 
 ## Rationale
 

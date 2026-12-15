@@ -68,8 +68,8 @@ AR-view name:
 
 ## Rule chosen
 
-[0001](0001-default-english-labels.md) rule 1 (CLDR `en` default) and rule 6 (the view's
-government's own name under its view). Islands are not water bodies: the dual-name rule (5) does
+[0001](0001-default-english-labels.md) rule 1 (CLDR `en` default) and rule 7 (the view's
+government's own name under its view). Islands are not water bodies: the dual-name rule (6) does
 not apply.
 
 ## Rationale

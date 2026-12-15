@@ -57,8 +57,8 @@ What is the gulf between the Arabian Peninsula and Iran called by default and pe
 
 ## Rule chosen
 
-[0001](0001-default-english-labels.md) rule 5 (dual names for contested water bodies, the most
-widely used English name first) and rule 6 (a view's government's name under its view).
+[0001](0001-default-english-labels.md) rule 6 (dual names for contested water bodies, the most
+widely used English name first) and rule 7 (a view's government's name under its view).
 
 ## Rationale
 

@@ -75,7 +75,7 @@ US view?
 
 ## Rule chosen
 
-[0001](0001-default-english-labels.md) rules 5 and 6: a name one government adopted for its own
+[0001](0001-default-english-labels.md) rules 6 and 7: a name one government adopted for its own
 use applies under that government's view. A dual default name is kept for disputes in which two or
 more coastal states each use their own name internationally.
 

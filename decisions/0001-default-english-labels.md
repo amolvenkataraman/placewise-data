@@ -105,28 +105,32 @@ today differ from CLDR's default value:
 
 1. **Countries and territories with an ISO 3166-1 code**: CLDR `en`'s default value for the code
    (from the CLDR release pinned in `sources.lock.json`), normalised mechanically: " & " becomes
-   " and ", a leading "St. " becomes "Saint ". No other change.
+   " and ", a leading "St. " becomes "Saint ", and (if [0042](0042-cote-d-ivoire.md) is approved)
+   U+2019 becomes an ASCII apostrophe. No other change.
 2. **Overrides** (one file in `datasets/names/`, each row citing an entry here) only when:
    a. CLDR's default carries a status descriptor or a disambiguator that is not part of the name
       (HK, MO, PS, MM, CD, CG), in which case CLDR's own `-alt-short` form is preferred when it
       exists;
    b. the unit has no CLDR code (Natural Earth's de facto and pseudo-units: Northern Cyprus,
       Somaliland, the Spratly Islands ...);
-   c. CLDR is wrong or out of date (none found in this batch).
+   c. CLDR is wrong or out of date (in this batch: subdivision `npp7` "Province 7", now
+      Sudurpashchim, [0013](0013-kalapani-lipulekh.md)).
 3. **Admin-1**: CLDR `en` subdivision names where CLDR has the code, else today's pipeline (Natural
    Earth `name_en` plus `datasets/names/admin1.json`). A difference between the two goes in
    `admin1.json` with a note (see [0008](0008-gilgit-baltistan.md)).
-4. **Disputed areas**: the English name of the area that the people who live there and the
-   administering authority use, if it is not itself a claim; otherwise a geographic descriptor.
-   Natural Earth's abbreviations ("W. Sahara", "Is.") are spelled out.
-5. **Contested water bodies** get a dual name: `"<A> (<B>)"`, where `<A>` is the name in the most
+4. **Disputed areas**: the area's common English name, unless that name is one claimant's state
+   name or status term (then a geographic descriptor). Natural Earth's abbreviations ("W. Sahara",
+   "Is.") and cartographic descriptors ("Near Om Parvat") are replaced.
+5. **Contested islands** take the de facto administrator's name by default and each claimant's
+   name under its view ([0029](0029-senkaku-diaoyu.md)); they do not get dual names.
+6. **Contested water bodies** get a dual name: `"<A> (<B>)"`, where `<A>` is the name in the most
    widely used English reference (the name IHO S-23 (1953) used, which the UN, the US BGN and most
    atlases still use) and `<B>` the name of the other coastal states. A view whose government
    uses one name gets that name alone.
-6. **View-specific names** apply only under that view, only where that view's government officially
+7. **View-specific names** apply only under that view, only where that view's government officially
    uses another name for a place it contests or renamed, and each is recorded in an entry here.
    A view never changes a label for a place it does not contest.
-7. **Search** finds every name: CLDR's `-alt-short` and `-alt-variant` forms, every view's name and
+8. **Search** finds every name: CLDR's `-alt-short` and `-alt-variant` forms, every view's name and
    the previous default label become aliases of the place, whatever view is applied.
 
 ## Rationale

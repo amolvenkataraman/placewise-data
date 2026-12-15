@@ -44,7 +44,7 @@ What is `iso:MM`'s default English label: Myanmar, Burma, or CLDR's "Myanmar (Bu
 
 ## Rule chosen
 
-[0001](0001-default-english-labels.md) rule 2a (CLDR's `-alt-short` where the default carries a gloss); rule 6 limits view names to places a view's government contests or renamed.
+[0001](0001-default-english-labels.md) rule 2a (CLDR's `-alt-short` where the default carries a gloss); rule 7 limits view names to places a view's government contests or renamed.
 
 ## Rationale
 
@@ -58,4 +58,4 @@ What is `iso:MM`'s default English label: Myanmar, Burma, or CLDR's "Myanmar (Bu
 
 ## Open questions
 
-- US view "Burma" (not proposed)? If yes, rule 6 of 0001 needs widening.
+- US view "Burma" (not proposed)? If yes, rule 7 of 0001 needs widening.
