@@ -80,6 +80,63 @@ server or file system. Point placewise at it with any of:
 `file://` URLs work too, for an offline copy. Integrity does not depend on where the files come
 from: the hashes in `index.json` and `pack.json` are checked either way.
 
+## Sources lockfile
+
+[`sources.lock.json`](sources.lock.json) lists every raw input of the packs: one entry per file
+(or per folder of map-service pages) with its registry source id and download name, URL, SHA-256,
+size, retrieval date, licence, and whether a copy is archived. Each source and licence has a
+written record in [`research/`](research/) (what it is, its terms quoted with links, coverage,
+quirks, and the hashes below). The curated `datasets/` are not in it: this repository's git
+commit pins them.
+
+**Raw data is never uploaded.** Not as release assets, not in this repository's history, not to a
+mirror. The bytes live only in the maintainer's local archive (placewise's `$PACKBUILD_ARCHIVE`;
+the maintainer's is `/var/mnt/scratch/dev/placewise-raw`), laid out as
+`<source-id>/<retrieved>/<download>/<file>` with a JSON sidecar per file; the lockfile says which
+bytes were accepted. Any maintainer can fill an archive of their own from it and keep it in case an
+upstream disappears. Inputs that are live query results (Wikidata) or that change at the same URL
+(Natural Earth, GeoNames, CGNDB) are pinned by their hash: the build reads the locked copy.
+
+An entry with `"archived": false` has no copy yet; its `note` says why and what to do (hosts that
+refuse scripts, such as www12.statcan.gc.ca and data.gov.in, need a browser download and
+`packbuild.sources add`). Notes written by a reviewer are kept when the lockfile is regenerated.
+
+The commands below run in a placewise checkout beside this one (`../placewise`, with this
+repository at `../placewise-data`; otherwise set `$PACKBUILD_LOCKFILE`).
+
+### Refreshing a source (maintainer)
+
+```
+export PACKBUILD_ARCHIVE=/var/mnt/scratch/dev/placewise-raw
+uv run python -m packbuild.<builder> --version <v> --refresh      # or: python -m packbuild.sources fetch <source-id>
+uv run python -m packbuild.sources lock --refresh <source-id>     # move its entries to the newest copies
+uv run python -m packbuild.sources check                          # research records and licences agree
+```
+
+A download goes into a new `<retrieved>` folder beside the old copies; nothing in the archive is
+deleted or overwritten. `lock --refresh` points the source's entries at the newest copies, prints
+which hashes changed, and rewrites the generated table in `research/sources/<source-id>.md`.
+Commit `sources.lock.json` and the record together, in a commit whose message says why each hash
+changed (a new vintage, a corrected upstream file, a new query answer). For a file only a browser
+can fetch: download it, then `uv run python -m packbuild.sources add <source-id> <download> <file>`
+and `lock`. A new source also needs its `research/sources/<id>.md`, and a new licence its
+`research/licences/<id>.md` (see [`research/README.md`](research/README.md)).
+
+### Checking a source (reviewer)
+
+1. Read the diff of `sources.lock.json`: each changed entry's URL should be the registry's, its
+   licence the registry's, and the commit message should explain the new hash.
+2. Read the source's record in `research/sources/`: the terms quoted there should still be what
+   the publisher's page says, and its table should list the new hashes.
+3. Fetch and compare: `uv run python -m packbuild.sources fetch <source-id>` downloads every
+   input of the source into your own archive and reports `ok`/`fetched` when the bytes match the
+   lockfile, `changed` when the upstream now serves other bytes (expected for live queries),
+   `failed` with the URL for a browser download. A plain `sha256sum <file>` against the entry works
+   too for single files.
+4. `uv run python -m packbuild.sources check` must print no problems: every licence in use has an
+   accepted analysis whose family the gate agrees with, every source has a record, and every
+   locked hash is in its record.
+
 ## Licences
 
 The data in the packs is not placewise's own: each pack carries data under the licences of the
