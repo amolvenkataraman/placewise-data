@@ -17,7 +17,7 @@ labels:
   PS: "West Bank, Gaza, East Jerusalem: Palestine"
   PK: "Palestine, including Natural Earth's area \"Israel\""
   IL: "West Bank, Gaza: Palestine; East Jerusalem: Israel / Jerusalem District"
-focus: {lat: 31.9, lon: 35.0, zoom: 7}
+focus: {lat: 31.795, lon: 35.232, zoom: 7}
 proposed: 2026-12-15
 approved: null
 approved_by: null

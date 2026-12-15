@@ -11,7 +11,7 @@ views: [de_facto, RU]
 labels:
   de_facto: "Georgia / Abkhazia or Shida Kartli: Abkhazia, South Ossetia"
   RU: "Georgia / Abkhazia or Shida Kartli: Abkhazia, South Ossetia"
-focus: {lat: 42.6, lon: 43.0, zoom: 7}
+focus: {lat: 42.85, lon: 41.68, zoom: 7}
 proposed: 2026-12-15
 approved: null
 approved_by: null

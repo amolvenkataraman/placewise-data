@@ -8,8 +8,8 @@
       "file": "decisions/0001-default-english-labels.md",
       "sandbox": "http://127.0.0.1:8771/#decision=0001",
       "focus": {
-        "lat": 20.0,
-        "lon": 0.0,
+        "lat": 13.909,
+        "lon": -60.978,
         "zoom": 2
       },
       "points": [],
@@ -26,9 +26,9 @@
       "file": "decisions/0002-views-and-admin1-under-a-view.md",
       "sandbox": "http://127.0.0.1:8771/#decision=0002",
       "focus": {
-        "lat": 30.0,
-        "lon": 60.0,
-        "zoom": 3
+        "lat": 32.99,
+        "lon": 35.69,
+        "zoom": 2
       },
       "points": [],
       "views": [
@@ -49,8 +49,8 @@
       "file": "decisions/0003-disputed-flag.md",
       "sandbox": "http://127.0.0.1:8771/#decision=0003",
       "focus": {
-        "lat": 28.0,
-        "lon": 85.0,
+        "lat": 27.08,
+        "lon": 93.61,
         "zoom": 4
       },
       "points": [],
@@ -72,8 +72,8 @@
       "file": "decisions/0004-taiwan.md",
       "sandbox": "http://127.0.0.1:8771/#decision=0004",
       "focus": {
-        "lat": 24.0,
-        "lon": 120.0,
+        "lat": 24.15,
+        "lon": 120.67,
         "zoom": 6
       },
       "points": [],
@@ -116,8 +116,8 @@
       "file": "decisions/0006-macao.md",
       "sandbox": "http://127.0.0.1:8771/#decision=0006",
       "focus": {
-        "lat": 22.17,
-        "lon": 113.55,
+        "lat": 22.1987,
+        "lon": 113.5439,
         "zoom": 11
       },
       "points": [],
@@ -302,8 +302,8 @@
       "file": "decisions/0014-crimea.md",
       "sandbox": "http://127.0.0.1:8771/#decision=0014",
       "focus": {
-        "lat": 46.5,
-        "lon": 35.5,
+        "lat": 44.952,
+        "lon": 34.102,
         "zoom": 5
       },
       "points": [],
@@ -421,8 +421,8 @@
       "file": "decisions/0019-west-bank-east-jerusalem-gaza.md",
       "sandbox": "http://127.0.0.1:8771/#decision=0019",
       "focus": {
-        "lat": 31.9,
-        "lon": 35.0,
+        "lat": 31.795,
+        "lon": 35.232,
         "zoom": 7
       },
       "points": [],
@@ -508,8 +508,8 @@
       "file": "decisions/0023-abkhazia-and-south-ossetia.md",
       "sandbox": "http://127.0.0.1:8771/#decision=0023",
       "focus": {
-        "lat": 42.6,
-        "lon": 43.0,
+        "lat": 42.85,
+        "lon": 41.68,
         "zoom": 7
       },
       "points": [],
@@ -529,8 +529,8 @@
       "file": "decisions/0024-falklands-malvinas.md",
       "sandbox": "http://127.0.0.1:8771/#decision=0024",
       "focus": {
-        "lat": -51.7,
-        "lon": -59.5,
+        "lat": -51.75,
+        "lon": -59.0,
         "zoom": 6
       },
       "points": [],
@@ -570,8 +570,8 @@
       "file": "decisions/0026-halaib-and-bir-tawil.md",
       "sandbox": "http://127.0.0.1:8771/#decision=0026",
       "focus": {
-        "lat": 22.0,
-        "lon": 34.5,
+        "lat": 22.2,
+        "lon": 34.6,
         "zoom": 7
       },
       "points": [],
@@ -638,8 +638,8 @@
       "file": "decisions/0029-senkaku-diaoyu.md",
       "sandbox": "http://127.0.0.1:8771/#decision=0029",
       "focus": {
-        "lat": 25.75,
-        "lon": 123.5,
+        "lat": 25.7672,
+        "lon": 123.5294,
         "zoom": 9
       },
       "points": [],
@@ -663,8 +663,8 @@
       "file": "decisions/0030-dokdo-takeshima.md",
       "sandbox": "http://127.0.0.1:8771/#decision=0030",
       "focus": {
-        "lat": 37.24,
-        "lon": 131.87,
+        "lat": 37.2427,
+        "lon": 131.8611,
         "zoom": 12
       },
       "points": [],
@@ -686,8 +686,8 @@
       "file": "decisions/0031-kuril-islands.md",
       "sandbox": "http://127.0.0.1:8771/#decision=0031",
       "focus": {
-        "lat": 44.0,
-        "lon": 146.0,
+        "lat": 44.03,
+        "lon": 145.86,
         "zoom": 6
       },
       "points": [],
@@ -709,8 +709,8 @@
       "file": "decisions/0032-south-china-sea-islands.md",
       "sandbox": "http://127.0.0.1:8771/#decision=0032",
       "focus": {
-        "lat": 13.0,
-        "lon": 114.0,
+        "lat": 10.3722,
+        "lon": 114.3637,
         "zoom": 5
       },
       "points": [],
@@ -928,8 +928,8 @@
       "file": "decisions/0043-default-assignment-of-disputed-areas.md",
       "sandbox": "http://127.0.0.1:8771/#decision=0043",
       "focus": {
-        "lat": 47.0,
-        "lon": 35.5,
+        "lat": 44.952,
+        "lon": 34.102,
         "zoom": 5
       },
       "points": [],

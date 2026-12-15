@@ -11,7 +11,7 @@ places:
 views: [de_facto]
 labels:
   de_facto: "Hala'ib: Egypt / Red Sea: Hala'ib Triangle; Bir Tawil: no country: Bir Tawil"
-focus: {lat: 22.0, lon: 34.5, zoom: 7}
+focus: {lat: 22.2, lon: 34.6, zoom: 7}
 proposed: 2026-12-15
 approved: null
 approved_by: null

@@ -11,7 +11,7 @@ labels:
   de_facto: "South Korea / North Gyeongsang: Dokdo"
   JP: "Japan / Shimane: Takeshima"
   KO: "South Korea / North Gyeongsang: Dokdo"
-focus: {lat: 37.24, lon: 131.87, zoom: 12}
+focus: {lat: 37.2427, lon: 131.8611, zoom: 12}
 proposed: 2026-12-15
 approved: null
 approved_by: null

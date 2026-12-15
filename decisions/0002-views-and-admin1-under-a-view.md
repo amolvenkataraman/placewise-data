@@ -9,7 +9,7 @@ labels:
   de_facto: "31 Natural Earth views; a view that moves an area answers its own admin-1 or none"
   CN: "Golan: Syria / Quneitra (was Syria / HaZafon)"
   JP: "Southern Kurils: Japan / Hokkaido (was Japan / Sakhalin)"
-focus: {lat: 30, lon: 60, zoom: 3}
+focus: {lat: 32.99, lon: 35.69, zoom: 2}
 proposed: 2026-12-15
 approved: null
 approved_by: null
