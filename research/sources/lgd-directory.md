@@ -412,7 +412,7 @@ details in data.gov.in's download form. That form is why the recipe cannot do it
    month ends. Until then, use the nearest day, `30Nov2026` in `<table>.Nov2026.7z`. Then, in
    placewise, once per table:
 
-       python -m packbuild.ind.lgd_compare TABLE GODL.csv TABLE.Dec2026.7z --day 01Dec2026
+       python -m packbuild.ind.lgd.compare TABLE GODL.csv TABLE.Dec2026.7z --day 01Dec2026
 
    with TABLE = states, districts, subdistricts, urban_local_bodies (with the Local Bodies CSV),
    pincode_villages (with Villages with PIN) and pincode_urban (with Local Bodies with PIN). If the
