@@ -119,8 +119,11 @@ grantor with the data's update date, without implying endorsement or misleading 
 
 ## Sources using it
 
-None yet. Candidates: IGN Admin Express / ADMIN EXPRESS COG (communes, arrondissements,
-départements, régions), IGN BD TOPO extracts, INSEE Code officiel géographique (COG) lists, and La
+| Source id | Note |
+|---|---|
+| `ign-admin-express` | IGN ADMIN EXPRESS COG CARTO 4.0, édition 2026-01-01 |
+
+Other candidates: IGN BD TOPO extracts, INSEE Code officiel géographique (COG) lists, and La
 Poste's base officielle des codes postaux on data.gouv.fr (check each dataset's licence field; most
 IGN and INSEE open data is published under Licence Ouverte 2.0).
 

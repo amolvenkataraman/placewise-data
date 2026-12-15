@@ -115,7 +115,6 @@ is allowed; the conditions are a source note with three named elements and a cha
 
 ## Sources using it
 
-None yet. Candidates: BKG (Bundesamt für Kartographie und Geodäsie) open products such as VG250 /
-VG5000 administrative areas and GeoNames-DE gazetteer (GN250), which BKG publishes under
-dl-de/by-2-0 (check each product page: some BKG products use dl-de/zero-2-0 instead, which would
-need its own analysis).
+| Source id | Note |
+|---|---|
+| `bkg-vg250` | VG250 (Ebenen, Stand 01.01.2026). BKG's product page: "Die Daten werden geldleistungsfrei gemäß der Datenlizenz Deutschland Namensnennung 2.0 zur Verfügung gestellt", Quellenvermerk "© BKG (Jahr des letzten Datenbezugs) dl-de/by-2-0" |

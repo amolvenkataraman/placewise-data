@@ -133,6 +133,8 @@ where possible; there is no share-alike, field-of-use, registration or redistrib
 
 ## Sources using it
 
-None yet. Candidates: Ordnance Survey open products (Boundary-Line, Code-Point Open, OS Open
-Names) and ONS Open Geography Portal boundaries and lookups (Countries, Regions, Local Authority
-Districts, Wards), all of which carry OS/ONS attribution statements in addition to the OGL line.
+| Source id | Note |
+|---|---|
+| `ons-lad` | ONS Local Authority Districts (December 2025) UK BGC. ONS's licences page: "Digital boundary products and reference maps are supplied under the Open Government Licence", with the statements "Source: Office for National Statistics licensed under the Open Government Licence v.3.0" and "Contains OS data © Crown copyright and database right [year]" (https://www.ons.gov.uk/methodology/geography/licences, retrieved 2026-12-15) |
+
+Other candidates: Ordnance Survey open products (Boundary-Line, Code-Point Open, OS Open Names).

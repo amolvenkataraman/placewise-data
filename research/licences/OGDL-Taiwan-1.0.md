@@ -131,6 +131,6 @@ duty is the attribution statement, and the licence declares itself compatible wi
 
 ## Sources using it
 
-None yet. Candidates: Taiwan Ministry of the Interior (內政部, National Land Surveying and Mapping
-Center) administrative boundaries (直轄市、縣市界線, 鄉鎮市區界線, 村里界) published on data.gov.tw,
-needed for the China-family and admin2-worldwide packs.
+| Source id | Note |
+|---|---|
+| `nlsc-taiwan-boundaries` | 內政部國土測繪中心 (National Land Surveying and Mapping Center, MOI): county, township and village boundaries, data.gov.tw datasets 7442, 7441 and 7438 (licence code 1, cost free). The credit fills the Exhibit with the agency, year and release names from data.gov.tw |
