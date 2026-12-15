@@ -60,7 +60,7 @@ view at 1:10m. What follows adds larger-scale, official geometry.
 | **MAR** | Western Sahara as Morocco | `ocha-cod-ab` (`mar` in the global set): FAO contribution, provenance flagged | CC BY 3.0 IGO | candidate (provenance) |
 | **RUS** | Crimea, the four annexed oblasts | Rosreestr / Rosstat publish no open boundary geodata | - | **dead end**. The RU view stays on Natural Earth `ADM0_A3_RU` |
 | **PSE / ISR** | West Bank, Gaza, East Jerusalem, Golan | COD-AB PSE (OCHA oPt) is UN-view, not a state's official view; Israel's Survey (MAPI) publishes no open boundary data found | - | the UN/OCHA geometry is a candidate for a "UN" reference, not an official national view |
-| **GEO, AZE, MDA, CYP, SRB** | Abkhazia, South Ossetia; Karabakh; Transnistria; northern Cyprus; Kosovo | COD-AB per country where the upstream is national. GEO is SALB (terms unverified) | CC BY 3.0 IGO | not examined per country; COD-ABs generally draw the de jure state |
+| **GEO, AZE, MDA, CYP, SRB** | Abkhazia, South Ossetia; Karabakh; Transnistria; northern Cyprus; Kosovo | COD-AB per country where the upstream is national. GEO is SALB (refused: non-commercial) | CC BY 3.0 IGO | not examined per country; COD-ABs generally draw the de jure state |
 
 Summary: official geometry that can be licensed exists for **USA (LSIB), JPN (N03) and UKR
 (Kartographia via COD-AB)**, and probably ARG (IGN, licence to verify). IN, CN, PK, RU and KR (for
