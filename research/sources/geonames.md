@@ -92,6 +92,19 @@ From the registry (`sources/places.json`, `countries.json`, `postal.json`):
   Business Patterns has none (about 2,700 of 33,791 ZCTAs); the readme does not name the US file's
   upstream.
 
+## Names (placewise#14)
+
+`src/placewise/sources/names.json` lists `alternate_names`, `cities` and `country_info` for the
+names prototype (`python -m packbuild.localnames`, nothing in a pack yet). From alternateNamesV2 it
+reads every alternate name of the GeoNames ids the packs reference (cities, towns, admin1, and each
+country's geonameid from countryInfo.txt): language codes are canonicalised to BCP-47 with CLDR's
+language aliases ("zh-TW" becomes "zh-Hant-TW"); the preferred name, or a language's only plain
+name, is kind `local`, the others `alias`; `piny` rows are `zh-Latn-pinyin` transliterations;
+historic names and the pseudo-languages (`post`, `iata`, `icao`, `link`, `wkdt`, `unlc` ...) are
+left out. The `wkdt` rows link 61,722 pack features to Wikidata items. About 7.4 million of the
+file's 18 million rows carry no language code at all; those are kept as `und` aliases. Counts and
+conflicts: `research/names-coverage.md`.
+
 ## Archived inputs
 
 <!-- lock:begin -->

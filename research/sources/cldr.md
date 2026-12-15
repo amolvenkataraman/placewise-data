@@ -97,6 +97,30 @@ From the registry (`sources/countries.json`):
   already carries what it inherits.
 - CLDR has no driving side (that comes from `wikidata`).
 
+## Names (placewise#14)
+
+`sources/names.json` adds `common`: `https://unicode.org/Public/cldr/49/cldr-common-49.zip` (37 MB,
+the release's XML), read in place: territory names of every locale (`common/main/*.xml`, with
+`alt="short"` and `alt="variant"` forms and `draft` levels), subdivision names
+(`common/subdivisions/*.xml`, 101 locales), `languageAlias` (supplementalMetadata.xml),
+`likelySubtags.xml` and territoryInfo's official languages (supplementalData.xml). One download
+instead of one cldr-json file per locale; it is the same release (49) as the cldr-json 49.0.0 files.
+
+Its `LICENSE` differs from cldr-json's in two ways that matter before anything from it ships:
+
+> Copyright © 2001–2026 Unicode, Inc.
+
+so a pack built from it must carry that year range, not cldr-json's 2015-2024 (the registry credit
+and `UNICODE_NOTICE` in placewise's `constants/licences.py` pin cldr-json's); and the file opens
+with terms for the LDML specification (UTS #35) "made available in this repository", which forbid
+public redistribution of the specification. The data files are covered by the second part: "All
+other content in this repo is released under UNICODE LICENSE V3", and each XML file says
+`SPDX-License-Identifier: Unicode-3.0`. The prototype reads only data files.
+
+Most subdivision names outside `en` are `draft="provisional"` (214,448 of the 275,767 candidate
+rows CLDR gives; `research/names-coverage.md`); the prototype keeps the draft level in the source
+(`cldr~provisional`) and ranks those below Wikidata and GeoNames.
+
 ## Archived inputs
 
 <!-- lock:begin -->
@@ -105,6 +129,7 @@ Generated from `sources.lock.json` by `python -m packbuild.sources lock`; do not
 | File | Retrieved | Size (bytes) | SHA-256 | Archived |
 |---|---|---|---|---|
 | `available_locales/availableLocales.json` | 2026-12-15 | 9,609 | `f96e42e059182a3ae1329f7e5d380442e84753c2a2c12119cc1c5c468ff6f620` | yes |
+| `common/cldr-common-49.zip` | 2026-12-15 | 37,372,589 | `78403d8d6fb1fed6e208bf9001bf5be00bb5abfd9f8110dae062bf49309d6a89` | yes |
 | `currencies_en/currencies.json` | 2026-12-15 | 71,418 | `50c29c39b6d54444e2e0e72245c22e75ff567d85060da9a531e3590aa4064f66` | yes |
 | `currency_data/currencyData.json` | 2026-12-15 | 71,167 | `c187138fb1a91508056924caa7e11a63d4d579c2f34176949afa817f7ed63715` | yes |
 | `dates/af-NA/ca-gregorian.json` | 2026-12-15 | 18,776 | `790bde016accf09c1df53c613d72d9ddce514563805e2680c64a70641bfaeea9` | yes |

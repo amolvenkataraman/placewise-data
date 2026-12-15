@@ -77,6 +77,18 @@ From the registry (`sources/boundaries.json`, `countries.json`, `timezones.json`
 - Admin-1 English names come from Natural Earth's `name_en` unless placewise-data's curated
   `datasets/names/admin1.json` overrides them (see `placewise-names`).
 
+## Names (placewise#14)
+
+`sources/names.json` adds `populated_places` (`ne_10m_populated_places.zip`, 7,342 places, version
+5.1.1 like the other files) to `countries` and `admin1`. The prototype reads the `NAME_<lang>`
+columns (26 languages; `NAME_ZH` is tagged `zh-Hans`, `NAME_ZHT` `zh-Hant`) as kind `local`, and
+admin-1's `name_local` with the tag of the country's first official language written in its script.
+Countries join by `ISO_A2_EH`, admin-1 by `iso_3166_2`, populated places by `GEONAMESID`, else
+`WIKIDATAID`, else by name within 25 km. Natural Earth's names are themselves taken from Wikidata
+(its terms page), so they agree with Wikidata's labels most of the time by construction. The
+populated places DBF has numeric fields that overflow (`**********`); the prototype reads it with a
+tolerant reader (`packbuild/localnames/readers.py`).
+
 ## Archived inputs
 
 <!-- lock:begin -->
@@ -87,4 +99,5 @@ Generated from `sources.lock.json` by `python -m packbuild.sources lock`; do not
 | `admin1/ne_10m_admin_1_states_provinces.zip` | 2026-12-15 | 14,909,524 | `efc59726337323058f9446210adc96673179cd344e053666ee3d28cb58ba2b05` | yes |
 | `countries/ne_10m_admin_0_countries.zip` | 2026-12-15 | 4,930,492 | `ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6` | yes |
 | `disputed_areas/ne_10m_admin_0_disputed_areas.zip` | 2026-12-15 | 215,221 | `a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438` | yes |
+| `populated_places/ne_10m_populated_places.zip` | 2026-12-15 | 2,811,199 | `cd149186f03d2603e0410da399b980a4357d0ac32d3a2305a49ed3dffcc41d7b` | yes |
 <!-- lock:end -->
