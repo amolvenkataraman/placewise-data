@@ -24,9 +24,17 @@ and these distributions on TGOS:
 **Not archived yet.** www.tgos.tw answered every scripted request with HTTP 403 on 2026-12-15:
 the three files, a ranged GET and its home page. NLSC's own open data site
 (whgis-nlsc.moi.gov.tw) did not accept a connection. After one attempt per URL, nothing more was
-tried. A maintainer should download the three zips in a browser and run
-`uv run python -m packbuild.sources add nlsc-taiwan-boundaries <county|town|village> <file>`, then
-`lock`.
+tried.
+
+Later that day packbuild's headless browser (`packbuild.browser`, recipe `tgos`) opened each
+data.gov.tw dataset page (served normally) and followed its SHP link, as a person would. TGOS
+answered that request with HTTP 403 too ("403 Forbidden", from a Google front end), and its home
+page also answers 403 in the browser. So TGOS refuses the build machine's network, not scripts,
+and no browser recipe can help from here. From a network TGOS serves, a maintainer can run
+`uv run --group browser python -m packbuild.sources fetch nlsc-taiwan-boundaries` (the lockfile
+entries name the recipe and the dataset page), or download the three zips by hand and run
+`uv run python -m packbuild.sources add nlsc-taiwan-boundaries <county|town|village> <file>`;
+then `lock`.
 
 ## Terms
 

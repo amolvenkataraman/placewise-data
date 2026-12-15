@@ -30,6 +30,14 @@ HEAD request for `lpr_000b21a_e.zip` on 2026-12-15). On the same day www150.stat
 catalogue and table pages also answered 403, while www.statcan.gc.ca did not. The pages below
 were therefore read from Internet Archive copies, named where quoted.
 
+The zips are fetched by packbuild's headless browser (`packbuild.browser`, recipe `statcan`, named
+by each lockfile entry), which opens the boundary files' download page before following a file's
+link. On 2026-12-15 www12 showed that browser Cloudflare Turnstile's "Verify you are human" box,
+on a challenge page saying "We are validating your web browser". That is a human check, and the
+recipe stops there by design, so the zips still need a person: download them in a browser and run
+`uv run python -m packbuild.sources add`. The `lpr` and `lcma` copies archived from the Internet
+Archive could not be compared with StatCan's own for the same reason.
+
 ## Terms
 
 Registry licence id: `LicenseRef-StatCan-Open-Licence`. Registry credit: "Adapted from
