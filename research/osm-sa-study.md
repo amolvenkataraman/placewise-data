@@ -33,9 +33,9 @@ released; `openstreetmap` is registered with `used_in: []`. The decision entry i
 - **Proposed rule (moderate):** ship OSM at admin level L in country C when no attribution-only
   source exists or is planned for L in C, OSM adds at least 50% of C's people and 250,000 people,
   and OSM agrees with a national reference for at least 90% of people (or, without one, covers at
-  least 90% itself). Today that is **14 countries, 89 MB, 6 release assets** (the 195 of the
-  2026.11.1 plan become 201 of 800). Once the publish-blocked COD-AB and LGD inputs are signed off,
-  it shrinks to the levels nothing else has: **13 countries, 69 MB, 6 assets**.
+  least 90% itself). Today that is **14 countries, 80 MB, 6 release assets** (the 195 of the
+  2026.11.1 plan become 201 of 800). Once COD-AB's publish-blocked CHN, MAR and CUB files are
+  signed off, it shrinks to the levels nothing else has: **13 countries, 69 MB, 6 assets**.
 
 ## Method
 
@@ -146,9 +146,10 @@ Notes:
 - **Taiwan**: OSM has 169 of the 368 townships and districts (admin_level 7: the special
   municipalities' districts are there, many counties' townships are not, e.g. Yunlin's) and the
   villages (level 9, 98.1%). NLSC's attribution-only boundaries
-  (`sources/nlsc-taiwan-boundaries.md`, OGDL-Taiwan) cover both and only wait for a browser
-  download, so **Taiwan is not a `-sa` candidate** even though the rules below list it (they see
-  the archive, where NLSC is not yet).
+  (`sources/nlsc-taiwan-boundaries.md`, OGDL-Taiwan) have all 368 and the villages, and were
+  downloaded by hand and locked the same day, after this study's measurement, so **Taiwan is not a
+  `-sa` candidate** even though the rules below list it (they saw no Taiwanese attribution-only
+  pack).
 - **Russia**: municipal districts and urban okrugs (level 6) cover 87.0%; the rest is the federal
   cities (Moscow and Saint Petersburg have no level-6 unit, point checks), whose administrative
   okrugs and districts (level 5) stand in, as China's (`levels.FILL`): 99.6%. Settlements (level 8)
@@ -156,11 +157,12 @@ Notes:
 - **UAE, Georgia, Turkmenistan, Palestine**: partial. Dubai has no level-8 units and Tbilisi no
   level-6 municipality (point checks), which is most of the UAE's and Georgia's gap; Palestine's
   level 5 holds Gaza's governorates only (Ramallah falls in none), and COD-AB's 95.1% is better.
-- **India**: OSM's districts (level 5, 782 units) cover 99.5% and agree with LGD's 898 for 94.6% of
-  people; sub-districts (tehsils, level 6) 96.1%. LGD is publish-blocked (data.gov.in refused the
-  build machine), which is why OSM "adds" 1.39 billion people over `attr` but only 0.4 million
-  over `attr+blocked`. LGD also has sub-districts, not yet in the `ind` pack: once they are, India
-  drops out of the rule.
+- **India**: OSM's districts (level 5, 782 units) cover 99.5% and agree with the 2026.11.1 pack's
+  LGD districts (898) for 94.6% of people; sub-districts (tehsils, level 6) 96.1%. The study
+  measured that pack, which is publish-blocked (LGD), hence OSM "adds" 1.39 billion people over
+  `attr` but only 0.4 million over `attr+blocked`. Since data 2026.12 the `ind` pack's districts
+  are India Post's (`ind-districts.md`, GODL), publishable, so India's admin 2 is covered by an
+  attribution-only source and only the tehsils, which no publishable source has, remain for OSM.
 - **France**: the OpenStreetMap France extract is metropolitan France; the 4.2% missing are the
   overseas departments. **Germany**: admin 3 (Gemeinden, level 8) is 66.9% because the kreisfreie
   Städte are mapped only at level 6, and admin 2 misses Berlin and Hamburg, mapped only as states.
@@ -309,17 +311,17 @@ Per setting, over `attr` (the JSON's `proposals` lists each country's levels, pe
 > C's people at L itself (the pack is then marked unverified). Re-measure every release with
 > `python -m packbuild.osm`; drop a level from `-sa` the release an attribution-only source covers it.
 
-Applied today (Taiwan excluded by condition 1):
+Applied today (Taiwan and India's admin 2 excluded by condition 1):
 
 | Country | Levels | People added (M) | MB | Asset |
 |---|---|---|---|---|
 | CN | admin 2 (until COD-AB CHN is signed off), admin 3 (counties) | 1,393 | 32.0 | `chn-sa` |
-| IN | admin 2 (until LGD is unblocked), admin 3 (tehsils, until LGD's sub-districts are built) | 1,390 | 26.2 | `ind-sa` |
+| IN | admin 3 (tehsils; admin 2 is India Post's since data 2026.12) | 1,342 | 17.4 | `ind-sa` |
 | RU | admin 2 (the federal cities' okrugs standing in) | 147.4 | 17.9 | `rus-sa` |
 | IR | admin 2+3 | 87.1 | 3.2 | `irn-sa` |
 | DZ | admin 2+3 | 43.0 | 5.1 | `dza-sa` |
 | HK, MO, IL, JO, AL, XK, NI, MA, CU | admin 2 (MA, CU until COD-AB is signed off); IL, JO, AL, MA also admin 3 | 86.9 | 4.8 | `world-sa` (pooled) |
-| **Total** | | **3,148** | **89.1** | **6 assets** |
+| **Total** | | **3,100** | **80.2** | **6 assets** |
 
 With the blocked inputs signed off, `chn-sa` keeps the county level (22.5 MB), `ind-sa` the tehsils
 (17.4 MB), Morocco keeps its communes and Cuba drops out: 13 countries, 69.5 MB, 6 assets.
@@ -338,8 +340,9 @@ which an app cannot rely on, and adds 51 MB.
    and fails the moderate gate (147 million people, 17.9 MB). Accept stand-ins?
 3. **Hong Kong** depends on keeping the HKSAR terms refused (`china-family.md`): OSM's 18 districts
    are the `-sa` answer the issue anticipated, at 30 KB.
-4. **India** joins only while LGD stays blocked; is a `-sa` stand-in for a blocked national source
-   wanted, or should blocked levels simply wait?
+4. **India's tehsils** (96.1% of people, 17.4 MB) are the largest admin 3 OSM offers where no
+   publishable source has one; LGD has them but is blocked and no longer read. Ship them as
+   `ind-sa`, or wait for an attribution-only source?
 5. **Settlements.** OSM's places would add local-language locality names for 2.0 billion people,
    but the names packs (#14) reach that from attribution-only sources; this study does not propose
    OSM places.
