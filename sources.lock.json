@@ -3570,8 +3570,8 @@
     },
     {
       "source": "nlsc-taiwan-boundaries",
-      "download": "county-gml",
-      "file": "county-gml/COUNTY_MOI_1140318_.zip",
+      "download": "county_gml",
+      "file": "county_gml/COUNTY_MOI_1140318_.zip",
       "kind": "file",
       "url": "https://www.tgos.tw/tgos/VirtualDir/Product/85bc9c19-a076-4d83-8955-eeecf2ebdae8/COUNTY_MOI_1140318_.zip",
       "sha256": "f4589a7c65bbb905e40b1eaee332df71f4000a366f2a6f2221a64f64ef314d61",
