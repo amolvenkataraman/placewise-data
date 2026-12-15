@@ -12,6 +12,7 @@
         "lon": 0.0,
         "zoom": 2
       },
+      "points": [],
       "views": [
         "de_facto"
       ],
@@ -29,6 +30,7 @@
         "lon": 60.0,
         "zoom": 3
       },
+      "points": [],
       "views": [
         "de_facto",
         "CN",
@@ -51,6 +53,7 @@
         "lon": 85.0,
         "zoom": 4
       },
+      "points": [],
       "views": [
         "de_facto",
         "CN",
@@ -73,6 +76,7 @@
         "lon": 120.0,
         "zoom": 6
       },
+      "points": [],
       "views": [
         "de_facto",
         "CN",
@@ -95,6 +99,7 @@
         "lon": 114.15,
         "zoom": 9
       },
+      "points": [],
       "views": [
         "de_facto",
         "CN"
@@ -115,6 +120,7 @@
         "lon": 113.55,
         "zoom": 11
       },
+      "points": [],
       "views": [
         "de_facto",
         "CN"
@@ -135,6 +141,7 @@
         "lon": 76.0,
         "zoom": 6
       },
+      "points": [],
       "views": [
         "de_facto",
         "PK",
@@ -157,6 +164,7 @@
         "lon": 74.6,
         "zoom": 6
       },
+      "points": [],
       "views": [
         "de_facto",
         "IN",
@@ -181,6 +189,7 @@
         "lon": 73.7,
         "zoom": 7
       },
+      "points": [],
       "views": [
         "de_facto",
         "IN",
@@ -205,6 +214,7 @@
         "lon": 78.5,
         "zoom": 6
       },
+      "points": [],
       "views": [
         "de_facto",
         "IN",
@@ -227,6 +237,7 @@
         "lon": 77.1,
         "zoom": 8
       },
+      "points": [],
       "views": [
         "de_facto",
         "PK",
@@ -251,6 +262,7 @@
         "lon": 94.0,
         "zoom": 6
       },
+      "points": [],
       "views": [
         "de_facto",
         "CN",
@@ -273,6 +285,7 @@
         "lon": 80.9,
         "zoom": 9
       },
+      "points": [],
       "views": [
         "de_facto",
         "NP"
@@ -293,6 +306,7 @@
         "lon": 35.5,
         "zoom": 5
       },
+      "points": [],
       "views": [
         "de_facto",
         "RU",
@@ -315,6 +329,7 @@
         "lon": 20.9,
         "zoom": 8
       },
+      "points": [],
       "views": [
         "de_facto",
         "RU",
@@ -337,6 +352,7 @@
         "lon": 33.5,
         "zoom": 8
       },
+      "points": [],
       "views": [
         "de_facto",
         "TR",
@@ -359,6 +375,7 @@
         "lon": -13.0,
         "zoom": 5
       },
+      "points": [],
       "views": [
         "de_facto",
         "MA",
@@ -383,6 +400,7 @@
         "lon": 35.75,
         "zoom": 9
       },
+      "points": [],
       "views": [
         "de_facto",
         "US",
@@ -407,6 +425,7 @@
         "lon": 35.0,
         "zoom": 7
       },
+      "points": [],
       "views": [
         "de_facto",
         "PS",
@@ -431,6 +450,7 @@
         "lon": 35.2,
         "zoom": 7
       },
+      "points": [],
       "views": [
         "de_facto"
       ],
@@ -448,6 +468,7 @@
         "lon": 46.0,
         "zoom": 6
       },
+      "points": [],
       "views": [
         "de_facto",
         "IL",
@@ -470,6 +491,7 @@
         "lon": 29.4,
         "zoom": 8
       },
+      "points": [],
       "views": [
         "de_facto",
         "RU"
@@ -490,6 +512,7 @@
         "lon": 43.0,
         "zoom": 7
       },
+      "points": [],
       "views": [
         "de_facto",
         "RU"
@@ -510,6 +533,7 @@
         "lon": -59.5,
         "zoom": 6
       },
+      "points": [],
       "views": [
         "de_facto",
         "AR",
@@ -532,6 +556,7 @@
         "lon": -59.5,
         "zoom": 6
       },
+      "points": [],
       "views": [
         "de_facto"
       ],
@@ -549,6 +574,7 @@
         "lon": 34.5,
         "zoom": 7
       },
+      "points": [],
       "views": [
         "de_facto"
       ],
@@ -566,6 +592,7 @@
         "lon": 28.4,
         "zoom": 8
       },
+      "points": [],
       "views": [
         "de_facto",
         "RU",
@@ -588,6 +615,7 @@
         "lon": 35.4,
         "zoom": 8
       },
+      "points": [],
       "views": [
         "de_facto",
         "RU",
@@ -614,6 +642,7 @@
         "lon": 123.5,
         "zoom": 9
       },
+      "points": [],
       "views": [
         "de_facto",
         "CN",
@@ -638,6 +667,7 @@
         "lon": 131.87,
         "zoom": 12
       },
+      "points": [],
       "views": [
         "de_facto",
         "JP",
@@ -660,6 +690,7 @@
         "lon": 146.0,
         "zoom": 6
       },
+      "points": [],
       "views": [
         "de_facto",
         "JP",
@@ -682,6 +713,7 @@
         "lon": 114.0,
         "zoom": 5
       },
+      "points": [],
       "views": [
         "de_facto",
         "CN",
@@ -706,6 +738,7 @@
         "lon": 135.0,
         "zoom": 4
       },
+      "points": [],
       "views": [
         "de_facto",
         "JP",
@@ -728,6 +761,7 @@
         "lon": 51.5,
         "zoom": 5
       },
+      "points": [],
       "views": [
         "de_facto",
         "SA"
@@ -748,6 +782,7 @@
         "lon": -90.0,
         "zoom": 4
       },
+      "points": [],
       "views": [
         "de_facto",
         "US"
@@ -768,6 +803,7 @@
         "lon": -77.9,
         "zoom": 7
       },
+      "points": [],
       "views": [
         "de_facto",
         "US"
@@ -788,6 +824,7 @@
         "lon": 21.7,
         "zoom": 7
       },
+      "points": [],
       "views": [
         "de_facto"
       ],
@@ -805,6 +842,7 @@
         "lon": 15.5,
         "zoom": 6
       },
+      "points": [],
       "views": [
         "de_facto"
       ],
@@ -822,6 +860,7 @@
         "lon": 35.2,
         "zoom": 5
       },
+      "points": [],
       "views": [
         "de_facto"
       ],
@@ -839,6 +878,7 @@
         "lon": 31.5,
         "zoom": 8
       },
+      "points": [],
       "views": [
         "de_facto"
       ],
@@ -856,6 +896,7 @@
         "lon": 96.0,
         "zoom": 5
       },
+      "points": [],
       "views": [
         "de_facto"
       ],
@@ -873,6 +914,7 @@
         "lon": -5.5,
         "zoom": 6
       },
+      "points": [],
       "views": [
         "de_facto"
       ],
@@ -890,6 +932,7 @@
         "lon": 35.5,
         "zoom": 5
       },
+      "points": [],
       "views": [
         "de_facto",
         "RU",

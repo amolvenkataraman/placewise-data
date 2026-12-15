@@ -46,6 +46,30 @@ def front_matter(path: Path) -> dict:
     return yaml.safe_load(head)
 
 
+def point_list(raw) -> tuple[list[dict], list[str]]:
+    """The optional `points` ([{name, lat, lon}]) as index entries, and what is wrong with them."""
+    if raw is None:
+        return [], []
+    if not isinstance(raw, list) or not raw:
+        return [], [f"points {raw!r} must be a non-empty list of {{name, lat, lon}}"]
+    points, errors, names = [], [], set()
+    for p in raw:
+        try:
+            if not isinstance(p, dict) or set(p) != {"name", "lat", "lon"}:
+                raise ValueError
+            name, lat, lon = p["name"], float(p["lat"]), float(p["lon"])
+            if not (isinstance(name, str) and name.strip() and -90 <= lat <= 90 and -180 <= lon <= 180):
+                raise ValueError
+        except (TypeError, ValueError):
+            errors.append(f"point {p!r} must be {{name, lat, lon}} with a name and in range")
+            continue
+        if name in names:
+            errors.append(f"point name {name!r} is repeated")
+        names.add(name)
+        points.append({"name": name, "lat": lat, "lon": lon})
+    return points, errors
+
+
 def entry(path: Path) -> dict:
     fm = front_matter(path)
     errors = []
@@ -74,6 +98,8 @@ def entry(path: Path) -> dict:
             raise ValueError
     except (KeyError, TypeError, ValueError):
         errors.append(f"focus {focus!r} must be {{lat, lon, zoom}} in range")
+    points, bad = point_list(fm.get("points"))
+    errors += bad
     if errors:
         raise ValueError("; ".join(errors))
     return {
@@ -83,6 +109,7 @@ def entry(path: Path) -> dict:
         "file": f"decisions/{path.name}",
         "sandbox": SANDBOX.format(id=file_id),
         "focus": {"lat": lat, "lon": lon, "zoom": zoom},
+        "points": points,
         "views": views,
         "label": labels["de_facto"],
         "view_labels": {k: v for k, v in labels.items() if k != "de_facto"},
