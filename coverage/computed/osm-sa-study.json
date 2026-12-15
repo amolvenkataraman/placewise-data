@@ -1,0 +1,5393 @@
+{
+ "schema": 1,
+ "study": "amolvenkataraman/placewise-data#10",
+ "generator": "python -m packbuild.osm (placewise 0.1.0a2)",
+ "packs": {
+  "world": "2026.11.1",
+  "world-towns": "2026.11.1",
+  "usa": "2026.11.1",
+  "can": "2026.11.1",
+  "ind": "2026.11.1",
+  "chn-sa": "2026.12",
+  "hkg-sa": "2026.12",
+  "mac-sa": "2026.12",
+  "twn-sa": "2026.12",
+  "rus-sa": "2026.12",
+  "irn-sa": "2026.12",
+  "dza-sa": "2026.12",
+  "are-sa": "2026.12",
+  "isr-sa": "2026.12",
+  "pse-sa": "2026.12",
+  "jor-sa": "2026.12",
+  "geo-sa": "2026.12",
+  "alb-sa": "2026.12",
+  "kos-sa": "2026.12",
+  "nic-sa": "2026.12",
+  "tkm-sa": "2026.12",
+  "mar-sa": "2026.12",
+  "cub-sa": "2026.12",
+  "tjk-sa": "2026.12",
+  "kor-sa": "2026.12",
+  "bra-sa": "2026.12",
+  "mex-sa": "2026.12",
+  "usa-sa": "2026.12",
+  "can-sa": "2026.12",
+  "ind-sa": "2026.12",
+  "jpn-sa": "2026.12",
+  "deu-sa": "2026.12",
+  "fra-sa": "2026.12",
+  "chn-attr": "2026.12",
+  "pse-attr": "2026.12",
+  "mar-attr": "2026.12",
+  "cub-attr": "2026.12",
+  "tjk-attr": "2026.12",
+  "kor-attr": "2026.12",
+  "bra-attr": "2026.12",
+  "mex-attr": "2026.12",
+  "jpn-attr": "2026.12",
+  "deu-attr": "2026.12",
+  "fra-attr": "2026.12"
+ },
+ "inputs": {
+  "population": {
+   "source": "ghsl-pop",
+   "file": "GHS_POP_E2020_GLOBE_R2023A_54009_1000_V1_0.zip",
+   "sha256": "846c03076da12d9d998e6b9946a0774ca134ea76b0731d11483058a7f9185bbf",
+   "size": 322293568,
+   "credit": "© European Union, 1995-2026, GHSL (JRC), CC BY 4.0; Schiavina M., Freire S., MacManus K. (2023): GHS-POP R2023A, doi:10.2905/2FF68A52-5B5B-4A22-8F40-C41DA8332CFE",
+   "licence": "CC-BY-4.0",
+   "changes": "summed into square blocks placed at their centres; only per-country population and land totals and coverage shares are published, no grid values"
+  },
+  "openstreetmap": [
+   {
+    "download": "alb",
+    "file": "alb/albania-latest.osm.pbf",
+    "url": "https://download.geofabrik.de/europe/albania-latest.osm.pbf",
+    "retrieved": "2026-12-15",
+    "size": 54763857,
+    "sha256": "c5045f9f267bb12eac126527b72ec1f7cd91702ef8dc5ac171ba1ea61dcb8430"
+   },
+   {
+    "download": "are",
+    "file": "are/united_arab_emirates.osm.pbf",
+    "url": "https://download.openstreetmap.fr/extracts/asia/united_arab_emirates.osm.pbf",
+    "retrieved": "2026-12-15",
+    "size": 88341229,
+    "sha256": "8853e005de563ab2422d2ad932717a1631d2ac51bf03257b1bfe81588beeb9ff"
+   },
+   {
+    "download": "bra",
+    "file": "bra/brazil.osm.pbf",
+    "url": "https://download.openstreetmap.fr/extracts/south-america/brazil.osm.pbf",
+    "retrieved": "2026-12-15",
+    "size": 2360038515,
+    "sha256": "88f9178c86ea7e122d500d952d7c47525c9ecdd084f385cf77592a7695b8a445"
+   },
+   {
+    "download": "can",
+    "file": "can/canada.osm.pbf",
+    "url": "https://download.openstreetmap.fr/extracts/north-america/canada.osm.pbf",
+    "retrieved": "2026-12-15",
+    "size": 6648228660,
+    "sha256": "72201ba5835fcd75ef2452cec4ac5e65719b233ddf497cae30b2c953f4a78755"
+   },
+   {
+    "download": "chn",
+    "file": "chn/china.osm.pbf",
+    "url": "https://download.openstreetmap.fr/extracts/asia/china.osm.pbf",
+    "retrieved": "2026-12-15",
+    "size": 1820084763,
+    "sha256": "4fb1684267bdb73b9b987c3ac9bb677ed3c7eb45f32154151aa30db37f3a80e0"
+   },
+   {
+    "download": "cub",
+    "file": "cub/cuba-latest.osm.pbf",
+    "url": "https://download.geofabrik.de/central-america/cuba-latest.osm.pbf",
+    "retrieved": "2026-12-15",
+    "size": 63688373,
+    "sha256": "e61f6de8e3937f65493cce083993633a3faac1877900ee16051a1cd10e88b031"
+   },
+   {
+    "download": "deu",
+    "file": "deu/germany.osm.pbf",
+    "url": "https://download.openstreetmap.fr/extracts/europe/germany.osm.pbf",
+    "retrieved": "2026-12-15",
+    "size": 5958611581,
+    "sha256": "457d6fa21c9d39505850718f0d75ae1ad29af9be28efd8ce5a0fb4a3868b8645"
+   },
+   {
+    "download": "dza",
+    "file": "dza/algeria.osm.pbf",
+    "url": "https://download.openstreetmap.fr/extracts/africa/algeria.osm.pbf",
+    "retrieved": "2026-12-15",
+    "size": 327289520,
+    "sha256": "c2acbccf72a7ae9bc0133c9ee8e796a309fd454e8fa7642dcfbb5ebbcc24b551"
+   },
+   {
+    "download": "fra",
+    "file": "fra/france.osm.pbf",
+    "url": "https://download.openstreetmap.fr/extracts/europe/france.osm.pbf",
+    "retrieved": "2026-12-15",
+    "size": 5918655579,
+    "sha256": "9fb7eeed1cb5f7ab9c3801b0804524c6f49bff5dcbaa043d222cadc229b3faa1"
+   },
+   {
+    "download": "geo",
+    "file": "geo/georgia.osm.pbf",
+    "url": "https://download.openstreetmap.fr/extracts/asia/georgia.osm.pbf",
+    "retrieved": "2026-12-15",
+    "size": 115373074,
+    "sha256": "ab0b44ae4a2c9b1d930a387d9765651cd17a2e595c6f3f980c59255ea5ebea28"
+   },
+   {
+    "download": "hkg",
+    "file": "hkg/hong_kong.osm.pbf",
+    "url": "https://download.openstreetmap.fr/extracts/asia/china/hong_kong.osm.pbf",
+    "retrieved": "2026-12-15",
+    "size": 44176279,
+    "sha256": "688dc8cb73f8cc5dcf131306f003a04570d5282b57ef0e891901258c30e713d2"
+   },
+   {
+    "download": "ind",
+    "file": "ind/india.osm.pbf",
+    "url": "https://download.openstreetmap.fr/extracts/asia/india.osm.pbf",
+    "retrieved": "2026-12-15",
+    "size": 1988402132,
+    "sha256": "7938e8205c75e9cf74913ca1fc1d5f95b420edfae9cb0409088c3d8184e21721"
+   },
+   {
+    "download": "irn",
+    "file": "irn/iran-latest.osm.pbf",
+    "url": "https://download.geofabrik.de/asia/iran-latest.osm.pbf",
+    "retrieved": "2026-12-15",
+    "size": 230554799,
+    "sha256": "c44b4cead44d8fd471472e44f06c9711fc02a47ea0466290cd68c7c9c3e559da"
+   },
+   {
+    "download": "isr_pse",
+    "file": "isr_pse/israel_and_palestine.osm.pbf",
+    "url": "https://download.openstreetmap.fr/extracts/asia/israel_and_palestine.osm.pbf",
+    "retrieved": "2026-12-15",
+    "size": 154296280,
+    "sha256": "7ec4ae4a4b4e0eaf409eaa9c71debe03fd86eaa895eac5024fcef43970cb66dc"
+   },
+   {
+    "download": "jor",
+    "file": "jor/jordan-latest.osm.pbf",
+    "url": "https://download.geofabrik.de/asia/jordan-latest.osm.pbf",
+    "retrieved": "2026-12-15",
+    "size": 32001829,
+    "sha256": "9a20a2830246fbe138196fe63df13d6d31c5379e972b61a18619faf7579687f7"
+   },
+   {
+    "download": "jpn",
+    "file": "jpn/japan.osm.pbf",
+    "url": "https://download.openstreetmap.fr/extracts/asia/japan.osm.pbf",
+    "retrieved": "2026-12-15",
+    "size": 2909397567,
+    "sha256": "c280f694a17bda3b27a5834fd91be21a32931c4731c96f190bae12b1ee8f6d64"
+   },
+   {
+    "download": "kor",
+    "file": "kor/south-korea-latest.osm.pbf",
+    "url": "https://download.geofabrik.de/asia/south-korea-latest.osm.pbf",
+    "retrieved": "2026-12-15",
+    "size": 294184832,
+    "sha256": "0d86b774da1f7847977c7499ef9d01450e8742e12022f75070e77b997612acbf"
+   },
+   {
+    "download": "kos",
+    "file": "kos/kosovo-latest.osm.pbf",
+    "url": "https://download.geofabrik.de/europe/kosovo-latest.osm.pbf",
+    "retrieved": "2026-12-15",
+    "size": 30945278,
+    "sha256": "73ed3df5835ccb3e372a9b0c53999321ee5bf3a147949b941965aae3457bbfd9"
+   },
+   {
+    "download": "mac",
+    "file": "mac/macau.osm.pbf",
+    "url": "https://download.openstreetmap.fr/extracts/asia/china/macau.osm.pbf",
+    "retrieved": "2026-12-15",
+    "size": 3662818,
+    "sha256": "d8668b20ebe33a283077522c9ac8aaa3c142ae0851eecd4d46484ed3f19caeb7"
+   },
+   {
+    "download": "mar",
+    "file": "mar/morocco.osm.pbf",
+    "url": "https://download.openstreetmap.fr/extracts/africa/morocco.osm.pbf",
+    "retrieved": "2026-12-15",
+    "size": 277788125,
+    "sha256": "cef59ee3754be9093f8612ff9e77227d62ea9fd706bf8c6594543b4e4e7e9397"
+   },
+   {
+    "download": "mex",
+    "file": "mex/mexico.osm.pbf",
+    "url": "https://download.openstreetmap.fr/extracts/north-america/mexico.osm.pbf",
+    "retrieved": "2026-12-15",
+    "size": 761405038,
+    "sha256": "f933ec8d38951d863f16c22fd6e7e336c441be4d46ccae479bd5f978225ce6ba"
+   },
+   {
+    "download": "nic",
+    "file": "nic/nicaragua.osm.pbf",
+    "url": "https://download.openstreetmap.fr/extracts/central-america/nicaragua.osm.pbf",
+    "retrieved": "2026-12-15",
+    "size": 67981743,
+    "sha256": "5cc14db969df787014e184fdc83def0f25b05eb4f4316148a55816aceb2ef1c2"
+   },
+   {
+    "download": "rus",
+    "file": "rus/russia.osm.pbf",
+    "url": "https://download.openstreetmap.fr/extracts/russia.osm.pbf",
+    "retrieved": "2026-12-15",
+    "size": 4676608097,
+    "sha256": "fe751b6790b5f7236a7ba69d117909083c9564d538d93ad923eb6c961cbf9a95"
+   },
+   {
+    "download": "tjk",
+    "file": "tjk/tajikistan-latest.osm.pbf",
+    "url": "https://download.geofabrik.de/asia/tajikistan-latest.osm.pbf",
+    "retrieved": "2026-12-15",
+    "size": 48795848,
+    "sha256": "9793b27180eecb2db34881030f7c259515e12598305d146d5257dccb9ad867f4"
+   },
+   {
+    "download": "tkm",
+    "file": "tkm/turkmenistan-latest.osm.pbf",
+    "url": "https://download.geofabrik.de/asia/turkmenistan-latest.osm.pbf",
+    "retrieved": "2026-12-15",
+    "size": 25254503,
+    "sha256": "2cf7dcc50eaa49c37c807800042676f6264b63df714f957fd52c16e15cd3e84c"
+   },
+   {
+    "download": "twn",
+    "file": "twn/taiwan-latest.osm.pbf",
+    "url": "https://download.geofabrik.de/asia/taiwan-latest.osm.pbf",
+    "retrieved": "2026-12-15",
+    "size": 334682648,
+    "sha256": "2f2a4e33350f2a802d136758198cef18b9e07a7f10bc373a20775addc9bf2370"
+   },
+   {
+    "download": "usa_midwest",
+    "file": "usa_midwest/us-midwest.osm.pbf",
+    "url": "https://download.openstreetmap.fr/extracts/north-america/us-midwest.osm.pbf",
+    "retrieved": "2026-12-15",
+    "size": 2826409098,
+    "sha256": "c5f81c1344a044cae0f213ca7da1c9870b65c8c684c338963ce52d62272ba242"
+   },
+   {
+    "download": "usa_northeast",
+    "file": "usa_northeast/us-northeast.osm.pbf",
+    "url": "https://download.openstreetmap.fr/extracts/north-america/us-northeast.osm.pbf",
+    "retrieved": "2026-12-15",
+    "size": 2007111180,
+    "sha256": "51677016666a42ff1b8306c58afdff48bb8fb86eed399cb8ea78669caeac0829"
+   },
+   {
+    "download": "usa_south",
+    "file": "usa_south/us-south.osm.pbf",
+    "url": "https://download.openstreetmap.fr/extracts/north-america/us-south.osm.pbf",
+    "retrieved": "2026-12-15",
+    "size": 4635720124,
+    "sha256": "634cb4db7ac3bd90c70ee37b5ebb7238a056b66815f31c75325fb15c907c7320"
+   },
+   {
+    "download": "usa_west",
+    "file": "usa_west/us-west.osm.pbf",
+    "url": "https://download.openstreetmap.fr/extracts/north-america/us-west.osm.pbf",
+    "retrieved": "2026-12-15",
+    "size": 3802789310,
+    "sha256": "684d352aa9eb85acd024aa7648a35601075818dda6ce5e55855a7c62f3939cd5"
+   }
+  ],
+  "languages": {
+   "dataset": "placewise-data datasets/languages",
+   "sha256": "9d82dc081e71698274e86cd990f68b111849512e67fefce42c7faeec5abc6d4f",
+   "licence": "CC-BY-4.0"
+  }
+ },
+ "grid": {
+  "block": 2,
+  "cells": 28626429
+ },
+ "definitions": {
+  "shares": "packbuild/coverage/metrics.py: population_share and area_share, [population, land] per key",
+  "keys": "<class>:<layer><level>:<language>; classes below; `*` any feature, `local` named in the place's local-use list (placewise-data's language policy: its admin-1's list, else its country's; OpenStreetMap's name=* counts as local, its name:en as English), `en` in English",
+  "gain": "**Gain** of OpenStreetMap at a level L in country C, over a baseline class B (`attr`: publishable\ntoday; `attr+blocked`: also the publish-blocked attribution-only inputs, were they signed off):",
+  "agreement": "each reference unit paired with the OpenStreetMap unit holding most of its people, when that unit's people are likewise mostly in it (mutual best match); G (metrics.Agreement) is the share of the reference's population, land and cells whose OpenStreetMap unit is their reference unit's partner; matched_names_equal compares the paired units' local names (NFKC, case-folded)",
+  "locality_reach_km": {
+   "city": 10.0,
+   "town": 5.0,
+   "village": 2.0,
+   "hamlet": 1.0
+  },
+  "levels": "packbuild/osm/levels.py"
+ },
+ "classes": {
+  "attr": "attribution-only sources publishable today",
+  "blocked": "attribution-only sources whose inputs are publish-blocked (sources.lock.json): COD-AB's CHN, CUB, MAR and TJK, and the ind pack (LGD)",
+  "osm": "OpenStreetMap (ODbL), the <alpha3>-sa study packs",
+  "attr+osm": "attr or osm",
+  "attr+blocked": "attr or blocked",
+  "all": "attr, blocked or osm"
+ },
+ "countries": {
+  "CN": {
+   "population": 1425067562,
+   "land_km2": 9459975.0,
+   "shares": {
+    "attr:admin2:*": [0.0, 0.0],
+    "attr:admin2:local": [0.0, 0.0],
+    "attr:admin2:en": [0.0, 0.0],
+    "attr:admin3:*": [0.0, 0.0],
+    "attr:admin3:local": [0.0, 0.0],
+    "attr:admin3:en": [0.0, 0.0],
+    "attr:locality:*": [0.925387, 0.444415],
+    "attr:locality:local": [0.000206, 8.4e-05],
+    "attr:locality:en": [0.925387, 0.444415],
+    "blocked:admin2:*": [0.987667, 0.986694],
+    "blocked:admin2:local": [0.0, 0.0],
+    "blocked:admin2:en": [0.987667, 0.986694],
+    "blocked:admin3:*": [0.0, 0.0],
+    "blocked:admin3:local": [0.0, 0.0],
+    "blocked:admin3:en": [0.0, 0.0],
+    "blocked:locality:*": [0.0, 0.0],
+    "blocked:locality:local": [0.0, 0.0],
+    "blocked:locality:en": [0.0, 0.0],
+    "osm:admin2:*": [0.977653, 0.985301],
+    "osm:admin2:local": [0.977653, 0.985301],
+    "osm:admin2:en": [0.977608, 0.985112],
+    "osm:admin3:*": [0.964658, 0.983019],
+    "osm:admin3:local": [0.964658, 0.983019],
+    "osm:admin3:en": [0.962966, 0.981849],
+    "osm:locality:*": [0.839981, 0.270767],
+    "osm:locality:local": [0.827346, 0.259776],
+    "osm:locality:en": [0.612929, 0.188369],
+    "attr+osm:admin2:*": [0.977653, 0.985301],
+    "attr+osm:admin2:local": [0.977653, 0.985301],
+    "attr+osm:admin2:en": [0.977608, 0.985112],
+    "attr+osm:admin3:*": [0.964658, 0.983019],
+    "attr+osm:admin3:local": [0.964658, 0.983019],
+    "attr+osm:admin3:en": [0.962966, 0.981849],
+    "attr+osm:locality:*": [0.983127, 0.502835],
+    "attr+osm:locality:local": [0.82742, 0.259849],
+    "attr+osm:locality:en": [0.967749, 0.484989],
+    "attr+blocked:admin2:*": [0.987667, 0.986694],
+    "attr+blocked:admin2:local": [0.0, 0.0],
+    "attr+blocked:admin2:en": [0.987667, 0.986694],
+    "attr+blocked:admin3:*": [0.0, 0.0],
+    "attr+blocked:admin3:local": [0.0, 0.0],
+    "attr+blocked:admin3:en": [0.0, 0.0],
+    "attr+blocked:locality:*": [0.925387, 0.444415],
+    "attr+blocked:locality:local": [0.000206, 8.4e-05],
+    "attr+blocked:locality:en": [0.925387, 0.444415],
+    "all:admin2:*": [0.997943, 0.996603],
+    "all:admin2:local": [0.977653, 0.985301],
+    "all:admin2:en": [0.997898, 0.99642],
+    "all:admin3:*": [0.964658, 0.983019],
+    "all:admin3:local": [0.964658, 0.983019],
+    "all:admin3:en": [0.962966, 0.981849],
+    "all:locality:*": [0.983127, 0.502835],
+    "all:locality:local": [0.82742, 0.259849],
+    "all:locality:en": [0.967749, 0.484989]
+   },
+   "osm_levels": {
+    "4:*": [0.798751, 0.810551],
+    "4:local": [0.798751, 0.810551],
+    "5:*": [0.872857, 0.906662],
+    "5:local": [0.872857, 0.906662],
+    "6:*": [0.96468, 0.983157],
+    "6:local": [0.96468, 0.983157],
+    "7:*": [0.019256, 0.00705],
+    "7:local": [0.019256, 0.00705],
+    "8:*": [0.576799, 0.603965],
+    "8:local": [0.576763, 0.603763],
+    "9:*": [0.00521, 0.002128],
+    "9:local": [0.00521, 0.002128],
+    "sub:*": [0.994169, 0.994769],
+    "sub:local": [0.994169, 0.994769]
+   },
+   "alpha3": "chn",
+   "group": "china family",
+   "downloads": [
+    "chn"
+   ],
+   "osm_admin_levels": {
+    "4": 25,
+    "5": 320,
+    "6": 2820,
+    "7": 159,
+    "8": 20959,
+    "9": 340
+   }
+  },
+  "HK": {
+   "population": 7652362,
+   "land_km2": 2754.0,
+   "shares": {
+    "attr:admin2:*": [0.0, 0.0],
+    "attr:admin2:local": [0.0, 0.0],
+    "attr:admin2:en": [0.0, 0.0],
+    "attr:admin3:*": [0.0, 0.0],
+    "attr:admin3:local": [0.0, 0.0],
+    "attr:admin3:en": [0.0, 0.0],
+    "attr:locality:*": [1.0, 1.0],
+    "attr:locality:local": [0.986944, 0.960421],
+    "attr:locality:en": [1.0, 1.0],
+    "blocked:admin2:*": [0.014012, 0.004357],
+    "blocked:admin2:local": [0.0, 0.0],
+    "blocked:admin2:en": [0.014012, 0.004357],
+    "blocked:admin3:*": [0.0, 0.0],
+    "blocked:admin3:local": [0.0, 0.0],
+    "blocked:admin3:en": [0.0, 0.0],
+    "blocked:locality:*": [0.0, 0.0],
+    "blocked:locality:local": [0.0, 0.0],
+    "blocked:locality:en": [0.0, 0.0],
+    "osm:admin2:*": [0.996205, 0.998548],
+    "osm:admin2:local": [0.996205, 0.998548],
+    "osm:admin2:en": [0.996205, 0.998548],
+    "osm:admin3:*": [0.013208, 0.167393],
+    "osm:admin3:local": [0.013208, 0.167393],
+    "osm:admin3:en": [0.013208, 0.167393],
+    "osm:locality:*": [0.754407, 0.384895],
+    "osm:locality:local": [0.754407, 0.384895],
+    "osm:locality:en": [0.754111, 0.379085],
+    "attr+osm:admin2:*": [0.996205, 0.998548],
+    "attr+osm:admin2:local": [0.996205, 0.998548],
+    "attr+osm:admin2:en": [0.996205, 0.998548],
+    "attr+osm:admin3:*": [0.013208, 0.167393],
+    "attr+osm:admin3:local": [0.013208, 0.167393],
+    "attr+osm:admin3:en": [0.013208, 0.167393],
+    "attr+osm:locality:*": [1.0, 1.0],
+    "attr+osm:locality:local": [0.993403, 0.970588],
+    "attr+osm:locality:en": [1.0, 1.0],
+    "attr+blocked:admin2:*": [0.014012, 0.004357],
+    "attr+blocked:admin2:local": [0.0, 0.0],
+    "attr+blocked:admin2:en": [0.014012, 0.004357],
+    "attr+blocked:admin3:*": [0.0, 0.0],
+    "attr+blocked:admin3:local": [0.0, 0.0],
+    "attr+blocked:admin3:en": [0.0, 0.0],
+    "attr+blocked:locality:*": [1.0, 1.0],
+    "attr+blocked:locality:local": [0.986944, 0.960421],
+    "attr+blocked:locality:en": [1.0, 1.0],
+    "all:admin2:*": [1.0, 1.0],
+    "all:admin2:local": [0.996205, 0.998548],
+    "all:admin2:en": [1.0, 1.0],
+    "all:admin3:*": [0.013208, 0.167393],
+    "all:admin3:local": [0.013208, 0.167393],
+    "all:admin3:en": [0.013208, 0.167393],
+    "all:locality:*": [1.0, 1.0],
+    "all:locality:local": [0.993403, 0.970588],
+    "all:locality:en": [1.0, 1.0]
+   },
+   "osm_levels": {
+    "4:*": [1.0, 1.0],
+    "4:local": [1.0, 1.0],
+    "5:*": [1.0, 1.0],
+    "5:local": [1.0, 1.0],
+    "6:*": [0.996205, 0.998548],
+    "6:local": [0.996205, 0.998548],
+    "7:*": [0.013934, 0.199346],
+    "7:local": [0.013934, 0.199346],
+    "8:*": [0.091306, 0.189179],
+    "8:local": [0.091306, 0.189179],
+    "9:*": [0.001633, 0.007262],
+    "9:local": [0.001633, 0.007262],
+    "sub:*": [1.0, 1.0],
+    "sub:local": [1.0, 1.0]
+   },
+   "alpha3": "hkg",
+   "group": "china family",
+   "downloads": [
+    "hkg",
+    "chn"
+   ],
+   "osm_admin_levels": {
+    "4": 1,
+    "5": 4,
+    "6": 18,
+    "7": 1,
+    "8": 6,
+    "9": 2
+   }
+  },
+  "MO": {
+   "population": 687217,
+   "land_km2": 193.0,
+   "shares": {
+    "attr:admin2:*": [0.0, 0.0],
+    "attr:admin2:local": [0.0, 0.0],
+    "attr:admin2:en": [0.0, 0.0],
+    "attr:admin3:*": [0.0, 0.0],
+    "attr:admin3:local": [0.0, 0.0],
+    "attr:admin3:en": [0.0, 0.0],
+    "attr:locality:*": [1.0, 1.0],
+    "attr:locality:local": [0.0, 0.0],
+    "attr:locality:en": [1.0, 1.0],
+    "blocked:admin2:*": [0.0, 0.0],
+    "blocked:admin2:local": [0.0, 0.0],
+    "blocked:admin2:en": [0.0, 0.0],
+    "blocked:admin3:*": [0.0, 0.0],
+    "blocked:admin3:local": [0.0, 0.0],
+    "blocked:admin3:en": [0.0, 0.0],
+    "blocked:locality:*": [0.0, 0.0],
+    "blocked:locality:local": [0.0, 0.0],
+    "blocked:locality:en": [0.0, 0.0],
+    "osm:admin2:*": [0.990693, 0.647668],
+    "osm:admin2:local": [0.990693, 0.647668],
+    "osm:admin2:en": [0.531766, 0.544041],
+    "osm:admin3:*": [0.10964, 0.502591],
+    "osm:admin3:local": [0.10964, 0.502591],
+    "osm:admin3:en": [0.10964, 0.502591],
+    "osm:locality:*": [0.797161, 0.352332],
+    "osm:locality:local": [0.797161, 0.352332],
+    "osm:locality:en": [0.789726, 0.26943],
+    "attr+osm:admin2:*": [0.990693, 0.647668],
+    "attr+osm:admin2:local": [0.990693, 0.647668],
+    "attr+osm:admin2:en": [0.531766, 0.544041],
+    "attr+osm:admin3:*": [0.10964, 0.502591],
+    "attr+osm:admin3:local": [0.10964, 0.502591],
+    "attr+osm:admin3:en": [0.10964, 0.502591],
+    "attr+osm:locality:*": [1.0, 1.0],
+    "attr+osm:locality:local": [0.797161, 0.352332],
+    "attr+osm:locality:en": [1.0, 1.0],
+    "attr+blocked:admin2:*": [0.0, 0.0],
+    "attr+blocked:admin2:local": [0.0, 0.0],
+    "attr+blocked:admin2:en": [0.0, 0.0],
+    "attr+blocked:admin3:*": [0.0, 0.0],
+    "attr+blocked:admin3:local": [0.0, 0.0],
+    "attr+blocked:admin3:en": [0.0, 0.0],
+    "attr+blocked:locality:*": [1.0, 1.0],
+    "attr+blocked:locality:local": [0.0, 0.0],
+    "attr+blocked:locality:en": [1.0, 1.0],
+    "all:admin2:*": [0.990693, 0.647668],
+    "all:admin2:local": [0.990693, 0.647668],
+    "all:admin2:en": [0.531766, 0.544041],
+    "all:admin3:*": [0.10964, 0.502591],
+    "all:admin3:local": [0.10964, 0.502591],
+    "all:admin3:en": [0.10964, 0.502591],
+    "all:locality:*": [1.0, 1.0],
+    "all:locality:local": [0.797161, 0.352332],
+    "all:locality:en": [1.0, 1.0]
+   },
+   "osm_levels": {
+    "4:*": [0.10964, 0.502591],
+    "4:local": [0.10964, 0.502591],
+    "5:*": [0.181263, 0.544041],
+    "5:local": [0.181263, 0.544041],
+    "6:*": [0.990693, 0.647668],
+    "6:local": [0.990693, 0.647668],
+    "7:*": [0.10037, 0.42487],
+    "7:local": [0.10037, 0.42487],
+    "8:*": [0.106174, 0.445596],
+    "8:local": [0.106174, 0.445596],
+    "sub:*": [0.990693, 0.647668],
+    "sub:local": [0.990693, 0.647668]
+   },
+   "alpha3": "mac",
+   "group": "china family",
+   "downloads": [
+    "mac",
+    "chn"
+   ],
+   "osm_admin_levels": {
+    "5": 2,
+    "6": 8
+   }
+  },
+  "TW": {
+   "population": 23806915,
+   "land_km2": 41952.0,
+   "shares": {
+    "attr:admin2:*": [0.0, 0.0],
+    "attr:admin2:local": [0.0, 0.0],
+    "attr:admin2:en": [0.0, 0.0],
+    "attr:admin3:*": [0.0, 0.0],
+    "attr:admin3:local": [0.0, 0.0],
+    "attr:admin3:en": [0.0, 0.0],
+    "attr:locality:*": [0.99726, 0.809544],
+    "attr:locality:local": [0.0, 0.0],
+    "attr:locality:en": [0.99726, 0.809544],
+    "blocked:admin2:*": [0.0, 0.0],
+    "blocked:admin2:local": [0.0, 0.0],
+    "blocked:admin2:en": [0.0, 0.0],
+    "blocked:admin3:*": [0.0, 0.0],
+    "blocked:admin3:local": [0.0, 0.0],
+    "blocked:admin3:en": [0.0, 0.0],
+    "blocked:locality:*": [0.0, 0.0],
+    "blocked:locality:local": [0.0, 0.0],
+    "blocked:locality:en": [0.0, 0.0],
+    "osm:admin2:*": [0.766144, 0.270309],
+    "osm:admin2:local": [0.766144, 0.270309],
+    "osm:admin2:en": [0.766144, 0.270309],
+    "osm:admin3:*": [0.981403, 0.878194],
+    "osm:admin3:local": [0.981403, 0.878194],
+    "osm:admin3:en": [0.981403, 0.878194],
+    "osm:locality:*": [0.928701, 0.474876],
+    "osm:locality:local": [0.928626, 0.474685],
+    "osm:locality:en": [0.678083, 0.418812],
+    "attr+osm:admin2:*": [0.766144, 0.270309],
+    "attr+osm:admin2:local": [0.766144, 0.270309],
+    "attr+osm:admin2:en": [0.766144, 0.270309],
+    "attr+osm:admin3:*": [0.981403, 0.878194],
+    "attr+osm:admin3:local": [0.981403, 0.878194],
+    "attr+osm:admin3:en": [0.981403, 0.878194],
+    "attr+osm:locality:*": [0.999558, 0.836051],
+    "attr+osm:locality:local": [0.928626, 0.474685],
+    "attr+osm:locality:en": [0.998927, 0.833],
+    "attr+blocked:admin2:*": [0.0, 0.0],
+    "attr+blocked:admin2:local": [0.0, 0.0],
+    "attr+blocked:admin2:en": [0.0, 0.0],
+    "attr+blocked:admin3:*": [0.0, 0.0],
+    "attr+blocked:admin3:local": [0.0, 0.0],
+    "attr+blocked:admin3:en": [0.0, 0.0],
+    "attr+blocked:locality:*": [0.99726, 0.809544],
+    "attr+blocked:locality:local": [0.0, 0.0],
+    "attr+blocked:locality:en": [0.99726, 0.809544],
+    "all:admin2:*": [0.766144, 0.270309],
+    "all:admin2:local": [0.766144, 0.270309],
+    "all:admin2:en": [0.766144, 0.270309],
+    "all:admin3:*": [0.981403, 0.878194],
+    "all:admin3:local": [0.981403, 0.878194],
+    "all:admin3:en": [0.981403, 0.878194],
+    "all:locality:*": [0.999558, 0.836051],
+    "all:locality:local": [0.928626, 0.474685],
+    "all:locality:en": [0.998927, 0.833]
+   },
+   "osm_levels": {
+    "4:*": [0.876453, 0.815527],
+    "4:local": [0.876453, 0.815527],
+    "6:*": [0.0, 0.000191],
+    "6:local": [0.0, 0.000191],
+    "7:*": [0.766144, 0.270118],
+    "7:local": [0.766144, 0.270118],
+    "8:*": [0.225192, 0.610078],
+    "8:local": [0.225192, 0.610078],
+    "9:*": [0.981403, 0.878003],
+    "9:local": [0.981403, 0.878003],
+    "sub:*": [0.991352, 0.880292],
+    "sub:local": [0.991352, 0.880292]
+   },
+   "alpha3": "twn",
+   "group": "china family",
+   "downloads": [
+    "twn"
+   ],
+   "osm_admin_levels": {
+    "4": 20,
+    "7": 169,
+    "8": 192,
+    "9": 7744
+   }
+  },
+  "RU": {
+   "population": 148077559,
+   "land_km2": 17161715.0,
+   "shares": {
+    "attr:admin2:*": [6e-05, 0.000291],
+    "attr:admin2:local": [6e-05, 0.000291],
+    "attr:admin2:en": [0.0, 0.0],
+    "attr:admin3:*": [0.0, 0.0],
+    "attr:admin3:local": [0.0, 0.0],
+    "attr:admin3:en": [0.0, 0.0],
+    "attr:locality:*": [0.986376, 0.270292],
+    "attr:locality:local": [0.0, 0.0],
+    "attr:locality:en": [0.986376, 0.270292],
+    "blocked:admin2:*": [0.000655, 0.000144],
+    "blocked:admin2:local": [0.0, 0.0],
+    "blocked:admin2:en": [0.000655, 0.000144],
+    "blocked:admin3:*": [0.0, 0.0],
+    "blocked:admin3:local": [0.0, 0.0],
+    "blocked:admin3:en": [0.0, 0.0],
+    "blocked:locality:*": [0.0, 0.0],
+    "blocked:locality:local": [0.0, 0.0],
+    "blocked:locality:en": [0.0, 0.0],
+    "osm:admin2:*": [0.995597, 0.99313],
+    "osm:admin2:local": [0.995597, 0.99313],
+    "osm:admin2:en": [0.752523, 0.832669],
+    "osm:admin3:*": [0.355397, 0.338664],
+    "osm:admin3:local": [0.355397, 0.338664],
+    "osm:admin3:en": [0.09153, 0.006398],
+    "osm:locality:*": [0.738991, 0.043566],
+    "osm:locality:local": [0.73899, 0.043564],
+    "osm:locality:en": [0.584067, 0.015471],
+    "attr+osm:admin2:*": [0.995597, 0.99313],
+    "attr+osm:admin2:local": [0.995597, 0.99313],
+    "attr+osm:admin2:en": [0.752523, 0.832669],
+    "attr+osm:admin3:*": [0.355397, 0.338664],
+    "attr+osm:admin3:local": [0.355397, 0.338664],
+    "attr+osm:admin3:en": [0.09153, 0.006398],
+    "attr+osm:locality:*": [0.996224, 0.274212],
+    "attr+osm:locality:local": [0.73899, 0.043564],
+    "attr+osm:locality:en": [0.989926, 0.271384],
+    "attr+blocked:admin2:*": [0.000715, 0.000435],
+    "attr+blocked:admin2:local": [6e-05, 0.000291],
+    "attr+blocked:admin2:en": [0.000655, 0.000144],
+    "attr+blocked:admin3:*": [0.0, 0.0],
+    "attr+blocked:admin3:local": [0.0, 0.0],
+    "attr+blocked:admin3:en": [0.0, 0.0],
+    "attr+blocked:locality:*": [0.986376, 0.270292],
+    "attr+blocked:locality:local": [0.0, 0.0],
+    "attr+blocked:locality:en": [0.986376, 0.270292],
+    "all:admin2:*": [0.995597, 0.99313],
+    "all:admin2:local": [0.995597, 0.99313],
+    "all:admin2:en": [0.752526, 0.832669],
+    "all:admin3:*": [0.355397, 0.338664],
+    "all:admin3:local": [0.355397, 0.338664],
+    "all:admin3:en": [0.09153, 0.006398],
+    "all:locality:*": [0.996224, 0.274212],
+    "all:locality:local": [0.73899, 0.043564],
+    "all:locality:en": [0.989926, 0.271384]
+   },
+   "osm_levels": {
+    "4:*": [0.995386, 0.915926],
+    "4:local": [0.995386, 0.915926],
+    "5:*": [0.147496, 0.033799],
+    "5:local": [0.147496, 0.033799],
+    "6:*": [0.870301, 0.99205],
+    "6:local": [0.870301, 0.99205],
+    "7:*": [5.4e-05, 2.9e-05],
+    "7:local": [5.4e-05, 2.9e-05],
+    "8:*": [0.355324, 0.338611],
+    "8:local": [0.355324, 0.338609],
+    "9:*": [0.25892, 0.002675],
+    "9:local": [0.25892, 0.002675],
+    "sub:*": [0.9956, 0.993133],
+    "sub:local": [0.9956, 0.993133]
+   },
+   "alpha3": "rus",
+   "group": "no licensable admin 2",
+   "downloads": [
+    "rus"
+   ],
+   "osm_admin_levels": {
+    "4": 85,
+    "5": 43,
+    "6": 2302,
+    "7": 1,
+    "8": 11441,
+    "9": 406
+   }
+  },
+  "IR": {
+   "population": 87215342,
+   "land_km2": 1640044.0,
+   "shares": {
+    "attr:admin2:*": [0.0, 0.0],
+    "attr:admin2:local": [0.0, 0.0],
+    "attr:admin2:en": [0.0, 0.0],
+    "attr:admin3:*": [0.0, 0.0],
+    "attr:admin3:local": [0.0, 0.0],
+    "attr:admin3:en": [0.0, 0.0],
+    "attr:locality:*": [0.987135, 0.649645],
+    "attr:locality:local": [5e-06, 0.000344],
+    "attr:locality:en": [0.987135, 0.649645],
+    "blocked:admin2:*": [0.0, 0.0],
+    "blocked:admin2:local": [0.0, 0.0],
+    "blocked:admin2:en": [0.0, 0.0],
+    "blocked:admin3:*": [0.0, 0.0],
+    "blocked:admin3:local": [0.0, 0.0],
+    "blocked:admin3:en": [0.0, 0.0],
+    "blocked:locality:*": [0.0, 0.0],
+    "blocked:locality:local": [0.0, 0.0],
+    "blocked:locality:en": [0.0, 0.0],
+    "osm:admin2:*": [0.995865, 0.996641],
+    "osm:admin2:local": [0.995865, 0.996641],
+    "osm:admin2:en": [0.995865, 0.996641],
+    "osm:admin3:*": [0.99836, 0.99712],
+    "osm:admin3:local": [0.99836, 0.99712],
+    "osm:admin3:en": [0.320677, 0.155503],
+    "osm:locality:*": [0.822659, 0.215672],
+    "osm:locality:local": [0.820512, 0.208829],
+    "osm:locality:en": [0.639263, 0.104442],
+    "attr+osm:admin2:*": [0.995865, 0.996641],
+    "attr+osm:admin2:local": [0.995865, 0.996641],
+    "attr+osm:admin2:en": [0.995865, 0.996641],
+    "attr+osm:admin3:*": [0.99836, 0.99712],
+    "attr+osm:admin3:local": [0.99836, 0.99712],
+    "attr+osm:admin3:en": [0.320677, 0.155503],
+    "attr+osm:locality:*": [0.997735, 0.670959],
+    "attr+osm:locality:local": [0.820516, 0.209168],
+    "attr+osm:locality:en": [0.992731, 0.65704],
+    "attr+blocked:admin2:*": [0.0, 0.0],
+    "attr+blocked:admin2:local": [0.0, 0.0],
+    "attr+blocked:admin2:en": [0.0, 0.0],
+    "attr+blocked:admin3:*": [0.0, 0.0],
+    "attr+blocked:admin3:local": [0.0, 0.0],
+    "attr+blocked:admin3:en": [0.0, 0.0],
+    "attr+blocked:locality:*": [0.987135, 0.649645],
+    "attr+blocked:locality:local": [5e-06, 0.000344],
+    "attr+blocked:locality:en": [0.987135, 0.649645],
+    "all:admin2:*": [0.995865, 0.996641],
+    "all:admin2:local": [0.995865, 0.996641],
+    "all:admin2:en": [0.995865, 0.996641],
+    "all:admin3:*": [0.99836, 0.99712],
+    "all:admin3:local": [0.99836, 0.99712],
+    "all:admin3:en": [0.320677, 0.155503],
+    "all:locality:*": [0.997735, 0.670959],
+    "all:locality:local": [0.820516, 0.209168],
+    "all:locality:en": [0.992731, 0.65704]
+   },
+   "osm_levels": {
+    "4:*": [0.986182, 0.982702],
+    "4:local": [0.986182, 0.982702],
+    "5:*": [0.995865, 0.996641],
+    "5:local": [0.995865, 0.996641],
+    "6:*": [0.99836, 0.99712],
+    "6:local": [0.99836, 0.99712],
+    "7:*": [0.994063, 0.992534],
+    "7:local": [0.993893, 0.99239],
+    "8:*": [0.010917, 0.00079],
+    "8:local": [0.010917, 0.00079],
+    "9:*": [0.211745, 0.001734],
+    "9:local": [0.211745, 0.001734],
+    "sub:*": [0.999112, 0.998019],
+    "sub:local": [0.999112, 0.998019]
+   },
+   "alpha3": "irn",
+   "group": "no licensable admin 2",
+   "downloads": [
+    "irn"
+   ],
+   "osm_admin_levels": {
+    "4": 30,
+    "5": 478,
+    "6": 1131,
+    "7": 3405,
+    "8": 1924,
+    "9": 145
+   }
+  },
+  "DZ": {
+   "population": 43438551,
+   "land_km2": 2321743.0,
+   "shares": {
+    "attr:admin2:*": [0.0, 0.0],
+    "attr:admin2:local": [0.0, 0.0],
+    "attr:admin2:en": [0.0, 0.0],
+    "attr:admin3:*": [0.0, 0.0],
+    "attr:admin3:local": [0.0, 0.0],
+    "attr:admin3:en": [0.0, 0.0],
+    "attr:locality:*": [0.958099, 0.139563],
+    "attr:locality:local": [0.0, 0.0],
+    "attr:locality:en": [0.958099, 0.139563],
+    "blocked:admin2:*": [0.000611, 0.000817],
+    "blocked:admin2:local": [0.0, 0.0],
+    "blocked:admin2:en": [0.000611, 0.000817],
+    "blocked:admin3:*": [0.0, 0.0],
+    "blocked:admin3:local": [0.0, 0.0],
+    "blocked:admin3:en": [0.0, 0.0],
+    "blocked:locality:*": [0.0, 0.0],
+    "blocked:locality:local": [0.0, 0.0],
+    "blocked:locality:en": [0.0, 0.0],
+    "osm:admin2:*": [0.989027, 0.996625],
+    "osm:admin2:local": [0.989027, 0.996625],
+    "osm:admin2:en": [0.987507, 0.996386],
+    "osm:admin3:*": [0.987383, 0.995611],
+    "osm:admin3:local": [0.985852, 0.995602],
+    "osm:admin3:en": [0.968148, 0.992907],
+    "osm:locality:*": [0.833686, 0.032154],
+    "osm:locality:local": [0.812269, 0.028443],
+    "osm:locality:en": [0.640964, 0.017794],
+    "attr+osm:admin2:*": [0.989027, 0.996625],
+    "attr+osm:admin2:local": [0.989027, 0.996625],
+    "attr+osm:admin2:en": [0.987507, 0.996386],
+    "attr+osm:admin3:*": [0.987383, 0.995611],
+    "attr+osm:admin3:local": [0.985852, 0.995602],
+    "attr+osm:admin3:en": [0.968148, 0.992907],
+    "attr+osm:locality:*": [0.989935, 0.142831],
+    "attr+osm:locality:local": [0.812269, 0.028443],
+    "attr+osm:locality:en": [0.986512, 0.141619],
+    "attr+blocked:admin2:*": [0.000611, 0.000817],
+    "attr+blocked:admin2:local": [0.0, 0.0],
+    "attr+blocked:admin2:en": [0.000611, 0.000817],
+    "attr+blocked:admin3:*": [0.0, 0.0],
+    "attr+blocked:admin3:local": [0.0, 0.0],
+    "attr+blocked:admin3:en": [0.0, 0.0],
+    "attr+blocked:locality:*": [0.958099, 0.139563],
+    "attr+blocked:locality:local": [0.0, 0.0],
+    "attr+blocked:locality:en": [0.958099, 0.139563],
+    "all:admin2:*": [0.989027, 0.996627],
+    "all:admin2:local": [0.989027, 0.996625],
+    "all:admin2:en": [0.987507, 0.996388],
+    "all:admin3:*": [0.987383, 0.995611],
+    "all:admin3:local": [0.985852, 0.995602],
+    "all:admin3:en": [0.968148, 0.992907],
+    "all:locality:*": [0.989935, 0.142831],
+    "all:locality:local": [0.812269, 0.028443],
+    "all:locality:en": [0.986512, 0.141619]
+   },
+   "osm_levels": {
+    "4:*": [0.988961, 0.996605],
+    "4:local": [0.988961, 0.996605],
+    "5:*": [0.000648, 0.000896],
+    "5:local": [0.000648, 0.000896],
+    "6:*": [0.989027, 0.996625],
+    "6:local": [0.989027, 0.996625],
+    "7:*": [0.000273, 0.000818],
+    "7:local": [0.000273, 0.000818],
+    "8:*": [0.987383, 0.995611],
+    "8:local": [0.985852, 0.995602],
+    "sub:*": [0.989027, 0.996625],
+    "sub:local": [0.989027, 0.996625]
+   },
+   "alpha3": "dza",
+   "group": "no licensable admin 2",
+   "downloads": [
+    "dza"
+   ],
+   "osm_admin_levels": {
+    "4": 69,
+    "6": 550,
+    "8": 1537
+   }
+  },
+  "AE": {
+   "population": 9150057,
+   "land_km2": 77252.0,
+   "shares": {
+    "attr:admin2:*": [0.0, 0.0],
+    "attr:admin2:local": [0.0, 0.0],
+    "attr:admin2:en": [0.0, 0.0],
+    "attr:admin3:*": [0.0, 0.0],
+    "attr:admin3:local": [0.0, 0.0],
+    "attr:admin3:en": [0.0, 0.0],
+    "attr:locality:*": [0.978314, 0.419135],
+    "attr:locality:local": [0.0, 0.0],
+    "attr:locality:en": [0.978314, 0.419135],
+    "blocked:admin2:*": [0.0, 0.0],
+    "blocked:admin2:local": [0.0, 0.0],
+    "blocked:admin2:en": [0.0, 0.0],
+    "blocked:admin3:*": [0.0, 0.0],
+    "blocked:admin3:local": [0.0, 0.0],
+    "blocked:admin3:en": [0.0, 0.0],
+    "blocked:locality:*": [0.0, 0.0],
+    "blocked:locality:local": [0.0, 0.0],
+    "blocked:locality:en": [0.0, 0.0],
+    "osm:admin2:*": [0.643747, 0.848625],
+    "osm:admin2:local": [0.641699, 0.848159],
+    "osm:admin2:en": [0.641667, 0.846709],
+    "osm:admin3:*": [0.0, 0.0],
+    "osm:admin3:local": [0.0, 0.0],
+    "osm:admin3:en": [0.0, 0.0],
+    "osm:locality:*": [0.504124, 0.121149],
+    "osm:locality:local": [0.50337, 0.116644],
+    "osm:locality:en": [0.502094, 0.115246],
+    "attr+osm:admin2:*": [0.643747, 0.848625],
+    "attr+osm:admin2:local": [0.641699, 0.848159],
+    "attr+osm:admin2:en": [0.641667, 0.846709],
+    "attr+osm:admin3:*": [0.0, 0.0],
+    "attr+osm:admin3:local": [0.0, 0.0],
+    "attr+osm:admin3:en": [0.0, 0.0],
+    "attr+osm:locality:*": [0.984806, 0.447898],
+    "attr+osm:locality:local": [0.50337, 0.116644],
+    "attr+osm:locality:en": [0.984502, 0.447018],
+    "attr+blocked:admin2:*": [0.0, 0.0],
+    "attr+blocked:admin2:local": [0.0, 0.0],
+    "attr+blocked:admin2:en": [0.0, 0.0],
+    "attr+blocked:admin3:*": [0.0, 0.0],
+    "attr+blocked:admin3:local": [0.0, 0.0],
+    "attr+blocked:admin3:en": [0.0, 0.0],
+    "attr+blocked:locality:*": [0.978314, 0.419135],
+    "attr+blocked:locality:local": [0.0, 0.0],
+    "attr+blocked:locality:en": [0.978314, 0.419135],
+    "all:admin2:*": [0.643747, 0.848625],
+    "all:admin2:local": [0.641699, 0.848159],
+    "all:admin2:en": [0.641667, 0.846709],
+    "all:admin3:*": [0.0, 0.0],
+    "all:admin3:local": [0.0, 0.0],
+    "all:admin3:en": [0.0, 0.0],
+    "all:locality:*": [0.984806, 0.447898],
+    "all:locality:local": [0.50337, 0.116644],
+    "all:locality:en": [0.984502, 0.447018]
+   },
+   "osm_levels": {
+    "4:*": [0.66073, 0.161031],
+    "4:local": [0.66073, 0.161031],
+    "5:*": [0.120136, 0.010407],
+    "5:local": [0.120136, 0.010407],
+    "6:*": [0.172596, 0.658145],
+    "6:local": [0.172596, 0.658145],
+    "7:*": [0.001373, 0.015275],
+    "7:local": [0.001373, 0.015275],
+    "8:*": [0.643747, 0.848625],
+    "8:local": [0.641699, 0.848159],
+    "sub:*": [0.648819, 0.880715],
+    "sub:local": [0.646771, 0.880249]
+   },
+   "alpha3": "are",
+   "group": "no licensable admin 2",
+   "downloads": [
+    "are"
+   ],
+   "osm_admin_levels": {
+    "4": 6,
+    "5": 1,
+    "6": 2,
+    "7": 15,
+    "8": 365
+   }
+  },
+  "IL": {
+   "population": 9009207,
+   "land_km2": 22784.0,
+   "shares": {
+    "attr:admin2:*": [0.039456, 0.007022],
+    "attr:admin2:local": [0.0, 0.0],
+    "attr:admin2:en": [0.039456, 0.007022],
+    "attr:admin3:*": [0.0, 0.0],
+    "attr:admin3:local": [0.0, 0.0],
+    "attr:admin3:en": [0.0, 0.0],
+    "attr:locality:*": [0.999358, 0.918364],
+    "attr:locality:local": [0.0, 0.0],
+    "attr:locality:en": [0.999358, 0.918364],
+    "blocked:admin2:*": [0.0, 0.0],
+    "blocked:admin2:local": [0.0, 0.0],
+    "blocked:admin2:en": [0.0, 0.0],
+    "blocked:admin3:*": [0.0, 0.0],
+    "blocked:admin3:local": [0.0, 0.0],
+    "blocked:admin3:en": [0.0, 0.0],
+    "blocked:locality:*": [0.0, 0.0],
+    "blocked:locality:local": [0.0, 0.0],
+    "blocked:locality:en": [0.0, 0.0],
+    "osm:admin2:*": [0.990872, 0.950843],
+    "osm:admin2:local": [0.990872, 0.950843],
+    "osm:admin2:en": [0.990872, 0.950843],
+    "osm:admin3:*": [0.969641, 0.90309],
+    "osm:admin3:local": [0.968333, 0.902739],
+    "osm:admin3:en": [0.969641, 0.90309],
+    "osm:locality:*": [0.919136, 0.382154],
+    "osm:locality:local": [0.919049, 0.381627],
+    "osm:locality:en": [0.918969, 0.381627],
+    "attr+osm:admin2:*": [0.992462, 0.952598],
+    "attr+osm:admin2:local": [0.990872, 0.950843],
+    "attr+osm:admin2:en": [0.992462, 0.952598],
+    "attr+osm:admin3:*": [0.969641, 0.90309],
+    "attr+osm:admin3:local": [0.968333, 0.902739],
+    "attr+osm:admin3:en": [0.969641, 0.90309],
+    "attr+osm:locality:*": [0.999787, 0.922577],
+    "attr+osm:locality:local": [0.919049, 0.381627],
+    "attr+osm:locality:en": [0.999787, 0.922577],
+    "attr+blocked:admin2:*": [0.039456, 0.007022],
+    "attr+blocked:admin2:local": [0.0, 0.0],
+    "attr+blocked:admin2:en": [0.039456, 0.007022],
+    "attr+blocked:admin3:*": [0.0, 0.0],
+    "attr+blocked:admin3:local": [0.0, 0.0],
+    "attr+blocked:admin3:en": [0.0, 0.0],
+    "attr+blocked:locality:*": [0.999358, 0.918364],
+    "attr+blocked:locality:local": [0.0, 0.0],
+    "attr+blocked:locality:en": [0.999358, 0.918364],
+    "all:admin2:*": [0.992462, 0.952598],
+    "all:admin2:local": [0.990872, 0.950843],
+    "all:admin2:en": [0.992462, 0.952598],
+    "all:admin3:*": [0.969641, 0.90309],
+    "all:admin3:local": [0.968333, 0.902739],
+    "all:admin3:en": [0.969641, 0.90309],
+    "all:locality:*": [0.999787, 0.922577],
+    "all:locality:local": [0.919049, 0.381627],
+    "all:locality:en": [0.999787, 0.922577]
+   },
+   "osm_levels": {
+    "4:*": [0.992462, 0.952598],
+    "4:local": [0.992462, 0.952598],
+    "5:*": [0.990872, 0.950843],
+    "5:local": [0.990872, 0.950843],
+    "6:*": [0.001716, 0.002282],
+    "6:local": [0.001716, 0.002282],
+    "7:*": [0.000419, 0.000351],
+    "7:local": [0.000419, 0.000351],
+    "8:*": [0.969515, 0.902563],
+    "8:local": [0.968207, 0.902212],
+    "9:*": [0.04521, 0.004389],
+    "9:local": [0.04521, 0.004389],
+    "sub:*": [0.992881, 0.952949],
+    "sub:local": [0.992881, 0.952949]
+   },
+   "alpha3": "isr",
+   "group": "no licensable admin 2",
+   "downloads": [
+    "isr_pse"
+   ],
+   "osm_admin_levels": {
+    "4": 6,
+    "5": 15,
+    "7": 2,
+    "8": 232,
+    "9": 11
+   }
+  },
+  "PS": {
+   "population": 4780905,
+   "land_km2": 6276.0,
+   "shares": {
+    "attr:admin2:*": [0.951043, 0.946463],
+    "attr:admin2:local": [0.0, 0.0],
+    "attr:admin2:en": [0.951043, 0.946463],
+    "attr:admin3:*": [0.0, 0.0],
+    "attr:admin3:local": [0.0, 0.0],
+    "attr:admin3:en": [0.0, 0.0],
+    "attr:locality:*": [1.0, 1.0],
+    "attr:locality:local": [0.0, 0.0],
+    "attr:locality:en": [1.0, 1.0],
+    "blocked:admin2:*": [0.0, 0.0],
+    "blocked:admin2:local": [0.0, 0.0],
+    "blocked:admin2:en": [0.0, 0.0],
+    "blocked:admin3:*": [0.0, 0.0],
+    "blocked:admin3:local": [0.0, 0.0],
+    "blocked:admin3:en": [0.0, 0.0],
+    "blocked:locality:*": [0.0, 0.0],
+    "blocked:locality:local": [0.0, 0.0],
+    "blocked:locality:en": [0.0, 0.0],
+    "osm:admin2:*": [0.392357, 0.070746],
+    "osm:admin2:local": [0.392357, 0.070746],
+    "osm:admin2:en": [0.392357, 0.070746],
+    "osm:admin3:*": [0.607027, 0.455704],
+    "osm:admin3:local": [0.462467, 0.275972],
+    "osm:admin3:en": [0.593304, 0.45443],
+    "osm:locality:*": [0.87954, 0.667782],
+    "osm:locality:local": [0.877531, 0.663321],
+    "osm:locality:en": [0.839281, 0.627629],
+    "attr+osm:admin2:*": [0.976936, 0.966221],
+    "attr+osm:admin2:local": [0.392357, 0.070746],
+    "attr+osm:admin2:en": [0.976936, 0.966221],
+    "attr+osm:admin3:*": [0.607027, 0.455704],
+    "attr+osm:admin3:local": [0.462467, 0.275972],
+    "attr+osm:admin3:en": [0.593304, 0.45443],
+    "attr+osm:locality:*": [1.0, 1.0],
+    "attr+osm:locality:local": [0.877531, 0.663321],
+    "attr+osm:locality:en": [1.0, 1.0],
+    "attr+blocked:admin2:*": [0.951043, 0.946463],
+    "attr+blocked:admin2:local": [0.0, 0.0],
+    "attr+blocked:admin2:en": [0.951043, 0.946463],
+    "attr+blocked:admin3:*": [0.0, 0.0],
+    "attr+blocked:admin3:local": [0.0, 0.0],
+    "attr+blocked:admin3:en": [0.0, 0.0],
+    "attr+blocked:locality:*": [1.0, 1.0],
+    "attr+blocked:locality:local": [0.0, 0.0],
+    "attr+blocked:locality:en": [1.0, 1.0],
+    "all:admin2:*": [0.976936, 0.966221],
+    "all:admin2:local": [0.392357, 0.070746],
+    "all:admin2:en": [0.976936, 0.966221],
+    "all:admin3:*": [0.607027, 0.455704],
+    "all:admin3:local": [0.462467, 0.275972],
+    "all:admin3:en": [0.593304, 0.45443],
+    "all:locality:*": [1.0, 1.0],
+    "all:locality:local": [0.877531, 0.663321],
+    "all:locality:en": [1.0, 1.0]
+   },
+   "osm_levels": {
+    "4:*": [0.987336, 0.972594],
+    "4:local": [0.987336, 0.972594],
+    "5:*": [0.392357, 0.070746],
+    "5:local": [0.392357, 0.070746],
+    "6:*": [0.594987, 0.90376],
+    "6:local": [0.594987, 0.90376],
+    "8:*": [0.607019, 0.453792],
+    "8:local": [0.462459, 0.27406],
+    "9:*": [0.014466, 0.004461],
+    "9:local": [0.014466, 0.004461],
+    "sub:*": [0.987336, 0.972594],
+    "sub:local": [0.987336, 0.972594]
+   },
+   "alpha3": "pse",
+   "group": "no licensable admin 2",
+   "downloads": [
+    "isr_pse"
+   ],
+   "osm_admin_levels": {
+    "4": 3,
+    "5": 5,
+    "6": 5,
+    "8": 45,
+    "9": 12
+   }
+  },
+  "JO": {
+   "population": 10944076,
+   "land_km2": 89194.0,
+   "shares": {
+    "attr:admin2:*": [1.4e-05, 0.000448],
+    "attr:admin2:local": [0.0, 0.0],
+    "attr:admin2:en": [1.4e-05, 0.000448],
+    "attr:admin3:*": [0.0, 0.0],
+    "attr:admin3:local": [0.0, 0.0],
+    "attr:admin3:en": [0.0, 0.0],
+    "attr:locality:*": [0.998302, 0.46678],
+    "attr:locality:local": [0.0, 0.0],
+    "attr:locality:en": [0.998302, 0.46678],
+    "blocked:admin2:*": [0.0, 0.0],
+    "blocked:admin2:local": [0.0, 0.0],
+    "blocked:admin2:en": [0.0, 0.0],
+    "blocked:admin3:*": [0.0, 0.0],
+    "blocked:admin3:local": [0.0, 0.0],
+    "blocked:admin3:en": [0.0, 0.0],
+    "blocked:locality:*": [0.0, 0.0],
+    "blocked:locality:local": [0.0, 0.0],
+    "blocked:locality:en": [0.0, 0.0],
+    "osm:admin2:*": [0.997989, 0.990739],
+    "osm:admin2:local": [0.997989, 0.990739],
+    "osm:admin2:en": [0.997989, 0.990739],
+    "osm:admin3:*": [0.995304, 0.991008],
+    "osm:admin3:local": [0.995304, 0.991008],
+    "osm:admin3:en": [0.892547, 0.936745],
+    "osm:locality:*": [0.855548, 0.085387],
+    "osm:locality:local": [0.852804, 0.084849],
+    "osm:locality:en": [0.731047, 0.065834],
+    "attr+osm:admin2:*": [0.998004, 0.991188],
+    "attr+osm:admin2:local": [0.997989, 0.990739],
+    "attr+osm:admin2:en": [0.998004, 0.991188],
+    "attr+osm:admin3:*": [0.995304, 0.991008],
+    "attr+osm:admin3:local": [0.995304, 0.991008],
+    "attr+osm:admin3:en": [0.892547, 0.936745],
+    "attr+osm:locality:*": [0.999018, 0.468529],
+    "attr+osm:locality:local": [0.852804, 0.084849],
+    "attr+osm:locality:en": [0.999018, 0.468529],
+    "attr+blocked:admin2:*": [1.4e-05, 0.000448],
+    "attr+blocked:admin2:local": [0.0, 0.0],
+    "attr+blocked:admin2:en": [1.4e-05, 0.000448],
+    "attr+blocked:admin3:*": [0.0, 0.0],
+    "attr+blocked:admin3:local": [0.0, 0.0],
+    "attr+blocked:admin3:en": [0.0, 0.0],
+    "attr+blocked:locality:*": [0.998302, 0.46678],
+    "attr+blocked:locality:local": [0.0, 0.0],
+    "attr+blocked:locality:en": [0.998302, 0.46678],
+    "all:admin2:*": [0.998004, 0.991188],
+    "all:admin2:local": [0.997989, 0.990739],
+    "all:admin2:en": [0.998004, 0.991188],
+    "all:admin3:*": [0.995304, 0.991008],
+    "all:admin3:local": [0.995304, 0.991008],
+    "all:admin3:en": [0.892547, 0.936745],
+    "all:locality:*": [0.999018, 0.468529],
+    "all:locality:local": [0.852804, 0.084849],
+    "all:locality:en": [0.999018, 0.468529]
+   },
+   "osm_levels": {
+    "4:*": [0.998004, 0.991367],
+    "4:local": [0.998004, 0.991367],
+    "5:*": [0.997989, 0.990739],
+    "5:local": [0.997989, 0.990739],
+    "6:*": [0.992663, 0.986255],
+    "6:local": [0.992663, 0.986255],
+    "8:*": [0.010267, 0.005606],
+    "8:local": [0.010267, 0.005606],
+    "sub:*": [0.998004, 0.991367],
+    "sub:local": [0.998004, 0.991367]
+   },
+   "alpha3": "jor",
+   "group": "no licensable admin 2",
+   "downloads": [
+    "jor"
+   ],
+   "osm_admin_levels": {
+    "4": 12,
+    "5": 51,
+    "6": 89,
+    "8": 1,
+    "9": 1
+   }
+  },
+  "GE": {
+   "population": 3794940,
+   "land_km2": 70655.0,
+   "shares": {
+    "attr:admin2:*": [0.0, 0.0],
+    "attr:admin2:local": [0.0, 0.0],
+    "attr:admin2:en": [0.0, 0.0],
+    "attr:admin3:*": [0.0, 0.0],
+    "attr:admin3:local": [0.0, 0.0],
+    "attr:admin3:en": [0.0, 0.0],
+    "attr:locality:*": [0.999402, 0.95086],
+    "attr:locality:local": [0.0, 0.0],
+    "attr:locality:en": [0.999402, 0.95086],
+    "blocked:admin2:*": [0.0, 0.0],
+    "blocked:admin2:local": [0.0, 0.0],
+    "blocked:admin2:en": [0.0, 0.0],
+    "blocked:admin3:*": [0.0, 0.0],
+    "blocked:admin3:local": [0.0, 0.0],
+    "blocked:admin3:en": [0.0, 0.0],
+    "blocked:locality:*": [0.0, 0.0],
+    "blocked:locality:local": [0.0, 0.0],
+    "blocked:locality:en": [0.0, 0.0],
+    "osm:admin2:*": [0.705941, 0.967065],
+    "osm:admin2:local": [0.705941, 0.967065],
+    "osm:admin2:en": [0.703482, 0.967009],
+    "osm:admin3:*": [0.097189, 0.044441],
+    "osm:admin3:local": [0.095436, 0.044271],
+    "osm:admin3:en": [0.081999, 0.029382],
+    "osm:locality:*": [0.834692, 0.373293],
+    "osm:locality:local": [0.834353, 0.372274],
+    "osm:locality:en": [0.833846, 0.371141],
+    "attr+osm:admin2:*": [0.705941, 0.967065],
+    "attr+osm:admin2:local": [0.705941, 0.967065],
+    "attr+osm:admin2:en": [0.703482, 0.967009],
+    "attr+osm:admin3:*": [0.097189, 0.044441],
+    "attr+osm:admin3:local": [0.095436, 0.044271],
+    "attr+osm:admin3:en": [0.081999, 0.029382],
+    "attr+osm:locality:*": [0.999919, 0.95754],
+    "attr+osm:locality:local": [0.834353, 0.372274],
+    "attr+osm:locality:en": [0.999919, 0.957427],
+    "attr+blocked:admin2:*": [0.0, 0.0],
+    "attr+blocked:admin2:local": [0.0, 0.0],
+    "attr+blocked:admin2:en": [0.0, 0.0],
+    "attr+blocked:admin3:*": [0.0, 0.0],
+    "attr+blocked:admin3:local": [0.0, 0.0],
+    "attr+blocked:admin3:en": [0.0, 0.0],
+    "attr+blocked:locality:*": [0.999402, 0.95086],
+    "attr+blocked:locality:local": [0.0, 0.0],
+    "attr+blocked:locality:en": [0.999402, 0.95086],
+    "all:admin2:*": [0.705941, 0.967065],
+    "all:admin2:local": [0.705941, 0.967065],
+    "all:admin2:en": [0.703482, 0.967009],
+    "all:admin3:*": [0.097189, 0.044441],
+    "all:admin3:local": [0.095436, 0.044271],
+    "all:admin3:en": [0.081999, 0.029382],
+    "all:locality:*": [0.999919, 0.95754],
+    "all:locality:local": [0.834353, 0.372274],
+    "all:locality:en": [0.999919, 0.957427]
+   },
+   "osm_levels": {
+    "4:*": [0.972552, 0.920218],
+    "4:local": [0.972552, 0.920218],
+    "6:*": [0.705941, 0.967065],
+    "6:local": [0.705941, 0.967065],
+    "7:*": [7.8e-05, 0.000113],
+    "7:local": [7.8e-05, 0.000113],
+    "8:*": [0.097189, 0.044441],
+    "8:local": [0.095436, 0.044271],
+    "9:*": [0.004411, 0.000453],
+    "9:local": [0.004411, 0.000453],
+    "sub:*": [0.706018, 0.967179],
+    "sub:local": [0.706018, 0.967179]
+   },
+   "alpha3": "geo",
+   "group": "no licensable admin 2",
+   "downloads": [
+    "geo"
+   ],
+   "osm_admin_levels": {
+    "4": 12,
+    "6": 77,
+    "7": 1,
+    "8": 73
+   }
+  },
+  "AL": {
+   "population": 2859891,
+   "land_km2": 29853.0,
+   "shares": {
+    "attr:admin2:*": [0.0, 0.0],
+    "attr:admin2:local": [0.0, 0.0],
+    "attr:admin2:en": [0.0, 0.0],
+    "attr:admin3:*": [0.0, 0.0],
+    "attr:admin3:local": [0.0, 0.0],
+    "attr:admin3:en": [0.0, 0.0],
+    "attr:locality:*": [1.0, 1.0],
+    "attr:locality:local": [0.0, 0.0],
+    "attr:locality:en": [1.0, 1.0],
+    "blocked:admin2:*": [0.0, 0.0],
+    "blocked:admin2:local": [0.0, 0.0],
+    "blocked:admin2:en": [0.0, 0.0],
+    "blocked:admin3:*": [0.0, 0.0],
+    "blocked:admin3:local": [0.0, 0.0],
+    "blocked:admin3:en": [0.0, 0.0],
+    "blocked:locality:*": [0.0, 0.0],
+    "blocked:locality:local": [0.0, 0.0],
+    "blocked:locality:en": [0.0, 0.0],
+    "osm:admin2:*": [0.986145, 0.939537],
+    "osm:admin2:local": [0.986145, 0.939537],
+    "osm:admin2:en": [0.471442, 0.178475],
+    "osm:admin3:*": [0.925306, 0.936321],
+    "osm:admin3:local": [0.925306, 0.936321],
+    "osm:admin3:en": [0.191219, 0.001608],
+    "osm:locality:*": [0.829274, 0.660604],
+    "osm:locality:local": [0.827606, 0.657254],
+    "osm:locality:en": [0.217111, 0.006465],
+    "attr+osm:admin2:*": [0.986145, 0.939537],
+    "attr+osm:admin2:local": [0.986145, 0.939537],
+    "attr+osm:admin2:en": [0.471442, 0.178475],
+    "attr+osm:admin3:*": [0.925306, 0.936321],
+    "attr+osm:admin3:local": [0.925306, 0.936321],
+    "attr+osm:admin3:en": [0.191219, 0.001608],
+    "attr+osm:locality:*": [1.0, 1.0],
+    "attr+osm:locality:local": [0.827606, 0.657254],
+    "attr+osm:locality:en": [1.0, 1.0],
+    "attr+blocked:admin2:*": [0.0, 0.0],
+    "attr+blocked:admin2:local": [0.0, 0.0],
+    "attr+blocked:admin2:en": [0.0, 0.0],
+    "attr+blocked:admin3:*": [0.0, 0.0],
+    "attr+blocked:admin3:local": [0.0, 0.0],
+    "attr+blocked:admin3:en": [0.0, 0.0],
+    "attr+blocked:locality:*": [1.0, 1.0],
+    "attr+blocked:locality:local": [0.0, 0.0],
+    "attr+blocked:locality:en": [1.0, 1.0],
+    "all:admin2:*": [0.986145, 0.939537],
+    "all:admin2:local": [0.986145, 0.939537],
+    "all:admin2:en": [0.471442, 0.178475],
+    "all:admin3:*": [0.925306, 0.936321],
+    "all:admin3:local": [0.925306, 0.936321],
+    "all:admin3:en": [0.191219, 0.001608],
+    "all:locality:*": [1.0, 1.0],
+    "all:locality:local": [0.827606, 0.657254],
+    "all:locality:en": [1.0, 1.0]
+   },
+   "osm_levels": {
+    "6:*": [0.986145, 0.939537],
+    "6:local": [0.986145, 0.939537],
+    "7:*": [0.986145, 0.939537],
+    "7:local": [0.986145, 0.939537],
+    "8:*": [0.925306, 0.936321],
+    "8:local": [0.925306, 0.936321],
+    "9:*": [0.254587, 0.00402],
+    "9:local": [0.254587, 0.00402],
+    "sub:*": [0.986145, 0.939537],
+    "sub:local": [0.986145, 0.939537]
+   },
+   "alpha3": "alb",
+   "group": "no licensable admin 2",
+   "downloads": [
+    "alb"
+   ],
+   "osm_admin_levels": {
+    "6": 12,
+    "7": 61,
+    "8": 371,
+    "9": 21
+   }
+  },
+  "XK": {
+   "population": 1637340,
+   "land_km2": 10936.0,
+   "shares": {
+    "attr:admin2:*": [0.0, 0.0],
+    "attr:admin2:local": [0.0, 0.0],
+    "attr:admin2:en": [0.0, 0.0],
+    "attr:admin3:*": [0.0, 0.0],
+    "attr:admin3:local": [0.0, 0.0],
+    "attr:admin3:en": [0.0, 0.0],
+    "attr:locality:*": [1.0, 1.0],
+    "attr:locality:local": [0.0, 0.0],
+    "attr:locality:en": [1.0, 1.0],
+    "blocked:admin2:*": [0.0, 0.0],
+    "blocked:admin2:local": [0.0, 0.0],
+    "blocked:admin2:en": [0.0, 0.0],
+    "blocked:admin3:*": [0.0, 0.0],
+    "blocked:admin3:local": [0.0, 0.0],
+    "blocked:admin3:en": [0.0, 0.0],
+    "blocked:locality:*": [0.0, 0.0],
+    "blocked:locality:local": [0.0, 0.0],
+    "blocked:locality:en": [0.0, 0.0],
+    "osm:admin2:*": [0.999712, 0.979517],
+    "osm:admin2:local": [0.999712, 0.979517],
+    "osm:admin2:en": [0.998502, 0.972568],
+    "osm:admin3:*": [0.302295, 0.11229],
+    "osm:admin3:local": [0.302295, 0.11229],
+    "osm:admin3:en": [0.104413, 0.005852],
+    "osm:locality:*": [0.955, 0.773592],
+    "osm:locality:local": [0.954416, 0.769934],
+    "osm:locality:en": [0.387155, 0.158742],
+    "attr+osm:admin2:*": [0.999712, 0.979517],
+    "attr+osm:admin2:local": [0.999712, 0.979517],
+    "attr+osm:admin2:en": [0.998502, 0.972568],
+    "attr+osm:admin3:*": [0.302295, 0.11229],
+    "attr+osm:admin3:local": [0.302295, 0.11229],
+    "attr+osm:admin3:en": [0.104413, 0.005852],
+    "attr+osm:locality:*": [1.0, 1.0],
+    "attr+osm:locality:local": [0.954416, 0.769934],
+    "attr+osm:locality:en": [1.0, 1.0],
+    "attr+blocked:admin2:*": [0.0, 0.0],
+    "attr+blocked:admin2:local": [0.0, 0.0],
+    "attr+blocked:admin2:en": [0.0, 0.0],
+    "attr+blocked:admin3:*": [0.0, 0.0],
+    "attr+blocked:admin3:local": [0.0, 0.0],
+    "attr+blocked:admin3:en": [0.0, 0.0],
+    "attr+blocked:locality:*": [1.0, 1.0],
+    "attr+blocked:locality:local": [0.0, 0.0],
+    "attr+blocked:locality:en": [1.0, 1.0],
+    "all:admin2:*": [0.999712, 0.979517],
+    "all:admin2:local": [0.999712, 0.979517],
+    "all:admin2:en": [0.998502, 0.972568],
+    "all:admin3:*": [0.302295, 0.11229],
+    "all:admin3:local": [0.302295, 0.11229],
+    "all:admin3:en": [0.104413, 0.005852],
+    "all:locality:*": [1.0, 1.0],
+    "all:locality:local": [0.954416, 0.769934],
+    "all:locality:en": [1.0, 1.0]
+   },
+   "osm_levels": {
+    "5:*": [0.998398, 0.967081],
+    "5:local": [0.998398, 0.967081],
+    "6:*": [0.999712, 0.979517],
+    "6:local": [0.999712, 0.979517],
+    "7:*": [0.001314, 0.012436],
+    "7:local": [0.001314, 0.012436],
+    "8:*": [0.302295, 0.11229],
+    "8:local": [0.302295, 0.11229],
+    "9:*": [0.059905, 0.023775],
+    "9:local": [0.059905, 0.023775],
+    "sub:*": [0.999715, 0.98098],
+    "sub:local": [0.999715, 0.98098]
+   },
+   "alpha3": "kos",
+   "group": "no licensable admin 2",
+   "downloads": [
+    "kos"
+   ],
+   "osm_admin_levels": {
+    "5": 7,
+    "6": 38,
+    "8": 165,
+    "9": 56
+   }
+  },
+  "NI": {
+   "population": 6750343,
+   "land_km2": 134179.0,
+   "shares": {
+    "attr:admin2:*": [0.0, 0.0],
+    "attr:admin2:local": [0.0, 0.0],
+    "attr:admin2:en": [0.0, 0.0],
+    "attr:admin3:*": [0.0, 0.0],
+    "attr:admin3:local": [0.0, 0.0],
+    "attr:admin3:en": [0.0, 0.0],
+    "attr:locality:*": [0.964158, 0.749216],
+    "attr:locality:local": [0.0, 0.0],
+    "attr:locality:en": [0.964158, 0.749216],
+    "blocked:admin2:*": [0.0, 0.0],
+    "blocked:admin2:local": [0.0, 0.0],
+    "blocked:admin2:en": [0.0, 0.0],
+    "blocked:admin3:*": [0.0, 0.0],
+    "blocked:admin3:local": [0.0, 0.0],
+    "blocked:admin3:en": [0.0, 0.0],
+    "blocked:locality:*": [0.0, 0.0],
+    "blocked:locality:local": [0.0, 0.0],
+    "blocked:locality:en": [0.0, 0.0],
+    "osm:admin2:*": [0.998068, 0.99602],
+    "osm:admin2:local": [0.998068, 0.99602],
+    "osm:admin2:en": [0.015368, 0.09266],
+    "osm:admin3:*": [0.0, 0.0],
+    "osm:admin3:local": [0.0, 0.0],
+    "osm:admin3:en": [0.0, 0.0],
+    "osm:locality:*": [0.719163, 0.17651],
+    "osm:locality:local": [0.718422, 0.176153],
+    "osm:locality:en": [0.105306, 0.001341],
+    "attr+osm:admin2:*": [0.998068, 0.99602],
+    "attr+osm:admin2:local": [0.998068, 0.99602],
+    "attr+osm:admin2:en": [0.015368, 0.09266],
+    "attr+osm:admin3:*": [0.0, 0.0],
+    "attr+osm:admin3:local": [0.0, 0.0],
+    "attr+osm:admin3:en": [0.0, 0.0],
+    "attr+osm:locality:*": [0.977577, 0.761319],
+    "attr+osm:locality:local": [0.718422, 0.176153],
+    "attr+osm:locality:en": [0.964174, 0.749245],
+    "attr+blocked:admin2:*": [0.0, 0.0],
+    "attr+blocked:admin2:local": [0.0, 0.0],
+    "attr+blocked:admin2:en": [0.0, 0.0],
+    "attr+blocked:admin3:*": [0.0, 0.0],
+    "attr+blocked:admin3:local": [0.0, 0.0],
+    "attr+blocked:admin3:en": [0.0, 0.0],
+    "attr+blocked:locality:*": [0.964158, 0.749216],
+    "attr+blocked:locality:local": [0.0, 0.0],
+    "attr+blocked:locality:en": [0.964158, 0.749216],
+    "all:admin2:*": [0.998068, 0.99602],
+    "all:admin2:local": [0.998068, 0.99602],
+    "all:admin2:en": [0.015368, 0.09266],
+    "all:admin3:*": [0.0, 0.0],
+    "all:admin3:local": [0.0, 0.0],
+    "all:admin3:en": [0.0, 0.0],
+    "all:locality:*": [0.977577, 0.761319],
+    "all:locality:local": [0.718422, 0.176153],
+    "all:locality:en": [0.964174, 0.749245]
+   },
+   "osm_levels": {
+    "4:*": [0.998068, 0.99602],
+    "4:local": [0.998068, 0.99602],
+    "6:*": [0.998068, 0.99602],
+    "6:local": [0.998068, 0.99602],
+    "8:*": [0.1616, 0.001818],
+    "8:local": [0.1616, 0.001818],
+    "9:*": [0.018271, 0.000209],
+    "9:local": [0.018271, 0.000209],
+    "sub:*": [0.998068, 0.99602],
+    "sub:local": [0.998068, 0.99602]
+   },
+   "alpha3": "nic",
+   "group": "no licensable admin 2",
+   "downloads": [
+    "nic"
+   ],
+   "osm_admin_levels": {
+    "4": 17,
+    "6": 153,
+    "8": 6,
+    "9": 5
+   }
+  },
+  "TM": {
+   "population": 6427006,
+   "land_km2": 486574.0,
+   "shares": {
+    "attr:admin2:*": [0.0, 0.0],
+    "attr:admin2:local": [0.0, 0.0],
+    "attr:admin2:en": [0.0, 0.0],
+    "attr:admin3:*": [0.0, 0.0],
+    "attr:admin3:local": [0.0, 0.0],
+    "attr:admin3:en": [0.0, 0.0],
+    "attr:locality:*": [0.986497, 0.303327],
+    "attr:locality:local": [0.0, 0.0],
+    "attr:locality:en": [0.986497, 0.303327],
+    "blocked:admin2:*": [0.0, 0.0],
+    "blocked:admin2:local": [0.0, 0.0],
+    "blocked:admin2:en": [0.0, 0.0],
+    "blocked:admin3:*": [0.0, 0.0],
+    "blocked:admin3:local": [0.0, 0.0],
+    "blocked:admin3:en": [0.0, 0.0],
+    "blocked:locality:*": [0.0, 0.0],
+    "blocked:locality:local": [0.0, 0.0],
+    "blocked:locality:en": [0.0, 0.0],
+    "osm:admin2:*": [0.760561, 0.979859],
+    "osm:admin2:local": [0.760561, 0.979859],
+    "osm:admin2:en": [0.752585, 0.973209],
+    "osm:admin3:*": [0.000811, 0.001225],
+    "osm:admin3:local": [0.000811, 0.001225],
+    "osm:admin3:en": [5.5e-05, 0.000197],
+    "osm:locality:*": [0.83096, 0.04304],
+    "osm:locality:local": [0.819012, 0.041437],
+    "osm:locality:en": [0.420946, 0.013546],
+    "attr+osm:admin2:*": [0.760561, 0.979859],
+    "attr+osm:admin2:local": [0.760561, 0.979859],
+    "attr+osm:admin2:en": [0.752585, 0.973209],
+    "attr+osm:admin3:*": [0.000811, 0.001225],
+    "attr+osm:admin3:local": [0.000811, 0.001225],
+    "attr+osm:admin3:en": [5.5e-05, 0.000197],
+    "attr+osm:locality:*": [0.994436, 0.308169],
+    "attr+osm:locality:local": [0.819012, 0.041437],
+    "attr+osm:locality:en": [0.988361, 0.304149],
+    "attr+blocked:admin2:*": [0.0, 0.0],
+    "attr+blocked:admin2:local": [0.0, 0.0],
+    "attr+blocked:admin2:en": [0.0, 0.0],
+    "attr+blocked:admin3:*": [0.0, 0.0],
+    "attr+blocked:admin3:local": [0.0, 0.0],
+    "attr+blocked:admin3:en": [0.0, 0.0],
+    "attr+blocked:locality:*": [0.986497, 0.303327],
+    "attr+blocked:locality:local": [0.0, 0.0],
+    "attr+blocked:locality:en": [0.986497, 0.303327],
+    "all:admin2:*": [0.760561, 0.979859],
+    "all:admin2:local": [0.760561, 0.979859],
+    "all:admin2:en": [0.752585, 0.973209],
+    "all:admin3:*": [0.000811, 0.001225],
+    "all:admin3:local": [0.000811, 0.001225],
+    "all:admin3:en": [5.5e-05, 0.000197],
+    "all:locality:*": [0.994436, 0.308169],
+    "all:locality:local": [0.819012, 0.041437],
+    "all:locality:en": [0.988361, 0.304149]
+   },
+   "osm_levels": {
+    "4:*": [0.773077, 0.847513],
+    "4:local": [0.773077, 0.847513],
+    "5:*": [0.760561, 0.979859],
+    "5:local": [0.760561, 0.979859],
+    "6:*": [0.038683, 0.003116],
+    "6:local": [0.038683, 0.003116],
+    "7:*": [0.181953, 0.003329],
+    "7:local": [0.181953, 0.003329],
+    "8:*": [0.183895, 0.002162],
+    "8:local": [0.183895, 0.002162],
+    "9:*": [0.114812, 0.000534],
+    "9:local": [0.114812, 0.000534],
+    "sub:*": [0.940631, 0.981865],
+    "sub:local": [0.940631, 0.981865]
+   },
+   "alpha3": "tkm",
+   "group": "no licensable admin 2",
+   "downloads": [
+    "tkm"
+   ],
+   "osm_admin_levels": {
+    "4": 5,
+    "5": 48,
+    "6": 25,
+    "7": 7,
+    "8": 40,
+    "9": 3
+   }
+  },
+  "MA": {
+   "population": 37203716,
+   "land_km2": 602484.0,
+   "shares": {
+    "attr:admin2:*": [0.0, 0.0],
+    "attr:admin2:local": [0.0, 0.0],
+    "attr:admin2:en": [0.0, 0.0],
+    "attr:admin3:*": [0.0, 0.0],
+    "attr:admin3:local": [0.0, 0.0],
+    "attr:admin3:en": [0.0, 0.0],
+    "attr:locality:*": [0.991865, 0.592343],
+    "attr:locality:local": [0.0, 0.0],
+    "attr:locality:en": [0.991865, 0.592343],
+    "blocked:admin2:*": [0.97654, 0.685635],
+    "blocked:admin2:local": [0.0, 0.0],
+    "blocked:admin2:en": [0.97654, 0.685635],
+    "blocked:admin3:*": [0.0, 0.0],
+    "blocked:admin3:local": [0.0, 0.0],
+    "blocked:admin3:en": [0.0, 0.0],
+    "blocked:locality:*": [0.0, 0.0],
+    "blocked:locality:local": [0.0, 0.0],
+    "blocked:locality:en": [0.0, 0.0],
+    "osm:admin2:*": [0.984651, 0.854648],
+    "osm:admin2:local": [0.984651, 0.854648],
+    "osm:admin2:en": [0.984651, 0.854648],
+    "osm:admin3:*": [0.990271, 0.974565],
+    "osm:admin3:local": [0.990271, 0.974565],
+    "osm:admin3:en": [0.644761, 0.422059],
+    "osm:locality:*": [0.75729, 0.128843],
+    "osm:locality:local": [0.734983, 0.103727],
+    "osm:locality:en": [0.545178, 0.051334],
+    "attr+osm:admin2:*": [0.984651, 0.854648],
+    "attr+osm:admin2:local": [0.984651, 0.854648],
+    "attr+osm:admin2:en": [0.984651, 0.854648],
+    "attr+osm:admin3:*": [0.990271, 0.974565],
+    "attr+osm:admin3:local": [0.990271, 0.974565],
+    "attr+osm:admin3:en": [0.644761, 0.422059],
+    "attr+osm:locality:*": [0.998064, 0.59855],
+    "attr+osm:locality:local": [0.734983, 0.103727],
+    "attr+osm:locality:en": [0.995894, 0.594527],
+    "attr+blocked:admin2:*": [0.97654, 0.685635],
+    "attr+blocked:admin2:local": [0.0, 0.0],
+    "attr+blocked:admin2:en": [0.97654, 0.685635],
+    "attr+blocked:admin3:*": [0.0, 0.0],
+    "attr+blocked:admin3:local": [0.0, 0.0],
+    "attr+blocked:admin3:en": [0.0, 0.0],
+    "attr+blocked:locality:*": [0.991865, 0.592343],
+    "attr+blocked:locality:local": [0.0, 0.0],
+    "attr+blocked:locality:en": [0.991865, 0.592343],
+    "all:admin2:*": [0.984871, 0.857955],
+    "all:admin2:local": [0.984651, 0.854648],
+    "all:admin2:en": [0.984871, 0.857955],
+    "all:admin3:*": [0.990271, 0.974565],
+    "all:admin3:local": [0.990271, 0.974565],
+    "all:admin3:en": [0.644761, 0.422059],
+    "all:locality:*": [0.998064, 0.59855],
+    "all:locality:local": [0.734983, 0.103727],
+    "all:locality:en": [0.995894, 0.594527]
+   },
+   "osm_levels": {
+    "4:*": [0.980447, 0.805319],
+    "4:local": [0.980447, 0.805319],
+    "5:*": [0.98465, 0.853792],
+    "5:local": [0.98465, 0.853792],
+    "6:*": [0.987968, 0.85759],
+    "6:local": [0.985353, 0.856866],
+    "7:*": [0.422974, 0.947345],
+    "7:local": [0.422974, 0.947345],
+    "8:*": [0.990271, 0.974565],
+    "8:local": [0.990271, 0.974565],
+    "9:*": [0.088798, 0.000717],
+    "9:local": [0.088798, 0.000717],
+    "sub:*": [0.990274, 0.976438],
+    "sub:local": [0.990274, 0.976438]
+   },
+   "alpha3": "mar",
+   "group": "admin 2 publish-blocked (COD-AB provenance)",
+   "downloads": [
+    "mar"
+   ],
+   "osm_admin_levels": {
+    "4": 11,
+    "5": 73,
+    "6": 423,
+    "7": 683,
+    "8": 1496,
+    "9": 21
+   }
+  },
+  "CU": {
+   "population": 11291371,
+   "land_km2": 140007.0,
+   "shares": {
+    "attr:admin2:*": [0.0, 0.0],
+    "attr:admin2:local": [0.0, 0.0],
+    "attr:admin2:en": [0.0, 0.0],
+    "attr:admin3:*": [0.0, 0.0],
+    "attr:admin3:local": [0.0, 0.0],
+    "attr:admin3:en": [0.0, 0.0],
+    "attr:locality:*": [0.993215, 0.85075],
+    "attr:locality:local": [0.0, 0.0],
+    "attr:locality:en": [0.993215, 0.85075],
+    "blocked:admin2:*": [0.977689, 0.793703],
+    "blocked:admin2:local": [0.0, 0.0],
+    "blocked:admin2:en": [0.977689, 0.793703],
+    "blocked:admin3:*": [0.0, 0.0],
+    "blocked:admin3:local": [0.0, 0.0],
+    "blocked:admin3:en": [0.0, 0.0],
+    "blocked:locality:*": [0.0, 0.0],
+    "blocked:locality:local": [0.0, 0.0],
+    "blocked:locality:en": [0.0, 0.0],
+    "osm:admin2:*": [0.961601, 0.770419],
+    "osm:admin2:local": [0.961601, 0.770419],
+    "osm:admin2:en": [0.0, 0.0],
+    "osm:admin3:*": [0.0, 0.0],
+    "osm:admin3:local": [0.0, 0.0],
+    "osm:admin3:en": [0.0, 0.0],
+    "osm:locality:*": [0.756621, 0.208554],
+    "osm:locality:local": [0.752081, 0.199154],
+    "osm:locality:en": [0.158072, 0.003543],
+    "attr+osm:admin2:*": [0.961601, 0.770419],
+    "attr+osm:admin2:local": [0.961601, 0.770419],
+    "attr+osm:admin2:en": [0.0, 0.0],
+    "attr+osm:admin3:*": [0.0, 0.0],
+    "attr+osm:admin3:local": [0.0, 0.0],
+    "attr+osm:admin3:en": [0.0, 0.0],
+    "attr+osm:locality:*": [0.99835, 0.857143],
+    "attr+osm:locality:local": [0.752081, 0.199154],
+    "attr+osm:locality:en": [0.993215, 0.85075],
+    "attr+blocked:admin2:*": [0.977689, 0.793703],
+    "attr+blocked:admin2:local": [0.0, 0.0],
+    "attr+blocked:admin2:en": [0.977689, 0.793703],
+    "attr+blocked:admin3:*": [0.0, 0.0],
+    "attr+blocked:admin3:local": [0.0, 0.0],
+    "attr+blocked:admin3:en": [0.0, 0.0],
+    "attr+blocked:locality:*": [0.993215, 0.85075],
+    "attr+blocked:locality:local": [0.0, 0.0],
+    "attr+blocked:locality:en": [0.993215, 0.85075],
+    "all:admin2:*": [0.978641, 0.798103],
+    "all:admin2:local": [0.961601, 0.770419],
+    "all:admin2:en": [0.977689, 0.793703],
+    "all:admin3:*": [0.0, 0.0],
+    "all:admin3:local": [0.0, 0.0],
+    "all:admin3:en": [0.0, 0.0],
+    "all:locality:*": [0.99835, 0.857143],
+    "all:locality:local": [0.752081, 0.199154],
+    "all:locality:en": [0.993215, 0.85075]
+   },
+   "osm_levels": {
+    "4:*": [0.992626, 0.959231],
+    "4:local": [0.992626, 0.959231],
+    "5:*": [0.00079, 0.000371],
+    "5:local": [0.00079, 0.000371],
+    "6:*": [0.961601, 0.770419],
+    "6:local": [0.961601, 0.770419],
+    "7:*": [0.003369, 0.014542],
+    "7:local": [0.003369, 0.014542],
+    "8:*": [0.415027, 0.009714],
+    "8:local": [0.415027, 0.009714],
+    "9:*": [0.181625, 0.013456],
+    "9:local": [0.181625, 0.013456],
+    "sub:*": [0.96541, 0.770476],
+    "sub:local": [0.96541, 0.770476]
+   },
+   "alpha3": "cub",
+   "group": "admin 2 publish-blocked (COD-AB provenance)",
+   "downloads": [
+    "cub"
+   ],
+   "osm_admin_levels": {
+    "4": 15,
+    "5": 1,
+    "6": 167,
+    "7": 11,
+    "8": 275,
+    "9": 127
+   }
+  },
+  "TJ": {
+   "population": 9576630,
+   "land_km2": 142416.0,
+   "shares": {
+    "attr:admin2:*": [0.0, 0.0],
+    "attr:admin2:local": [0.0, 0.0],
+    "attr:admin2:en": [0.0, 0.0],
+    "attr:admin3:*": [0.0, 0.0],
+    "attr:admin3:local": [0.0, 0.0],
+    "attr:admin3:en": [0.0, 0.0],
+    "attr:locality:*": [0.991332, 0.566397],
+    "attr:locality:local": [0.0, 0.0],
+    "attr:locality:en": [0.991332, 0.566397],
+    "blocked:admin2:*": [0.985506, 0.983373],
+    "blocked:admin2:local": [0.0, 0.0],
+    "blocked:admin2:en": [0.985506, 0.983373],
+    "blocked:admin3:*": [0.0, 0.0],
+    "blocked:admin3:local": [0.0, 0.0],
+    "blocked:admin3:en": [0.0, 0.0],
+    "blocked:locality:*": [0.0, 0.0],
+    "blocked:locality:local": [0.0, 0.0],
+    "blocked:locality:en": [0.0, 0.0],
+    "osm:admin2:*": [0.852473, 0.982333],
+    "osm:admin2:local": [0.852473, 0.982333],
+    "osm:admin2:en": [0.852473, 0.982333],
+    "osm:admin3:*": [0.039677, 0.055275],
+    "osm:admin3:local": [0.039677, 0.055275],
+    "osm:admin3:en": [0.029575, 0.042383],
+    "osm:locality:*": [0.802138, 0.127654],
+    "osm:locality:local": [0.793585, 0.123497],
+    "osm:locality:en": [0.46361, 0.074711],
+    "attr+osm:admin2:*": [0.852473, 0.982333],
+    "attr+osm:admin2:local": [0.852473, 0.982333],
+    "attr+osm:admin2:en": [0.852473, 0.982333],
+    "attr+osm:admin3:*": [0.039677, 0.055275],
+    "attr+osm:admin3:local": [0.039677, 0.055275],
+    "attr+osm:admin3:en": [0.029575, 0.042383],
+    "attr+osm:locality:*": [0.997606, 0.575975],
+    "attr+osm:locality:local": [0.793585, 0.123497],
+    "attr+osm:locality:en": [0.99706, 0.574767],
+    "attr+blocked:admin2:*": [0.985506, 0.983373],
+    "attr+blocked:admin2:local": [0.0, 0.0],
+    "attr+blocked:admin2:en": [0.985506, 0.983373],
+    "attr+blocked:admin3:*": [0.0, 0.0],
+    "attr+blocked:admin3:local": [0.0, 0.0],
+    "attr+blocked:admin3:en": [0.0, 0.0],
+    "attr+blocked:locality:*": [0.991332, 0.566397],
+    "attr+blocked:locality:local": [0.0, 0.0],
+    "attr+blocked:locality:en": [0.991332, 0.566397],
+    "all:admin2:*": [0.98808, 0.985114],
+    "all:admin2:local": [0.852473, 0.982333],
+    "all:admin2:en": [0.98808, 0.985114],
+    "all:admin3:*": [0.039677, 0.055275],
+    "all:admin3:local": [0.039677, 0.055275],
+    "all:admin3:en": [0.029575, 0.042383],
+    "all:locality:*": [0.997606, 0.575975],
+    "all:locality:local": [0.793585, 0.123497],
+    "all:locality:en": [0.99706, 0.574767]
+   },
+   "osm_levels": {
+    "4:*": [0.985581, 0.98371],
+    "4:local": [0.985581, 0.98371],
+    "5:*": [2e-06, 0.007274],
+    "5:local": [2e-06, 0.007274],
+    "6:*": [0.852473, 0.982333],
+    "6:local": [0.852473, 0.982333],
+    "7:*": [0.135034, 0.005168],
+    "7:local": [0.135034, 0.005168],
+    "8:*": [0.039677, 0.055275],
+    "8:local": [0.039677, 0.055275],
+    "sub:*": [0.985581, 0.98371],
+    "sub:local": [0.985581, 0.98371]
+   },
+   "alpha3": "tjk",
+   "group": "admin 2 publish-blocked (COD-AB provenance)",
+   "downloads": [
+    "tjk"
+   ],
+   "osm_admin_levels": {
+    "4": 5,
+    "6": 61,
+    "7": 5,
+    "8": 28
+   }
+  },
+  "KR": {
+   "population": 51847080,
+   "land_km2": 122996.0,
+   "shares": {
+    "attr:admin2:*": [0.967896, 0.80679],
+    "attr:admin2:local": [0.0, 0.0],
+    "attr:admin2:en": [0.967896, 0.80679],
+    "attr:admin3:*": [0.0, 0.0],
+    "attr:admin3:local": [0.0, 0.0],
+    "attr:admin3:en": [0.0, 0.0],
+    "attr:locality:*": [0.9972, 0.916607],
+    "attr:locality:local": [0.0, 0.0],
+    "attr:locality:en": [0.9972, 0.916607],
+    "blocked:admin2:*": [0.0, 0.0],
+    "blocked:admin2:local": [0.0, 0.0],
+    "blocked:admin2:en": [0.0, 0.0],
+    "blocked:admin3:*": [0.0, 0.0],
+    "blocked:admin3:local": [0.0, 0.0],
+    "blocked:admin3:en": [0.0, 0.0],
+    "blocked:locality:*": [0.0, 0.0],
+    "blocked:locality:local": [0.0, 0.0],
+    "blocked:locality:en": [0.0, 0.0],
+    "osm:admin2:*": [0.99605, 0.971243],
+    "osm:admin2:local": [0.99605, 0.971243],
+    "osm:admin2:en": [0.993189, 0.970788],
+    "osm:admin3:*": [0.656264, 0.463161],
+    "osm:admin3:local": [0.656129, 0.462966],
+    "osm:admin3:en": [0.568868, 0.410615],
+    "osm:locality:*": [0.718841, 0.714373],
+    "osm:locality:local": [0.717702, 0.71408],
+    "osm:locality:en": [0.705974, 0.707218],
+    "attr+osm:admin2:*": [0.999789, 0.982821],
+    "attr+osm:admin2:local": [0.99605, 0.971243],
+    "attr+osm:admin2:en": [0.999519, 0.98269],
+    "attr+osm:admin3:*": [0.656264, 0.463161],
+    "attr+osm:admin3:local": [0.656129, 0.462966],
+    "attr+osm:admin3:en": [0.568868, 0.410615],
+    "attr+osm:locality:*": [0.999635, 0.943982],
+    "attr+osm:locality:local": [0.717702, 0.71408],
+    "attr+osm:locality:en": [0.999618, 0.943787],
+    "attr+blocked:admin2:*": [0.967896, 0.80679],
+    "attr+blocked:admin2:local": [0.0, 0.0],
+    "attr+blocked:admin2:en": [0.967896, 0.80679],
+    "attr+blocked:admin3:*": [0.0, 0.0],
+    "attr+blocked:admin3:local": [0.0, 0.0],
+    "attr+blocked:admin3:en": [0.0, 0.0],
+    "attr+blocked:locality:*": [0.9972, 0.916607],
+    "attr+blocked:locality:local": [0.0, 0.0],
+    "attr+blocked:locality:en": [0.9972, 0.916607],
+    "all:admin2:*": [0.999789, 0.982821],
+    "all:admin2:local": [0.99605, 0.971243],
+    "all:admin2:en": [0.999519, 0.98269],
+    "all:admin3:*": [0.656264, 0.463161],
+    "all:admin3:local": [0.656129, 0.462966],
+    "all:admin3:en": [0.568868, 0.410615],
+    "all:locality:*": [0.999635, 0.943982],
+    "all:locality:local": [0.717702, 0.71408],
+    "all:locality:en": [0.999618, 0.943787]
+   },
+   "osm_levels": {
+    "4:*": [0.999713, 0.998333],
+    "4:local": [0.999713, 0.998333],
+    "6:*": [0.99605, 0.971243],
+    "6:local": [0.99605, 0.971243],
+    "7:*": [0.215449, 0.055571],
+    "7:local": [0.215449, 0.055571],
+    "8:*": [0.656264, 0.463161],
+    "8:local": [0.656129, 0.462966],
+    "9:*": [0.00436, 0.001919],
+    "9:local": [0.00436, 0.001919],
+    "sub:*": [0.998855, 0.979731],
+    "sub:local": [0.998855, 0.979731]
+   },
+   "alpha3": "kor",
+   "group": "large market",
+   "downloads": [
+    "kor"
+   ],
+   "osm_admin_levels": {
+    "4": 16,
+    "6": 227,
+    "7": 39,
+    "8": 2076,
+    "9": 8
+   }
+  },
+  "BR": {
+   "population": 213454231,
+   "land_km2": 8595056.0,
+   "shares": {
+    "attr:admin2:*": [0.992386, 0.994436],
+    "attr:admin2:local": [0.992386, 0.994436],
+    "attr:admin2:en": [0.0, 0.0],
+    "attr:admin3:*": [3.3e-05, 4.3e-05],
+    "attr:admin3:local": [3.3e-05, 4.3e-05],
+    "attr:admin3:en": [0.0, 0.0],
+    "attr:locality:*": [0.985413, 0.494913],
+    "attr:locality:local": [0.0, 1.3e-05],
+    "attr:locality:en": [0.985413, 0.494913],
+    "blocked:admin2:*": [0.0, 0.0],
+    "blocked:admin2:local": [0.0, 0.0],
+    "blocked:admin2:en": [0.0, 0.0],
+    "blocked:admin3:*": [0.0, 0.0],
+    "blocked:admin3:local": [0.0, 0.0],
+    "blocked:admin3:en": [0.0, 0.0],
+    "blocked:locality:*": [0.0, 0.0],
+    "blocked:locality:local": [0.0, 0.0],
+    "blocked:locality:en": [0.0, 0.0],
+    "osm:admin2:*": [0.992072, 0.993695],
+    "osm:admin2:local": [0.992072, 0.993695],
+    "osm:admin2:en": [0.017199, 0.000678],
+    "osm:admin3:*": [0.885867, 0.91569],
+    "osm:admin3:local": [0.885867, 0.91569],
+    "osm:admin3:en": [0.004063, 6.1e-05],
+    "osm:locality:*": [0.74181, 0.061912],
+    "osm:locality:local": [0.741041, 0.061221],
+    "osm:locality:en": [0.093832, 0.00085],
+    "attr+osm:admin2:*": [0.99291, 0.994617],
+    "attr+osm:admin2:local": [0.99291, 0.994617],
+    "attr+osm:admin2:en": [0.017199, 0.000678],
+    "attr+osm:admin3:*": [0.8859, 0.915731],
+    "attr+osm:admin3:local": [0.8859, 0.915731],
+    "attr+osm:admin3:en": [0.004063, 6.1e-05],
+    "attr+osm:locality:*": [0.99082, 0.500125],
+    "attr+osm:locality:local": [0.741041, 0.061231],
+    "attr+osm:locality:en": [0.98542, 0.494916],
+    "attr+blocked:admin2:*": [0.992386, 0.994436],
+    "attr+blocked:admin2:local": [0.992386, 0.994436],
+    "attr+blocked:admin2:en": [0.0, 0.0],
+    "attr+blocked:admin3:*": [3.3e-05, 4.3e-05],
+    "attr+blocked:admin3:local": [3.3e-05, 4.3e-05],
+    "attr+blocked:admin3:en": [0.0, 0.0],
+    "attr+blocked:locality:*": [0.985413, 0.494913],
+    "attr+blocked:locality:local": [0.0, 1.3e-05],
+    "attr+blocked:locality:en": [0.985413, 0.494913],
+    "all:admin2:*": [0.99291, 0.994617],
+    "all:admin2:local": [0.99291, 0.994617],
+    "all:admin2:en": [0.017199, 0.000678],
+    "all:admin3:*": [0.8859, 0.915731],
+    "all:admin3:local": [0.8859, 0.915731],
+    "all:admin3:en": [0.004063, 6.1e-05],
+    "all:locality:*": [0.99082, 0.500125],
+    "all:locality:local": [0.741041, 0.061231],
+    "all:locality:en": [0.98542, 0.494916]
+   },
+   "osm_levels": {
+    "4:*": [0.998592, 0.99887],
+    "4:local": [0.998592, 0.99887],
+    "6:*": [0.553707, 0.155322],
+    "6:local": [0.553707, 0.155322],
+    "7:*": [0.006898, 5.8e-05],
+    "7:local": [0.006898, 5.8e-05],
+    "8:*": [0.992072, 0.993695],
+    "8:local": [0.992072, 0.993695],
+    "9:*": [0.885867, 0.91569],
+    "9:local": [0.885867, 0.91569],
+    "sub:*": [0.992097, 0.993705],
+    "sub:local": [0.992097, 0.993705]
+   },
+   "alpha3": "bra",
+   "group": "large market",
+   "downloads": [
+    "bra"
+   ],
+   "osm_admin_levels": {
+    "4": 27,
+    "6": 87,
+    "7": 1,
+    "8": 5616,
+    "9": 9475
+   }
+  },
+  "MX": {
+   "population": 125660641,
+   "land_km2": 2013931.0,
+   "shares": {
+    "attr:admin2:*": [0.997064, 0.974923],
+    "attr:admin2:local": [0.997064, 0.974923],
+    "attr:admin2:en": [3.8e-05, 4.6e-05],
+    "attr:admin3:*": [0.0, 0.0],
+    "attr:admin3:local": [0.0, 0.0],
+    "attr:admin3:en": [0.0, 0.0],
+    "attr:locality:*": [0.996594, 0.770542],
+    "attr:locality:local": [0.005329, 0.002994],
+    "attr:locality:en": [0.996594, 0.770542],
+    "blocked:admin2:*": [0.0, 0.0],
+    "blocked:admin2:local": [0.0, 0.0],
+    "blocked:admin2:en": [0.0, 0.0],
+    "blocked:admin3:*": [0.0, 0.0],
+    "blocked:admin3:local": [0.0, 0.0],
+    "blocked:admin3:en": [0.0, 0.0],
+    "blocked:locality:*": [0.0, 0.0],
+    "blocked:locality:local": [0.0, 0.0],
+    "blocked:locality:en": [0.0, 0.0],
+    "osm:admin2:*": [0.997059, 0.97776],
+    "osm:admin2:local": [0.997059, 0.97776],
+    "osm:admin2:en": [0.011299, 0.010928],
+    "osm:admin3:*": [0.0, 0.0],
+    "osm:admin3:local": [0.0, 0.0],
+    "osm:admin3:en": [0.0, 0.0],
+    "osm:locality:*": [0.754566, 0.149158],
+    "osm:locality:local": [0.753436, 0.147475],
+    "osm:locality:en": [0.113178, 0.002216],
+    "attr+osm:admin2:*": [0.998018, 0.979329],
+    "attr+osm:admin2:local": [0.998018, 0.979329],
+    "attr+osm:admin2:en": [0.011338, 0.010974],
+    "attr+osm:admin3:*": [0.0, 0.0],
+    "attr+osm:admin3:local": [0.0, 0.0],
+    "attr+osm:admin3:en": [0.0, 0.0],
+    "attr+osm:locality:*": [0.998687, 0.777322],
+    "attr+osm:locality:local": [0.756153, 0.150181],
+    "attr+osm:locality:en": [0.996594, 0.770542],
+    "attr+blocked:admin2:*": [0.997064, 0.974923],
+    "attr+blocked:admin2:local": [0.997064, 0.974923],
+    "attr+blocked:admin2:en": [3.8e-05, 4.6e-05],
+    "attr+blocked:admin3:*": [0.0, 0.0],
+    "attr+blocked:admin3:local": [0.0, 0.0],
+    "attr+blocked:admin3:en": [0.0, 0.0],
+    "attr+blocked:locality:*": [0.996594, 0.770542],
+    "attr+blocked:locality:local": [0.005329, 0.002994],
+    "attr+blocked:locality:en": [0.996594, 0.770542],
+    "all:admin2:*": [0.998018, 0.979329],
+    "all:admin2:local": [0.998018, 0.979329],
+    "all:admin2:en": [0.011338, 0.010974],
+    "all:admin3:*": [0.0, 0.0],
+    "all:admin3:local": [0.0, 0.0],
+    "all:admin3:en": [0.0, 0.0],
+    "all:locality:*": [0.998687, 0.777322],
+    "all:locality:local": [0.756153, 0.150181],
+    "all:locality:en": [0.996594, 0.770542]
+   },
+   "osm_levels": {
+    "4:*": [0.997059, 0.977766],
+    "4:local": [0.997059, 0.977766],
+    "5:*": [0.063864, 0.039241],
+    "5:local": [0.063864, 0.039241],
+    "6:*": [0.997059, 0.97776],
+    "6:local": [0.997059, 0.97776],
+    "7:*": [0.008736, 0.003539],
+    "7:local": [0.008736, 0.003539],
+    "8:*": [0.102376, 0.00208],
+    "8:local": [0.102376, 0.00208],
+    "9:*": [0.007679, 0.000455],
+    "9:local": [0.007679, 0.000455],
+    "sub:*": [0.997068, 0.977764],
+    "sub:local": [0.997068, 0.977764]
+   },
+   "alpha3": "mex",
+   "group": "large market",
+   "downloads": [
+    "mex"
+   ],
+   "osm_admin_levels": {
+    "4": 32,
+    "5": 12,
+    "6": 2475,
+    "7": 140,
+    "8": 583,
+    "9": 100
+   }
+  },
+  "US": {
+   "population": 336246411,
+   "land_km2": 9703979.0,
+   "shares": {
+    "attr:admin2:*": [0.994353, 0.963072],
+    "attr:admin2:local": [0.994353, 0.963071],
+    "attr:admin2:en": [0.993626, 0.962968],
+    "attr:admin3:*": [3e-06, 2.1e-05],
+    "attr:admin3:local": [2e-06, 2e-05],
+    "attr:admin3:en": [3e-06, 2.1e-05],
+    "attr:locality:*": [0.998578, 0.651757],
+    "attr:locality:local": [0.99802, 0.650306],
+    "attr:locality:en": [0.998578, 0.651757],
+    "blocked:admin2:*": [0.0, 0.0],
+    "blocked:admin2:local": [0.0, 0.0],
+    "blocked:admin2:en": [0.0, 0.0],
+    "blocked:admin3:*": [0.0, 0.0],
+    "blocked:admin3:local": [0.0, 0.0],
+    "blocked:admin3:en": [0.0, 0.0],
+    "blocked:locality:*": [0.0, 0.0],
+    "blocked:locality:local": [0.0, 0.0],
+    "blocked:locality:en": [0.0, 0.0],
+    "osm:admin2:*": [0.989724, 0.811979],
+    "osm:admin2:local": [0.989724, 0.811979],
+    "osm:admin2:en": [0.140783, 0.027074],
+    "osm:admin3:*": [0.625498, 0.102083],
+    "osm:admin3:local": [0.625497, 0.102083],
+    "osm:admin3:en": [0.091702, 0.003011],
+    "osm:locality:*": [0.569665, 0.079344],
+    "osm:locality:local": [0.569491, 0.07932],
+    "osm:locality:en": [0.144614, 0.00816],
+    "attr+osm:admin2:*": [0.999524, 0.976473],
+    "attr+osm:admin2:local": [0.999524, 0.976473],
+    "attr+osm:admin2:en": [0.994571, 0.963623],
+    "attr+osm:admin3:*": [0.625498, 0.1021],
+    "attr+osm:admin3:local": [0.625497, 0.102099],
+    "attr+osm:admin3:en": [0.091704, 0.003031],
+    "attr+osm:locality:*": [0.998964, 0.653373],
+    "attr+osm:locality:local": [0.998805, 0.651989],
+    "attr+osm:locality:en": [0.998662, 0.651952],
+    "attr+blocked:admin2:*": [0.994353, 0.963072],
+    "attr+blocked:admin2:local": [0.994353, 0.963071],
+    "attr+blocked:admin2:en": [0.993626, 0.962968],
+    "attr+blocked:admin3:*": [3e-06, 2.1e-05],
+    "attr+blocked:admin3:local": [2e-06, 2e-05],
+    "attr+blocked:admin3:en": [3e-06, 2.1e-05],
+    "attr+blocked:locality:*": [0.998578, 0.651757],
+    "attr+blocked:locality:local": [0.99802, 0.650306],
+    "attr+blocked:locality:en": [0.998578, 0.651757],
+    "all:admin2:*": [0.999524, 0.976473],
+    "all:admin2:local": [0.999524, 0.976473],
+    "all:admin2:en": [0.994571, 0.963623],
+    "all:admin3:*": [0.625498, 0.1021],
+    "all:admin3:local": [0.625497, 0.102099],
+    "all:admin3:en": [0.091704, 0.003031],
+    "all:locality:*": [0.998964, 0.653373],
+    "all:locality:local": [0.998805, 0.651989],
+    "all:locality:en": [0.998662, 0.651952]
+   },
+   "osm_levels": {
+    "4:*": [0.911587, 0.665753],
+    "4:local": [0.911587, 0.665753],
+    "5:*": [0.046004, 0.011451],
+    "5:local": [0.046004, 0.011451],
+    "6:*": [0.989724, 0.811979],
+    "6:local": [0.989724, 0.811979],
+    "7:*": [0.118199, 0.062198],
+    "7:local": [0.118199, 0.062198],
+    "8:*": [0.625498, 0.102083],
+    "8:local": [0.625497, 0.102083],
+    "9:*": [0.008965, 0.000771],
+    "9:local": [0.008965, 0.000771],
+    "sub:*": [0.992831, 0.812335],
+    "sub:local": [0.992831, 0.812335]
+   },
+   "alpha3": "usa",
+   "group": "large market with a national reference",
+   "downloads": [
+    "usa_midwest",
+    "usa_northeast",
+    "usa_south",
+    "usa_west"
+   ],
+   "osm_admin_levels": {
+    "4": 42,
+    "5": 4,
+    "6": 3094,
+    "7": 5905,
+    "8": 26515,
+    "9": 332
+   }
+  },
+  "CA": {
+   "population": 37885069,
+   "land_km2": 10385087.0,
+   "shares": {
+    "attr:admin2:*": [0.972454, 0.947277],
+    "attr:admin2:local": [0.803578, 0.802367],
+    "attr:admin2:en": [0.972454, 0.947277],
+    "attr:admin3:*": [0.972432, 0.947328],
+    "attr:admin3:local": [0.799789, 0.803201],
+    "attr:admin3:en": [0.972432, 0.947328],
+    "attr:locality:*": [0.98013, 0.130881],
+    "attr:locality:local": [0.782991, 0.110309],
+    "attr:locality:en": [0.98013, 0.130881],
+    "blocked:admin2:*": [0.0, 0.0],
+    "blocked:admin2:local": [0.0, 0.0],
+    "blocked:admin2:en": [0.0, 0.0],
+    "blocked:admin3:*": [0.0, 0.0],
+    "blocked:admin3:local": [0.0, 0.0],
+    "blocked:admin3:en": [0.0, 0.0],
+    "blocked:locality:*": [0.0, 0.0],
+    "blocked:locality:local": [0.0, 0.0],
+    "blocked:locality:en": [0.0, 0.0],
+    "osm:admin2:*": [0.94053, 0.584791],
+    "osm:admin2:local": [0.94015, 0.584641],
+    "osm:admin2:en": [0.381998, 0.07021],
+    "osm:admin3:*": [0.711727, 0.29916],
+    "osm:admin3:local": [0.711727, 0.29916],
+    "osm:admin3:en": [0.170968, 0.010422],
+    "osm:locality:*": [0.7191, 0.017132],
+    "osm:locality:local": [0.71905, 0.017121],
+    "osm:locality:en": [0.301001, 0.002865],
+    "attr+osm:admin2:*": [0.995804, 0.962928],
+    "attr+osm:admin2:local": [0.95505, 0.961163],
+    "attr+osm:admin2:en": [0.980055, 0.948112],
+    "attr+osm:admin3:*": [0.993332, 0.957634],
+    "attr+osm:admin3:local": [0.992621, 0.924308],
+    "attr+osm:admin3:en": [0.979014, 0.947847],
+    "attr+osm:locality:*": [0.99137, 0.134411],
+    "attr+osm:locality:local": [0.935308, 0.115924],
+    "attr+osm:locality:en": [0.982917, 0.131581],
+    "attr+blocked:admin2:*": [0.972454, 0.947277],
+    "attr+blocked:admin2:local": [0.803578, 0.802367],
+    "attr+blocked:admin2:en": [0.972454, 0.947277],
+    "attr+blocked:admin3:*": [0.972432, 0.947328],
+    "attr+blocked:admin3:local": [0.799789, 0.803201],
+    "attr+blocked:admin3:en": [0.972432, 0.947328],
+    "attr+blocked:locality:*": [0.98013, 0.130881],
+    "attr+blocked:locality:local": [0.782991, 0.110309],
+    "attr+blocked:locality:en": [0.98013, 0.130881],
+    "all:admin2:*": [0.995804, 0.962928],
+    "all:admin2:local": [0.95505, 0.961163],
+    "all:admin2:en": [0.980055, 0.948112],
+    "all:admin3:*": [0.993332, 0.957634],
+    "all:admin3:local": [0.992621, 0.924308],
+    "all:admin3:en": [0.979014, 0.947847],
+    "all:locality:*": [0.99137, 0.134411],
+    "all:locality:local": [0.935308, 0.115924],
+    "all:locality:en": [0.982917, 0.131581]
+   },
+   "osm_levels": {
+    "4:*": [0.207462, 0.412369],
+    "4:local": [0.207462, 0.412369],
+    "5:*": [0.376431, 0.484032],
+    "5:local": [0.376431, 0.484032],
+    "6:*": [0.94053, 0.584791],
+    "6:local": [0.94015, 0.584641],
+    "7:*": [0.00221, 0.033595],
+    "7:local": [0.00221, 0.033595],
+    "8:*": [0.711727, 0.29916],
+    "8:local": [0.711727, 0.29916],
+    "9:*": [0.222218, 0.008092],
+    "9:local": [0.222218, 0.008092],
+    "sub:*": [0.994592, 0.765316],
+    "sub:local": [0.994485, 0.765182]
+   },
+   "alpha3": "can",
+   "group": "large market with a national reference",
+   "downloads": [
+    "can"
+   ],
+   "osm_admin_levels": {
+    "4": 6,
+    "5": 63,
+    "6": 1534,
+    "7": 3,
+    "8": 5594,
+    "9": 1561
+   }
+  },
+  "IN": {
+   "population": 1396356491,
+   "land_km2": 3206233.0,
+   "shares": {
+    "attr:admin2:*": [0.0, 0.0],
+    "attr:admin2:local": [0.0, 0.0],
+    "attr:admin2:en": [0.0, 0.0],
+    "attr:admin3:*": [0.0, 0.0],
+    "attr:admin3:local": [0.0, 0.0],
+    "attr:admin3:en": [0.0, 0.0],
+    "attr:locality:*": [0.989936, 0.89688],
+    "attr:locality:local": [0.987166, 0.89389],
+    "attr:locality:en": [0.989936, 0.89688],
+    "blocked:admin2:*": [0.996199, 0.987804],
+    "blocked:admin2:local": [0.996199, 0.987613],
+    "blocked:admin2:en": [0.996199, 0.987804],
+    "blocked:admin3:*": [0.0, 0.0],
+    "blocked:admin3:local": [0.0, 0.0],
+    "blocked:admin3:en": [0.0, 0.0],
+    "blocked:locality:*": [0.162478, 0.009499],
+    "blocked:locality:local": [0.162478, 0.009499],
+    "blocked:locality:en": [0.162478, 0.009499],
+    "osm:admin2:*": [0.995429, 0.967079],
+    "osm:admin2:local": [0.995429, 0.967079],
+    "osm:admin2:en": [0.091696, 0.110314],
+    "osm:admin3:*": [0.961063, 0.954398],
+    "osm:admin3:local": [0.961063, 0.954398],
+    "osm:admin3:en": [0.032596, 0.019438],
+    "osm:locality:*": [0.647002, 0.445983],
+    "osm:locality:local": [0.592034, 0.396639],
+    "osm:locality:en": [0.128203, 0.024821],
+    "attr+osm:admin2:*": [0.995429, 0.967079],
+    "attr+osm:admin2:local": [0.995429, 0.967079],
+    "attr+osm:admin2:en": [0.091696, 0.110314],
+    "attr+osm:admin3:*": [0.961063, 0.954398],
+    "attr+osm:admin3:local": [0.961063, 0.954398],
+    "attr+osm:admin3:en": [0.032596, 0.019438],
+    "attr+osm:locality:*": [0.996064, 0.912839],
+    "attr+osm:locality:local": [0.993343, 0.908788],
+    "attr+osm:locality:en": [0.990238, 0.89817],
+    "attr+blocked:admin2:*": [0.996199, 0.987804],
+    "attr+blocked:admin2:local": [0.996199, 0.987613],
+    "attr+blocked:admin2:en": [0.996199, 0.987804],
+    "attr+blocked:admin3:*": [0.0, 0.0],
+    "attr+blocked:admin3:local": [0.0, 0.0],
+    "attr+blocked:admin3:en": [0.0, 0.0],
+    "attr+blocked:locality:*": [0.989942, 0.896885],
+    "attr+blocked:locality:local": [0.987172, 0.893895],
+    "attr+blocked:locality:en": [0.989942, 0.896885],
+    "all:admin2:*": [0.996499, 0.989185],
+    "all:admin2:local": [0.996499, 0.989155],
+    "all:admin2:en": [0.996251, 0.987839],
+    "all:admin3:*": [0.961063, 0.954398],
+    "all:admin3:local": [0.961063, 0.954398],
+    "all:admin3:en": [0.032596, 0.019438],
+    "all:locality:*": [0.996066, 0.91284],
+    "all:locality:local": [0.993345, 0.90879],
+    "all:locality:en": [0.990244, 0.898175]
+   },
+   "osm_levels": {
+    "4:*": [0.983951, 0.927349],
+    "4:local": [0.983951, 0.927349],
+    "5:*": [0.995429, 0.966746],
+    "5:local": [0.995429, 0.966746],
+    "6:*": [0.961063, 0.954398],
+    "6:local": [0.961063, 0.954398],
+    "7:*": [0.038183, 0.007552],
+    "7:local": [0.038183, 0.007552],
+    "8:*": [0.065862, 0.003391],
+    "8:local": [0.065862, 0.003391],
+    "9:*": [0.107431, 0.085853],
+    "9:local": [0.107428, 0.085829],
+    "sub:*": [0.996033, 0.974818],
+    "sub:local": [0.996033, 0.974818]
+   },
+   "alpha3": "ind",
+   "group": "large market with a national reference",
+   "downloads": [
+    "ind"
+   ],
+   "osm_admin_levels": {
+    "4": 32,
+    "5": 782,
+    "6": 6434,
+    "7": 58,
+    "8": 80,
+    "9": 55123
+   }
+  },
+  "JP": {
+   "population": 125240480,
+   "land_km2": 439994.0,
+   "shares": {
+    "attr:admin2:*": [0.976841, 0.848993],
+    "attr:admin2:local": [0.976841, 0.848993],
+    "attr:admin2:en": [0.0, 0.0],
+    "attr:admin3:*": [0.0, 0.0],
+    "attr:admin3:local": [0.0, 0.0],
+    "attr:admin3:en": [0.0, 0.0],
+    "attr:locality:*": [0.999816, 0.985159],
+    "attr:locality:local": [0.0, 0.0],
+    "attr:locality:en": [0.999816, 0.985159],
+    "blocked:admin2:*": [0.0, 0.0],
+    "blocked:admin2:local": [0.0, 0.0],
+    "blocked:admin2:en": [0.0, 0.0],
+    "blocked:admin3:*": [0.0, 0.0],
+    "blocked:admin3:local": [0.0, 0.0],
+    "blocked:admin3:en": [0.0, 0.0],
+    "blocked:locality:*": [0.0, 0.0],
+    "blocked:locality:local": [0.0, 0.0],
+    "blocked:locality:en": [0.0, 0.0],
+    "osm:admin2:*": [0.997093, 0.987766],
+    "osm:admin2:local": [0.997093, 0.987766],
+    "osm:admin2:en": [0.997093, 0.987766],
+    "osm:admin3:*": [0.209341, 0.030923],
+    "osm:admin3:local": [0.209341, 0.030923],
+    "osm:admin3:en": [0.209341, 0.030923],
+    "osm:locality:*": [0.843224, 0.347466],
+    "osm:locality:local": [0.843224, 0.347466],
+    "osm:locality:en": [0.827684, 0.336393],
+    "attr+osm:admin2:*": [0.99988, 0.994166],
+    "attr+osm:admin2:local": [0.99988, 0.994166],
+    "attr+osm:admin2:en": [0.997093, 0.987766],
+    "attr+osm:admin3:*": [0.209341, 0.030923],
+    "attr+osm:admin3:local": [0.209341, 0.030923],
+    "attr+osm:admin3:en": [0.209341, 0.030923],
+    "attr+osm:locality:*": [0.999835, 0.985332],
+    "attr+osm:locality:local": [0.843224, 0.347466],
+    "attr+osm:locality:en": [0.999835, 0.985332],
+    "attr+blocked:admin2:*": [0.976841, 0.848993],
+    "attr+blocked:admin2:local": [0.976841, 0.848993],
+    "attr+blocked:admin2:en": [0.0, 0.0],
+    "attr+blocked:admin3:*": [0.0, 0.0],
+    "attr+blocked:admin3:local": [0.0, 0.0],
+    "attr+blocked:admin3:en": [0.0, 0.0],
+    "attr+blocked:locality:*": [0.999816, 0.985159],
+    "attr+blocked:locality:local": [0.0, 0.0],
+    "attr+blocked:locality:en": [0.999816, 0.985159],
+    "all:admin2:*": [0.99988, 0.994166],
+    "all:admin2:local": [0.99988, 0.994166],
+    "all:admin2:en": [0.997093, 0.987766],
+    "all:admin3:*": [0.209341, 0.030923],
+    "all:admin3:local": [0.209341, 0.030923],
+    "all:admin3:en": [0.209341, 0.030923],
+    "all:locality:*": [0.999835, 0.985332],
+    "all:locality:local": [0.843224, 0.347466],
+    "all:locality:en": [0.999835, 0.985332]
+   },
+   "osm_levels": {
+    "4:*": [0.875236, 0.954747],
+    "4:local": [0.875236, 0.954747],
+    "5:*": [0.043472, 0.202962],
+    "5:local": [0.043472, 0.202962],
+    "6:*": [0.088385, 0.402574],
+    "6:local": [0.088385, 0.402574],
+    "7:*": [0.997093, 0.987368],
+    "7:local": [0.997093, 0.987368],
+    "8:*": [0.209341, 0.030923],
+    "8:local": [0.209341, 0.030923],
+    "9:*": [0.161502, 0.025353],
+    "9:local": [0.152135, 0.02498],
+    "sub:*": [0.997173, 0.989368],
+    "sub:local": [0.997173, 0.989368]
+   },
+   "alpha3": "jpn",
+   "group": "large market with a national reference",
+   "downloads": [
+    "jpn"
+   ],
+   "osm_admin_levels": {
+    "4": 44,
+    "5": 17,
+    "6": 367,
+    "7": 1729,
+    "8": 172,
+    "9": 4528
+   }
+  },
+  "DE": {
+   "population": 83434887,
+   "land_km2": 365395.0,
+   "shares": {
+    "attr:admin2:*": [0.995343, 0.973445],
+    "attr:admin2:local": [0.995343, 0.973445],
+    "attr:admin2:en": [0.0, 0.0],
+    "attr:admin3:*": [0.99534, 0.973401],
+    "attr:admin3:local": [0.99534, 0.973401],
+    "attr:admin3:en": [0.0, 0.0],
+    "attr:locality:*": [1.0, 1.0],
+    "attr:locality:local": [0.0, 0.0],
+    "attr:locality:en": [1.0, 1.0],
+    "blocked:admin2:*": [0.0, 0.0],
+    "blocked:admin2:local": [0.0, 0.0],
+    "blocked:admin2:en": [0.0, 0.0],
+    "blocked:admin3:*": [0.0, 0.0],
+    "blocked:admin3:local": [0.0, 0.0],
+    "blocked:admin3:en": [0.0, 0.0],
+    "blocked:locality:*": [0.0, 0.0],
+    "blocked:locality:local": [0.0, 0.0],
+    "blocked:locality:en": [0.0, 0.0],
+    "osm:admin2:*": [0.932008, 0.969909],
+    "osm:admin2:local": [0.932008, 0.969909],
+    "osm:admin2:en": [0.113627, 0.042748],
+    "osm:admin3:*": [0.669002, 0.937268],
+    "osm:admin3:local": [0.669002, 0.937268],
+    "osm:admin3:en": [0.023282, 0.010586],
+    "osm:locality:*": [0.812385, 0.739159],
+    "osm:locality:local": [0.812261, 0.738951],
+    "osm:locality:en": [0.083762, 0.004877],
+    "attr+osm:admin2:*": [0.996296, 0.974715],
+    "attr+osm:admin2:local": [0.996296, 0.974715],
+    "attr+osm:admin2:en": [0.113627, 0.042748],
+    "attr+osm:admin3:*": [0.996485, 0.981363],
+    "attr+osm:admin3:local": [0.996485, 0.981363],
+    "attr+osm:admin3:en": [0.023282, 0.010586],
+    "attr+osm:locality:*": [1.0, 1.0],
+    "attr+osm:locality:local": [0.812261, 0.738951],
+    "attr+osm:locality:en": [1.0, 1.0],
+    "attr+blocked:admin2:*": [0.995343, 0.973445],
+    "attr+blocked:admin2:local": [0.995343, 0.973445],
+    "attr+blocked:admin2:en": [0.0, 0.0],
+    "attr+blocked:admin3:*": [0.99534, 0.973401],
+    "attr+blocked:admin3:local": [0.99534, 0.973401],
+    "attr+blocked:admin3:en": [0.0, 0.0],
+    "attr+blocked:locality:*": [1.0, 1.0],
+    "attr+blocked:locality:local": [0.0, 0.0],
+    "attr+blocked:locality:en": [1.0, 1.0],
+    "all:admin2:*": [0.996296, 0.974715],
+    "all:admin2:local": [0.996296, 0.974715],
+    "all:admin2:en": [0.113627, 0.042748],
+    "all:admin3:*": [0.996485, 0.981363],
+    "all:admin3:local": [0.996485, 0.981363],
+    "all:admin3:en": [0.023282, 0.010586],
+    "all:locality:*": [1.0, 1.0],
+    "all:locality:local": [0.812261, 0.738951],
+    "all:locality:en": [1.0, 1.0]
+   },
+   "osm_levels": {
+    "4:*": [0.99767, 0.996415],
+    "4:local": [0.99767, 0.996415],
+    "5:*": [0.582198, 0.439065],
+    "5:local": [0.582198, 0.439065],
+    "6:*": [0.932008, 0.969909],
+    "6:local": [0.932008, 0.969909],
+    "7:*": [0.189003, 0.395922],
+    "7:local": [0.189003, 0.395922],
+    "8:*": [0.669002, 0.937268],
+    "8:local": [0.669002, 0.937268],
+    "9:*": [0.426097, 0.304837],
+    "9:local": [0.426097, 0.304837],
+    "sub:*": [0.996919, 0.981828],
+    "sub:local": [0.996919, 0.981828]
+   },
+   "alpha3": "deu",
+   "group": "large market with a national reference",
+   "downloads": [
+    "deu"
+   ],
+   "osm_admin_levels": {
+    "4": 16,
+    "5": 19,
+    "6": 399,
+    "7": 1201,
+    "8": 10845,
+    "9": 10532
+   }
+  },
+  "FR": {
+   "population": 66588360,
+   "land_km2": 659167.0,
+   "shares": {
+    "attr:admin2:*": [0.987828, 0.964957],
+    "attr:admin2:local": [0.987828, 0.964957],
+    "attr:admin2:en": [0.0, 0.0],
+    "attr:admin3:*": [0.987816, 0.964769],
+    "attr:admin3:local": [0.987816, 0.964769],
+    "attr:admin3:en": [0.0, 0.0],
+    "attr:locality:*": [0.999929, 0.897812],
+    "attr:locality:local": [0.0, 0.0],
+    "attr:locality:en": [0.999929, 0.897812],
+    "blocked:admin2:*": [0.0, 0.0],
+    "blocked:admin2:local": [0.0, 0.0],
+    "blocked:admin2:en": [0.0, 0.0],
+    "blocked:admin3:*": [0.0, 0.0],
+    "blocked:admin3:local": [0.0, 0.0],
+    "blocked:admin3:en": [0.0, 0.0],
+    "blocked:locality:*": [0.0, 0.0],
+    "blocked:locality:local": [0.0, 0.0],
+    "blocked:locality:en": [0.0, 0.0],
+    "osm:admin2:*": [0.957887, 0.830873],
+    "osm:admin2:local": [0.957887, 0.830873],
+    "osm:admin2:en": [0.041881, 0.042739],
+    "osm:admin3:*": [0.95685, 0.830102],
+    "osm:admin3:local": [0.95685, 0.830102],
+    "osm:admin3:en": [0.025112, 0.00176],
+    "osm:locality:*": [0.86713, 0.596662],
+    "osm:locality:local": [0.866976, 0.596268],
+    "osm:locality:en": [0.030822, 0.000807],
+    "attr+osm:admin2:*": [0.988731, 0.965825],
+    "attr+osm:admin2:local": [0.988731, 0.965825],
+    "attr+osm:admin2:en": [0.041881, 0.042739],
+    "attr+osm:admin3:*": [0.988767, 0.965558],
+    "attr+osm:admin3:local": [0.988767, 0.965558],
+    "attr+osm:admin3:en": [0.025112, 0.00176],
+    "attr+osm:locality:*": [0.999933, 0.89783],
+    "attr+osm:locality:local": [0.866976, 0.596268],
+    "attr+osm:locality:en": [0.999929, 0.897812],
+    "attr+blocked:admin2:*": [0.987828, 0.964957],
+    "attr+blocked:admin2:local": [0.987828, 0.964957],
+    "attr+blocked:admin2:en": [0.0, 0.0],
+    "attr+blocked:admin3:*": [0.987816, 0.964769],
+    "attr+blocked:admin3:local": [0.987816, 0.964769],
+    "attr+blocked:admin3:en": [0.0, 0.0],
+    "attr+blocked:locality:*": [0.999929, 0.897812],
+    "attr+blocked:locality:local": [0.0, 0.0],
+    "attr+blocked:locality:en": [0.999929, 0.897812],
+    "all:admin2:*": [0.988731, 0.965825],
+    "all:admin2:local": [0.988731, 0.965825],
+    "all:admin2:en": [0.041881, 0.042739],
+    "all:admin3:*": [0.988767, 0.965558],
+    "all:admin3:local": [0.988767, 0.965558],
+    "all:admin3:en": [0.025112, 0.00176],
+    "all:locality:*": [0.999933, 0.89783],
+    "all:locality:local": [0.866976, 0.596268],
+    "all:locality:en": [0.999929, 0.897812]
+   },
+   "osm_levels": {
+    "4:*": [0.957884, 0.830867],
+    "4:local": [0.957884, 0.830867],
+    "5:*": [0.027206, 0.004982],
+    "5:local": [0.027206, 0.004982],
+    "6:*": [0.957887, 0.830873],
+    "6:local": [0.957887, 0.830873],
+    "7:*": [0.957759, 0.830515],
+    "7:local": [0.957759, 0.830515],
+    "8:*": [0.95685, 0.830102],
+    "8:local": [0.95685, 0.830102],
+    "9:*": [0.120197, 0.078196],
+    "9:local": [0.120197, 0.078196],
+    "sub:*": [0.95804, 0.830964],
+    "sub:local": [0.95804, 0.830964]
+   },
+   "alpha3": "fra",
+   "group": "large market with a national reference",
+   "downloads": [
+    "fra"
+   ],
+   "osm_admin_levels": {
+    "4": 13,
+    "5": 1,
+    "6": 97,
+    "7": 320,
+    "8": 34675,
+    "9": 3682
+   }
+  }
+ },
+ "agreement": [
+  {
+   "country": "US",
+   "level": 2,
+   "reference": "usa/counties",
+   "osm": "usa-sa/level6",
+   "population": 0.989599,
+   "area": 0.828355,
+   "cell_share": 0.828347,
+   "where_osm_answers": {
+    "population": 0.999457,
+    "area": 0.998769,
+    "cell_share": 0.998769
+   },
+   "reference_units": 3235,
+   "osm_units": 3094,
+   "matched_units": 3094,
+   "matched_names_equal": 0.976729,
+   "matched_names_contained": 0.99095
+  },
+  {
+   "country": "CA",
+   "level": 2,
+   "reference": "can/cd",
+   "osm": "can-sa/level6",
+   "population": 0.833124,
+   "area": 0.380945,
+   "cell_share": 0.380918,
+   "where_osm_answers": {
+    "population": 0.883331,
+    "area": 0.634054,
+    "cell_share": 0.634073
+   },
+   "reference_units": 293,
+   "osm_units": 1534,
+   "matched_units": 278,
+   "matched_names_equal": 0.26259,
+   "matched_names_contained": 0.622302
+  },
+  {
+   "country": "CA",
+   "level": 3,
+   "reference": "can/csd",
+   "osm": "can-sa/level8",
+   "population": 0.626171,
+   "area": 0.252601,
+   "cell_share": 0.252563,
+   "where_osm_answers": {
+    "population": 0.881411,
+    "area": 0.828439,
+    "cell_share": 0.828439
+   },
+   "reference_units": 5161,
+   "osm_units": 5594,
+   "matched_units": 2497,
+   "matched_names_equal": 0.735282,
+   "matched_names_contained": 0.863036
+  },
+  {
+   "country": "IN",
+   "level": 2,
+   "reference": "ind/districts",
+   "osm": "ind-sa/level5",
+   "population": 0.946034,
+   "area": 0.869962,
+   "cell_share": 0.86988,
+   "where_osm_answers": {
+    "population": 0.950074,
+    "area": 0.920315,
+    "cell_share": 0.920315
+   },
+   "reference_units": 898,
+   "osm_units": 782,
+   "matched_units": 769,
+   "matched_names_equal": 0.814044,
+   "matched_names_contained": 0.915475
+  },
+  {
+   "country": "JP",
+   "level": 2,
+   "reference": "jpn-attr/admin2",
+   "osm": "jpn-sa/level7",
+   "population": 0.995623,
+   "area": 0.978767,
+   "cell_share": 0.978767,
+   "where_osm_answers": {
+    "population": 0.998558,
+    "area": 0.999547,
+    "cell_share": 0.999547
+   },
+   "reference_units": 1754,
+   "osm_units": 1729,
+   "matched_units": 1726,
+   "matched_names_equal": 0.999421,
+   "matched_names_contained": 0.999421
+  },
+  {
+   "country": "DE",
+   "level": 2,
+   "reference": "deu-attr/admin2",
+   "osm": "deu-sa/level6",
+   "population": 0.932386,
+   "area": 0.99262,
+   "cell_share": 0.99262,
+   "where_osm_answers": {
+    "population": 0.996637,
+    "area": 0.997554,
+    "cell_share": 0.997554
+   },
+   "reference_units": 401,
+   "osm_units": 399,
+   "matched_units": 399,
+   "matched_names_equal": 0.468672,
+   "matched_names_contained": 0.974937
+  },
+  {
+   "country": "DE",
+   "level": 3,
+   "reference": "deu-attr/admin3",
+   "osm": "deu-sa/level8",
+   "population": 0.665187,
+   "area": 0.943258,
+   "cell_share": 0.943258,
+   "where_osm_answers": {
+    "population": 0.990419,
+    "area": 0.987854,
+    "cell_share": 0.987854
+   },
+   "reference_units": 10939,
+   "osm_units": 10845,
+   "matched_units": 10289,
+   "matched_names_equal": 0.964622,
+   "matched_names_contained": 0.97716
+  },
+  {
+   "country": "FR",
+   "level": 2,
+   "reference": "fra-attr/admin2",
+   "osm": "fra-sa/level6",
+   "population": 0.961495,
+   "area": 0.855072,
+   "cell_share": 0.855072,
+   "where_osm_answers": {
+    "population": 0.992497,
+    "area": 0.994596,
+    "cell_share": 0.994596
+   },
+   "reference_units": 101,
+   "osm_units": 97,
+   "matched_units": 96,
+   "matched_names_equal": 0.979167,
+   "matched_names_contained": 0.979167
+  },
+  {
+   "country": "FR",
+   "level": 3,
+   "reference": "fra-attr/admin3",
+   "osm": "fra-sa/level8",
+   "population": 0.962499,
+   "area": 0.851646,
+   "cell_share": 0.851646,
+   "where_osm_answers": {
+    "population": 0.996494,
+    "area": 0.992447,
+    "cell_share": 0.992447
+   },
+   "reference_units": 34877,
+   "osm_units": 34675,
+   "matched_units": 33083,
+   "matched_names_equal": 0.995708,
+   "matched_names_contained": 0.996161
+  }
+ ],
+ "sa_packs": {
+  "alb": {
+   "bytes": 1394462,
+   "deflate": 874615,
+   "layers": {
+    "level6": {
+     "bytes": 165350,
+     "deflate": 129805
+    },
+    "level7": {
+     "bytes": 267707,
+     "deflate": 215867
+    },
+    "level8": {
+     "bytes": 574723,
+     "deflate": 415970
+    },
+    "level9": {
+     "bytes": 18907,
+     "deflate": 12886
+    },
+    "places": {
+     "bytes": 354556,
+     "deflate": 95736
+    }
+   }
+  },
+  "are": {
+   "bytes": 279492,
+   "deflate": 160749,
+   "layers": {
+    "level4": {
+     "bytes": 17987,
+     "deflate": 13383
+    },
+    "level5": {
+     "bytes": 4090,
+     "deflate": 2726
+    },
+    "level6": {
+     "bytes": 8058,
+     "deflate": 6023
+    },
+    "level7": {
+     "bytes": 6466,
+     "deflate": 3953
+    },
+    "level8": {
+     "bytes": 176565,
+     "deflate": 112141
+    },
+    "places": {
+     "bytes": 50320,
+     "deflate": 17291
+    }
+   }
+  },
+  "bra": {
+   "bytes": 86235473,
+   "deflate": 67262482,
+   "layers": {
+    "level4": {
+     "bytes": 2528969,
+     "deflate": 2145693
+    },
+    "level6": {
+     "bytes": 2715002,
+     "deflate": 2243948
+    },
+    "level7": {
+     "bytes": 16642,
+     "deflate": 12772
+    },
+    "level8": {
+     "bytes": 35161373,
+     "deflate": 29555332
+    },
+    "level9": {
+     "bytes": 39246369,
+     "deflate": 31596611
+    },
+    "places": {
+     "bytes": 6550990,
+     "deflate": 1702761
+    }
+   }
+  },
+  "can": {
+   "bytes": 17065623,
+   "deflate": 12818575,
+   "layers": {
+    "level4": {
+     "bytes": 432412,
+     "deflate": 323397
+    },
+    "level5": {
+     "bytes": 1278877,
+     "deflate": 1049352
+    },
+    "level6": {
+     "bytes": 5817989,
+     "deflate": 4699013
+    },
+    "level7": {
+     "bytes": 124336,
+     "deflate": 100534
+    },
+    "level8": {
+     "bytes": 7759101,
+     "deflate": 5908142
+    },
+    "level9": {
+     "bytes": 688159,
+     "deflate": 449866
+    },
+    "places": {
+     "bytes": 945801,
+     "deflate": 281815
+    }
+   }
+  },
+  "chn": {
+   "bytes": 143619329,
+   "deflate": 89967637,
+   "layers": {
+    "level4": {
+     "bytes": 3136222,
+     "deflate": 2705961
+    },
+    "level5": {
+     "bytes": 11295804,
+     "deflate": 9471317
+    },
+    "level6": {
+     "bytes": 28203641,
+     "deflate": 22516126
+    },
+    "level7": {
+     "bytes": 763126,
+     "deflate": 636212
+    },
+    "level8": {
+     "bytes": 56477163,
+     "deflate": 42218499
+    },
+    "level9": {
+     "bytes": 586162,
+     "deflate": 458785
+    },
+    "places": {
+     "bytes": 43138202,
+     "deflate": 11954263
+    }
+   }
+  },
+  "cub": {
+   "bytes": 2351060,
+   "deflate": 1563626,
+   "layers": {
+    "level4": {
+     "bytes": 170558,
+     "deflate": 130532
+    },
+    "level5": {
+     "bytes": 5805,
+     "deflate": 4001
+    },
+    "level6": {
+     "bytes": 1138903,
+     "deflate": 893144
+    },
+    "level7": {
+     "bytes": 78813,
+     "deflate": 60183
+    },
+    "level8": {
+     "bytes": 320099,
+     "deflate": 257505
+    },
+    "level9": {
+     "bytes": 104271,
+     "deflate": 70739
+    },
+    "places": {
+     "bytes": 513751,
+     "deflate": 141569
+    }
+   }
+  },
+  "deu": {
+   "bytes": 46820379,
+   "deflate": 32666255,
+   "layers": {
+    "level4": {
+     "bytes": 899227,
+     "deflate": 766949
+    },
+    "level5": {
+     "bytes": 917311,
+     "deflate": 760995
+    },
+    "level6": {
+     "bytes": 4689877,
+     "deflate": 3997397
+    },
+    "level7": {
+     "bytes": 4896542,
+     "deflate": 3920592
+    },
+    "level8": {
+     "bytes": 19077949,
+     "deflate": 14118937
+    },
+    "level9": {
+     "bytes": 9876546,
+     "deflate": 7241070
+    },
+    "places": {
+     "bytes": 6443958,
+     "deflate": 1853908
+    }
+   }
+  },
+  "dza": {
+   "bytes": 9148556,
+   "deflate": 6287412,
+   "layers": {
+    "level4": {
+     "bytes": 1058787,
+     "deflate": 869012
+    },
+    "level6": {
+     "bytes": 2685662,
+     "deflate": 2023673
+    },
+    "level8": {
+     "bytes": 4126254,
+     "deflate": 3029561
+    },
+    "places": {
+     "bytes": 1267403,
+     "deflate": 361581
+    }
+   }
+  },
+  "fra": {
+   "bytes": 82834907,
+   "deflate": 54492873,
+   "layers": {
+    "level4": {
+     "bytes": 1912585,
+     "deflate": 1581387
+    },
+    "level5": {
+     "bytes": 26463,
+     "deflate": 21417
+    },
+    "level6": {
+     "bytes": 3888225,
+     "deflate": 3268004
+    },
+    "level7": {
+     "bytes": 6352994,
+     "deflate": 5111075
+    },
+    "level8": {
+     "bytes": 45274904,
+     "deflate": 35180924
+    },
+    "level9": {
+     "bytes": 4779726,
+     "deflate": 3732213
+    },
+    "places": {
+     "bytes": 20581031,
+     "deflate": 5591682
+    }
+   }
+  },
+  "geo": {
+   "bytes": 1149654,
+   "deflate": 666485,
+   "layers": {
+    "level4": {
+     "bytes": 175444,
+     "deflate": 144321
+    },
+    "level6": {
+     "bytes": 392895,
+     "deflate": 299831
+    },
+    "level7": {
+     "bytes": 3505,
+     "deflate": 2206
+    },
+    "level8": {
+     "bytes": 101774,
+     "deflate": 78040
+    },
+    "places": {
+     "bytes": 462833,
+     "deflate": 137781
+    }
+   }
+  },
+  "hkg": {
+   "bytes": 264711,
+   "deflate": 127103,
+   "layers": {
+    "level4": {
+     "bytes": 4870,
+     "deflate": 3339
+    },
+    "level5": {
+     "bytes": 31253,
+     "deflate": 24150
+    },
+    "level6": {
+     "bytes": 40894,
+     "deflate": 27526
+    },
+    "level7": {
+     "bytes": 15029,
+     "deflate": 11420
+    },
+    "level8": {
+     "bytes": 15455,
+     "deflate": 11803
+    },
+    "level9": {
+     "bytes": 4702,
+     "deflate": 3165
+    },
+    "places": {
+     "bytes": 133705,
+     "deflate": 40242
+    }
+   }
+  },
+  "ind": {
+   "bytes": 92164210,
+   "deflate": 54709566,
+   "layers": {
+    "level4": {
+     "bytes": 2854633,
+     "deflate": 2414872
+    },
+    "level5": {
+     "bytes": 10840240,
+     "deflate": 8857160
+    },
+    "level6": {
+     "bytes": 23139987,
+     "deflate": 17370454
+    },
+    "level7": {
+     "bytes": 180842,
+     "deflate": 143381
+    },
+    "level8": {
+     "bytes": 168173,
+     "deflate": 134380
+    },
+    "level9": {
+     "bytes": 28139191,
+     "deflate": 19055894
+    },
+    "places": {
+     "bytes": 26822153,
+     "deflate": 6726989
+    }
+   }
+  },
+  "irn": {
+   "bytes": 13313901,
+   "deflate": 8527480,
+   "layers": {
+    "level4": {
+     "bytes": 572641,
+     "deflate": 477071
+    },
+    "level5": {
+     "bytes": 1601978,
+     "deflate": 1329558
+    },
+    "level6": {
+     "bytes": 2258555,
+     "deflate": 1867472
+    },
+    "level7": {
+     "bytes": 4050039,
+     "deflate": 3246729
+    },
+    "level8": {
+     "bytes": 538273,
+     "deflate": 352551
+    },
+    "level9": {
+     "bytes": 102032,
+     "deflate": 72762
+    },
+    "places": {
+     "bytes": 4171418,
+     "deflate": 1175011
+    }
+   }
+  },
+  "isr": {
+   "bytes": 845238,
+   "deflate": 573070,
+   "layers": {
+    "level4": {
+     "bytes": 52755,
+     "deflate": 41031
+    },
+    "level5": {
+     "bytes": 110501,
+     "deflate": 83066
+    },
+    "level7": {
+     "bytes": 3705,
+     "deflate": 2331
+    },
+    "level8": {
+     "bytes": 530573,
+     "deflate": 395142
+    },
+    "level9": {
+     "bytes": 10622,
+     "deflate": 6822
+    },
+    "places": {
+     "bytes": 121068,
+     "deflate": 39418
+    }
+   }
+  },
+  "jor": {
+   "bytes": 373415,
+   "deflate": 236430,
+   "layers": {
+    "level4": {
+     "bytes": 76126,
+     "deflate": 59868
+    },
+    "level5": {
+     "bytes": 92586,
+     "deflate": 69251
+    },
+    "level6": {
+     "bytes": 102231,
+     "deflate": 74090
+    },
+    "level8": {
+     "bytes": 3934,
+     "deflate": 2523
+    },
+    "level9": {
+     "bytes": 2886,
+     "deflate": 1623
+    },
+    "places": {
+     "bytes": 79654,
+     "deflate": 24429
+    }
+   }
+  },
+  "jpn": {
+   "bytes": 15204766,
+   "deflate": 11059665,
+   "layers": {
+    "level4": {
+     "bytes": 1032991,
+     "deflate": 846272
+    },
+    "level5": {
+     "bytes": 300364,
+     "deflate": 230164
+    },
+    "level6": {
+     "bytes": 2510225,
+     "deflate": 2016115
+    },
+    "level7": {
+     "bytes": 7969394,
+     "deflate": 6013959
+    },
+    "level8": {
+     "bytes": 434038,
+     "deflate": 325023
+    },
+    "level9": {
+     "bytes": 2271821,
+     "deflate": 1432088
+    },
+    "places": {
+     "bytes": 666993,
+     "deflate": 189622
+    }
+   }
+  },
+  "kor": {
+   "bytes": 5184755,
+   "deflate": 3146619,
+   "layers": {
+    "level4": {
+     "bytes": 329267,
+     "deflate": 252010
+    },
+    "level6": {
+     "bytes": 1065975,
+     "deflate": 813368
+    },
+    "level7": {
+     "bytes": 111459,
+     "deflate": 87549
+    },
+    "level8": {
+     "bytes": 2268467,
+     "deflate": 1592358
+    },
+    "level9": {
+     "bytes": 10328,
+     "deflate": 7094
+    },
+    "places": {
+     "bytes": 1383199,
+     "deflate": 388867
+    }
+   }
+  },
+  "kos": {
+   "bytes": 780790,
+   "deflate": 512919,
+   "layers": {
+    "level5": {
+     "bytes": 130312,
+     "deflate": 101048
+    },
+    "level6": {
+     "bytes": 277784,
+     "deflate": 221519
+    },
+    "level8": {
+     "bytes": 164135,
+     "deflate": 113404
+    },
+    "level9": {
+     "bytes": 40896,
+     "deflate": 26670
+    },
+    "places": {
+     "bytes": 154458,
+     "deflate": 45860
+    }
+   }
+  },
+  "mac": {
+   "bytes": 26577,
+   "deflate": 15144,
+   "layers": {
+    "level5": {
+     "bytes": 6357,
+     "deflate": 4403
+    },
+    "level6": {
+     "bytes": 9457,
+     "deflate": 6368
+    },
+    "places": {
+     "bytes": 3223,
+     "deflate": 1750
+    }
+   }
+  },
+  "mar": {
+   "bytes": 6307730,
+   "deflate": 4021509,
+   "layers": {
+    "level4": {
+     "bytes": 303015,
+     "deflate": 255307
+    },
+    "level5": {
+     "bytes": 518719,
+     "deflate": 425511
+    },
+    "level6": {
+     "bytes": 934087,
+     "deflate": 710924
+    },
+    "level7": {
+     "bytes": 1227223,
+     "deflate": 911956
+    },
+    "level8": {
+     "bytes": 1778863,
+     "deflate": 1274182
+    },
+    "level9": {
+     "bytes": 14918,
+     "deflate": 10043
+    },
+    "places": {
+     "bytes": 1511990,
+     "deflate": 427326
+    }
+   }
+  },
+  "mex": {
+   "bytes": 18563806,
+   "deflate": 13230084,
+   "layers": {
+    "level4": {
+     "bytes": 2152736,
+     "deflate": 1823390
+    },
+    "level5": {
+     "bytes": 467525,
+     "deflate": 373586
+    },
+    "level6": {
+     "bytes": 11098338,
+     "deflate": 9443727
+    },
+    "level7": {
+     "bytes": 229262,
+     "deflate": 160245
+    },
+    "level8": {
+     "bytes": 340624,
+     "deflate": 248346
+    },
+    "level9": {
+     "bytes": 34508,
+     "deflate": 21143
+    },
+    "places": {
+     "bytes": 4221891,
+     "deflate": 1153533
+    }
+   }
+  },
+  "nic": {
+   "bytes": 1684206,
+   "deflate": 1026775,
+   "layers": {
+    "level4": {
+     "bytes": 294222,
+     "deflate": 229840
+    },
+    "level6": {
+     "bytes": 883858,
+     "deflate": 652119
+    },
+    "level8": {
+     "bytes": 12039,
+     "deflate": 8353
+    },
+    "level9": {
+     "bytes": 5589,
+     "deflate": 3733
+    },
+    "places": {
+     "bytes": 475292,
+     "deflate": 128390
+    }
+   }
+  },
+  "pse": {
+   "bytes": 682946,
+   "deflate": 502176,
+   "layers": {
+    "level4": {
+     "bytes": 194611,
+     "deflate": 161421
+    },
+    "level5": {
+     "bytes": 7931,
+     "deflate": 5200
+    },
+    "level6": {
+     "bytes": 224481,
+     "deflate": 184774
+    },
+    "level8": {
+     "bytes": 135072,
+     "deflate": 105517
+    },
+    "level9": {
+     "bytes": 12826,
+     "deflate": 8995
+    },
+    "places": {
+     "bytes": 92017,
+     "deflate": 31194
+    }
+   }
+  },
+  "rus": {
+   "bytes": 62679454,
+   "deflate": 43642769,
+   "layers": {
+    "level4": {
+     "bytes": 4781959,
+     "deflate": 4072947
+    },
+    "level5": {
+     "bytes": 352992,
+     "deflate": 270114
+    },
+    "level6": {
+     "bytes": 21436311,
+     "deflate": 17618445
+    },
+    "level7": {
+     "bytes": 7002,
+     "deflate": 5109
+    },
+    "level8": {
+     "bytes": 23641652,
+     "deflate": 17707300
+    },
+    "level9": {
+     "bytes": 822075,
+     "deflate": 629950
+    },
+    "places": {
+     "bytes": 11618498,
+     "deflate": 3332474
+    }
+   }
+  },
+  "tjk": {
+   "bytes": 815224,
+   "deflate": 537908,
+   "layers": {
+    "level4": {
+     "bytes": 166765,
+     "deflate": 140622
+    },
+    "level6": {
+     "bytes": 326910,
+     "deflate": 268887
+    },
+    "level7": {
+     "bytes": 11575,
+     "deflate": 8514
+    },
+    "level8": {
+     "bytes": 50253,
+     "deflate": 38364
+    },
+    "places": {
+     "bytes": 246520,
+     "deflate": 77128
+    }
+   }
+  },
+  "tkm": {
+   "bytes": 490687,
+   "deflate": 318434,
+   "layers": {
+    "level4": {
+     "bytes": 82296,
+     "deflate": 69202
+    },
+    "level5": {
+     "bytes": 210446,
+     "deflate": 170761
+    },
+    "level6": {
+     "bytes": 17355,
+     "deflate": 12067
+    },
+    "level7": {
+     "bytes": 7644,
+     "deflate": 5113
+    },
+    "level8": {
+     "bytes": 13944,
+     "deflate": 9253
+    },
+    "level9": {
+     "bytes": 4394,
+     "deflate": 2823
+    },
+    "places": {
+     "bytes": 135794,
+     "deflate": 42930
+    }
+   }
+  },
+  "twn": {
+   "bytes": 6767666,
+   "deflate": 3958796,
+   "layers": {
+    "level4": {
+     "bytes": 327637,
+     "deflate": 262650
+    },
+    "level7": {
+     "bytes": 457396,
+     "deflate": 331189
+    },
+    "level8": {
+     "bytes": 692717,
+     "deflate": 517188
+    },
+    "level9": {
+     "bytes": 3918825,
+     "deflate": 2462412
+    },
+    "places": {
+     "bytes": 1357828,
+     "deflate": 380821
+    }
+   }
+  },
+  "usa": {
+   "bytes": 47305157,
+   "deflate": 31093588,
+   "layers": {
+    "level4": {
+     "bytes": 1182447,
+     "deflate": 992642
+    },
+    "level5": {
+     "bytes": 55688,
+     "deflate": 43482
+    },
+    "level6": {
+     "bytes": 11189180,
+     "deflate": 8892973
+    },
+    "level7": {
+     "bytes": 2570426,
+     "deflate": 1644528
+    },
+    "level8": {
+     "bytes": 22427540,
+     "deflate": 16680803
+    },
+    "level9": {
+     "bytes": 188809,
+     "deflate": 124859
+    },
+    "places": {
+     "bytes": 9672073,
+     "deflate": 2707907
+    }
+   }
+  }
+ },
+ "proposals": {
+  "strict": {
+   "rule": {
+    "gain": 0.9,
+    "people": 1000000,
+    "reference": 0.9,
+    "complete": 0.95
+   },
+   "baseline": "attr",
+   "packs": [
+    {
+     "country": "CN",
+     "alpha3": "chn",
+     "pack": "chn-sa",
+     "levels": [2, 3],
+     "people_added": 1393221577,
+     "verified": false,
+     "bytes": 39499445,
+     "deflate": 31987443
+    },
+    {
+     "country": "HK",
+     "alpha3": "hkg",
+     "pack": "hkg-sa",
+     "levels": [
+      2
+     ],
+     "people_added": 7623321,
+     "verified": false,
+     "bytes": 40894,
+     "deflate": 27526
+    },
+    {
+     "country": "TW",
+     "alpha3": "twn",
+     "pack": "twn-sa",
+     "levels": [
+      3
+     ],
+     "people_added": 23364178,
+     "verified": false,
+     "bytes": 3918825,
+     "deflate": 2462412
+    },
+    {
+     "country": "RU",
+     "alpha3": "rus",
+     "pack": "rus-sa",
+     "levels": [
+      2
+     ],
+     "people_added": 147416689,
+     "verified": false,
+     "bytes": 21789303,
+     "deflate": 17888559
+    },
+    {
+     "country": "IR",
+     "alpha3": "irn",
+     "pack": "irn-sa",
+     "levels": [2, 3],
+     "people_added": 87072309,
+     "verified": false,
+     "bytes": 3860533,
+     "deflate": 3197030
+    },
+    {
+     "country": "DZ",
+     "alpha3": "dza",
+     "pack": "dza-sa",
+     "levels": [2, 3],
+     "people_added": 42961900,
+     "verified": false,
+     "bytes": 6811916,
+     "deflate": 5053234
+    },
+    {
+     "country": "IL",
+     "alpha3": "isr",
+     "pack": "isr-sa",
+     "levels": [2, 3],
+     "people_added": 8735696,
+     "verified": false,
+     "bytes": 641074,
+     "deflate": 478208
+    },
+    {
+     "country": "JO",
+     "alpha3": "jor",
+     "pack": "jor-sa",
+     "levels": [2, 3],
+     "people_added": 10922078,
+     "verified": false,
+     "bytes": 194817,
+     "deflate": 143341
+    },
+    {
+     "country": "AL",
+     "alpha3": "alb",
+     "pack": "alb-sa",
+     "levels": [
+      2
+     ],
+     "people_added": 2820267,
+     "verified": false,
+     "bytes": 267707,
+     "deflate": 215867
+    },
+    {
+     "country": "XK",
+     "alpha3": "kos",
+     "pack": "kos-sa",
+     "levels": [
+      2
+     ],
+     "people_added": 1636868,
+     "verified": false,
+     "bytes": 277784,
+     "deflate": 221519
+    },
+    {
+     "country": "NI",
+     "alpha3": "nic",
+     "pack": "nic-sa",
+     "levels": [
+      2
+     ],
+     "people_added": 6737301,
+     "verified": false,
+     "bytes": 883858,
+     "deflate": 652119
+    },
+    {
+     "country": "MA",
+     "alpha3": "mar",
+     "pack": "mar-sa",
+     "levels": [2, 3],
+     "people_added": 36841761,
+     "verified": false,
+     "bytes": 2297582,
+     "deflate": 1699693
+    },
+    {
+     "country": "CU",
+     "alpha3": "cub",
+     "pack": "cub-sa",
+     "levels": [
+      2
+     ],
+     "people_added": 10857794,
+     "verified": false,
+     "bytes": 1138903,
+     "deflate": 893144
+    },
+    {
+     "country": "IN",
+     "alpha3": "ind",
+     "pack": "ind-sa",
+     "levels": [2, 3],
+     "people_added": 1389973745,
+     "verified": false,
+     "bytes": 33980227,
+     "deflate": 26227614
+    }
+   ],
+   "assets": [
+    {
+     "pack": "twn-sa",
+     "countries": [
+      "TW"
+     ],
+     "deflate": 2462412
+    },
+    {
+     "pack": "dza-sa",
+     "countries": [
+      "DZ"
+     ],
+     "deflate": 5053234
+    },
+    {
+     "pack": "chn-sa",
+     "countries": [
+      "CN"
+     ],
+     "deflate": 31987443
+    },
+    {
+     "pack": "ind-sa",
+     "countries": [
+      "IN"
+     ],
+     "deflate": 26227614
+    },
+    {
+     "pack": "irn-sa",
+     "countries": [
+      "IR"
+     ],
+     "deflate": 3197030
+    },
+    {
+     "pack": "rus-sa",
+     "countries": [
+      "RU"
+     ],
+     "deflate": 17888559
+    },
+    {
+     "pack": "world-sa",
+     "countries": [
+      "AL",
+      "CU",
+      "HK",
+      "IL",
+      "JO",
+      "MA",
+      "NI",
+      "XK"
+     ],
+     "deflate": 4331417
+    }
+   ]
+  },
+  "moderate": {
+   "rule": {
+    "gain": 0.5,
+    "people": 250000,
+    "reference": 0.9,
+    "complete": 0.9
+   },
+   "baseline": "attr",
+   "packs": [
+    {
+     "country": "CN",
+     "alpha3": "chn",
+     "pack": "chn-sa",
+     "levels": [2, 3],
+     "people_added": 1393221577,
+     "verified": false,
+     "bytes": 39499445,
+     "deflate": 31987443
+    },
+    {
+     "country": "HK",
+     "alpha3": "hkg",
+     "pack": "hkg-sa",
+     "levels": [
+      2
+     ],
+     "people_added": 7623321,
+     "verified": false,
+     "bytes": 40894,
+     "deflate": 27526
+    },
+    {
+     "country": "MO",
+     "alpha3": "mac",
+     "pack": "mac-sa",
+     "levels": [
+      2
+     ],
+     "people_added": 680821,
+     "verified": false,
+     "bytes": 9457,
+     "deflate": 6368
+    },
+    {
+     "country": "TW",
+     "alpha3": "twn",
+     "pack": "twn-sa",
+     "levels": [
+      3
+     ],
+     "people_added": 23364178,
+     "verified": false,
+     "bytes": 3918825,
+     "deflate": 2462412
+    },
+    {
+     "country": "RU",
+     "alpha3": "rus",
+     "pack": "rus-sa",
+     "levels": [
+      2
+     ],
+     "people_added": 147416689,
+     "verified": false,
+     "bytes": 21789303,
+     "deflate": 17888559
+    },
+    {
+     "country": "IR",
+     "alpha3": "irn",
+     "pack": "irn-sa",
+     "levels": [2, 3],
+     "people_added": 87072309,
+     "verified": false,
+     "bytes": 3860533,
+     "deflate": 3197030
+    },
+    {
+     "country": "DZ",
+     "alpha3": "dza",
+     "pack": "dza-sa",
+     "levels": [2, 3],
+     "people_added": 42961900,
+     "verified": false,
+     "bytes": 6811916,
+     "deflate": 5053234
+    },
+    {
+     "country": "IL",
+     "alpha3": "isr",
+     "pack": "isr-sa",
+     "levels": [2, 3],
+     "people_added": 8735696,
+     "verified": false,
+     "bytes": 641074,
+     "deflate": 478208
+    },
+    {
+     "country": "JO",
+     "alpha3": "jor",
+     "pack": "jor-sa",
+     "levels": [2, 3],
+     "people_added": 10922078,
+     "verified": false,
+     "bytes": 194817,
+     "deflate": 143341
+    },
+    {
+     "country": "AL",
+     "alpha3": "alb",
+     "pack": "alb-sa",
+     "levels": [2, 3],
+     "people_added": 2820267,
+     "verified": false,
+     "bytes": 842430,
+     "deflate": 631837
+    },
+    {
+     "country": "XK",
+     "alpha3": "kos",
+     "pack": "kos-sa",
+     "levels": [
+      2
+     ],
+     "people_added": 1636868,
+     "verified": false,
+     "bytes": 277784,
+     "deflate": 221519
+    },
+    {
+     "country": "NI",
+     "alpha3": "nic",
+     "pack": "nic-sa",
+     "levels": [
+      2
+     ],
+     "people_added": 6737301,
+     "verified": false,
+     "bytes": 883858,
+     "deflate": 652119
+    },
+    {
+     "country": "MA",
+     "alpha3": "mar",
+     "pack": "mar-sa",
+     "levels": [2, 3],
+     "people_added": 36841761,
+     "verified": false,
+     "bytes": 2297582,
+     "deflate": 1699693
+    },
+    {
+     "country": "CU",
+     "alpha3": "cub",
+     "pack": "cub-sa",
+     "levels": [
+      2
+     ],
+     "people_added": 10857794,
+     "verified": false,
+     "bytes": 1138903,
+     "deflate": 893144
+    },
+    {
+     "country": "IN",
+     "alpha3": "ind",
+     "pack": "ind-sa",
+     "levels": [2, 3],
+     "people_added": 1389973745,
+     "verified": false,
+     "bytes": 33980227,
+     "deflate": 26227614
+    }
+   ],
+   "assets": [
+    {
+     "pack": "twn-sa",
+     "countries": [
+      "TW"
+     ],
+     "deflate": 2462412
+    },
+    {
+     "pack": "dza-sa",
+     "countries": [
+      "DZ"
+     ],
+     "deflate": 5053234
+    },
+    {
+     "pack": "chn-sa",
+     "countries": [
+      "CN"
+     ],
+     "deflate": 31987443
+    },
+    {
+     "pack": "ind-sa",
+     "countries": [
+      "IN"
+     ],
+     "deflate": 26227614
+    },
+    {
+     "pack": "irn-sa",
+     "countries": [
+      "IR"
+     ],
+     "deflate": 3197030
+    },
+    {
+     "pack": "rus-sa",
+     "countries": [
+      "RU"
+     ],
+     "deflate": 17888559
+    },
+    {
+     "pack": "world-sa",
+     "countries": [
+      "AL",
+      "CU",
+      "HK",
+      "IL",
+      "JO",
+      "MA",
+      "MO",
+      "NI",
+      "XK"
+     ],
+     "deflate": 4753755
+    }
+   ]
+  },
+  "permissive": {
+   "rule": {
+    "gain": 0.05,
+    "people": 0,
+    "reference": 0.8,
+    "complete": 0.5
+   },
+   "baseline": "attr",
+   "packs": [
+    {
+     "country": "CN",
+     "alpha3": "chn",
+     "pack": "chn-sa",
+     "levels": [2, 3],
+     "people_added": 1393221577,
+     "verified": false,
+     "bytes": 39499445,
+     "deflate": 31987443
+    },
+    {
+     "country": "HK",
+     "alpha3": "hkg",
+     "pack": "hkg-sa",
+     "levels": [
+      2
+     ],
+     "people_added": 7623321,
+     "verified": false,
+     "bytes": 40894,
+     "deflate": 27526
+    },
+    {
+     "country": "MO",
+     "alpha3": "mac",
+     "pack": "mac-sa",
+     "levels": [
+      2
+     ],
+     "people_added": 680821,
+     "verified": false,
+     "bytes": 9457,
+     "deflate": 6368
+    },
+    {
+     "country": "TW",
+     "alpha3": "twn",
+     "pack": "twn-sa",
+     "levels": [2, 3],
+     "people_added": 23364178,
+     "verified": false,
+     "bytes": 4376221,
+     "deflate": 2793601
+    },
+    {
+     "country": "RU",
+     "alpha3": "rus",
+     "pack": "rus-sa",
+     "levels": [
+      2
+     ],
+     "people_added": 147416689,
+     "verified": false,
+     "bytes": 21789303,
+     "deflate": 17888559
+    },
+    {
+     "country": "IR",
+     "alpha3": "irn",
+     "pack": "irn-sa",
+     "levels": [2, 3],
+     "people_added": 87072309,
+     "verified": false,
+     "bytes": 3860533,
+     "deflate": 3197030
+    },
+    {
+     "country": "DZ",
+     "alpha3": "dza",
+     "pack": "dza-sa",
+     "levels": [2, 3],
+     "people_added": 42961900,
+     "verified": false,
+     "bytes": 6811916,
+     "deflate": 5053234
+    },
+    {
+     "country": "AE",
+     "alpha3": "are",
+     "pack": "are-sa",
+     "levels": [
+      2
+     ],
+     "people_added": 5890322,
+     "verified": false,
+     "bytes": 176565,
+     "deflate": 112141
+    },
+    {
+     "country": "IL",
+     "alpha3": "isr",
+     "pack": "isr-sa",
+     "levels": [2, 3],
+     "people_added": 8735696,
+     "verified": false,
+     "bytes": 641074,
+     "deflate": 478208
+    },
+    {
+     "country": "PS",
+     "alpha3": "pse",
+     "pack": "pse-sa",
+     "levels": [
+      3
+     ],
+     "people_added": 2902138,
+     "verified": false,
+     "bytes": 135072,
+     "deflate": 105517
+    },
+    {
+     "country": "JO",
+     "alpha3": "jor",
+     "pack": "jor-sa",
+     "levels": [2, 3],
+     "people_added": 10922078,
+     "verified": false,
+     "bytes": 194817,
+     "deflate": 143341
+    },
+    {
+     "country": "GE",
+     "alpha3": "geo",
+     "pack": "geo-sa",
+     "levels": [
+      2
+     ],
+     "people_added": 2679004,
+     "verified": false,
+     "bytes": 392895,
+     "deflate": 299831
+    },
+    {
+     "country": "AL",
+     "alpha3": "alb",
+     "pack": "alb-sa",
+     "levels": [2, 3],
+     "people_added": 2820267,
+     "verified": false,
+     "bytes": 842430,
+     "deflate": 631837
+    },
+    {
+     "country": "XK",
+     "alpha3": "kos",
+     "pack": "kos-sa",
+     "levels": [
+      2
+     ],
+     "people_added": 1636868,
+     "verified": false,
+     "bytes": 277784,
+     "deflate": 221519
+    },
+    {
+     "country": "NI",
+     "alpha3": "nic",
+     "pack": "nic-sa",
+     "levels": [
+      2
+     ],
+     "people_added": 6737301,
+     "verified": false,
+     "bytes": 883858,
+     "deflate": 652119
+    },
+    {
+     "country": "TM",
+     "alpha3": "tkm",
+     "pack": "tkm-sa",
+     "levels": [
+      2
+     ],
+     "people_added": 4888130,
+     "verified": false,
+     "bytes": 210446,
+     "deflate": 170761
+    },
+    {
+     "country": "MA",
+     "alpha3": "mar",
+     "pack": "mar-sa",
+     "levels": [2, 3],
+     "people_added": 36841761,
+     "verified": false,
+     "bytes": 2297582,
+     "deflate": 1699693
+    },
+    {
+     "country": "CU",
+     "alpha3": "cub",
+     "pack": "cub-sa",
+     "levels": [
+      2
+     ],
+     "people_added": 10857794,
+     "verified": false,
+     "bytes": 1138903,
+     "deflate": 893144
+    },
+    {
+     "country": "TJ",
+     "alpha3": "tjk",
+     "pack": "tjk-sa",
+     "levels": [
+      2
+     ],
+     "people_added": 8163819,
+     "verified": false,
+     "bytes": 326910,
+     "deflate": 268887
+    },
+    {
+     "country": "KR",
+     "alpha3": "kor",
+     "pack": "kor-sa",
+     "levels": [
+      3
+     ],
+     "people_added": 34025372,
+     "verified": false,
+     "bytes": 2268467,
+     "deflate": 1592358
+    },
+    {
+     "country": "BR",
+     "alpha3": "bra",
+     "pack": "bra-sa",
+     "levels": [
+      3
+     ],
+     "people_added": 189092059,
+     "verified": false,
+     "bytes": 39246369,
+     "deflate": 31596611
+    },
+    {
+     "country": "US",
+     "alpha3": "usa",
+     "pack": "usa-sa",
+     "levels": [
+      3
+     ],
+     "people_added": 210320449,
+     "verified": false,
+     "bytes": 22427540,
+     "deflate": 16680803
+    },
+    {
+     "country": "IN",
+     "alpha3": "ind",
+     "pack": "ind-sa",
+     "levels": [2, 3],
+     "people_added": 1389973745,
+     "verified": false,
+     "bytes": 33980227,
+     "deflate": 26227614
+    }
+   ],
+   "assets": [
+    {
+     "pack": "twn-sa",
+     "countries": [
+      "TW"
+     ],
+     "deflate": 2793601
+    },
+    {
+     "pack": "dza-sa",
+     "countries": [
+      "DZ"
+     ],
+     "deflate": 5053234
+    },
+    {
+     "pack": "bra-sa",
+     "countries": [
+      "BR"
+     ],
+     "deflate": 31596611
+    },
+    {
+     "pack": "usa-sa",
+     "countries": [
+      "US"
+     ],
+     "deflate": 16680803
+    },
+    {
+     "pack": "chn-sa",
+     "countries": [
+      "CN"
+     ],
+     "deflate": 31987443
+    },
+    {
+     "pack": "ind-sa",
+     "countries": [
+      "IN"
+     ],
+     "deflate": 26227614
+    },
+    {
+     "pack": "irn-sa",
+     "countries": [
+      "IR"
+     ],
+     "deflate": 3197030
+    },
+    {
+     "pack": "asia-sa",
+     "countries": [
+      "AE",
+      "GE",
+      "HK",
+      "IL",
+      "JO",
+      "KR",
+      "MO",
+      "PS",
+      "TJ",
+      "TM"
+     ],
+     "deflate": 3204938
+    },
+    {
+     "pack": "rus-sa",
+     "countries": [
+      "RU"
+     ],
+     "deflate": 17888559
+    },
+    {
+     "pack": "world-sa",
+     "countries": [
+      "AL",
+      "CU",
+      "MA",
+      "NI",
+      "XK"
+     ],
+     "deflate": 4098312
+    }
+   ]
+  },
+  "strict, blocked signed off": {
+   "rule": {
+    "gain": 0.9,
+    "people": 1000000,
+    "reference": 0.9,
+    "complete": 0.95
+   },
+   "baseline": "attr+blocked",
+   "packs": [
+    {
+     "country": "CN",
+     "alpha3": "chn",
+     "pack": "chn-sa",
+     "levels": [
+      3
+     ],
+     "people_added": 1374702824,
+     "verified": false,
+     "bytes": 28203641,
+     "deflate": 22516126
+    },
+    {
+     "country": "HK",
+     "alpha3": "hkg",
+     "pack": "hkg-sa",
+     "levels": [
+      2
+     ],
+     "people_added": 7545137,
+     "verified": false,
+     "bytes": 40894,
+     "deflate": 27526
+    },
+    {
+     "country": "TW",
+     "alpha3": "twn",
+     "pack": "twn-sa",
+     "levels": [
+      3
+     ],
+     "people_added": 23364178,
+     "verified": false,
+     "bytes": 3918825,
+     "deflate": 2462412
+    },
+    {
+     "country": "RU",
+     "alpha3": "rus",
+     "pack": "rus-sa",
+     "levels": [
+      2
+     ],
+     "people_added": 147319698,
+     "verified": false,
+     "bytes": 21789303,
+     "deflate": 17888559
+    },
+    {
+     "country": "IR",
+     "alpha3": "irn",
+     "pack": "irn-sa",
+     "levels": [2, 3],
+     "people_added": 87072309,
+     "verified": false,
+     "bytes": 3860533,
+     "deflate": 3197030
+    },
+    {
+     "country": "DZ",
+     "alpha3": "dza",
+     "pack": "dza-sa",
+     "levels": [2, 3],
+     "people_added": 42935359,
+     "verified": false,
+     "bytes": 6811916,
+     "deflate": 5053234
+    },
+    {
+     "country": "IL",
+     "alpha3": "isr",
+     "pack": "isr-sa",
+     "levels": [2, 3],
+     "people_added": 8735696,
+     "verified": false,
+     "bytes": 641074,
+     "deflate": 478208
+    },
+    {
+     "country": "JO",
+     "alpha3": "jor",
+     "pack": "jor-sa",
+     "levels": [2, 3],
+     "people_added": 10922078,
+     "verified": false,
+     "bytes": 194817,
+     "deflate": 143341
+    },
+    {
+     "country": "AL",
+     "alpha3": "alb",
+     "pack": "alb-sa",
+     "levels": [
+      2
+     ],
+     "people_added": 2820267,
+     "verified": false,
+     "bytes": 267707,
+     "deflate": 215867
+    },
+    {
+     "country": "XK",
+     "alpha3": "kos",
+     "pack": "kos-sa",
+     "levels": [
+      2
+     ],
+     "people_added": 1636868,
+     "verified": false,
+     "bytes": 277784,
+     "deflate": 221519
+    },
+    {
+     "country": "NI",
+     "alpha3": "nic",
+     "pack": "nic-sa",
+     "levels": [
+      2
+     ],
+     "people_added": 6737301,
+     "verified": false,
+     "bytes": 883858,
+     "deflate": 652119
+    },
+    {
+     "country": "MA",
+     "alpha3": "mar",
+     "pack": "mar-sa",
+     "levels": [
+      3
+     ],
+     "people_added": 36841761,
+     "verified": false,
+     "bytes": 1778863,
+     "deflate": 1274182
+    },
+    {
+     "country": "IN",
+     "alpha3": "ind",
+     "pack": "ind-sa",
+     "levels": [
+      3
+     ],
+     "people_added": 1341986558,
+     "verified": false,
+     "bytes": 23139987,
+     "deflate": 17370454
+    }
+   ],
+   "assets": [
+    {
+     "pack": "twn-sa",
+     "countries": [
+      "TW"
+     ],
+     "deflate": 2462412
+    },
+    {
+     "pack": "dza-sa",
+     "countries": [
+      "DZ"
+     ],
+     "deflate": 5053234
+    },
+    {
+     "pack": "chn-sa",
+     "countries": [
+      "CN"
+     ],
+     "deflate": 22516126
+    },
+    {
+     "pack": "ind-sa",
+     "countries": [
+      "IN"
+     ],
+     "deflate": 17370454
+    },
+    {
+     "pack": "irn-sa",
+     "countries": [
+      "IR"
+     ],
+     "deflate": 3197030
+    },
+    {
+     "pack": "rus-sa",
+     "countries": [
+      "RU"
+     ],
+     "deflate": 17888559
+    },
+    {
+     "pack": "world-sa",
+     "countries": [
+      "AL",
+      "HK",
+      "IL",
+      "JO",
+      "MA",
+      "NI",
+      "XK"
+     ],
+     "deflate": 3012762
+    }
+   ]
+  },
+  "moderate, blocked signed off": {
+   "rule": {
+    "gain": 0.5,
+    "people": 250000,
+    "reference": 0.9,
+    "complete": 0.9
+   },
+   "baseline": "attr+blocked",
+   "packs": [
+    {
+     "country": "CN",
+     "alpha3": "chn",
+     "pack": "chn-sa",
+     "levels": [
+      3
+     ],
+     "people_added": 1374702824,
+     "verified": false,
+     "bytes": 28203641,
+     "deflate": 22516126
+    },
+    {
+     "country": "HK",
+     "alpha3": "hkg",
+     "pack": "hkg-sa",
+     "levels": [
+      2
+     ],
+     "people_added": 7545137,
+     "verified": false,
+     "bytes": 40894,
+     "deflate": 27526
+    },
+    {
+     "country": "MO",
+     "alpha3": "mac",
+     "pack": "mac-sa",
+     "levels": [
+      2
+     ],
+     "people_added": 680821,
+     "verified": false,
+     "bytes": 9457,
+     "deflate": 6368
+    },
+    {
+     "country": "TW",
+     "alpha3": "twn",
+     "pack": "twn-sa",
+     "levels": [
+      3
+     ],
+     "people_added": 23364178,
+     "verified": false,
+     "bytes": 3918825,
+     "deflate": 2462412
+    },
+    {
+     "country": "RU",
+     "alpha3": "rus",
+     "pack": "rus-sa",
+     "levels": [
+      2
+     ],
+     "people_added": 147319698,
+     "verified": false,
+     "bytes": 21789303,
+     "deflate": 17888559
+    },
+    {
+     "country": "IR",
+     "alpha3": "irn",
+     "pack": "irn-sa",
+     "levels": [2, 3],
+     "people_added": 87072309,
+     "verified": false,
+     "bytes": 3860533,
+     "deflate": 3197030
+    },
+    {
+     "country": "DZ",
+     "alpha3": "dza",
+     "pack": "dza-sa",
+     "levels": [2, 3],
+     "people_added": 42935359,
+     "verified": false,
+     "bytes": 6811916,
+     "deflate": 5053234
+    },
+    {
+     "country": "IL",
+     "alpha3": "isr",
+     "pack": "isr-sa",
+     "levels": [2, 3],
+     "people_added": 8735696,
+     "verified": false,
+     "bytes": 641074,
+     "deflate": 478208
+    },
+    {
+     "country": "JO",
+     "alpha3": "jor",
+     "pack": "jor-sa",
+     "levels": [2, 3],
+     "people_added": 10922078,
+     "verified": false,
+     "bytes": 194817,
+     "deflate": 143341
+    },
+    {
+     "country": "AL",
+     "alpha3": "alb",
+     "pack": "alb-sa",
+     "levels": [2, 3],
+     "people_added": 2820267,
+     "verified": false,
+     "bytes": 842430,
+     "deflate": 631837
+    },
+    {
+     "country": "XK",
+     "alpha3": "kos",
+     "pack": "kos-sa",
+     "levels": [
+      2
+     ],
+     "people_added": 1636868,
+     "verified": false,
+     "bytes": 277784,
+     "deflate": 221519
+    },
+    {
+     "country": "NI",
+     "alpha3": "nic",
+     "pack": "nic-sa",
+     "levels": [
+      2
+     ],
+     "people_added": 6737301,
+     "verified": false,
+     "bytes": 883858,
+     "deflate": 652119
+    },
+    {
+     "country": "MA",
+     "alpha3": "mar",
+     "pack": "mar-sa",
+     "levels": [
+      3
+     ],
+     "people_added": 36841761,
+     "verified": false,
+     "bytes": 1778863,
+     "deflate": 1274182
+    },
+    {
+     "country": "IN",
+     "alpha3": "ind",
+     "pack": "ind-sa",
+     "levels": [
+      3
+     ],
+     "people_added": 1341986558,
+     "verified": false,
+     "bytes": 23139987,
+     "deflate": 17370454
+    }
+   ],
+   "assets": [
+    {
+     "pack": "twn-sa",
+     "countries": [
+      "TW"
+     ],
+     "deflate": 2462412
+    },
+    {
+     "pack": "dza-sa",
+     "countries": [
+      "DZ"
+     ],
+     "deflate": 5053234
+    },
+    {
+     "pack": "chn-sa",
+     "countries": [
+      "CN"
+     ],
+     "deflate": 22516126
+    },
+    {
+     "pack": "ind-sa",
+     "countries": [
+      "IN"
+     ],
+     "deflate": 17370454
+    },
+    {
+     "pack": "irn-sa",
+     "countries": [
+      "IR"
+     ],
+     "deflate": 3197030
+    },
+    {
+     "pack": "rus-sa",
+     "countries": [
+      "RU"
+     ],
+     "deflate": 17888559
+    },
+    {
+     "pack": "world-sa",
+     "countries": [
+      "AL",
+      "HK",
+      "IL",
+      "JO",
+      "MA",
+      "MO",
+      "NI",
+      "XK"
+     ],
+     "deflate": 3435100
+    }
+   ]
+  },
+  "permissive, blocked signed off": {
+   "rule": {
+    "gain": 0.05,
+    "people": 0,
+    "reference": 0.8,
+    "complete": 0.5
+   },
+   "baseline": "attr+blocked",
+   "packs": [
+    {
+     "country": "CN",
+     "alpha3": "chn",
+     "pack": "chn-sa",
+     "levels": [
+      3
+     ],
+     "people_added": 1374702824,
+     "verified": false,
+     "bytes": 28203641,
+     "deflate": 22516126
+    },
+    {
+     "country": "HK",
+     "alpha3": "hkg",
+     "pack": "hkg-sa",
+     "levels": [
+      2
+     ],
+     "people_added": 7545137,
+     "verified": false,
+     "bytes": 40894,
+     "deflate": 27526
+    },
+    {
+     "country": "MO",
+     "alpha3": "mac",
+     "pack": "mac-sa",
+     "levels": [
+      2
+     ],
+     "people_added": 680821,
+     "verified": false,
+     "bytes": 9457,
+     "deflate": 6368
+    },
+    {
+     "country": "TW",
+     "alpha3": "twn",
+     "pack": "twn-sa",
+     "levels": [2, 3],
+     "people_added": 23364178,
+     "verified": false,
+     "bytes": 4376221,
+     "deflate": 2793601
+    },
+    {
+     "country": "RU",
+     "alpha3": "rus",
+     "pack": "rus-sa",
+     "levels": [
+      2
+     ],
+     "people_added": 147319698,
+     "verified": false,
+     "bytes": 21789303,
+     "deflate": 17888559
+    },
+    {
+     "country": "IR",
+     "alpha3": "irn",
+     "pack": "irn-sa",
+     "levels": [2, 3],
+     "people_added": 87072309,
+     "verified": false,
+     "bytes": 3860533,
+     "deflate": 3197030
+    },
+    {
+     "country": "DZ",
+     "alpha3": "dza",
+     "pack": "dza-sa",
+     "levels": [2, 3],
+     "people_added": 42935359,
+     "verified": false,
+     "bytes": 6811916,
+     "deflate": 5053234
+    },
+    {
+     "country": "AE",
+     "alpha3": "are",
+     "pack": "are-sa",
+     "levels": [
+      2
+     ],
+     "people_added": 5890322,
+     "verified": false,
+     "bytes": 176565,
+     "deflate": 112141
+    },
+    {
+     "country": "IL",
+     "alpha3": "isr",
+     "pack": "isr-sa",
+     "levels": [2, 3],
+     "people_added": 8735696,
+     "verified": false,
+     "bytes": 641074,
+     "deflate": 478208
+    },
+    {
+     "country": "PS",
+     "alpha3": "pse",
+     "pack": "pse-sa",
+     "levels": [
+      3
+     ],
+     "people_added": 2902138,
+     "verified": false,
+     "bytes": 135072,
+     "deflate": 105517
+    },
+    {
+     "country": "JO",
+     "alpha3": "jor",
+     "pack": "jor-sa",
+     "levels": [2, 3],
+     "people_added": 10922078,
+     "verified": false,
+     "bytes": 194817,
+     "deflate": 143341
+    },
+    {
+     "country": "GE",
+     "alpha3": "geo",
+     "pack": "geo-sa",
+     "levels": [
+      2
+     ],
+     "people_added": 2679004,
+     "verified": false,
+     "bytes": 392895,
+     "deflate": 299831
+    },
+    {
+     "country": "AL",
+     "alpha3": "alb",
+     "pack": "alb-sa",
+     "levels": [2, 3],
+     "people_added": 2820267,
+     "verified": false,
+     "bytes": 842430,
+     "deflate": 631837
+    },
+    {
+     "country": "XK",
+     "alpha3": "kos",
+     "pack": "kos-sa",
+     "levels": [
+      2
+     ],
+     "people_added": 1636868,
+     "verified": false,
+     "bytes": 277784,
+     "deflate": 221519
+    },
+    {
+     "country": "NI",
+     "alpha3": "nic",
+     "pack": "nic-sa",
+     "levels": [
+      2
+     ],
+     "people_added": 6737301,
+     "verified": false,
+     "bytes": 883858,
+     "deflate": 652119
+    },
+    {
+     "country": "TM",
+     "alpha3": "tkm",
+     "pack": "tkm-sa",
+     "levels": [
+      2
+     ],
+     "people_added": 4888130,
+     "verified": false,
+     "bytes": 210446,
+     "deflate": 170761
+    },
+    {
+     "country": "MA",
+     "alpha3": "mar",
+     "pack": "mar-sa",
+     "levels": [
+      3
+     ],
+     "people_added": 36841761,
+     "verified": false,
+     "bytes": 1778863,
+     "deflate": 1274182
+    },
+    {
+     "country": "KR",
+     "alpha3": "kor",
+     "pack": "kor-sa",
+     "levels": [
+      3
+     ],
+     "people_added": 34025372,
+     "verified": false,
+     "bytes": 2268467,
+     "deflate": 1592358
+    },
+    {
+     "country": "BR",
+     "alpha3": "bra",
+     "pack": "bra-sa",
+     "levels": [
+      3
+     ],
+     "people_added": 189092059,
+     "verified": false,
+     "bytes": 39246369,
+     "deflate": 31596611
+    },
+    {
+     "country": "US",
+     "alpha3": "usa",
+     "pack": "usa-sa",
+     "levels": [
+      3
+     ],
+     "people_added": 210320449,
+     "verified": false,
+     "bytes": 22427540,
+     "deflate": 16680803
+    },
+    {
+     "country": "IN",
+     "alpha3": "ind",
+     "pack": "ind-sa",
+     "levels": [
+      3
+     ],
+     "people_added": 1341986558,
+     "verified": false,
+     "bytes": 23139987,
+     "deflate": 17370454
+    }
+   ],
+   "assets": [
+    {
+     "pack": "twn-sa",
+     "countries": [
+      "TW"
+     ],
+     "deflate": 2793601
+    },
+    {
+     "pack": "dza-sa",
+     "countries": [
+      "DZ"
+     ],
+     "deflate": 5053234
+    },
+    {
+     "pack": "bra-sa",
+     "countries": [
+      "BR"
+     ],
+     "deflate": 31596611
+    },
+    {
+     "pack": "usa-sa",
+     "countries": [
+      "US"
+     ],
+     "deflate": 16680803
+    },
+    {
+     "pack": "chn-sa",
+     "countries": [
+      "CN"
+     ],
+     "deflate": 22516126
+    },
+    {
+     "pack": "ind-sa",
+     "countries": [
+      "IN"
+     ],
+     "deflate": 17370454
+    },
+    {
+     "pack": "irn-sa",
+     "countries": [
+      "IR"
+     ],
+     "deflate": 3197030
+    },
+    {
+     "pack": "asia-sa",
+     "countries": [
+      "AE",
+      "GE",
+      "HK",
+      "IL",
+      "JO",
+      "KR",
+      "MO",
+      "PS",
+      "TM"
+     ],
+     "deflate": 2936051
+    },
+    {
+     "pack": "rus-sa",
+     "countries": [
+      "RU"
+     ],
+     "deflate": 17888559
+    },
+    {
+     "pack": "world-sa",
+     "countries": [
+      "AL",
+      "MA",
+      "NI",
+      "XK"
+     ],
+     "deflate": 2779657
+    }
+   ]
+  }
+ }
+}
