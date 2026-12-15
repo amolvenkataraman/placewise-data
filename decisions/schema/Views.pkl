@@ -1,0 +1,63 @@
+/// The view codes the register answers under: Natural Earth's 31 points of view
+/// ([0002](../0002-views-and-admin1-under-a-view.pkl)) and `de_facto`, each with its full name.
+///
+/// A view code anywhere in a record (an answer, a per-view table row) must be a key of [codes]:
+/// [ViewCode] checks it. The Sandbox shows [View.name] when a code is hovered (index.json's
+/// `view_codes`).
+module placewise.decisions.Views
+
+class View {
+  /// The full name shown for the code: the government whose view it is, in English.
+  name: String(!isBlank)
+
+  /// The ISO 3166-1 alpha-2 code of that government's country (Natural Earth's `KO` is `KR`);
+  /// null for `de_facto`.
+  iso: String(matches(Regex(#"[A-Z]{2}"#)))?
+
+  /// The Natural Earth column holding the view's assignment (`adm0_a3_<code>`); null for
+  /// `de_facto`, which is Natural Earth's `adm0_a3` with placewise's curated tables.
+  column: String?
+}
+
+/// Every view code, `de_facto` first, then in Natural Earth's column order.
+const codes: Mapping<String, View> = new {
+  ["de_facto"] {
+    name = "De facto: who administers the ground (no government's view)"
+    iso = null
+    column = null
+  }
+  ["US"] { name = "United States"; iso = "US"; column = "adm0_a3_us" }
+  ["FR"] { name = "France"; iso = "FR"; column = "adm0_a3_fr" }
+  ["RU"] { name = "Russia"; iso = "RU"; column = "adm0_a3_ru" }
+  ["ES"] { name = "Spain"; iso = "ES"; column = "adm0_a3_es" }
+  ["CN"] { name = "China"; iso = "CN"; column = "adm0_a3_cn" }
+  ["TW"] { name = "Taiwan"; iso = "TW"; column = "adm0_a3_tw" }
+  ["IN"] { name = "India"; iso = "IN"; column = "adm0_a3_in" }
+  ["NP"] { name = "Nepal"; iso = "NP"; column = "adm0_a3_np" }
+  ["PK"] { name = "Pakistan"; iso = "PK"; column = "adm0_a3_pk" }
+  ["DE"] { name = "Germany"; iso = "DE"; column = "adm0_a3_de" }
+  ["GB"] { name = "United Kingdom"; iso = "GB"; column = "adm0_a3_gb" }
+  ["BR"] { name = "Brazil"; iso = "BR"; column = "adm0_a3_br" }
+  ["IL"] { name = "Israel"; iso = "IL"; column = "adm0_a3_il" }
+  ["PS"] { name = "Palestine"; iso = "PS"; column = "adm0_a3_ps" }
+  ["SA"] { name = "Saudi Arabia"; iso = "SA"; column = "adm0_a3_sa" }
+  ["EG"] { name = "Egypt"; iso = "EG"; column = "adm0_a3_eg" }
+  ["MA"] { name = "Morocco"; iso = "MA"; column = "adm0_a3_ma" }
+  ["PT"] { name = "Portugal"; iso = "PT"; column = "adm0_a3_pt" }
+  ["AR"] { name = "Argentina"; iso = "AR"; column = "adm0_a3_ar" }
+  ["JP"] { name = "Japan"; iso = "JP"; column = "adm0_a3_jp" }
+  ["KO"] { name = "South Korea"; iso = "KR"; column = "adm0_a3_ko" }
+  ["VN"] { name = "Vietnam"; iso = "VN"; column = "adm0_a3_vn" }
+  ["TR"] { name = "Türkiye"; iso = "TR"; column = "adm0_a3_tr" }
+  ["ID"] { name = "Indonesia"; iso = "ID"; column = "adm0_a3_id" }
+  ["PL"] { name = "Poland"; iso = "PL"; column = "adm0_a3_pl" }
+  ["GR"] { name = "Greece"; iso = "GR"; column = "adm0_a3_gr" }
+  ["IT"] { name = "Italy"; iso = "IT"; column = "adm0_a3_it" }
+  ["NL"] { name = "Netherlands"; iso = "NL"; column = "adm0_a3_nl" }
+  ["SE"] { name = "Sweden"; iso = "SE"; column = "adm0_a3_se" }
+  ["BD"] { name = "Bangladesh"; iso = "BD"; column = "adm0_a3_bd" }
+  ["UA"] { name = "Ukraine"; iso = "UA"; column = "adm0_a3_ua" }
+}
+
+/// A view code of the registry.
+typealias ViewCode = String(codes.containsKey(this))

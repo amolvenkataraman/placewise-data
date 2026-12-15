@@ -1,0 +1,227 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0028"
+title = "Ilemi Triangle"
+heading = "Ilemi Triangle"
+status = "proposed"
+proposed = "2026-12-15"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn { "0001" "0002" "0043" }
+inputs {
+  new {
+    source = "naturalearth"
+    download = "disputed_areas"
+    file = "disputed_areas/ne_10m_admin_0_disputed_areas.zip"
+    sha256 = "a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438"
+  }
+  new {
+    source = "naturalearth"
+    download = "admin1"
+    file = "admin1/ne_10m_admin_1_states_provinces.zip"
+    sha256 = "efc59726337323058f9446210adc96673179cd344e053666ee3d28cb58ba2b05"
+  }
+  new {
+    source = "cldr"
+    download = "common"
+    file = "common/cldr-common-49.zip"
+    sha256 = "78403d8d6fb1fed6e208bf9001bf5be00bb5abfd9f8110dae062bf49309d6a89"
+  }
+}
+datasets {
+}
+
+// ----- index -----
+
+group = "Europe, Middle East, Africa"
+summary {
+  title = "Ilemi Triangle"
+  defaultAnswer = "Kenya / Turkana"
+  differences = "RU ES CN TW: South Sudan"
+  questions = "NE's two overlapping rows disagree in RU, ES"
+}
+closerLook = null
+
+// ----- where the Sandbox looks -----
+
+focus { lat = 4.9; lon = 35.4; zoom = 8 }
+points {
+  new { name = "Ilemi Triangle, Kenya-held"; lat = 4.9; lon = 35.4 }
+  new { name = "Ilemi Triangle, South Sudan-held strip"; lat = 4.6093; lon = 35.6761 }
+}
+
+// ----- the question -----
+
+question = #"""
+  What does the Ilemi Triangle (administered by Kenya, claimed by South Sudan) answer by default and
+  per view? Natural Earth has two overlapping polygons for it.
+  """#
+
+places {
+  new Places.DisputedArea { name = "Ilemi Triangle" }
+  new Places.Subdivision { code = "KE-43"; name = "Turkana" }
+}
+
+placesNote = #"""
+  - `area:Ilemi Triangle` (Natural Earth's two rows "Ilemi Triangle", `ADM0_A3` KEN, and "Ilemi
+    Triange" [sic], `ADM0_A3` SDS; `AREA_NAMES` fixes the spelling), admin-1 `iso:KE-43` Turkana.
+    Quick-link: Ilemi.
+  """#
+
+currentBehaviour = #"""
+  - De facto (2026.11 packs, 4.9, 35.3): Kenya / Rift Valley (Natural Earth's former province), 
+    `disputed` "Ilemi Triangle".
+  - `RU`, `CN` (Natural Earth `SDS`): South Sudan / Rift Valley (a Kenyan admin-1 under South Sudan).
+  """#
+
+options {
+  new {
+    number = "1"
+    title = "Kenya de facto, South Sudan under RU ES CN TW"
+    colon = false
+    text = "(Natural Earth, proposed), admin-1 fixed."
+  }
+  new {
+    number = "2"
+    title = "Treat the inner (Kenyan) and outer (South Sudanese) polygons separately"
+    text = #"""
+      Natural Earth's
+      intent, which the US Office of the Geographer's guidance also reflects (two lines); placewise's
+      worldviews layer already reads both rows.
+      """#
+  }
+}
+
+sources {
+  new {
+    text = #"""
+      Natural Earth 1:10m disputed areas, archived (SHA-256 in
+      [0001](0001-default-english-labels.pkl#sources)): "Ilemi Triangle" `ADM0_A3` KEN, `NOTE_BRK`
+      "Admin. by Kenya; Claimed by South Sudan", `SDS` in RU ES CN TW, `B17` in 17 views; "Ilemi
+      Triange" `ADM0_A3` SDS, `KEN` in RU ES, `B74` in 17 views.
+      """#
+    urls {}
+    quotes {
+      "Ilemi Triangle"
+      "Admin. by Kenya; Claimed by South Sudan"
+      "Ilemi Triange"
+    }
+  }
+  new {
+    text = #"""
+      US Department of State, Office of the Geographer, Guidance Bulletin No. 30, *South Sudan - Sudan
+      Boundaries* (20 July 2011),
+      https://data.geodata.state.gov/guidance/DoS_Bulletin_30-South-Sudan-Sudan-2011.pdf (retrieved
+      2026-12-15): "Continue to depict the disputed Ilemi 'triangle' between Kenya and South Sudan".
+      """#
+    urls {
+      "https://data.geodata.state.gov/guidance/DoS_Bulletin_30-South-Sudan-Sudan-2011.pdf"
+    }
+    retrieved = "2026-12-15"
+    quotes {
+      "Continue to depict the disputed Ilemi 'triangle' between Kenya and South Sudan"
+    }
+  }
+  new {
+    text = #"Unicode CLDR 49 `en` subdivisions (see 0001): `ke43` "Turkana"."#
+    urls {}
+    quotes {
+      "Turkana"
+    }
+  }
+}
+
+rule = #"""
+  De facto; Natural Earth's views; [0002](0002-views-and-admin1-under-a-view.pkl);
+  [0001](0001-default-english-labels.pkl) rule 3 (Kenya's counties since 2013 replace Natural Earth's
+  former provinces where a source exists).
+
+  [0043](0043-default-assignment-of-disputed-areas.pkl): stable de facto control (Kenyan
+  administration), so de facto Kenya. Outcome unchanged.
+  """#
+
+rationale = #"""
+  Kenya administers the triangle as part of Turkana County. The views Natural Earth gives to South
+  Sudan answer South Sudan with no admin-1 (South Sudan's states are not sourced here). Natural
+  Earth's admin-1 for Kenya is the pre-2013 provinces; that is a general admin-1 source gap, not a
+  contested call, noted for amolvenkataraman/placewise-data#9.
+  """#
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = "Kenya / Turkana: Ilemi Triangle"
+    country = "Kenya"
+    admin1 = "Turkana (`iso:KE-43`) when county data exists; else the polygon's"
+    name = "Ilemi Triangle"
+    disputed = "set"
+  }
+  ["RU"] {
+    label = "South Sudan: Ilemi Triangle"
+    country = "South Sudan"
+    admin1 = "none"
+    name = "Ilemi Triangle"
+    disputed = "set"
+  }
+  ["ES"] {
+    label = "South Sudan: Ilemi Triangle"
+    country = "South Sudan"
+    admin1 = "none"
+    name = "Ilemi Triangle"
+    disputed = "set"
+  }
+  ["CN"] {
+    label = "South Sudan: Ilemi Triangle"
+    country = "South Sudan"
+    admin1 = "none"
+    name = "Ilemi Triangle"
+    disputed = "set"
+  }
+  ["TW"] {
+    label = "South Sudan: Ilemi Triangle"
+    country = "South Sudan"
+    admin1 = "none"
+    name = "Ilemi Triangle"
+    disputed = "set"
+  }
+}
+
+perView {
+  new {
+    rows {
+      new {
+        view = "`de_facto`"
+        views { "de_facto" }
+        country = "Kenya"
+        admin1 = "Turkana (`iso:KE-43`) when county data exists; else the polygon's"
+        name = "Ilemi Triangle"
+        disputed = "set"
+      }
+      new {
+        view = "`RU`, `ES`, `CN`, `TW`"
+        views { "RU" "ES" "CN" "TW" }
+        country = "South Sudan"
+        admin1 = "none"
+        name = "Ilemi Triangle"
+        disputed = "set"
+      }
+    }
+  }
+}
+perViewNote = null
+
+openQuestions {
+  #"""
+    Natural Earth's two rows disagree in detail: the outer row ("Ilemi Triange", de facto South
+    Sudan) gives Kenya under RU and ES, while the inner row gives South Sudan under RU, ES, CN and
+    TW. placewise applies each row to the points inside it; accept Natural Earth's columns as they
+    are (proposed)? The `B17`/`B74` views fall back to de facto, as with the Golan's `B16`.
+    """#
+}

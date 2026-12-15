@@ -1,0 +1,256 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0029"
+title = "Senkaku Islands / Diaoyu Islands"
+heading = "Senkaku Islands / Diaoyu Islands"
+status = "proposed"
+proposed = "2026-12-15"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn { "0001" "0024" "0043" }
+inputs {
+  new {
+    source = "naturalearth"
+    download = "disputed_areas"
+    file = "disputed_areas/ne_10m_admin_0_disputed_areas.zip"
+    sha256 = "a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438"
+  }
+  new {
+    source = "naturalearth"
+    download = "admin1"
+    file = "admin1/ne_10m_admin_1_states_provinces.zip"
+    sha256 = "efc59726337323058f9446210adc96673179cd344e053666ee3d28cb58ba2b05"
+  }
+  new {
+    source = "cldr"
+    download = "common"
+    file = "common/cldr-common-49.zip"
+    sha256 = "78403d8d6fb1fed6e208bf9001bf5be00bb5abfd9f8110dae062bf49309d6a89"
+  }
+}
+datasets {
+}
+
+// ----- index -----
+
+group = "China, SARs, Taiwan and seas"
+summary {
+  title = "Senkaku / Diaoyu"
+  defaultAnswer = #"Japan / Okinawa; "Senkaku Islands" (G1; NE shows "Pinnacle Is.")"#
+  differences = #"CN: China / Taiwan, "Diaoyu Islands"; TW: Taiwan / Yilan, "Diaoyutai Islands""#
+  questions = "CN-view admin-1 Taiwan or none? TW name and admin-1 need the ROC's statement cited"
+}
+closerLook = null
+
+// ----- where the Sandbox looks -----
+
+focus { lat = 25.7672; lon = 123.5294; zoom = 9 }
+points {
+  new { name = "Uotsuri-jima / Diaoyu Dao"; lat = 25.7672; lon = 123.5294 }
+  new { name = "Kuba-jima / Huangwei Yu"; lat = 25.9233; lon = 123.6806 }
+  new { name = "Taisho-jima / Chiwei Yu"; lat = 25.8966; lon = 124.5671 }
+}
+
+// ----- the question -----
+
+question = #"""
+  What are the islands administered by Japan and claimed by China and Taiwan called by default and
+  per view, and which admin-1 does each view answer?
+  """#
+
+places {
+  new Places.DisputedArea { name = "Pinnacle Is." }
+  new Places.Subdivision { code = "JP-47"; name = "Okinawa" }
+  new Places.Subdivision { code = "TW-ILA"; name = "Yilan" }
+}
+
+placesNote = #"""
+  - `area:Pinnacle Is.` (Natural Earth's `BRK_NAME`; `NAME_EN` "Senkaku Islands"), admin-1
+    `iso:JP-47` Okinawa and, under TW, `iso:TW-ILA` Yilan. Quick-link: Senkaku/Diaoyu.
+  """#
+
+currentBehaviour = #"""
+  - De facto (2026.11 packs, Uotsuri-shima 25.745, 123.475): Japan / Okinawa, `disputed` **"Pinnacle
+    Is."** (Natural Earth's abbreviated English name, used by no party).
+  - `CN`: China / Okinawa (see [0002](0002-views-and-admin1-under-a-view.pkl)); `TW`: Taiwan /
+    Okinawa.
+  """#
+
+options {
+  new {
+    number = "1"
+    title = "The administrator's name by default, each claimant's under its view"
+    colon = false
+    text = #"""
+      (chosen at G1): "Senkaku
+      Islands"; CN "Diaoyu Islands"; TW "Diaoyutai Islands".
+      """#
+  }
+  new {
+    number = "2"
+    title = "Dual name by default"
+    colon = false
+    text = #", "Senkaku Islands (Diaoyu Islands)", as for contested seas."#
+  }
+  new {
+    number = "3"
+    title = #""Pinnacle Islands""#
+    text = "the old English descriptor Natural Earth uses; neutral but obscure."
+  }
+}
+
+sources {
+  new {
+    text = #"""
+      Natural Earth 1:10m disputed areas, archived (SHA-256 in
+      [0001](0001-default-english-labels.pkl#sources)): "Pinnacle Is.", `NAME_EN` "Senkaku Islands",
+      `ADM0_A3` JPN, `NOTE_BRK` "Admin. by Japan; Claimed by China and Taiwan", `CHN` in CN, `TWN` in
+      TW.
+      """#
+    urls {}
+    quotes {
+      "Pinnacle Is."
+      "Senkaku Islands"
+      "Admin. by Japan; Claimed by China and Taiwan"
+    }
+  }
+  new {
+    text = #"Unicode CLDR 49 `en` subdivisions (see 0001): `jp47` "Okinawa", `twila` "Yilan"."#
+    urls {}
+    quotes {
+      "Okinawa"
+      "Yilan"
+    }
+  }
+  new {
+    text = #"""
+      Cabinet Secretariat of Japan, Office of Policy Planning and Coordination on Territory and
+      Sovereignty, *Japan's Response Respecting Law and Order in the International Community*,
+      https://www.cas.go.jp/jp/ryodo_eg/taiou/index.html (retrieved 2026-12-15; Japan's MOFA site
+      refused automated fetches): "The Senkaku Islands ... There exists no issue of territorial
+      sovereignty to be resolved."
+      """#
+    urls {
+      "https://www.cas.go.jp/jp/ryodo_eg/taiou/index.html"
+    }
+    retrieved = "2026-12-15"
+    quotes {
+      "The Senkaku Islands ... There exists no issue of territorial sovereignty to be resolved."
+    }
+  }
+  new {
+    text = #"""
+      PRC Ministry of Foreign Affairs, *Full Text: Diaoyu Dao, an Inherent Territory of China* (white
+      paper, 26 September 2012),
+      https://www.mfa.gov.cn/eng/zy/jj/diaodao_665718/pl/202406/t20240606_11378063.html (retrieved
+      2026-12-15): "Diaoyu Dao is China's inherent territory in all historical, geographical and legal
+      terms". The PRC's English name is "Diaoyu Dao" (the Diaoyu Islands); the ROC's "Diaoyutai" was
+      not sourced in this batch.
+      """#
+    urls {
+      "https://www.mfa.gov.cn/eng/zy/jj/diaodao_665718/pl/202406/t20240606_11378063.html"
+    }
+    retrieved = "2026-12-15"
+    quotes {
+      "Diaoyu Dao is China's inherent territory in all historical, geographical and legal terms"
+      "Diaoyu Dao"
+      "Diaoyutai"
+    }
+  }
+}
+
+rule = #"""
+  Islands follow the de facto administrator's name by default (as [0024](0024-falklands-malvinas.pkl));
+  [0001](0001-default-english-labels.pkl) rule 7 for each view's name; the dual-name rule (6) is for
+  water bodies only (G1 answer 4: islands take the administrator's name by default, other names
+  under their views). [0043](0043-default-assignment-of-disputed-areas.pkl): stable de facto control
+  (Japanese administration since 1972), so de facto Japan.
+  """#
+
+rationale = #"""
+  One rule for every contested island group keeps the register consistent: the default view shows
+  the name used by whoever administers the islands, and each claimant's view shows its own. Option 2
+  would be defensible too, but then the Falklands, Dokdo and the Kurils would need dual names as
+  well; the maintainer's policy states dual names for water bodies only. Under the claimant views the
+  admin-1 is the claimant's: the ROC places the islands in Yilan County's Toucheng Township; the PRC
+  claims them as part of Taiwan, so CN answers its notional Taiwan admin-1 ([0004](0004-taiwan.pkl)).
+  """#
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = "Japan / Okinawa: Senkaku Islands"
+    country = "Japan"
+    admin1 = "Okinawa (`iso:JP-47`)"
+    name = "Senkaku Islands"
+    disputed = "set"
+  }
+  ["CN"] {
+    label = "China / Taiwan: Diaoyu Islands"
+    country = "China"
+    admin1 = "Taiwan (`iso:CN-TW`, as in 0004)"
+    name = "Diaoyu Islands"
+    disputed = "set"
+  }
+  ["TW"] {
+    label = "Taiwan / Yilan: Diaoyutai Islands"
+    country = "Taiwan"
+    admin1 = "Yilan (`iso:TW-ILA`)"
+    name = "Diaoyutai Islands"
+    disputed = "set"
+  }
+  ["JP"] {
+    label = "Japan / Okinawa: Senkaku Islands"
+  }
+}
+
+perView {
+  new {
+    rows {
+      new {
+        view = "`de_facto`"
+        views { "de_facto" }
+        country = "Japan"
+        admin1 = "Okinawa (`iso:JP-47`)"
+        name = "Senkaku Islands"
+        disputed = "set"
+      }
+      new {
+        view = "`CN`"
+        views { "CN" }
+        country = "China"
+        admin1 = "Taiwan (`iso:CN-TW`, as in 0004)"
+        name = "Diaoyu Islands"
+        disputed = "set"
+      }
+      new {
+        view = "`TW`"
+        views { "TW" }
+        country = "Taiwan"
+        admin1 = "Yilan (`iso:TW-ILA`)"
+        name = "Diaoyutai Islands"
+        disputed = "set"
+      }
+    }
+  }
+}
+perViewNote = null
+
+openQuestions {
+  #"""
+    Islands' default names: settled at G1 (administrator's name, for this entry and 0024, 0030,
+    0031, 0032).
+    """#
+  "CN-view admin-1: Taiwan (following the PRC's position that the islands belong to Taiwan) or none?"
+  #"""
+    The TW-view name "Diaoyutai Islands" and admin-1 Yilan (Toucheng Township) are not sourced in this
+    batch; cite the ROC's own statement before approval.
+    """#
+}

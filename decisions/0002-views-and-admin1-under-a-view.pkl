@@ -1,0 +1,184 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0002"
+title = "Which views exist, and the admin-1 a view answers when it moves an area"
+heading = "Views, and the admin-1 a view answers when it moves an area"
+status = "proposed"
+proposed = "2026-12-15"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn {}
+inputs {
+  new {
+    source = "naturalearth"
+    download = "disputed_areas"
+    file = "disputed_areas/ne_10m_admin_0_disputed_areas.zip"
+    sha256 = "a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438"
+  }
+  new {
+    source = "naturalearth"
+    download = "countries"
+    file = "countries/ne_10m_admin_0_countries.zip"
+    sha256 = "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6"
+  }
+  new {
+    source = "naturalearth"
+    download = "admin1"
+    file = "admin1/ne_10m_admin_1_states_provinces.zip"
+    sha256 = "efc59726337323058f9446210adc96673179cd344e053666ee3d28cb58ba2b05"
+  }
+}
+datasets {
+}
+
+// ----- index -----
+
+group = "Rules"
+summary {
+  title = "Views, and admin-1 under a view"
+  defaultAnswer = "Natural Earth's 31 views; no admin-1 from another country"
+  differences = #"Today CN gives "Syria / HaZafon" (Golan), "China / Okinawa" (Senkaku), JP "Japan / Sakhalin" (Kurils): fixed"#
+  questions = "Natural Earth's `UN` and `WB` columns are empty (`-99` everywhere): drop a UN view for 0.3.0?"
+}
+closerLook = null
+
+// ----- where the Sandbox looks -----
+
+focus { lat = 32.99; lon = 35.69; zoom = 2 }
+points {
+  new { name = "Golan Heights (Katzrin)"; lat = 32.99; lon = 35.69 }
+  new { name = "Southern Kurils (Yuzhno-Kurilsk)"; lat = 44.03; lon = 145.86 }
+}
+
+// ----- the question -----
+
+question = #"""
+  Which worldviews does placewise offer, where does each view's data come from, and when a view puts
+  an area in another country than the de facto one, which admin-1 does it answer?
+  """#
+
+places {
+  new Places.Everywhere {}
+}
+
+placesNote = "- `*`: every Natural Earth disputed area and every unit whose views disagree."
+
+currentBehaviour = #"""
+  - Views come from Natural Earth's `ADM0_A3_XX` columns, 31 of them: US FR RU ES CN TW IN NP PK
+    DE GB BR IL PS SA EG MA PT AR JP **KO** VN TR ID PL GR IT NL SE BD UA. South Korea's view is
+    `KO` in Natural Earth, not `KR`.
+  - Natural Earth also has `ADM0_A3_UN` and `ADM0_A3_WB` columns, but in the archived 5.1.1 files
+    both are `-99` on every row of the countries and disputed-areas layers: **Natural Earth carries
+    no UN or World Bank view**, so placewise cannot offer `UN` from Natural Earth
+    (amolvenkataraman/placewise-data#8 asked to verify this).
+  - When a view moves an area, admin-1 is the polygon under the point unless `VIEW_ADMIN1` names one.
+    `docs/worldviews.md` says an admin-1 "belongs to another country than the one the view reports"
+    is dropped, but measured on the 2026.11 packs it is not, in several quick-links:
+
+    | Point | View | Country | Admin-1 answered |
+    |---|---|---|---|
+    | Golan Heights (33.0, 35.75) | CN | Syria | `iso:IL-Z` HaZafon (Israel's Northern District) |
+    | Uotsuri-shima (25.745, 123.475) | CN | China | `iso:JP-47` Okinawa |
+    | Iturup (45.0, 147.8) | JP | Japan | `iso:RU-SAK` Sakhalin |
+    | Itanagar (27.08, 93.6) | CN | China | `iso:IN-AR` Arunachal Pradesh |
+  """#
+
+options {
+  new {
+    number = "1"
+    title = "Keep the polygon's admin-1"
+    text = #"""
+      what placewise does; gives a country and an admin-1 of two
+      different countries in one answer.
+      """#
+  }
+  new {
+    number = "2"
+    title = "No admin-1"
+    colon = false
+    text = #"""
+      when the polygon's admin-1 belongs to another country than the view's answer,
+      unless the view's table names one (proposed; what the docs already promise).
+      """#
+  }
+  new {
+    number = "3"
+    title = "Always fill in the claimant's admin-1"
+    text = #"""
+      needs a curated assignment for every area and view
+      (a data task for #8, done area by area in the entries of this register).
+      """#
+  }
+}
+
+sources {
+  new {
+    text = #"""
+      Natural Earth 1:10m admin-0 countries and disputed areas, archived
+      `naturalearth/2026-12-15/countries/ne_10m_admin_0_countries.zip` (SHA-256
+      `ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6`) and
+      `naturalearth/2026-12-15/disputed_areas/ne_10m_admin_0_disputed_areas.zip` (SHA-256
+      `a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438`): column list and the
+      `-99` values of `ADM0_A3_UN` and `ADM0_A3_WB` read from the `.dbf` files.
+      """#
+    urls {}
+    quotes {}
+    sha256 = "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6"
+  }
+  new {
+    text = #"""
+      placewise `docs/worldviews.md` and `src/placewise/constants/worldviews.py` at placewise master
+      `5fc97ae`; lookups run against the installed 2026.11 packs on 2026-12-15.
+      """#
+    urls {}
+    quotes {}
+  }
+}
+
+rule = #"""
+  1. The views are Natural Earth's 31 points of view, under Natural Earth's codes (`KO` included;
+     `KR` may be accepted as an alias of `KO` by the API, which is a code question, not a data one).
+     No `UN` view is offered from Natural Earth. Names-only views (a view whose only differences are
+     names, e.g. the US view's "Gulf of America") use the same codes and need no Natural Earth column.
+  2. When a view answers another country than the polygon's, the admin-1 is the one the view's entry
+     in this register names; if none, **no admin-1** (never an admin-1 of another country).
+  3. Each entry below that moves an area under a view gives that view's admin-1, or says "none".
+  """#
+
+rationale = #"""
+  An answer of "Syria / HaZafon" or "Japan / Sakhalin" is wrong under every reading: neither
+  claimant would write it. Dropping the admin-1 is honest and costs nothing; naming the claimant's
+  admin-1 is better and is done entry by entry where the claimant's subdivision is clear.
+  """#
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = "31 Natural Earth views; a view that moves an area answers its own admin-1 or none"
+  }
+  ["CN"] {
+    label = "Golan: Syria / Quneitra (was Syria / HaZafon)"
+  }
+  ["JP"] {
+    label = "Southern Kurils: Japan / Hokkaido (was Japan / Sakhalin)"
+  }
+}
+
+perView {
+}
+perViewNote = "Not applicable: the rule applies to every area; the entries give the admin-1 per view."
+
+openQuestions {
+  #"""
+    A `UN` view: no UN boundary dataset under a licence placewise accepts has been found yet (not
+    researched in this batch; amolvenkataraman/placewise-data#9). Drop the idea for 0.3.0, or build a `UN` view by hand from UN practice (member states only, Kosovo in Serbia per
+    resolution 1244, Western Sahara as a non-self-governing territory ...)? Proposed: drop for 0.3.0.
+    """#
+}

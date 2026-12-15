@@ -1,0 +1,114 @@
+/// The skeleton of a new record: copy it to `decisions/NNNN-<slug>.pkl` (the next free id), fill
+/// every field, then `python3 scripts/decisions.py build`. README.md explains each field;
+/// schema/Decision.pkl defines them. (It evaluates as it is, so the schema and the template stay
+/// in step: `pkl eval decisions/TEMPLATE.pkl`.)
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0000"
+title = "<Place or naming question>"
+heading = "<Place or naming question>"
+status = "proposed"
+proposed = "2026-12-15"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn { "0001" } // the rules this record applies
+inputs {
+  new {
+    source = "naturalearth" // a sources.lock.json entry: source, download, file and its sha256
+    download = "disputed_areas"
+    file = "disputed_areas/ne_10m_admin_0_disputed_areas.zip"
+    sha256 = "a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438"
+  }
+}
+datasets {} // new { path = "datasets/names/admin1.json"; sha256 = "<sha256sum of the file>" }
+
+// ----- index -----
+
+group = "Rules"
+summary {
+  title = "<short title>"
+  defaultAnswer = "<the default answer>"
+  differences = "<the views that differ, or None>"
+  questions = "<the questions for the maintainer, or None>"
+}
+closerLook = null
+
+// ----- where the Sandbox looks -----
+
+focus { lat = 0.0; lon = 0.0; zoom = 4 }
+points {}
+
+// ----- the question -----
+
+question = "<What has to be decided, in one or two sentences.>"
+
+places {
+  new Places.Country { code = "XX"; name = "<country>" }
+  // new Places.Subdivision { code = "XX-YY"; name = "<admin-1>" }
+  // new Places.NaturalEarthUnit { adm0a3 = "XXX"; name = "<unit>" }
+  // new Places.DisputedArea { name = "<worldviews layer name>" }
+  // new Places.WaterBody { name = "<de facto English name>" }
+}
+
+placesNote = "- `iso:XX`: <what it is>. Sandbox quick-link: <group>."
+
+currentBehaviour = "<What placewise answers today, per view where it differs, and what decides it.>"
+
+options {
+  new {
+    number = "1"
+    title = "<Option>"
+    text = "<what it answers>. Supported by: <sources>."
+  }
+}
+
+sources {
+  new {
+    text = "<Publisher>, *<title>*, <URL> (retrieved YYYY-MM-DD). <What it shows, quoted where short.>"
+    urls { "https://example.org/" }
+    retrieved = "2026-12-15"
+    quotes {}
+  }
+}
+
+rule = "<The general rule, usually: [0001](0001-default-english-labels.pkl) plus ...>"
+
+rationale = "<Why this option.>"
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = "<Country / Admin-1: Name>"
+    country = "<country>"
+    admin1 = "<admin-1>"
+    name = "<name shown>"
+    disputed = "<set | not set>"
+  }
+}
+
+perView {
+  new {
+    rows {
+      new {
+        view = "`de_facto`"
+        views { "de_facto" }
+        country = ""
+        admin1 = ""
+        name = ""
+        disputed = ""
+      }
+    }
+  }
+}
+perViewNote = "Views not listed answer as `de_facto`."
+
+openQuestions {
+  "<For the maintainer.>"
+}

@@ -1,0 +1,340 @@
+/// One entry of placewise-data's decision register: a call placewise makes about a contested
+/// place (a name, a view's assignment, a choice between sources), with the inputs it rests on.
+///
+/// Every record `decisions/NNNN-<slug>.pkl` amends this module; `decisions/index.pkl` reads them
+/// all, computes each one's status (an approved record whose inputs changed is `expired`) and
+/// renders `decisions/index.json`. decisions/README.md describes the fields and the workflow.
+module placewise.decisions.Decision
+
+import "Views.pkl"
+import "Places.pkl"
+import "Dependencies.pkl"
+
+typealias DecisionId = String(matches(Regex(#"\d{4}"#)))
+typealias Date = String(matches(Regex(#"\d{4}-\d{2}-\d{2}"#)))
+typealias Sha256 = Dependencies.Sha256
+
+/// Markdown. Links to other entries are relative (`0043-default-assignment-of-disputed-areas.pkl`).
+typealias Prose = String(!isBlank)
+
+/// The status a record states. `expired` is never written in a record: index.pkl computes it for an
+/// approved record whose dependencies changed since approval.
+typealias RecordedStatus = "proposed" | "approved" | "rejected" | "superseded"
+typealias Status = RecordedStatus | "expired"
+
+/// The section of INDEX.md the record is listed under.
+typealias Group =
+  "Rules"
+  | "South Asia"
+  | "China, SARs, Taiwan and seas"
+  | "Europe, Middle East, Africa"
+  | "Americas"
+  | "Country names"
+  | "Language policy"
+
+// ----- identity and status -----
+
+/// Four digits, assigned in order and never reused (also after a rejection); the file name starts
+/// with it.
+id: DecisionId
+
+/// What the register lists the record as.
+title: String(!isBlank)
+
+/// The heading of the entry, as its text calls the question (may differ from [title]).
+heading: String(!isBlank)
+
+/// As written. Transitions: proposed → approved | rejected; approved → superseded. Writing
+/// `approved` needs [approval].
+status: RecordedStatus
+
+/// The date the record was proposed.
+proposed: Date
+
+/// The maintainer's approval: who, when, and the hashes of every dependency approved. Set together
+/// with `status = "approved"` (scripts/decisions.py approve writes both); kept when superseded.
+approval: Approval?
+
+/// Ids this record replaces; each of them names this one in its [supersededBy].
+supersedes: Listing<DecisionId>(isDistinct)
+
+/// The record that replaced this one, when [status] is `superseded`.
+supersededBy: DecisionId?
+
+// ----- the dependency chain -----
+
+/// The other decisions this one applies (their rules, their answers). An approved record expires
+/// when one of them is no longer approved, or was approved again since.
+dependsOn: Listing<DecisionId>(isDistinct)
+
+/// The sources.lock.json entries the record relies on, pinned.
+inputs: Listing<Dependencies.LockedInput>(isDistinctBy((it) -> it.key))
+
+/// The dataset files the record relies on (and the files whose rows cite it), pinned.
+datasets: Listing<Dependencies.DatasetFile>(isDistinctBy((it) -> it.key))
+
+/// The keys an approval's snapshot must hold: every input, dataset file and decision depended on.
+fixed dependencyKeys: List<String> =
+  inputs.toList().map((it) -> it.key)
+  + datasets.toList().map((it) -> it.key)
+  + dependsOn.toList().map((it) -> "decision \(it)")
+
+// ----- the register's index (INDEX.md) -----
+
+group: Group
+
+/// The record's row in INDEX.md (inline markdown).
+summary: Summary
+
+/// Set when the record is listed under INDEX.md's "Needs a closer look".
+closerLook: CloserLook?
+
+// ----- the question and its answer -----
+
+/// What has to be decided, in one or two sentences.
+question: Prose
+
+/// The places the decision covers, as typed references.
+places: Listing<Places.Place>(!isEmpty, isDistinctBy((it) -> it.id))
+
+/// What each place is and the Sandbox quick-link it serves.
+placesNote: Prose
+
+/// What placewise answers today, per view where it differs, and what decides it.
+currentBehaviour: Prose
+
+options: Listing<Option>(!isEmpty, isDistinctBy((it) -> it.number))
+
+/// Text after the options (a further choice put in prose).
+optionsNote: Prose?
+
+/// Every source cited: primary sources first.
+sources: Listing<Citation>(!isEmpty)
+
+/// The general rule the answer follows, so the next case is decided the same way.
+rule: Prose
+
+/// Why this option and not the others.
+rationale: Prose
+
+/// One answer per view worth comparing, `de_facto` first: the Sandbox's quick comparison.
+/// Views not listed answer as `de_facto`.
+answers: Mapping<Views.ViewCode, Answer>(!isEmpty, keys.first == "de_facto")
+
+/// The per-view tables: one row per view whose answer differs from `de_facto`, and a `de_facto` row.
+perView: Listing<ViewTable>
+
+/// The per-view section's text after the tables (or instead of them, for a rule).
+perViewNote: Prose?
+
+/// What the maintainer must settle before approving.
+openQuestions: Listing<Prose>(!isEmpty)
+
+// ----- where the Sandbox looks -----
+
+/// A point on the place and a web-map zoom framing all of it.
+focus: Focus
+
+/// One point per place when the record covers several, each on its place.
+points: Listing<Point>(isDistinctBy((it) -> it.name))
+
+// ----- consistency -----
+
+/// What is wrong with the record's status, approval and links; evaluation fails unless empty.
+fixed problems: List<String>(isEmpty) =
+  List(
+    if ((status == "approved" || status == "superseded") && approval == null)
+      "status \(status) needs an approval"
+    else null,
+    if ((status == "proposed" || status == "rejected") && approval != null)
+      "status \(status) must not carry an approval"
+    else null,
+    if ((status == "superseded") != (supersededBy != null))
+      "supersededBy is set exactly when status is superseded"
+    else null,
+    if (dependsOn.toList().contains(id)) "dependsOn names the record itself" else null,
+    if (supersedes.toList().contains(id)) "supersedes names the record itself" else null,
+  ).filterNonNull()
+  + (if (approval == null) List() else approval.problems(dependencyKeys, pins))
+
+/// The pinned hash of every input and dataset file, by snapshot key.
+fixed pins: Map<String, String> =
+  (inputs.toList() + datasets.toList()).toMap((it) -> it.key, (it) -> it.sha256)
+
+// ----- the entry as markdown -----
+
+/// The record as one markdown document, in the register's section order: what the Sandbox shows
+/// and `scripts/decisions.py show` prints.
+fixed markdown: String =
+  List(
+    "# \(id): \(heading)",
+    "## Question",
+    question,
+    "## Places affected",
+    placesNote,
+    "## Current behaviour",
+    currentBehaviour,
+    "## Options considered",
+    renderOptions(),
+    "## Sources",
+    sources.toList().map((it) -> if (it.listed) item("- ", it.text) else it.text).join("\n"),
+    "## Rule chosen",
+    rule,
+    "## Rationale",
+    rationale,
+    "## Per-view answers",
+    renderPerView(),
+    "## Open questions",
+    openQuestions.toList().map((it) -> item("- ", it)).join("\n"),
+  ).join("\n\n")
+  + "\n"
+
+/// A list item: `marker` on the first line, the others indented under it.
+local function item(marker: String, text: String): String =
+  marker + text.split("\n").join("\n" + " ".repeat(marker.length))
+
+local function renderOptions(): String =
+  let (list = options.toList())
+    list
+      .mapIndexed((i, o) ->
+        (if (o.heading == null) "" else (if (i == 0) "" else "\n") + o.heading + ":\n")
+        + item(
+          "\(o.number). ",
+          "**\(o.title)**"
+            + (if (o.text == null) ""
+            else if (o.colon) ": \(o.text)"
+            else if (o.text.startsWith(",")) o.text
+            else " \(o.text)")
+        )
+      )
+      .join("\n")
+    + (if (optionsNote == null) "" else "\n\n\(optionsNote)")
+
+local function renderPerView(): String =
+  (perView.toList().map((t) ->
+    (if (t.caption == null) "" else "\(t.caption)\n\n")
+    + "| View | Country | Admin-1 | Name shown | `disputed` |\n|---|---|---|---|---|\n"
+    + t.rows.toList().map((r) -> "| \(r.view) | \(r.country) | \(r.admin1) | \(r.name) | \(r.disputed) |").join("\n")
+  )
+  + (if (perViewNote == null) List() else List(perViewNote))).join("\n\n")
+
+// ----- classes -----
+
+class Approval {
+  /// Who approved (the maintainer's GitHub login).
+  by: String(!isBlank)
+
+  date: Date
+
+  /// The hash of every dependency as approved: `input <source>/<file>` and `dataset <path>` map to
+  /// the pinned SHA-256, `decision <id>` to that decision's [fingerprint] when this one was
+  /// approved.
+  snapshot: Mapping<String, Sha256>
+
+  /// The SHA-256 of the sorted snapshot lines (`<key> <hash>`): what a dependent decision records.
+  fixed fingerprint: Sha256 =
+    snapshot.toMap().entries.map((e) -> "\(e.first) \(e.second)").sort().join("\n").sha256
+
+  function problems(keys: List<String>, pins: Map<String, String>): List<String> =
+    let (have = snapshot.keys)
+      keys.filter((k) -> !have.contains(k)).map((k) -> "approval snapshot lacks \(k)")
+      + have.toList().filter((k) -> !keys.contains(k)).map((k) -> "approval snapshot has \(k), not a dependency")
+      + pins.entries
+        .filter((e) -> have.contains(e.first) && snapshot[e.first] != e.second)
+        .map((e) -> "\(e.first): pinned \(e.second) but approved \(snapshot[e.first]); approve it again or set status back to proposed")
+}
+
+class Summary {
+  /// The short title INDEX.md lists.
+  title: String(!isBlank)
+  /// The default answer proposed.
+  defaultAnswer: String(!isBlank)
+  /// The views whose answer differs, notably.
+  differences: String(!isBlank)
+  /// The questions for the maintainer, in brief.
+  questions: String(!isBlank)
+}
+
+class CloserLook {
+  /// Position in INDEX.md's "Needs a closer look" table.
+  order: Int(isPositive)
+  /// The short title that table lists.
+  title: String(!isBlank)
+  /// Why the record needs a closer look.
+  why: String(!isBlank)
+}
+
+class Option {
+  /// The sub-question this option starts, when the record groups its options (`Name`).
+  heading: String?
+  /// As numbered in the record (`1`, `1a`).
+  number: String(matches(Regex(#"\d+[a-z]?"#)))
+  /// The option in a few words.
+  title: String(!isBlank)
+  /// Whether the text follows the title after a colon (`**Title**: text`), or continues it
+  /// (`**Title** (proposed), text`).
+  colon: Boolean = true
+  /// What it would answer, and the sources that support it.
+  text: Prose?
+}
+
+/// A source the record cites.
+class Citation {
+  /// The citation as written (publisher, title, where, what it shows).
+  text: Prose
+  /// Every URL the citation gives.
+  urls: Listing<Uri>
+  /// The retrieval date it gives.
+  retrieved: Date?
+  /// What it quotes from the source, verbatim.
+  quotes: Listing<String>
+  /// The SHA-256 it gives for the bytes it read.
+  sha256: Sha256?
+  /// False for a citation written as a paragraph rather than a list item.
+  listed: Boolean = true
+  /// The sources.lock.json entry (`<source>/<file>`) holding those bytes, when they are archived.
+  fixed archived: String? =
+    if (sha256 == null) null
+    else let (e = Dependencies.lockedBySha.getOrNull(sha256)) if (e == null) null else "\(e.source)/\(e.file)"
+}
+
+/// A view's answer, in one line, and where the per-view table gives it, its cells.
+class Answer {
+  /// "Country / Admin-1: Name", as the Sandbox shows it beside the engine's answer.
+  label: String(!isBlank)
+  country: String?
+  admin1: String?
+  name: String?
+  disputed: String?
+}
+
+class ViewTable {
+  /// The text introducing the table, when it is not the first.
+  caption: Prose?
+  rows: Listing<ViewRow>(!isEmpty)
+}
+
+class ViewRow {
+  /// The View cell as written (`` `UA` and every other view ``).
+  view: String(!isBlank)
+  /// The view codes the cell names.
+  views: Listing<Views.ViewCode>
+  country: String
+  admin1: String
+  name: String
+  disputed: String
+}
+
+class Focus {
+  lat: Float(isBetween(-90, 90))
+  lon: Float(isBetween(-180, 180))
+  /// A web-map zoom level.
+  zoom: Int(isBetween(0, 22))
+}
+
+class Point {
+  /// What the point stands for, with the town it sits on where that helps.
+  name: String(!isBlank)
+  lat: Float(isBetween(-90, 90))
+  lon: Float(isBetween(-180, 180))
+}

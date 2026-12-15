@@ -1,0 +1,241 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0018"
+title = "Golan Heights (and Shebaa Farms)"
+heading = "Golan Heights"
+status = "proposed"
+proposed = "2026-12-15"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn { "0001" "0002" "0043" }
+inputs {
+  new {
+    source = "naturalearth"
+    download = "disputed_areas"
+    file = "disputed_areas/ne_10m_admin_0_disputed_areas.zip"
+    sha256 = "a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438"
+  }
+  new {
+    source = "naturalearth"
+    download = "admin1"
+    file = "admin1/ne_10m_admin_1_states_provinces.zip"
+    sha256 = "efc59726337323058f9446210adc96673179cd344e053666ee3d28cb58ba2b05"
+  }
+  new {
+    source = "cldr"
+    download = "common"
+    file = "common/cldr-common-49.zip"
+    sha256 = "78403d8d6fb1fed6e208bf9001bf5be00bb5abfd9f8110dae062bf49309d6a89"
+  }
+}
+datasets {
+}
+
+// ----- index -----
+
+group = "Europe, Middle East, Africa"
+summary {
+  title = "Golan Heights (+ Shebaa Farms)"
+  defaultAnswer = "Israel / Northern District"
+  differences = "16 views: Syria / Quneitra; US: Israel (Proclamation 9852)"
+  questions = #"Views NE gives "B16" (EU states, UK, Japan ...): fall back to Israel (proposed), Syria, or none?"#
+}
+closerLook = null
+
+// ----- where the Sandbox looks -----
+
+focus { lat = 33.0; lon = 35.75; zoom = 9 }
+points {
+  new { name = "Golan Heights"; lat = 33.0; lon = 35.75 }
+  new { name = "UNDOF Zone (Quneitra)"; lat = 33.1427; lon = 35.8496 }
+  new { name = "Shebaa Farms"; lat = 33.2897; lon = 35.6749 }
+}
+
+// ----- the question -----
+
+question = "What does the Israeli-administered Golan answer by default and per view, and which admin-1?"
+
+places {
+  new Places.DisputedArea { name = "Golan Heights" }
+  new Places.DisputedArea { name = "UNDOF Zone" }
+  new Places.DisputedArea { name = "Shebaa Farms" }
+  new Places.Subdivision { code = "IL-Z"; name = "Northern District" }
+  new Places.Subdivision { code = "SY-QU"; name = "Quneitra" }
+}
+
+placesNote = #"""
+  - `area:Golan Heights`, `area:UNDOF Zone`, `area:Shebaa Farms`; admin-1 `iso:IL-Z` (Israel's
+    Northern District) and `iso:SY-QU` (Quneitra). Quick-link: Golan / West Bank / East Jerusalem /
+    Gaza.
+  """#
+
+currentBehaviour = #"""
+  - De facto (2026.11 packs, 33.0, 35.75): Israel / HaZafon, `disputed` "Golan Heights".
+  - Views Natural Earth gives `SYR` (RU CN TW IN NP PK PS SA EG MA AR KO VN TR ID BD): **Syria /
+    HaZafon** (an Israeli district under Syria; see [0002](0002-views-and-admin1-under-a-view.pkl)).
+  - Views Natural Earth gives its own unit `B16` (FR ES DE GB BR PT JP PL GR IT NL SE UA): B16 is not
+    a country, so placewise falls back to de facto, Israel.
+  - `US`: Israel (Natural Earth follows the 2019 US recognition).
+  """#
+
+options {
+  new {
+    number = "1"
+    title = "Natural Earth as is, with admin-1 fixed"
+    colon = false
+    text = #"""
+      (proposed): de facto and US Israel / Northern
+      District; SYR views Syria / Quneitra; B16 views as de facto.
+      """#
+  }
+  new {
+    number = "2"
+    title = "B16 views answer Syria"
+    text = #"""
+      those governments regard the Golan as Syrian territory under Israeli
+      occupation; Natural Earth chose an "indeterminate" unit rather than Syria for them, which
+      placewise would be overriding for 13 views.
+      """#
+  }
+  new {
+    number = "3"
+    title = "B16 views answer no country"
+    text = #"""
+      Natural Earth's literal intent, but an empty country for an
+      inhabited area.
+      """#
+  }
+}
+
+sources {
+  new {
+    text = #"""
+      Natural Earth 1:10m disputed areas, archived (SHA-256 in
+      [0001](0001-default-english-labels.pkl#sources)): Golan Heights `ADM0_A3` ISR, `NOTE_BRK` "Admin.
+      By Israel; Claimed by Syria", `SYR` in 16 views, `B16` in 13; UNDOF Zone `ADM0_A3` SYR "UN
+      Patrolled Zone in Syria"; Shebaa Farms `ADM0_A3` ISR, "Admin. By Israel; Claimed by Lebanon",
+      `LBN` in every view but IL.
+      """#
+    urls {}
+    quotes {
+      "Admin. By Israel; Claimed by Syria"
+      "UN Patrolled Zone in Syria"
+      "Admin. By Israel; Claimed by Lebanon"
+    }
+  }
+  new {
+    text = #"""
+      Proclamation 9852 of March 25, 2019, *Recognizing the Golan Heights as Part of the State of
+      Israel*, 84 FR 11875 (March 28, 2019), FR Doc. 2019-06199,
+      https://www.govinfo.gov/content/pkg/FR-2019-03-28/pdf/2019-06199.pdf (retrieved 2026-12-15):
+      "the United States recognizes that the Golan Heights are part of the State of Israel."
+      """#
+    urls {
+      "https://www.govinfo.gov/content/pkg/FR-2019-03-28/pdf/2019-06199.pdf"
+    }
+    retrieved = "2026-12-15"
+    quotes {
+      "the United States recognizes that the Golan Heights are part of the State of Israel."
+    }
+  }
+  new {
+    text = #"Unicode CLDR 49 `en` subdivisions (see 0001): `ilz` "Northern District", `syqu` "Quneitra"."#
+    urls {}
+    quotes {
+      "Northern District"
+      "Quneitra"
+    }
+  }
+}
+
+rule = #"""
+  De facto; Natural Earth's views; [0002](0002-views-and-admin1-under-a-view.pkl) for admin-1, with
+  the claimant's admin-1 where it is clear; [0001](0001-default-english-labels.pkl) rule 3 for its
+  name (CLDR's "Northern District" replaces Natural Earth's transliteration "HaZafon").
+
+  [0043](0043-default-assignment-of-disputed-areas.pkl): stable de facto control (Israeli
+  administration since 1967), so de facto Israel. Outcome unchanged. (Israel's positions in Syria
+  beyond the Golan since December 2024 are outside Natural Earth's polygon and not decided here.)
+  """#
+
+rationale = #"""
+  Israel administers the Golan, and the US view follows the 2019 proclamation, so both answer Israel
+  with the district Israel administers it from. The views that give Syria answer Syria's governorate
+  (Quneitra). Natural Earth's B16 is a deliberate "neither" answer; placewise keeps Natural Earth's
+  reading rather than substituting its own for 13 governments.
+  """#
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = "Israel / Northern District: Golan Heights"
+    country = "Israel"
+    admin1 = "Northern District (`iso:IL-Z`)"
+    name = "Golan Heights"
+    disputed = "set"
+  }
+  ["US"] {
+    label = "Israel / Northern District: Golan Heights"
+    country = "Israel"
+    admin1 = "Northern District (`iso:IL-Z`)"
+    name = "Golan Heights"
+    disputed = "set"
+  }
+  ["RU"] {
+    label = "Syria / Quneitra: Golan Heights"
+    country = "Syria"
+    admin1 = "Quneitra (`iso:SY-QU`)"
+    name = "Golan Heights"
+    disputed = "set"
+  }
+  ["FR"] {
+    label = "Israel / Northern District: Golan Heights (B16 falls back to de facto)"
+    country = "as `de_facto`"
+    admin1 = "as `de_facto`"
+    name = "Golan Heights"
+    disputed = "set"
+  }
+}
+
+perView {
+  new {
+    rows {
+      new {
+        view = "`de_facto`, `US`, `IL`"
+        views { "de_facto" "US" "IL" }
+        country = "Israel"
+        admin1 = "Northern District (`iso:IL-Z`)"
+        name = "Golan Heights"
+        disputed = "set"
+      }
+      new {
+        view = "RU CN TW IN NP PK PS SA EG MA AR KO VN TR ID BD"
+        views { "RU" "CN" "TW" "IN" "NP" "PK" "PS" "SA" "EG" "MA" "AR" "KO" "VN" "TR" "ID" "BD" }
+        country = "Syria"
+        admin1 = "Quneitra (`iso:SY-QU`)"
+        name = "Golan Heights"
+        disputed = "set"
+      }
+      new {
+        view = "FR ES DE GB BR PT JP PL GR IT NL SE UA (`B16`)"
+        views { "FR" "ES" "DE" "GB" "BR" "PT" "JP" "PL" "GR" "IT" "NL" "SE" "UA" }
+        country = "as `de_facto`"
+        admin1 = "as `de_facto`"
+        name = "Golan Heights"
+        disputed = "set"
+      }
+    }
+  }
+}
+perViewNote = "Shebaa Farms: Israel de facto (and IL); Lebanon (no admin-1) in every other view; `disputed` set."
+
+openQuestions {
+  "`B16` views: keep the de facto fallback (proposed), or answer Syria (option 2), or no country?"
+}

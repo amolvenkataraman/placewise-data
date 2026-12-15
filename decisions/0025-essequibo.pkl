@@ -1,0 +1,182 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0025"
+title = "Essequibo / Guayana Esequiba"
+heading = "Essequibo / Guayana Esequiba"
+status = "proposed"
+proposed = "2026-12-15"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn { "0001" "0003" "0043" }
+inputs {
+  new {
+    source = "naturalearth"
+    download = "disputed_areas"
+    file = "disputed_areas/ne_10m_admin_0_disputed_areas.zip"
+    sha256 = "a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438"
+  }
+  new {
+    source = "naturalearth"
+    download = "countries"
+    file = "countries/ne_10m_admin_0_countries.zip"
+    sha256 = "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6"
+  }
+}
+datasets {
+}
+
+// ----- index -----
+
+group = "Americas"
+summary {
+  title = "Essequibo"
+  defaultAnswer = #"Guyana; "Essequibo"; flag (new)"#
+  differences = "None (no VE view)"
+  questions = "A curated VE view later?"
+}
+closerLook = null
+
+// ----- where the Sandbox looks -----
+
+focus { lat = 6.0; lon = -59.5; zoom = 6 }
+points {
+}
+
+// ----- the question -----
+
+question = #"""
+  What does the area west of the Essequibo River, administered by Guyana and claimed by Venezuela,
+  answer, and what is it called?
+  """#
+
+places {
+  new Places.DisputedArea { name = "West of Essequibo River" }
+  new Places.Country { code = "GY"; name = "Guyana" }
+}
+
+placesNote = #"""
+  - `area:West of Essequibo River` (Natural Earth `NAME_EN` "Guayana Esequiba"), `iso:GY`.
+    Quick-link: Essequibo.
+  """#
+
+currentBehaviour = #"""
+  - Every view (2026.11 packs, 6.5, -59.0): Guyana / Pomeroon-Supenaam, `disputed` **not set**
+    (Natural Earth has no VE view, and no view differs; [0003](0003-disputed-flag.pkl)).
+  """#
+
+options {
+  new {
+    number = "1"
+    title = #"Guyana, flagged, area name "Essequibo""#
+    colon = false
+    text = "(proposed)."
+  }
+  new {
+    number = "2"
+    title = #"Area name "Guayana Esequiba""#
+    text = #"""
+      Venezuela's name (and Natural Earth's `NAME_EN`), the name of
+      the state Venezuela's 2024 law created on paper; a claim.
+      """#
+  }
+  new {
+    number = "3"
+    title = #"Area name "West of Essequibo River""#
+    text = #"""
+      Natural Earth's `BRK_NAME`, a neutral but awkward
+      descriptor.
+      """#
+  }
+}
+
+sources {
+  new {
+    text = #"""
+      Natural Earth 1:10m disputed areas, archived (SHA-256 in
+      [0001](0001-default-english-labels.pkl#sources)): `BRK_NAME` "West of Essequibo River", `NAME_EN`
+      "Guayana Esequiba", `ADM0_A3` GUY, `NOTE_BRK` "Admin. by Guyana; Claimed by Venezuela".
+      """#
+    urls {}
+    quotes {
+      "West of Essequibo River"
+      "Guayana Esequiba"
+      "Admin. by Guyana; Claimed by Venezuela"
+    }
+  }
+  new {
+    text = #"""
+      International Court of Justice, *Arbitral Award of 3 October 1899 (Guyana v. Venezuela)*,
+      https://www.icj-cij.org/case/171 (retrieved 2026-12-15): application filed by Guyana on 29 March
+      2018; pending.
+      """#
+    urls {
+      "https://www.icj-cij.org/case/171"
+    }
+    retrieved = "2026-12-15"
+    quotes {}
+  }
+  new {
+    text = #"""
+      Venezuela, *Ley Orgánica para la Defensa de la Guayana Esequiba*, Gaceta Oficial N° 6.798
+      Extraordinario, 3 April 2024; copy at
+      https://venezuela.mapbiomas.org/wp-content/uploads/sites/5/2024/09/Gaceta-Oficial-Guayana-Esequiba_2024_go-6798.pdf
+      (retrieved 2026-12-15; a copy on a third-party site, the official gazette site was not reached).
+      """#
+    urls {
+      "https://venezuela.mapbiomas.org/wp-content/uploads/sites/5/2024/09/Gaceta-Oficial-Guayana-Esequiba_2024_go-6798.pdf"
+    }
+    retrieved = "2026-12-15"
+    quotes {}
+  }
+}
+
+rule = #"""
+  De facto; [0003](0003-disputed-flag.pkl); [0001](0001-default-english-labels.pkl) rule 4 (the area's
+  geographic name, not a claimant's state name).
+
+  [0043](0043-default-assignment-of-disputed-areas.pkl): stable de facto control (Guyana's
+  administration; Venezuela's 2023 referendum did not change control), so de facto Guyana. Outcome
+  unchanged.
+  """#
+
+rationale = #"""
+  Guyana administers the area and no Natural Earth view says otherwise. The flag records the claim,
+  which is before the ICJ. "Essequibo" (after the river) is the common English name of the region
+  and the root of both sides' terms; Venezuela's "Guayana Esequiba" is an alias. A VE view is not
+  offered: Natural Earth has no VE column; if one is added later, it would answer Venezuela / Guayana
+  Esequiba.
+  """#
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = "Guyana / the region: Essequibo"
+  }
+}
+
+perView {
+  new {
+    rows {
+      new {
+        view = "every view"
+        views {}
+        country = "Guyana"
+        admin1 = "as the polygon (Pomeroon-Supenaam, Barima-Waini, ...)"
+        name = "Essequibo"
+        disputed = "set"
+      }
+    }
+  }
+}
+perViewNote = null
+
+openQuestions {
+  "Add a `VE` names-and-assignment view (curated, no Natural Earth column)? Not proposed for 0.3.0."
+}

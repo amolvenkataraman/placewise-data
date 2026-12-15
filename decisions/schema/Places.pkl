@@ -1,0 +1,57 @@
+/// Typed references to the places a decision covers. The ids are the world pack's, so data and
+/// decisions join on them (decisions/README.md, "Place ids"); each reference carries the place's
+/// name, which the Sandbox shows when the id is hovered.
+module placewise.decisions.Places
+
+abstract class Place {
+  /// The id as data cites it: `iso:TW`, `iso:UA-43`, `ne:CYN`, `area:Crimea`, `water:Sea of Japan`,
+  /// or `*`.
+  fixed id: String
+
+  /// What kind of place the id names.
+  fixed kind: String
+
+  /// The place's name, in English (CLDR `en` for ISO codes, Natural Earth's for its own units).
+  name: String(!isBlank)
+}
+
+/// Every place of a kind the decision is a rule for (`*`).
+class Everywhere extends Place {
+  fixed id = "*"
+  fixed kind = "everywhere"
+  name = "Every place the rule covers"
+}
+
+/// A country or territory by ISO 3166-1 alpha-2 (Natural Earth `ISO_A2_EH`: Kosovo is `XK`).
+class Country extends Place {
+  code: String(matches(Regex(#"[A-Z]{2}"#)))
+  fixed id = "iso:\(code)"
+  fixed kind = "country"
+}
+
+/// A first-level subdivision by ISO 3166-2 code.
+class Subdivision extends Place {
+  code: String(matches(Regex(#"[A-Z]{2}-[A-Z0-9]{1,3}"#)))
+  fixed id = "iso:\(code)"
+  fixed kind = "admin1"
+}
+
+/// A Natural Earth admin-0 unit without an ISO code of its own, by `ADM0_A3`.
+class NaturalEarthUnit extends Place {
+  adm0a3: String(matches(Regex(#"[A-Z0-9]{3}"#)))
+  fixed id = "ne:\(adm0a3)"
+  fixed kind = "ne_unit"
+}
+
+/// A Natural Earth disputed area, by its name in the world pack's `worldviews` layer (`BRK_NAME`,
+/// with `AREA_NAMES` corrections). Provisional until placewise-data#8 gives stable ids.
+class DisputedArea extends Place {
+  fixed id = "area:\(name)"
+  fixed kind = "disputed_area"
+}
+
+/// A sea, gulf or lake, by its de facto English name. Provisional until placewise-data#8.
+class WaterBody extends Place {
+  fixed id = "water:\(name)"
+  fixed kind = "water"
+}

@@ -1,0 +1,32 @@
+name: decisions
+
+# The decision register (decisions/): every record evaluates against its Pkl schema, and the
+# committed index.json and INDEX.md are what the records, sources.lock.json and datasets/ give now.
+# A change to the lockfile or to a dataset a decision depends on therefore fails here until
+# `python3 scripts/decisions.py build` is run and its result (expired approvals, moved hashes)
+# committed with it.
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    env:
+      PKL_VERSION: "0.33.1" # scripts/decisions.py's PKL_VERSION, mise.toml
+      PKL_SHA256: acbca9bb4f31139d09e295d03c9fb25f77edf5a74af4e772b56b32dc6dc17c44
+    steps:
+      - uses: actions/checkout@v7
+      - name: Pkl (the official release binary, checked)
+        run: |
+          curl -fsSL -o "$RUNNER_TEMP/pkl" \
+            "https://github.com/apple/pkl/releases/download/$PKL_VERSION/pkl-linux-amd64"
+          echo "$PKL_SHA256  $RUNNER_TEMP/pkl" | sha256sum -c -
+          chmod +x "$RUNNER_TEMP/pkl"
+          echo "PKL=$RUNNER_TEMP/pkl" >> "$GITHUB_ENV"
+      - run: python3 scripts/decisions.py check

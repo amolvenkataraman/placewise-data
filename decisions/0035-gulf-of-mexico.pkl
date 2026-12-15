@@ -1,0 +1,264 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0035"
+title = "Gulf of Mexico / Gulf of America"
+heading = "Gulf of Mexico / Gulf of America"
+status = "proposed"
+proposed = "2026-12-15"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn { "0001" }
+inputs {
+  new {
+    source = "naturalearth-physical"
+    download = "marine"
+    file = "marine/ne_10m_geography_marine_polys.zip"
+    sha256 = "a2d3395904c41e718e02c3ec5bc988712164c524c236fad32d95d282ca303b2a"
+  }
+}
+datasets {
+}
+
+// ----- index -----
+
+group = "Americas"
+summary {
+  title = "Gulf of Mexico / Gulf of America"
+  defaultAnswer = "Gulf of Mexico (single, G1)"
+  differences = "US: Gulf of America (whole gulf, per GNIS and GNS)"
+  questions = "Later US renames: a new entry each time (proposed)?"
+}
+closerLook = null
+
+// ----- where the Sandbox looks -----
+
+focus { lat = 25.0; lon = -90.0; zoom = 4 }
+points {
+}
+
+// ----- the question -----
+
+question = #"""
+  What is the gulf bounded by the United States, Mexico and Cuba called by default, and under the
+  US view?
+  """#
+
+places {
+  new Places.WaterBody { name = "Gulf of Mexico" }
+}
+
+placesNote = #"""
+  - `water:Gulf of Mexico`: the whole gulf (Natural Earth marine area). Quick-link: waters around
+    the mainland US.
+  """#
+
+currentBehaviour = #""Gulf of Mexico" under every view (Natural Earth's marine-area name)."#
+
+options {
+  new {
+    number = "1"
+    title = #""Gulf of Mexico" by default, "Gulf of America" under the US view"#
+    colon = false
+    text = "(chosen at G1)."
+  }
+  new {
+    number = "2"
+    title = #"Dual name by default, "Gulf of Mexico (Gulf of America)""#
+    colon = false
+    text = #"""
+      , as for the long-standing water
+      disputes ([0033](0033-sea-of-japan.pkl), [0034](0034-persian-gulf.pkl)).
+      """#
+  }
+  new {
+    number = "3"
+    title = #""Gulf of America" by default"#
+    text = #"""
+      the name only one of the three coastal states uses, and
+      that one only for its federal government.
+      """#
+  }
+  new {
+    number = "4"
+    title = "US view renames only the US continental-shelf part"
+    text = #"""
+      what the executive order literally
+      describes, but no federal repository splits the feature (both GNIS and the foreign-names GNS
+      carry the new name), and placewise would have to invent a boundary.
+      """#
+  }
+}
+
+sources {
+  new {
+    text = #"""
+      Executive Order 14172 of January 20, 2025, *Restoring Names That Honor American Greatness*,
+      Federal Register vol. 90 no. 20 (January 31, 2025), pp. 8629-8631, FR Doc. 2025-02096,
+      https://www.federalregister.gov/documents/full_text/text/2025/01/31/2025-02096.txt (retrieved
+      2026-12-15). Sec. 4: the Secretary of the Interior "shall ... rename as the ``Gulf of America''
+      the U.S. Continental Shelf area bounded on the northeast, north, and northwest by the States of
+      Texas, Louisiana, Mississippi, Alabama and Florida and extending to the seaward boundary with
+      Mexico and Cuba in the area formerly named as the Gulf of Mexico", update GNIS and have the BGN
+      issue guidance for federal use.
+      """#
+    urls {
+      "https://www.federalregister.gov/documents/full_text/text/2025/01/31/2025-02096.txt"
+    }
+    retrieved = "2026-12-15"
+    quotes {
+      "shall ... rename as the ``Gulf of America'' the U.S. Continental Shelf area bounded on the northeast, north, and northwest by the States of Texas, Louisiana, Mississippi, Alabama and Florida and extending to the seaward boundary with Mexico and Cuba in the area formerly named as the Gulf of Mexico"
+    }
+  }
+  new {
+    text = #"""
+      US Department of the Interior, press release of January 24, 2025,
+      https://www.doi.gov/pressreleases/interior-department-advances-restoration-historic-names-honoring-american-greatness
+      (retrieved 2026-12-15): the name is changed "effective immediately for federal use"; the BGN "is
+      working expeditiously to update the official federal nomenclature in the Geographic Names
+      Information System".
+      """#
+    urls {
+      "https://www.doi.gov/pressreleases/interior-department-advances-restoration-historic-names-honoring-american-greatness"
+    }
+    retrieved = "2026-12-15"
+    quotes {
+      "effective immediately for federal use"
+      "is working expeditiously to update the official federal nomenclature in the Geographic Names Information System"
+    }
+  }
+  new {
+    text = #"""
+      Secretary's Order 3423 (February 7, 2025),
+      https://doi.gov/sites/default/files/document_secretarys_orders/so-3423-gulf-of-america_final508.pdf
+      (cited by CRS IF12881; not re-fetched).
+      """#
+    urls {
+      "https://doi.gov/sites/default/files/document_secretarys_orders/so-3423-gulf-of-america_final508.pdf"
+    }
+    quotes {}
+  }
+  new {
+    text = #"""
+      National Geospatial-Intelligence Agency, release No. 2025-04 of February 11, 2025, *NGA
+      implements renaming of Gulf of America in GNS*,
+      https://www.nga.mil/assets/files/25-04_Gulf_of_America_Final.pdf (retrieved 2026-12-15): NGA
+      "implemented the presidentially-directed name change from the Gulf of Mexico to the Gulf of
+      America in the U.S. Geographic Names Server, the official federal repository for foreign
+      geographic names". The names in GNS "are provided for the guidance of and use by the federal
+      government and for the information of the public".
+      """#
+    urls {
+      "https://www.nga.mil/assets/files/25-04_Gulf_of_America_Final.pdf"
+    }
+    retrieved = "2026-12-15"
+    quotes {
+      "implemented the presidentially-directed name change from the Gulf of Mexico to the Gulf of America in the U.S. Geographic Names Server, the official federal repository for foreign geographic names"
+      "are provided for the guidance of and use by the federal government and for the information of the public"
+    }
+  }
+  new {
+    text = #"""
+      Congressional Research Service, *Trump Administration Actions: Geographic Naming*, IF12881
+      (version of 2026-09-15), https://www.everycrsreport.com/files/2026-09-15_IF12881_33a0b7107aae44ec76d668b3de4a39b87d5227a4.html
+      (retrieved 2026-12-15; secondary): GNIS and GNS "now list the name as the Gulf of America"; BGN
+      names bind federal use only; H.R. 276 (to codify the name) passed the House on May 8, 2025, with
+      no Senate action reported; UNGEGN resolution II/25 accepts each country's name where countries
+      do not agree.
+      """#
+    urls {
+      "https://www.everycrsreport.com/files/2026-09-15_IF12881_33a0b7107aae44ec76d668b3de4a39b87d5227a4.html"
+    }
+    retrieved = "2026-12-15"
+    quotes {
+      "now list the name as the Gulf of America"
+    }
+  }
+  new {
+    text = #"""
+      IHO, *Historic Outcomes at 2026 Assembly* (4 May 2026), https://iho.int/en/historic-outcomes-at-2026-assembly-new-leadership-new-structures-and-global-standards
+      (retrieved 2026-12-15): S-130 identifies seas by number, leaving names to each country.
+      """#
+    urls {
+      "https://iho.int/en/historic-outcomes-at-2026-assembly-new-leadership-new-structures-and-global-standards"
+    }
+    retrieved = "2026-12-15"
+    quotes {}
+  }
+}
+
+rule = #"""
+  [0001](0001-default-english-labels.pkl) rules 6 and 7: a name one government adopted for its own
+  use applies under that government's view. A dual default name is kept for disputes in which two or
+  more coastal states have long each used their own name internationally (rule 6). G1 answer 4:
+  "Gulf of Mexico" is single by default, "Gulf of America" under the US view.
+  """#
+
+rationale = #"""
+  The rename is a US federal naming decision: binding on US federal agencies, explicitly not on
+  anyone else, and not adopted by Mexico or Cuba, the other two coastal states. The default label
+  follows what the three coastal states together and the international references use; the US view
+  gives US federal usage, as the locked policy asks. Option 2 (dual name by default) would put a
+  single state's federal designation into everyone's default label, which the dual-name rule does not
+  do for other one-sided renames. The US view applies to the whole gulf because both US federal
+  repositories (GNIS for domestic names, GNS for foreign ones) name the whole feature.
+  """#
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = "Gulf of Mexico"
+    country = "n/a (water)"
+    admin1 = "n/a"
+    name = "Gulf of Mexico"
+    disputed = "not set"
+  }
+  ["US"] {
+    label = "Gulf of America"
+    country = "n/a"
+    admin1 = "n/a"
+    name = "Gulf of America"
+    disputed = "not set"
+  }
+}
+
+perView {
+  new {
+    rows {
+      new {
+        view = "`de_facto`"
+        views { "de_facto" }
+        country = "n/a (water)"
+        admin1 = "n/a"
+        name = "Gulf of Mexico"
+        disputed = "not set"
+      }
+      new {
+        view = "`US`"
+        views { "US" }
+        country = "n/a"
+        admin1 = "n/a"
+        name = "Gulf of America"
+        disputed = "not set"
+      }
+    }
+  }
+}
+perViewNote = #"""
+  Views not listed answer as `de_facto`. "Gulf of America" is an alias in every view, and "Gulf of
+  Mexico" in the US view, so search finds both.
+  """#
+
+openQuestions {
+  #"Default name: settled at G1 (single, "Gulf of Mexico")."#
+  #"""
+    Should the US view's name follow later US federal changes automatically (re-check GNIS each data
+    release), or only through a new entry? Proposed: a new entry each time.
+    """#
+}
