@@ -203,10 +203,11 @@ another source omits. Most disagreements are of that class (see the table above)
 
 ## Coverage
 
-Local languages are CLDR 49 territoryInfo's languages for a territory with an official, de
-facto official, official regional or official minority status. Seven territories list none and
-get their most-spoken language instead. placewise-data's `datasets/languages` (data#1) is not on
-main yet; when it lands it replaces this list, and the numbers should be re-run.
+Local languages are placewise-data's language policy (`datasets/languages`, data#1, merged to
+main on 2026-12-15). Each feature uses its first-level region's list where the region has one
+(Tibet `bo, zh-Hans`, Quebec, India's states...), and its country's list otherwise. The
+disputed-area entries (`areas`) are not applied yet. Without the dataset, the tool falls back to
+CLDR territoryInfo's official languages.
 
 Two kinds of shares are reported:
 - **Feature shares** (`feature_coverage`) count the features with at least one official or local
@@ -216,55 +217,59 @@ Two kinds of shares are reported:
   local language (`local`), in a local language that is not English (`local-nonen`), or in
   English (`en`).
 
-World, de facto view:
+For comparison, `coverage/computed/2026.11.1.json` measures the packs' own stored names, and
+reports `locality:local` at 36.1% of people.
+
+World, de facto view, share of people:
 
 | Key | Any name | Local | Local, not English | English |
 |---|---:|---:|---:|---:|
-| country | 100.0% | 99.9% | 98.9% | 100.0% |
-| admin-1 | 100.0% | 99.9% | 98.5% | 100.0% |
-| admin-2 (US, CA, IN only) | 22.5% | 22.0% | 22.0% | 22.0% |
-| locality (city, town, neighbourhood) | 95.2% | 79.9% | 77.1% | 74.7% |
+| country | 100.0% | 99.9% | 93.3% | 100.0% |
+| admin-1 | 100.0% | 99.9% | 92.3% | 100.0% |
+| admin-2 (US, CA, IN only) | 22.5% | 22.0% | 17.6% | 22.0% |
+| locality (city, town, neighbourhood) | 95.2% | 79.8% | 71.2% | 74.7% |
 
 Features, world (official or local names):
 
 | Group | Features | Local | English |
 |---|---:|---:|---:|
-| country | 258 | 94.2% | 100.0% |
+| country | 258 | 95.0% | 100.0% |
 | admin1 | 4,719 | 99.0% | 99.9% |
 | admin2 | 4,426 | 93.4% | 93.4% |
-| city | 172,855 | 77.6% | 72.5% |
-| town | 39,220 | 79.4% | 76.3% |
+| city | 172,855 | 76.9% | 72.5% |
+| town | 39,220 | 79.2% | 76.3% |
 | locality | 63,960 | 59.5% | 59.5% |
-| airport | 6,146 | 82.7% | 100.0% |
-| poi | 177,600 | 99.0% | 100.0% |
+| airport | 6,146 | 82.0% | 100.0% |
+| poi | 177,600 | 98.4% | 100.0% |
 | park | 207,896 | 90.8% | 97.8% |
-| water | 9,091 | 78.9% | 100.0% |
+| water | 9,091 | 76.4% | 100.0% |
 
-Localities by population for the 24 most populous countries, with features shares of world/cities:
+Localities by population for the 24 most populous countries, with feature shares of world/cities
+(US, UK: English is the local language, so "local, not English" is near zero):
 
 | Country | People (M) | any locality | local | local, not English | English | cities with a local name | with English |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| CN China | 1,425 | 93% | 79% | 79% | 61% | 3562/4971 | 2334/4971 |
-| IN India | 1,396 | 99% | 75% | 72% | 75% | 4649/8062 | 4621/8062 |
-| US United States | 336 | 100% | 99% | 92% | 99% | 16808/17345 | 16801/17345 |
+| CN China | 1,425 | 93% | 79% | 79% | 61% | 3561/4971 | 2334/4971 |
+| IN India | 1,396 | 99% | 75% | 69% | 75% | 4647/8062 | 4621/8062 |
+| US United States | 336 | 100% | 99% | 0% | 99% | 16807/17345 | 16801/17345 |
 | ID Indonesia | 272 | 97% | 85% | 85% | 63% | 1613/2021 | 488/2021 |
-| PK Pakistan | 227 | 97% | 85% | 71% | 85% | 417/572 | 411/572 |
+| PK Pakistan | 227 | 97% | 85% | 72% | 85% | 417/572 | 411/572 |
 | BR Brazil | 213 | 99% | 60% | 60% | 78% | 1003/5883 | 2260/5883 |
-| NG Nigeria | 208 | 97% | 59% | 54% | 59% | 442/929 | 441/929 |
-| BD Bangladesh | 166 | 98% | 72% | 72% | 79% | 96/242 | 111/242 |
-| RU Russia | 148 | 99% | 98% | 98% | 95% | 4788/4933 | 4541/4933 |
+| NG Nigeria | 208 | 97% | 59% | 43% | 59% | 442/929 | 441/929 |
+| BD Bangladesh | 166 | 98% | 72% | 71% | 79% | 96/242 | 111/242 |
+| RU Russia | 148 | 99% | 97% | 97% | 95% | 4788/4933 | 4541/4933 |
 | MX Mexico | 126 | 100% | 93% | 93% | 83% | 7528/8944 | 5360/8944 |
 | JP Japan | 125 | 100% | 97% | 97% | 85% | 1887/2160 | 1043/2160 |
-| ET Ethiopia | 116 | 74% | 33% | 33% | 57% | 86/256 | 175/256 |
-| PH Philippines | 112 | 100% | 95% | 94% | 83% | 4223/4528 | 3303/4528 |
+| ET Ethiopia | 116 | 74% | 37% | 37% | 57% | 101/256 | 175/256 |
+| PH Philippines | 112 | 100% | 95% | 87% | 83% | 4219/4528 | 3303/4528 |
 | EG Egypt | 107 | 100% | 94% | 94% | 78% | 228/260 | 161/260 |
-| VN Vietnam | 96 | 100% | 81% | 81% | 47% | 596/906 | 217/906 |
+| VN Vietnam | 96 | 100% | 81% | 81% | 47% | 595/906 | 217/906 |
 | CD DR Congo | 93 | 60% | 55% | 54% | 55% | 95/118 | 99/118 |
 | IR Iran | 87 | 99% | 93% | 93% | 84% | 1809/2165 | 1353/2165 |
 | TR Türkiye | 84 | 100% | 98% | 98% | 96% | 2585/2841 | 2507/2841 |
-| DE Germany | 83 | 100% | 76% | 76% | 85% | 4981/7701 | 6240/7701 |
+| DE Germany | 83 | 100% | 76% | 76% | 85% | 4975/7701 | 6240/7701 |
 | TH Thailand | 72 | 100% | 97% | 97% | 60% | 968/1070 | 358/1070 |
-| GB United Kingdom | 67 | 100% | 100% | 99% | 100% | 4592/4645 | 4588/4645 |
+| GB United Kingdom | 67 | 100% | 100% | 5% | 100% | 4590/4645 | 4588/4645 |
 | FR France | 67 | 100% | 74% | 74% | 71% | 4980/8942 | 4597/8942 |
 | KR South Korea | 52 | 100% | 94% | 94% | 90% | 241/307 | 127/307 |
 | TW Taiwan | 24 | 100% | 100% | 100% | 99% | 86/89 | 80/89 |
@@ -275,6 +280,7 @@ packs answer almost everywhere:
 | Country | Local | Any locality |
 |---|---:|---:|
 | Cambodia | 29% | 99% |
+| Ethiopia | 37% | 74% |
 | Laos | 37% | 80% |
 | Guatemala | 46% | 99% |
 | Côte d'Ivoire | 53% | 100% |
@@ -283,55 +289,54 @@ packs answer almost everywhere:
 | Germany | 76% | 100% |
 
 There are two causes:
-- GeoNames' main name has no language tag, and Wikidata's label is missing for unlinked GeoNames
-  cities (about a quarter of them).
+- GeoNames' main name has no language tag, and Wikidata has no label for the GeoNames cities it
+  cannot link (about a quarter of them).
 - For Cambodia and Laos, only romanised names exist.
 
-Each Wikidata link added through P1566 raises these shares. India's and China's English shares (75%
-and 61%) are the lowest of the large countries.
+English is weakest for Vietnam (47%), Thailand (60%), China (61%) and Indonesia (63%).
 
 ## Sizes (for the pack planner, placewise#21)
 
 Each name is counted as its UTF-8 text plus 8 bytes per row: feature index u32, tag u16, kind and
 source u8. Rows are sorted by feature and compressed with zlib level 9, standing in for zstd. A
-name stays in the location packs when it is English or in a local language of its country, and
-goes to names packs otherwise. "Display" counts one name per feature and language (the rule's
-winner); "all" adds aliases and transliterations.
+name stays in the location packs when it is English or in a local language of its place, and goes
+to names packs otherwise. "Display" counts one name per feature and language (the rule's winner);
+"all" adds aliases and transliterations.
 
 | | Rows | Raw | Compressed |
 |---|---:|---:|---:|
-| location packs, display | 1.11 M | 31 MB | 13.6 MB |
-| location packs, all | 2.35 M | 65 MB | 20.7 MB |
-| names packs, display | 6.38 M | 159 MB | 70.3 MB |
-| names packs, all | 9.07 M | 226 MB | 83.5 MB |
+| location packs, display | 0.90 M | 25 MB | 11.2 MB |
+| location packs, all | 2.05 M | 56 MB | 17.8 MB |
+| names packs, display | 6.58 M | 166 MB | 72.7 MB |
+| names packs, all | 9.37 M | 236 MB | 86.4 MB |
 
 Display names-pack bytes by continent, compressed:
 
 | Continent | Compressed |
 |---|---:|
-| Europe | 28.5 MB |
-| North America | 13.9 MB |
-| Asia | 13.3 MB |
+| Europe | 29.7 MB |
+| Asia | 14.2 MB |
+| North America | 14.1 MB |
 | Natural Earth's "Seven seas" (water and island states) | 5.3 MB |
 | Africa | 4.4 MB |
 | South America | 3.0 MB |
 | Oceania | 1.4 MB |
 
-770 language keys appear. 490 of them are under 10 kB a continent. The largest, worldwide:
+778 language keys appear, and 493 of them are under 10 kB a continent. The largest, worldwide:
 
 | Language | Compressed |
 |---|---:|
-| fr | 2.0 MB |
+| fr | 2.2 MB |
 | nl | 2.0 MB |
-| de | 1.8 MB |
-| zh | 1.7 MB |
+| de | 1.9 MB |
 | ceb | 1.7 MB |
-| ru | 1.6 MB |
+| zh | 1.7 MB |
+| ru | 1.7 MB |
+| es | 1.4 MB |
 | sv | 1.4 MB |
 | pl | 1.4 MB |
-| ja | 1.3 MB |
-| it | 1.3 MB |
-| hi | 1.3 MB |
+| hi | 1.4 MB |
+| it | 1.4 MB |
 
 Packing plans: one pack per continent x language at or above a threshold, plus one
 `<continent>-names-other` pack:
@@ -341,15 +346,15 @@ Packing plans: one pack per continent x language at or above a threshold, plus o
 | display | 0.5 MB | 20 |
 | display | 1 MB | 9 |
 | display | 2 MB | 9 |
-| all | 0.5 MB | 29 |
+| all | 0.5 MB | 30 |
 | all | 1 MB | 12 |
 | all | 2 MB | 9 |
 
 Every plan fits easily within the 800-asset budget. The "other" packs are large, though: Europe's
-is 22 MB. A language-first split (one pack per language worldwide, or per language family) costs
-about 100 assets and keeps each pack under 2 MB.
+is 23-35 MB. A language-first split (one pack per language worldwide, with the long tail grouped by
+script) costs about 100 assets and keeps each pack under about 2 MB.
 
-The location packs grow by 13.6 MB, or 20.7 MB with aliases.
+The location packs grow by 11.2 MB, or 17.8 MB with aliases.
 
 ## Open questions
 
