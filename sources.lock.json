@@ -3736,15 +3736,14 @@
     {
       "source": "qrank",
       "download": "qrank",
-      "file": "qrank/qrank-20261115.csv.gz",
+      "file": "qrank/qrank-20261213.csv.gz",
       "kind": "file",
-      "url": "https://qrank.toolforge.org/download/qrank-20261115.csv.gz",
-      "sha256": null,
-      "size": null,
-      "retrieved": null,
+      "url": "https://qrank.toolforge.org/download/qrank-20261213.csv.gz",
+      "sha256": "c87bacaf2681630846a87ae45bc3d6bdddb4903a29cbbaad23182160efc08881",
+      "size": 126315394,
+      "retrieved": "2026-12-15",
       "licence": "CC0-1.0",
-      "archived": false,
-      "note": "Manual download needed: QRank keeps only its newest files, and qrank-20261115.csv.gz has returned 404 since early December 2026 (no Internet Archive snapshot). Archive a copy from a cache that still has it (python -m packbuild.sources add qrank qrank <file>), or move the registry pin to a newer file and rebuild world-notable."
+      "archived": true
     },
     {
       "source": "statcan-boundaries-2021",

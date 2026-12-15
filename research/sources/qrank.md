@@ -5,18 +5,20 @@
 QRank, a ranking of Wikidata items by their page views over the past 52 weeks, summed across
 Wikimedia projects (Wikipedia, Wikivoyage, Wikibooks, Wikiquote and others). Computed and
 published by Sascha Brawer on Wikimedia's Toolforge. Each build is a dated version; placewise
-pinned version 2026-11-15 (`qrank-20261115.csv.gz`, 125,969,489 bytes, SHA-256
-`b7e8e69a73e267498cbead148a802d5aaf6c7fb3bb100a890b85da12a8755c33` as listed in that version's
-`datapackage.json`).
+pins version 2026-12-13 (`qrank-20261213.csv.gz`, 126,315,394 bytes, SHA-256
+`c87bacaf2681630846a87ae45bc3d6bdddb4903a29cbbaad23182160efc08881` as listed in that version's
+`datapackage.json`). It pinned version 2026-11-15 (`qrank-20261115.csv.gz`, 125,969,489 bytes,
+SHA-256 `b7e8e69a73e267498cbead148a802d5aaf6c7fb3bb100a890b85da12a8755c33`) until that file went
+upstream (below).
 
 ## Where it comes from
 
 - Landing page: https://qrank.toolforge.org
 - Documentation: https://github.com/brawer/wikidata-qrank (README, `doc/downloads.md`)
-- Download packbuild uses: `qrank`: https://qrank.toolforge.org/download/qrank-20261115.csv.gz
+- Download packbuild uses: `qrank`: https://qrank.toolforge.org/download/qrank-20261213.csv.gz
 - Current data package: https://qrank.toolforge.org/download/datapackage.json
 
-**The pinned URL is dead.** On 2026-12-15 `qrank-20261115.csv.gz` returned HTTP 404 (as did the
+**The old pin's URL is dead.** On 2026-12-15 `qrank-20261115.csv.gz` returned HTTP 404 (as did the
 2026-11-22, 2026-11-29 and 2026-11-08 names); `qrank-20261206.csv.gz` and `qrank-20261213.csv.gz`
 returned 200. The current `datapackage.json` lists only version 2026-12-13
 (`qrank-20261213.csv.gz`, 126,315,394 bytes, SHA-256
@@ -33,9 +35,12 @@ https://github.com/brawer/wikidata-qrank/blob/main/doc/downloads.md (retrieved 2
 https://github.com/brawer/wikidata-qrank/blob/main/doc/downloads.md (retrieved 2026-12-15; "BOM"
 here is the bill of materials, `qrank-<date>.cdx.json`, not the data file)
 
-So the 2026-11-15 file now exists only in placewise's cache and the maintainer's archive. A rebuild
-from a clean cache cannot fetch it; moving on means bumping the date in the registry to a file
-the server still holds.
+No archive held the 2026-11-15 file either, so on 2026-12-15 the pin moved to 2026-12-13 (the
+maintainer approved it). The file was fetched with a plain GET, no browser needed, and its bytes
+match the SHA-256 and size in `datapackage.json`. The ranks are a newer 52-week window, so notable
+places' ranks, and which places pass the floors, may shift at the next world-notable build; the
+golden diff shows by how much. The next pin will go the same way within weeks: archive the file
+on the day the pin moves.
 
 ## Terms
 
@@ -83,5 +88,5 @@ Generated from `sources.lock.json` by `python -m packbuild.sources lock`; do not
 
 | File | Retrieved | Size (bytes) | SHA-256 | Archived |
 |---|---|---|---|---|
-| `qrank/qrank-20261115.csv.gz` | - | - | - | no |
+| `qrank/qrank-20261213.csv.gz` | 2026-12-15 | 126,315,394 | `c87bacaf2681630846a87ae45bc3d6bdddb4903a29cbbaad23182160efc08881` | yes |
 <!-- lock:end -->
