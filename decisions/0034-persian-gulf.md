@@ -30,7 +30,7 @@ What is the gulf between the Arabian Peninsula and Iran called by default and pe
 ## Options considered
 
 1. **Dual name by default, "Persian Gulf (Arabian Gulf)"; "Arabian Gulf" under the Arab views**
-   (proposed).
+   (chosen at G1).
 2. **"Persian Gulf" alone by default**: UN editorial practice, IHO S-23 (1953) and the US BGN; the
    name Arab coastal states reject.
 3. **"The Gulf"**: the short form some governments and organisations use to avoid the dispute;
@@ -57,8 +57,10 @@ What is the gulf between the Arabian Peninsula and Iran called by default and pe
 
 ## Rule chosen
 
-[0001](0001-default-english-labels.md) rule 6 (dual names for contested water bodies, the most
-widely used English name first) and rule 7 (a view's government's name under its view).
+[0001](0001-default-english-labels.md) rule 6 (dual names for water bodies whose coastal states
+have long disagreed on the name, the most widely used English name first) and rule 7 (a view's
+government's official geographic name under its view). G1 answer 4: "Persian Gulf (Arabian Gulf)"
+is dual by default.
 
 ## Rationale
 
@@ -79,8 +81,7 @@ Views not listed answer as `de_facto`. Both names are aliases everywhere.
 
 ## Open questions
 
-- Dual name by default (proposed, per the locked rule for contested water bodies) or "Persian Gulf"
-  alone, as the UN Secretariat writes it?
+- Default name: settled at G1 (dual, "Persian Gulf (Arabian Gulf)").
 - Which views count as "Arab views": SA, EG, MA, PS (proposed: Natural Earth's views whose
   government is a member of the Arab League). The PS view's government (the Palestinian Authority)
   is assumed to use "Arabian Gulf"; no source was fetched for it or for any Arab government's

@@ -35,7 +35,7 @@ per view, and what are they called?
 ## Options considered
 
 1. **Area name "Southern Kuril Islands" by default, "Northern Territories" under JP; island names
-   per view** (proposed): Iturup, Kunashir, Shikotan, Habomai by default; Etorofu, Kunashiri,
+   per view** (chosen at G1): Iturup, Kunashir, Shikotan, Habomai by default; Etorofu, Kunashiri,
    Shikotan, Habomai under JP.
 2. **"Kuril Islands"** for the area: the whole chain is the Kurils, but only the southern islands
    are disputed, and Japan does not count them as Kurils.
@@ -55,7 +55,9 @@ per view, and what are they called?
 ## Rule chosen
 
 As [0029](0029-senkaku-diaoyu.md): the administrator's names by default, the claimant's under its
-view; [0002](0002-views-and-admin1-under-a-view.md) for the admin-1.
+view (G1 answer 4, which names "Southern Kuril Islands"); [0002](0002-views-and-admin1-under-a-view.md)
+for the admin-1; [0043](0043-default-assignment-of-disputed-areas.md): stable de facto control
+(Soviet, then Russian, administration since 1945), so de facto Russia.
 
 ## Rationale
 
@@ -74,6 +76,6 @@ so answer Japan's admin-1 too; their own names for the islands are not researche
 
 ## Open questions
 
-- "Southern Kuril Islands" (proposed) or Natural Earth's "Kuril Islands" for the area?
+- Area name: settled at G1 ("Southern Kuril Islands").
 - CLDR's "Hokkaidō" (macron) vs today's "Hokkaido": a CLDR-wide question for Japanese prefectures
   (rule 3 of 0001 takes CLDR's spelling); confirm.

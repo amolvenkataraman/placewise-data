@@ -40,13 +40,13 @@ South Georgia and the South Sandwich Islands) answer under AR?
 ## Options considered
 
 Default name:
-1. **"Falkland Islands"** (proposed): CLDR `en` default, the administering power's and the
+1. **"Falkland Islands"** (chosen at G1): CLDR `en` default, the administering power's and the
    islanders' name.
 2. **"Falkland Islands (Malvinas)"**: UN M49 and UN usage; CLDR's variant is "Falkland Islands
    (Islas Malvinas)". A dual name, as for contested seas.
 
 AR-view name:
-3. **"Malvinas Islands"** (proposed): the English form Argentina's government uses.
+3. **"Malvinas Islands"** (chosen at G1): the English form Argentina's government uses.
 4. **"Islas Malvinas"**: the Spanish name, also used in English text.
 
 ## Sources
@@ -69,8 +69,11 @@ AR-view name:
 ## Rule chosen
 
 [0001](0001-default-english-labels.md) rule 1 (CLDR `en` default) and rule 7 (the view's
-government's own name under its view). Islands are not water bodies: the dual-name rule (6) does
-not apply.
+government's official geographic name under its view, G1 answer 3, which names "Malvinas Islands"
+as its example); rule 5 (islands take the administrator's name by default, G1 answer 4). Islands
+are not water bodies: the dual-name rule (6) does not apply.
+[0043](0043-default-assignment-of-disputed-areas.md): stable de facto control (British
+administration since 1833, restored in 1982), so de facto the Falkland Islands.
 
 ## Rationale
 
@@ -93,7 +96,6 @@ Argentina / Tierra del Fuego, names "South Georgia" / "South Sandwich Islands" (
 
 ## Open questions
 
-- Default "Falkland Islands" (proposed) or the UN's dual "Falkland Islands (Malvinas)"?
-- AR-view label: "Malvinas Islands" (proposed) or "Islas Malvinas"?
+- Default and AR-view labels: settled at G1 ("Falkland Islands"; AR "Malvinas Islands").
 - AR-view admin-1 Tierra del Fuego: proposed from Argentina's provincial law; that law was not
   fetched for this batch. Cite before approval, or answer none?

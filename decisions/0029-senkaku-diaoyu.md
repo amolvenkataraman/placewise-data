@@ -35,7 +35,7 @@ per view, and which admin-1 does each view answer?
 
 ## Options considered
 
-1. **The administrator's name by default, each claimant's under its view** (proposed): "Senkaku
+1. **The administrator's name by default, each claimant's under its view** (chosen at G1): "Senkaku
    Islands"; CN "Diaoyu Islands"; TW "Diaoyutai Islands".
 2. **Dual name by default**, "Senkaku Islands (Diaoyu Islands)", as for contested seas.
 3. **"Pinnacle Islands"**: the old English descriptor Natural Earth uses; neutral but obscure.
@@ -63,7 +63,9 @@ per view, and which admin-1 does each view answer?
 
 Islands follow the de facto administrator's name by default (as [0024](0024-falklands-malvinas.md));
 [0001](0001-default-english-labels.md) rule 7 for each view's name; the dual-name rule (6) is for
-water bodies only.
+water bodies only (G1 answer 4: islands take the administrator's name by default, other names
+under their views). [0043](0043-default-assignment-of-disputed-areas.md): stable de facto control
+(Japanese administration since 1972), so de facto Japan.
 
 ## Rationale
 
@@ -84,8 +86,8 @@ claims them as part of Taiwan, so CN answers its notional Taiwan admin-1 ([0004]
 
 ## Open questions
 
-- Islands: administrator's name (proposed) or a dual name, for this entry and 0024, 0030, 0031,
-  0032 together?
+- Islands' default names: settled at G1 (administrator's name, for this entry and 0024, 0030,
+  0031, 0032).
 - CN-view admin-1: Taiwan (following the PRC's position that the islands belong to Taiwan) or none?
 - The TW-view name "Diaoyutai Islands" and admin-1 Yilan (Toucheng Township) are not sourced in this
   batch; cite the ROC's own statement before approval.
