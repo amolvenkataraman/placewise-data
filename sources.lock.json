@@ -51,6 +51,18 @@
     },
     {
       "source": "cldr",
+      "download": "common",
+      "file": "common/cldr-common-49.zip",
+      "kind": "file",
+      "url": "https://unicode.org/Public/cldr/49/cldr-common-49.zip",
+      "sha256": "78403d8d6fb1fed6e208bf9001bf5be00bb5abfd9f8110dae062bf49309d6a89",
+      "size": 37372589,
+      "retrieved": "2026-12-15",
+      "licence": "Unicode-3.0",
+      "archived": true
+    },
+    {
+      "source": "cldr",
       "download": "currencies_en",
       "file": "currencies_en/currencies.json",
       "kind": "file",
@@ -3183,6 +3195,18 @@
       "archived": true
     },
     {
+      "source": "japanpost-ken-all-rome",
+      "download": "ken_all_rome",
+      "file": "ken_all_rome/KEN_ALL_ROME.zip",
+      "kind": "file",
+      "url": "https://www.post.japanpost.jp/service/search/zipcode/download/roman/KEN_ALL_ROME.zip",
+      "sha256": "21bcdd0557e07202f4a65a9aef22daf1f9b74a98be6121b28f9675b7c82fc9a7",
+      "size": 1706353,
+      "retrieved": "2026-12-15",
+      "licence": "LicenseRef-public-domain",
+      "archived": true
+    },
+    {
       "source": "lgd-directory",
       "download": "districts",
       "file": "districts/districts.Oct2026.7z",
@@ -3405,6 +3429,30 @@
       "archived": true
     },
     {
+      "source": "moi-place-name-romanization",
+      "download": "place_names",
+      "file": "place_names/download",
+      "kind": "file",
+      "url": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/4FECC3B1-4E35-49A5-BB46-C49A19B5B1D3/resource/82C14CCA-2531-402D-B7AC-66DF8355E154/download",
+      "sha256": "6e352eaf6a6f2204975a5156d957f9b5803eb95dabce3aba137d53c8a9af4ba4",
+      "size": 9683452,
+      "retrieved": "2026-12-15",
+      "licence": "OGDL-Taiwan-1.0",
+      "archived": true
+    },
+    {
+      "source": "molit-legal-dong",
+      "download": "legal_dong",
+      "file": "legal_dong/fileDownload.do",
+      "kind": "file",
+      "url": "https://www.data.go.kr/cmm/cmm/fileDownload.do?atchFileId=FILE_000000003687312&fileDetailSn=1",
+      "sha256": "e5657d4b53a16f72e42e9c0d91e84ff2d647e70dc56b9408da6fd057d0da45c3",
+      "size": 1450210,
+      "retrieved": "2026-12-15",
+      "licence": "LicenseRef-public-domain",
+      "archived": true
+    },
+    {
       "source": "naturalearth",
       "download": "admin1",
       "file": "admin1/ne_10m_admin_1_states_provinces.zip",
@@ -3436,6 +3484,18 @@
       "url": "https://naciscdn.org/naturalearth/10m/cultural/ne_10m_admin_0_disputed_areas.zip",
       "sha256": "a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438",
       "size": 215221,
+      "retrieved": "2026-12-15",
+      "licence": "LicenseRef-public-domain",
+      "archived": true
+    },
+    {
+      "source": "naturalearth",
+      "download": "populated_places",
+      "file": "populated_places/ne_10m_populated_places.zip",
+      "kind": "file",
+      "url": "https://naciscdn.org/naturalearth/10m/cultural/ne_10m_populated_places.zip",
+      "sha256": "cd149186f03d2603e0410da399b980a4357d0ac32d3a2305a49ed3dffcc41d7b",
+      "size": 2811199,
       "retrieved": "2026-12-15",
       "licence": "LicenseRef-public-domain",
       "archived": true
@@ -3523,6 +3583,19 @@
       "retrieved": "2026-12-15",
       "licence": "LicenseRef-public-domain",
       "archived": true
+    },
+    {
+      "source": "nga-gns",
+      "download": "whole_world",
+      "file": "whole_world/Whole_World.7z",
+      "kind": "file",
+      "url": "https://geonames.nga.mil/geonames/GNSData/fc_files/Whole_World.7z",
+      "sha256": null,
+      "size": null,
+      "retrieved": null,
+      "licence": "LicenseRef-public-domain",
+      "archived": false,
+      "note": "not archived: geonames.nga.mil did not resolve from the build machine and its published addresses reset TLS connections (2026-12-15); download by hand and python -m packbuild.sources add nga-gns whole_world <file>"
     },
     {
       "source": "nlsc-taiwan-boundaries",
@@ -4274,6 +4347,63 @@
       "licence": "CC0-1.0",
       "archived": true,
       "note": "A live query result (query.wikidata.org or QLever): it changes every time it is asked, so this hash records the answer accepted; fetch reports a new answer as changed."
+    },
+    {
+      "source": "wikidata",
+      "download": "names_labels",
+      "file": "names_labels/codes",
+      "kind": "pages",
+      "url": "https://qlever.dev/api/wikidata",
+      "sha256": "5a3d0f5580d84f0409b95a1774ae8c76868650d2e37769cdf9fa710e563e6bd3",
+      "size": 103455,
+      "retrieved": "2026-12-15",
+      "licence": "CC0-1.0",
+      "archived": true,
+      "fetch": {
+        "method": "wikidata-values",
+        "folder": "codes",
+        "batch": 2000,
+        "keys": "ids.txt"
+      },
+      "note": "A live query result (QLever, items named one by one): it changes every time it is asked, so this hash records the answer accepted; fetch reports a new answer as changed."
+    },
+    {
+      "source": "wikidata",
+      "download": "names_labels",
+      "file": "names_labels/geonames",
+      "kind": "pages",
+      "url": "https://qlever.dev/api/wikidata",
+      "sha256": "76d7baab5ba7099b9b544c00e40fcc861bb95da98ced27e9e7a4678dd9bbf6ec",
+      "size": 1693195,
+      "retrieved": "2026-12-15",
+      "licence": "CC0-1.0",
+      "archived": true,
+      "fetch": {
+        "method": "wikidata-values",
+        "folder": "geonames",
+        "batch": 2000,
+        "keys": "ids.txt"
+      },
+      "note": "A live query result (QLever, items named one by one): it changes every time it is asked, so this hash records the answer accepted; fetch reports a new answer as changed."
+    },
+    {
+      "source": "wikidata",
+      "download": "names_labels",
+      "file": "names_labels/labels",
+      "kind": "pages",
+      "url": "https://qlever.dev/api/wikidata",
+      "sha256": "f06ecb58a2e28f9f00da9e425684d0147d3e1a4509ddf66c795e34e85f8f9974",
+      "size": 310560518,
+      "retrieved": "2026-12-15",
+      "licence": "CC0-1.0",
+      "archived": true,
+      "fetch": {
+        "method": "wikidata-values",
+        "folder": "labels",
+        "batch": 2000,
+        "keys": "ids.txt"
+      },
+      "note": "A live query result (QLever, items named one by one): it changes every time it is asked, so this hash records the answer accepted; fetch reports a new answer as changed."
     },
     {
       "source": "wikidata",

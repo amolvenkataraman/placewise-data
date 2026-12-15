@@ -134,3 +134,4 @@ duty is the attribution statement, and the licence declares itself compatible wi
 | Source id | Note |
 |---|---|
 | `nlsc-taiwan-boundaries` | 內政部國土測繪中心 (National Land Surveying and Mapping Center, MOI): county, township and village boundaries, data.gov.tw datasets 7442, 7441 and 7438 (licence code 1, cost free). The credit fills the Exhibit with the agency, year and release names from data.gov.tw |
+| `moi-place-name-romanization` | 內政部地政司 (Department of Land Administration, MOI): place name romanization data, data.gov.tw dataset 7064 (licence code 1). Names prototype only (placewise#14) |

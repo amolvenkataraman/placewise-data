@@ -8,7 +8,7 @@ section), and this folder holds citations, quoted terms and hashes.
 |---|---|---|
 | `sources/<source-id>.md` | source id of placewise's registry (`src/placewise/sources/*.json`) | reviewers; `packbuild sources check` (every `sources.lock.json` entry needs its source's doc, and the doc lists the entry's SHA-256) |
 | `licences/<licence-id>.md` | licence id used in the registry (SPDX, or `LicenseRef-...`) | placewise's licence gate (`packbuild sources check` reads the front matter) |
-| `<topic>.md` | question spanning sources: `china-family.md`, `admin2-sources.md` (per-country table and coverage estimate), `maritime-and-official-views.md`, `languages.md` (the language policy dataset's method) | reviewers; the coverage matrix (#6) and decisions (#7) cite them |
+| `<topic>.md` | question spanning sources: `china-family.md`, `admin2-sources.md` (per-country table and coverage estimate), `maritime-and-official-views.md`, `languages.md` (the language policy dataset's method), `names-coverage.md` (names sources, conflicts, coverage and sizes, placewise#14) | reviewers; the coverage matrix (#6) and decisions (#7) cite them |
 
 ## A licence analysis (`licences/<licence-id>.md`)
 

@@ -50,6 +50,15 @@ units from here.
 - English names come from another source (#14). COD-AB JPN (1,892 admin 2) is the English-named
   alternative, with unclear provenance.
 
+## Names (placewise#14)
+
+Listed again in `sources/names.json` (region `jpn`) for the names prototype, which reads only the
+attribute table of `N03-20260101.dbf` from the zip: prefecture names (N03_001, kind `official`, tag
+`ja`, joined to admin-1 by the first two digits of N03_007 as `JP-NN`) and municipality and ward
+names (N03_003 + N03_004), joined to the city and town features by name within their prefecture.
+The national authority's names rank first for these units. Japan Post's romaji (`japanpost-ken-all-rome`)
+joins through the same kanji names.
+
 ## Archived inputs
 
 <!-- lock:begin -->

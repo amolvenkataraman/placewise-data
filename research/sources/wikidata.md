@@ -111,6 +111,28 @@ From the registry (`sources/countries.json`, `notable.json`, `parks.json`, `wate
 - The answers change as Wikidata is edited; the same query on another day gives a different file
   and hash.
 
+## Names (placewise#14)
+
+Download `names_labels` (`sources/names.json`) is QLever's endpoint itself,
+`https://qlever.dev/api/wikidata`, asked by POST (`packbuild/localnames/wikidata.py`). Its inputs
+are page folders (kind `pages`), one per lookup, each with `ids.txt` (the keys asked) and one
+verbatim TSV answer per batch of 2,000 keys, the sidecar's SHA-256 covering the pages in order:
+
+- `names_labels/geonames`: the items whose GeoNames id (P1566) is one of the pack features' ids
+  that GeoNames' own `wkdt` rows and Natural Earth do not already link;
+- `names_labels/codes`: the items of US county FIPS codes (P882) and India's LGD state, district
+  and local-body codes (P12747, P12746, P6425) the packs store;
+- `names_labels/labels`: for every linked item (about 242,000), its labels (`rdfs:label`),
+  aliases (`skos:altLabel`), official names (P1448), native labels (P1705) and short names
+  (P1813) in every language.
+
+Each request names its keys one by one (a VALUES list), so the answers hold only the packs' items;
+requests go one at a time with a 1 s pause, a descriptive User-Agent and Retry-After honoured. The
+recipe in the lockfile entry (`fetch.method` `wikidata-values`) asks again for the keys of the
+newest archived `ids.txt`. Labels are kind `local`, official names (often the formal long name:
+"People's Republic of China") `official`, aliases and short names `alias`; Wikimedia language codes
+are mapped to BCP-47 (`sr-ec` to `sr-Cyrl`, `zh-min-nan` to `nan`, `mul` kept as `mul`).
+
 ## Archived inputs
 
 <!-- lock:begin -->
@@ -119,6 +141,9 @@ Generated from `sources.lock.json` by `python -m packbuild.sources lock`; do not
 | File | Retrieved | Size (bytes) | SHA-256 | Archived |
 |---|---|---|---|---|
 | `driving_side/sparql` | 2026-12-15 | 49,427 | `4624d777655bd375c5c03829e066099662ce49f7cea11a0130264a5dbd405622` | yes |
+| `names_labels/codes` | 2026-12-15 | 103,455 | `5a3d0f5580d84f0409b95a1774ae8c76868650d2e37769cdf9fa710e563e6bd3` | yes |
+| `names_labels/geonames` | 2026-12-15 | 1,693,195 | `76d7baab5ba7099b9b544c00e40fcc861bb95da98ced27e9e7a4678dd9bbf6ec` | yes |
+| `names_labels/labels` | 2026-12-15 | 310,560,518 | `f06ecb58a2e28f9f00da9e425684d0147d3e1a4509ddf66c795e34e85f8f9974` | yes |
 | `notable_airport/wikidata` | 2026-12-15 | 1,115,842 | `eedb0cde2694db955f78e854f5480460af33fc02a83a2f99f8191b831c9a3455` | yes |
 | `notable_beach/wikidata` | 2026-12-15 | 1,435,499 | `4047d3fbd37890ddbad201681e589b31aa49ec628bf89f12e5bdbee97f772440` | yes |
 | `notable_bridge/wikidata` | 2026-12-15 | 3,783,998 | `c33441544d2dd4ffbca638271c0d5d6116ac8b91a49c98430862b1bbf857eb10` | yes |

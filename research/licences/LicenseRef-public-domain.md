@@ -28,6 +28,14 @@ There is no canonical text. The two accepted bases, with the texts behind the cu
      (snapshot 2026-12-13).
    - OurAirports: https://ourairports.com/data/ (retrieved 2026-12-15).
 
+3. **Other statutes and statements** (proposed with the names sources, placewise#14; for the
+   maintainer to confirm): a non-US statute that makes a government's published works free to use
+   without permission, together with the publisher's own statement that its use is unrestricted:
+   - Republic of Korea Copyright Act, article 24-2 (free use of public works), with data.go.kr's
+     "이용허락범위 제한 없음" (`molit-legal-dong`).
+   - A publisher that states it claims no copyright and lets anyone distribute the data freely
+     counts as a dedication (`japanpost-ken-all-rome`: 「著作権を主張しません。自由に配布していただいて結構です。」).
+
 A formal dedication instrument such as CC0 or PDDL has its own id (`CC0-1.0`, `PDDL-1.0`) and
 its own analysis. This umbrella is only for sources with no instrument.
 
@@ -168,3 +176,6 @@ a source whose record has no quoted basis as failing.
 | `naturalearth-physical` | publisher dedication | same terms page as `naturalearth` |
 | `ourairports` | publisher dedication | |
 | `lsib` | 17 U.S.C. 105 (U.S. Department of State); metadata use limitation `other-pd` | the US official view of international boundaries |
+| `nga-gns` | 17 U.S.C. 105 (National Geospatial-Intelligence Agency, US Board on Geographic Names) | requested credit line; not archived yet |
+| `japanpost-ken-all-rome` | publisher statement (Japan Post claims no copyright in the postal code data) | basis 3, to confirm |
+| `molit-legal-dong` | Korea Copyright Act art. 24-2 with data.go.kr's "no restriction" label | basis 3, to confirm |

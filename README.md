@@ -185,6 +185,7 @@ and `lock`. A new source also needs its `research/sources/<id>.md`, and a new li
 |---|---|
 | `coverage/computed/<data version>.json` | Every number placewise's `python -m packbuild.coverage` measures on a release's packs. Written by the tool, never by hand |
 | `coverage/computed/<data version>.md` | The same report's generated summary: world shares per key, the largest gaps, feature counts, reference agreement, worldviews |
+| `coverage/names/<data version>.json` | The names prototype's numbers (placewise#14, `python -m packbuild.localnames report`): match rates, conflicts, the proposed ranking's agreement, local- and English-name coverage by feature and population, names-pack sizes. Written by the tool |
 | `coverage/manual.csv` | The by-hand matrix: one row per ISO 3166-1 country x layer x admin level x language x worldview, with a status, the pack layers that cover it and notes |
 
 **Reading the computed report.** The world is cut into 2 x 2 km cells of the GHSL population grid

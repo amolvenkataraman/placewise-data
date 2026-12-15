@@ -77,6 +77,11 @@ From the registry (`sources/water.json`):
 - These marine polygons replace the Marine Regions IHO Sea Areas, which are CC BY-NC-SA 4.0
   (non-commercial, refused; `marineregions-iho` is in `DENIED_SOURCES`).
 
+## Names (placewise#14)
+
+The prototype reads the `name_<lang>` columns of `marine`, `lakes` and `rivers` (`sources/names.json`)
+and joins them to the water layers by `wikidataid`.
+
 ## Archived inputs
 
 <!-- lock:begin -->
