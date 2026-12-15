@@ -19,3 +19,7 @@ placewise repository.
 
 The curated datasets in [`datasets/`](datasets/) are placewise's own work, licensed CC BY 4.0
 (see [`datasets/LICENSE.md`](datasets/LICENSE.md)).
+
+The coverage reports and matrix in [`coverage/`](coverage/) are placewise's own work, licensed
+CC BY 4.0 like the datasets. The computed reports are weighted with the GHSL population grid
+(GHS-POP R2023A, © European Union, CC BY 4.0) and carry its credit and statement of changes.
