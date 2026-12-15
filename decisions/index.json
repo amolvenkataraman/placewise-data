@@ -1,0 +1,905 @@
+{
+  "schema_version": 1,
+  "decisions": [
+    {
+      "id": "0001",
+      "title": "Default English labels (the rule every naming entry applies)",
+      "status": "proposed",
+      "file": "decisions/0001-default-english-labels.md",
+      "sandbox": "http://127.0.0.1:8771/#decision=0001",
+      "focus": {
+        "lat": 20.0,
+        "lon": 0.0,
+        "zoom": 2
+      },
+      "views": [
+        "de_facto"
+      ],
+      "label": "CLDR en, ' & ' → ' and ', 'St.' → 'Saint' (e.g. Saint Lucia, Antigua and Barbuda)",
+      "view_labels": {}
+    },
+    {
+      "id": "0002",
+      "title": "Which views exist, and the admin-1 a view answers when it moves an area",
+      "status": "proposed",
+      "file": "decisions/0002-views-and-admin1-under-a-view.md",
+      "sandbox": "http://127.0.0.1:8771/#decision=0002",
+      "focus": {
+        "lat": 30.0,
+        "lon": 60.0,
+        "zoom": 3
+      },
+      "views": [
+        "de_facto",
+        "CN",
+        "JP"
+      ],
+      "label": "31 Natural Earth views; a view that moves an area answers its own admin-1 or none",
+      "view_labels": {
+        "CN": "Golan: Syria / Quneitra (was Syria / HaZafon)",
+        "JP": "Southern Kurils: Japan / Hokkaido (was Japan / Sakhalin)"
+      }
+    },
+    {
+      "id": "0003",
+      "title": "When `disputed` is set (India's unflagged holdings, and areas no view moves)",
+      "status": "proposed",
+      "file": "decisions/0003-disputed-flag.md",
+      "sandbox": "http://127.0.0.1:8771/#decision=0003",
+      "focus": {
+        "lat": 28.0,
+        "lon": 85.0,
+        "zoom": 4
+      },
+      "views": [
+        "de_facto",
+        "CN",
+        "IN"
+      ],
+      "label": "every disputed area flagged, whoever holds it",
+      "view_labels": {
+        "CN": "Arunachal Pradesh: China / Tibet, flagged (was unflagged)",
+        "IN": "Arunachal Pradesh: India / Arunachal Pradesh, flagged"
+      }
+    },
+    {
+      "id": "0004",
+      "title": "Taiwan, Kinmen and Matsu",
+      "status": "proposed",
+      "file": "decisions/0004-taiwan.md",
+      "sandbox": "http://127.0.0.1:8771/#decision=0004",
+      "focus": {
+        "lat": 24.0,
+        "lon": 120.0,
+        "zoom": 6
+      },
+      "views": [
+        "de_facto",
+        "CN",
+        "RU"
+      ],
+      "label": "Taiwan",
+      "view_labels": {
+        "CN": "China / Taiwan; Kinmen, Matsu: China / Fujian",
+        "RU": "China / Taiwan; Kinmen, Matsu: China / Fujian"
+      }
+    },
+    {
+      "id": "0005",
+      "title": "Hong Kong",
+      "status": "proposed",
+      "file": "decisions/0005-hong-kong.md",
+      "sandbox": "http://127.0.0.1:8771/#decision=0005",
+      "focus": {
+        "lat": 22.35,
+        "lon": 114.15,
+        "zoom": 9
+      },
+      "views": [
+        "de_facto",
+        "CN"
+      ],
+      "label": "Hong Kong / the district",
+      "view_labels": {
+        "CN": "China / Hong Kong"
+      }
+    },
+    {
+      "id": "0006",
+      "title": "Macao",
+      "status": "proposed",
+      "file": "decisions/0006-macao.md",
+      "sandbox": "http://127.0.0.1:8771/#decision=0006",
+      "focus": {
+        "lat": 22.17,
+        "lon": 113.55,
+        "zoom": 11
+      },
+      "views": [
+        "de_facto",
+        "CN"
+      ],
+      "label": "Macao / Macao",
+      "view_labels": {
+        "CN": "China / Macao"
+      }
+    },
+    {
+      "id": "0007",
+      "title": "Indian-administered Jammu and Kashmir and Ladakh (and Junagadh)",
+      "status": "proposed",
+      "file": "decisions/0007-jammu-and-kashmir.md",
+      "sandbox": "http://127.0.0.1:8771/#decision=0007",
+      "focus": {
+        "lat": 33.9,
+        "lon": 76.0,
+        "zoom": 6
+      },
+      "views": [
+        "de_facto",
+        "PK",
+        "TR"
+      ],
+      "label": "India / Jammu and Kashmir or Ladakh: Jammu and Kashmir",
+      "view_labels": {
+        "PK": "Pakistan: Jammu and Kashmir",
+        "TR": "Pakistan: Jammu and Kashmir"
+      }
+    },
+    {
+      "id": "0008",
+      "title": "Gilgit-Baltistan",
+      "status": "proposed",
+      "file": "decisions/0008-gilgit-baltistan.md",
+      "sandbox": "http://127.0.0.1:8771/#decision=0008",
+      "focus": {
+        "lat": 35.8,
+        "lon": 74.6,
+        "zoom": 6
+      },
+      "views": [
+        "de_facto",
+        "IN",
+        "RU",
+        "NP"
+      ],
+      "label": "Pakistan / Gilgit-Baltistan: Gilgit-Baltistan",
+      "view_labels": {
+        "IN": "India / Ladakh: Gilgit-Baltistan",
+        "RU": "India / Ladakh: Gilgit-Baltistan",
+        "NP": "India / Ladakh: Gilgit-Baltistan"
+      }
+    },
+    {
+      "id": "0009",
+      "title": "Azad Kashmir",
+      "status": "proposed",
+      "file": "decisions/0009-azad-kashmir.md",
+      "sandbox": "http://127.0.0.1:8771/#decision=0009",
+      "focus": {
+        "lat": 34.2,
+        "lon": 73.7,
+        "zoom": 7
+      },
+      "views": [
+        "de_facto",
+        "IN",
+        "RU",
+        "NP"
+      ],
+      "label": "Pakistan / Azad Kashmir: Azad Kashmir",
+      "view_labels": {
+        "IN": "India / Jammu and Kashmir: Azad Kashmir",
+        "RU": "India / Jammu and Kashmir: Azad Kashmir",
+        "NP": "India / Jammu and Kashmir: Azad Kashmir"
+      }
+    },
+    {
+      "id": "0010",
+      "title": "Aksai Chin and the Shaksgam Valley",
+      "status": "proposed",
+      "file": "decisions/0010-aksai-chin-and-shaksgam.md",
+      "sandbox": "http://127.0.0.1:8771/#decision=0010",
+      "focus": {
+        "lat": 35.4,
+        "lon": 78.5,
+        "zoom": 6
+      },
+      "views": [
+        "de_facto",
+        "IN",
+        "TW"
+      ],
+      "label": "China / Xinjiang: Aksai Chin, Shaksgam Valley",
+      "view_labels": {
+        "IN": "India / Ladakh: Aksai Chin, Shaksgam Valley",
+        "TW": "Taiwan: Aksai Chin, Shaksgam Valley"
+      }
+    },
+    {
+      "id": "0011",
+      "title": "Siachen Glacier",
+      "status": "proposed",
+      "file": "decisions/0011-siachen-glacier.md",
+      "sandbox": "http://127.0.0.1:8771/#decision=0011",
+      "focus": {
+        "lat": 35.4,
+        "lon": 77.1,
+        "zoom": 8
+      },
+      "views": [
+        "de_facto",
+        "PK",
+        "TR",
+        "US"
+      ],
+      "label": "India / Ladakh: Siachen Glacier",
+      "view_labels": {
+        "PK": "Pakistan / Gilgit-Baltistan: Siachen Glacier",
+        "TR": "Pakistan / Gilgit-Baltistan: Siachen Glacier",
+        "US": "India / Ladakh: Siachen Glacier"
+      }
+    },
+    {
+      "id": "0012",
+      "title": "Arunachal Pradesh / Zangnan (and the other India-held areas China claims)",
+      "status": "proposed",
+      "file": "decisions/0012-arunachal-pradesh.md",
+      "sandbox": "http://127.0.0.1:8771/#decision=0012",
+      "focus": {
+        "lat": 28.0,
+        "lon": 94.0,
+        "zoom": 6
+      },
+      "views": [
+        "de_facto",
+        "CN",
+        "TW"
+      ],
+      "label": "India / Arunachal Pradesh: Arunachal Pradesh",
+      "view_labels": {
+        "CN": "China / Tibet: Zangnan",
+        "TW": "Taiwan: Arunachal Pradesh"
+      }
+    },
+    {
+      "id": "0013",
+      "title": "Kalapani, Lipulekh and Limpiyadhura",
+      "status": "proposed",
+      "file": "decisions/0013-kalapani-lipulekh.md",
+      "sandbox": "http://127.0.0.1:8771/#decision=0013",
+      "focus": {
+        "lat": 30.2,
+        "lon": 80.9,
+        "zoom": 9
+      },
+      "views": [
+        "de_facto",
+        "NP"
+      ],
+      "label": "India / Uttarakhand: Kalapani",
+      "view_labels": {
+        "NP": "Nepal / Sudurpashchim: Kalapani"
+      }
+    },
+    {
+      "id": "0014",
+      "title": "Crimea (and the other Russian-occupied areas of Ukraine)",
+      "status": "proposed",
+      "file": "decisions/0014-crimea.md",
+      "sandbox": "http://127.0.0.1:8771/#decision=0014",
+      "focus": {
+        "lat": 46.5,
+        "lon": 35.5,
+        "zoom": 5
+      },
+      "views": [
+        "de_facto",
+        "RU",
+        "UA"
+      ],
+      "label": "Crimea: Russia / Crimea; Donetsk, Luhansk, Zaporizhzhia, Kherson: Ukraine / the oblast",
+      "view_labels": {
+        "RU": "Crimea and the four oblasts: Russia",
+        "UA": "Crimea and the four oblasts: Ukraine"
+      }
+    },
+    {
+      "id": "0015",
+      "title": "Kosovo",
+      "status": "proposed",
+      "file": "decisions/0015-kosovo.md",
+      "sandbox": "http://127.0.0.1:8771/#decision=0015",
+      "focus": {
+        "lat": 42.6,
+        "lon": 20.9,
+        "zoom": 8
+      },
+      "views": [
+        "de_facto",
+        "RU",
+        "GB"
+      ],
+      "label": "Kosovo / the district: Kosovo",
+      "view_labels": {
+        "RU": "Serbia / Kosovo-Metohija: Kosovo",
+        "GB": "Kosovo / the district: Kosovo (corrected from Serbia)"
+      }
+    },
+    {
+      "id": "0016",
+      "title": "Northern Cyprus and the UN buffer zone",
+      "status": "proposed",
+      "file": "decisions/0016-northern-cyprus.md",
+      "sandbox": "http://127.0.0.1:8771/#decision=0016",
+      "focus": {
+        "lat": 35.2,
+        "lon": 33.5,
+        "zoom": 8
+      },
+      "views": [
+        "de_facto",
+        "TR",
+        "GB"
+      ],
+      "label": "Northern Cyprus / Northern Cyprus: Northern Cyprus",
+      "view_labels": {
+        "TR": "Northern Cyprus / Northern Cyprus: Northern Cyprus",
+        "GB": "Cyprus: Northern Cyprus"
+      }
+    },
+    {
+      "id": "0017",
+      "title": "Western Sahara",
+      "status": "proposed",
+      "file": "decisions/0017-western-sahara.md",
+      "sandbox": "http://127.0.0.1:8771/#decision=0017",
+      "focus": {
+        "lat": 24.5,
+        "lon": -13.0,
+        "zoom": 5
+      },
+      "views": [
+        "de_facto",
+        "MA",
+        "US",
+        "ES"
+      ],
+      "label": "west of the berm Morocco / the region, east Western Sahara: Western Sahara",
+      "view_labels": {
+        "MA": "Morocco: Western Sahara",
+        "US": "Morocco: Western Sahara (corrected per Proclamation 10126)",
+        "ES": "Western Sahara: Western Sahara"
+      }
+    },
+    {
+      "id": "0018",
+      "title": "Golan Heights (and Shebaa Farms)",
+      "status": "proposed",
+      "file": "decisions/0018-golan-heights.md",
+      "sandbox": "http://127.0.0.1:8771/#decision=0018",
+      "focus": {
+        "lat": 33.0,
+        "lon": 35.75,
+        "zoom": 9
+      },
+      "views": [
+        "de_facto",
+        "US",
+        "RU",
+        "FR"
+      ],
+      "label": "Israel / Northern District: Golan Heights",
+      "view_labels": {
+        "US": "Israel / Northern District: Golan Heights",
+        "RU": "Syria / Quneitra: Golan Heights",
+        "FR": "Israel / Northern District: Golan Heights (B16 falls back to de facto)"
+      }
+    },
+    {
+      "id": "0019",
+      "title": "West Bank, East Jerusalem and Gaza",
+      "status": "proposed",
+      "file": "decisions/0019-west-bank-east-jerusalem-gaza.md",
+      "sandbox": "http://127.0.0.1:8771/#decision=0019",
+      "focus": {
+        "lat": 31.9,
+        "lon": 35.0,
+        "zoom": 7
+      },
+      "views": [
+        "de_facto",
+        "PS",
+        "PK",
+        "IL"
+      ],
+      "label": "West Bank, Gaza: Palestine; East Jerusalem: Israel / Jerusalem District",
+      "view_labels": {
+        "PS": "West Bank, Gaza, East Jerusalem: Palestine",
+        "PK": "Palestine, including Natural Earth's area \"Israel\"",
+        "IL": "West Bank, Gaza: Palestine; East Jerusalem: Israel / Jerusalem District"
+      }
+    },
+    {
+      "id": "0020",
+      "title": "Palestine (the country label)",
+      "status": "proposed",
+      "file": "decisions/0020-palestine-name.md",
+      "sandbox": "http://127.0.0.1:8771/#decision=0020",
+      "focus": {
+        "lat": 31.9,
+        "lon": 35.2,
+        "zoom": 7
+      },
+      "views": [
+        "de_facto"
+      ],
+      "label": "Palestine",
+      "view_labels": {}
+    },
+    {
+      "id": "0021",
+      "title": "Somaliland",
+      "status": "proposed",
+      "file": "decisions/0021-somaliland.md",
+      "sandbox": "http://127.0.0.1:8771/#decision=0021",
+      "focus": {
+        "lat": 9.8,
+        "lon": 46.0,
+        "zoom": 6
+      },
+      "views": [
+        "de_facto",
+        "IL",
+        "US"
+      ],
+      "label": "Somaliland / Somaliland: Somaliland",
+      "view_labels": {
+        "IL": "Somaliland / Somaliland: Somaliland (corrected)",
+        "US": "Somalia: Somaliland"
+      }
+    },
+    {
+      "id": "0022",
+      "title": "Transnistria",
+      "status": "proposed",
+      "file": "decisions/0022-transnistria.md",
+      "sandbox": "http://127.0.0.1:8771/#decision=0022",
+      "focus": {
+        "lat": 47.2,
+        "lon": 29.4,
+        "zoom": 8
+      },
+      "views": [
+        "de_facto",
+        "RU"
+      ],
+      "label": "Moldova / the polygon's: Transnistria",
+      "view_labels": {
+        "RU": "Moldova / the polygon's: Transnistria"
+      }
+    },
+    {
+      "id": "0023",
+      "title": "Abkhazia and South Ossetia",
+      "status": "proposed",
+      "file": "decisions/0023-abkhazia-and-south-ossetia.md",
+      "sandbox": "http://127.0.0.1:8771/#decision=0023",
+      "focus": {
+        "lat": 42.6,
+        "lon": 43.0,
+        "zoom": 7
+      },
+      "views": [
+        "de_facto",
+        "RU"
+      ],
+      "label": "Georgia / Abkhazia or Shida Kartli: Abkhazia, South Ossetia",
+      "view_labels": {
+        "RU": "Georgia / Abkhazia or Shida Kartli: Abkhazia, South Ossetia"
+      }
+    },
+    {
+      "id": "0024",
+      "title": "Falkland Islands / Islas Malvinas (and South Georgia, South Sandwich Islands)",
+      "status": "proposed",
+      "file": "decisions/0024-falklands-malvinas.md",
+      "sandbox": "http://127.0.0.1:8771/#decision=0024",
+      "focus": {
+        "lat": -51.7,
+        "lon": -59.5,
+        "zoom": 6
+      },
+      "views": [
+        "de_facto",
+        "AR",
+        "GB"
+      ],
+      "label": "Falkland Islands / Falkland Islands: Falkland Islands",
+      "view_labels": {
+        "AR": "Argentina / Tierra del Fuego: Malvinas Islands",
+        "GB": "Falkland Islands / Falkland Islands: Falkland Islands"
+      }
+    },
+    {
+      "id": "0025",
+      "title": "Essequibo / Guayana Esequiba",
+      "status": "proposed",
+      "file": "decisions/0025-essequibo.md",
+      "sandbox": "http://127.0.0.1:8771/#decision=0025",
+      "focus": {
+        "lat": 6.0,
+        "lon": -59.5,
+        "zoom": 6
+      },
+      "views": [
+        "de_facto"
+      ],
+      "label": "Guyana / the region: Essequibo",
+      "view_labels": {}
+    },
+    {
+      "id": "0026",
+      "title": "Hala'ib Triangle and Bir Tawil",
+      "status": "proposed",
+      "file": "decisions/0026-halaib-and-bir-tawil.md",
+      "sandbox": "http://127.0.0.1:8771/#decision=0026",
+      "focus": {
+        "lat": 22.0,
+        "lon": 34.5,
+        "zoom": 7
+      },
+      "views": [
+        "de_facto"
+      ],
+      "label": "Hala'ib: Egypt / Red Sea: Hala'ib Triangle; Bir Tawil: no country: Bir Tawil",
+      "view_labels": {}
+    },
+    {
+      "id": "0027",
+      "title": "Abyei",
+      "status": "proposed",
+      "file": "decisions/0027-abyei.md",
+      "sandbox": "http://127.0.0.1:8771/#decision=0027",
+      "focus": {
+        "lat": 9.6,
+        "lon": 28.4,
+        "zoom": 8
+      },
+      "views": [
+        "de_facto",
+        "RU",
+        "US"
+      ],
+      "label": "Sudan: Abyei",
+      "view_labels": {
+        "RU": "Sudan: Abyei",
+        "US": "Sudan: Abyei (B13 falls back to de facto)"
+      }
+    },
+    {
+      "id": "0028",
+      "title": "Ilemi Triangle",
+      "status": "proposed",
+      "file": "decisions/0028-ilemi-triangle.md",
+      "sandbox": "http://127.0.0.1:8771/#decision=0028",
+      "focus": {
+        "lat": 4.9,
+        "lon": 35.4,
+        "zoom": 8
+      },
+      "views": [
+        "de_facto",
+        "RU",
+        "ES",
+        "CN",
+        "TW"
+      ],
+      "label": "Kenya / Turkana: Ilemi Triangle",
+      "view_labels": {
+        "RU": "South Sudan: Ilemi Triangle",
+        "ES": "South Sudan: Ilemi Triangle",
+        "CN": "South Sudan: Ilemi Triangle",
+        "TW": "South Sudan: Ilemi Triangle"
+      }
+    },
+    {
+      "id": "0029",
+      "title": "Senkaku Islands / Diaoyu Islands",
+      "status": "proposed",
+      "file": "decisions/0029-senkaku-diaoyu.md",
+      "sandbox": "http://127.0.0.1:8771/#decision=0029",
+      "focus": {
+        "lat": 25.75,
+        "lon": 123.5,
+        "zoom": 9
+      },
+      "views": [
+        "de_facto",
+        "CN",
+        "TW",
+        "JP"
+      ],
+      "label": "Japan / Okinawa: Senkaku Islands",
+      "view_labels": {
+        "CN": "China / Taiwan: Diaoyu Islands",
+        "TW": "Taiwan / Yilan: Diaoyutai Islands",
+        "JP": "Japan / Okinawa: Senkaku Islands"
+      }
+    },
+    {
+      "id": "0030",
+      "title": "Dokdo / Takeshima",
+      "status": "proposed",
+      "file": "decisions/0030-dokdo-takeshima.md",
+      "sandbox": "http://127.0.0.1:8771/#decision=0030",
+      "focus": {
+        "lat": 37.24,
+        "lon": 131.87,
+        "zoom": 12
+      },
+      "views": [
+        "de_facto",
+        "JP",
+        "KO"
+      ],
+      "label": "South Korea / North Gyeongsang: Dokdo",
+      "view_labels": {
+        "JP": "Japan / Shimane: Takeshima",
+        "KO": "South Korea / North Gyeongsang: Dokdo"
+      }
+    },
+    {
+      "id": "0031",
+      "title": "Kuril Islands / Northern Territories",
+      "status": "proposed",
+      "file": "decisions/0031-kuril-islands.md",
+      "sandbox": "http://127.0.0.1:8771/#decision=0031",
+      "focus": {
+        "lat": 44.0,
+        "lon": 146.0,
+        "zoom": 6
+      },
+      "views": [
+        "de_facto",
+        "JP",
+        "RU"
+      ],
+      "label": "Russia / Sakhalin: Southern Kuril Islands",
+      "view_labels": {
+        "JP": "Japan / Hokkaido: Northern Territories",
+        "RU": "Russia / Sakhalin: Southern Kuril Islands"
+      }
+    },
+    {
+      "id": "0032",
+      "title": "Spratly Islands, Paracel Islands and Scarborough Shoal",
+      "status": "proposed",
+      "file": "decisions/0032-south-china-sea-islands.md",
+      "sandbox": "http://127.0.0.1:8771/#decision=0032",
+      "focus": {
+        "lat": 13.0,
+        "lon": 114.0,
+        "zoom": 5
+      },
+      "views": [
+        "de_facto",
+        "CN",
+        "VN",
+        "TW"
+      ],
+      "label": "Spratlys: no country; Paracels: China / Hainan; Scarborough: China / Hainan",
+      "view_labels": {
+        "CN": "China / Hainan: Nansha Islands, Xisha Islands, Huangyan Island",
+        "VN": "Vietnam / Khánh Hòa, Da Nang: Truong Sa Islands, Hoang Sa Islands",
+        "TW": "Taiwan / Kaohsiung: Nansha Islands, Xisha Islands"
+      }
+    },
+    {
+      "id": "0033",
+      "title": "Sea of Japan / East Sea",
+      "status": "proposed",
+      "file": "decisions/0033-sea-of-japan.md",
+      "sandbox": "http://127.0.0.1:8771/#decision=0033",
+      "focus": {
+        "lat": 40.0,
+        "lon": 135.0,
+        "zoom": 4
+      },
+      "views": [
+        "de_facto",
+        "JP",
+        "KO"
+      ],
+      "label": "Sea of Japan (East Sea)",
+      "view_labels": {
+        "JP": "Sea of Japan",
+        "KO": "East Sea"
+      }
+    },
+    {
+      "id": "0034",
+      "title": "Persian Gulf / Arabian Gulf",
+      "status": "proposed",
+      "file": "decisions/0034-persian-gulf.md",
+      "sandbox": "http://127.0.0.1:8771/#decision=0034",
+      "focus": {
+        "lat": 27.0,
+        "lon": 51.5,
+        "zoom": 5
+      },
+      "views": [
+        "de_facto",
+        "SA"
+      ],
+      "label": "Persian Gulf (Arabian Gulf)",
+      "view_labels": {
+        "SA": "Arabian Gulf"
+      }
+    },
+    {
+      "id": "0035",
+      "title": "Gulf of Mexico / Gulf of America",
+      "status": "proposed",
+      "file": "decisions/0035-gulf-of-mexico.md",
+      "sandbox": "http://127.0.0.1:8771/#decision=0035",
+      "focus": {
+        "lat": 25.0,
+        "lon": -90.0,
+        "zoom": 4
+      },
+      "views": [
+        "de_facto",
+        "US"
+      ],
+      "label": "Gulf of Mexico",
+      "view_labels": {
+        "US": "Gulf of America"
+      }
+    },
+    {
+      "id": "0036",
+      "title": "Lake Ontario / Lake America",
+      "status": "proposed",
+      "file": "decisions/0036-lake-ontario.md",
+      "sandbox": "http://127.0.0.1:8771/#decision=0036",
+      "focus": {
+        "lat": 43.7,
+        "lon": -77.9,
+        "zoom": 7
+      },
+      "views": [
+        "de_facto",
+        "US"
+      ],
+      "label": "Lake Ontario",
+      "view_labels": {
+        "US": "Lake America"
+      }
+    },
+    {
+      "id": "0037",
+      "title": "North Macedonia",
+      "status": "proposed",
+      "file": "decisions/0037-north-macedonia.md",
+      "sandbox": "http://127.0.0.1:8771/#decision=0037",
+      "focus": {
+        "lat": 41.6,
+        "lon": 21.7,
+        "zoom": 7
+      },
+      "views": [
+        "de_facto"
+      ],
+      "label": "North Macedonia",
+      "view_labels": {}
+    },
+    {
+      "id": "0038",
+      "title": "Czechia",
+      "status": "proposed",
+      "file": "decisions/0038-czechia.md",
+      "sandbox": "http://127.0.0.1:8771/#decision=0038",
+      "focus": {
+        "lat": 49.8,
+        "lon": 15.5,
+        "zoom": 6
+      },
+      "views": [
+        "de_facto"
+      ],
+      "label": "Czechia",
+      "view_labels": {}
+    },
+    {
+      "id": "0039",
+      "title": "Türkiye",
+      "status": "proposed",
+      "file": "decisions/0039-turkiye.md",
+      "sandbox": "http://127.0.0.1:8771/#decision=0039",
+      "focus": {
+        "lat": 39.0,
+        "lon": 35.2,
+        "zoom": 5
+      },
+      "views": [
+        "de_facto"
+      ],
+      "label": "Türkiye",
+      "view_labels": {}
+    },
+    {
+      "id": "0040",
+      "title": "Eswatini",
+      "status": "proposed",
+      "file": "decisions/0040-eswatini.md",
+      "sandbox": "http://127.0.0.1:8771/#decision=0040",
+      "focus": {
+        "lat": -26.5,
+        "lon": 31.5,
+        "zoom": 8
+      },
+      "views": [
+        "de_facto"
+      ],
+      "label": "Eswatini",
+      "view_labels": {}
+    },
+    {
+      "id": "0041",
+      "title": "Myanmar / Burma",
+      "status": "proposed",
+      "file": "decisions/0041-myanmar.md",
+      "sandbox": "http://127.0.0.1:8771/#decision=0041",
+      "focus": {
+        "lat": 21.0,
+        "lon": 96.0,
+        "zoom": 5
+      },
+      "views": [
+        "de_facto"
+      ],
+      "label": "Myanmar",
+      "view_labels": {}
+    },
+    {
+      "id": "0042",
+      "title": "Côte d'Ivoire",
+      "status": "proposed",
+      "file": "decisions/0042-cote-d-ivoire.md",
+      "sandbox": "http://127.0.0.1:8771/#decision=0042",
+      "focus": {
+        "lat": 7.5,
+        "lon": -5.5,
+        "zoom": 6
+      },
+      "views": [
+        "de_facto"
+      ],
+      "label": "Côte d'Ivoire",
+      "view_labels": {}
+    },
+    {
+      "id": "0043",
+      "title": "Who a disputed area belongs to by default (the rule every assignment entry applies)",
+      "status": "proposed",
+      "file": "decisions/0043-default-assignment-of-disputed-areas.md",
+      "sandbox": "http://127.0.0.1:8771/#decision=0043",
+      "focus": {
+        "lat": 47.0,
+        "lon": 35.5,
+        "zoom": 5
+      },
+      "views": [
+        "de_facto",
+        "RU",
+        "UA"
+      ],
+      "label": "Crimea: Russia / Crimea; Donetsk, Luhansk, Zaporizhzhia, Kherson: Ukraine / the oblast",
+      "view_labels": {
+        "RU": "Crimea and the four oblasts: Russia",
+        "UA": "Crimea and the four oblasts: Ukraine"
+      }
+    }
+  ]
+}

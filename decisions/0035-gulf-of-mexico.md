@@ -5,6 +5,10 @@ status: proposed
 places:
   - water:Gulf of Mexico
 views: [de_facto, US]
+labels:
+  de_facto: "Gulf of Mexico"
+  US: "Gulf of America"
+focus: {lat: 25.0, lon: -90.0, zoom: 4}
 proposed: 2026-12-15
 approved: null
 approved_by: null
@@ -30,7 +34,7 @@ US view?
 
 ## Options considered
 
-1. **"Gulf of Mexico" by default, "Gulf of America" under the US view** (proposed).
+1. **"Gulf of Mexico" by default, "Gulf of America" under the US view** (chosen at G1).
 2. **Dual name by default, "Gulf of Mexico (Gulf of America)"**, as for the long-standing water
    disputes ([0033](0033-sea-of-japan.md), [0034](0034-persian-gulf.md)).
 3. **"Gulf of America" by default**: the name only one of the three coastal states uses, and
@@ -77,7 +81,8 @@ US view?
 
 [0001](0001-default-english-labels.md) rules 6 and 7: a name one government adopted for its own
 use applies under that government's view. A dual default name is kept for disputes in which two or
-more coastal states each use their own name internationally.
+more coastal states have long each used their own name internationally (rule 6). G1 answer 4:
+"Gulf of Mexico" is single by default, "Gulf of America" under the US view.
 
 ## Rationale
 
@@ -101,7 +106,6 @@ Mexico" in the US view, so search finds both.
 
 ## Open questions
 
-- Dual name by default (option 2) instead? The maintainer's policy text lists this gulf as the
-  example of a view-specific name, not of a dual name; proposed accordingly.
+- Default name: settled at G1 (single, "Gulf of Mexico").
 - Should the US view's name follow later US federal changes automatically (re-check GNIS each data
   release), or only through a new entry? Proposed: a new entry each time.

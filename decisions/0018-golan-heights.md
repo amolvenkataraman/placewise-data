@@ -8,7 +8,13 @@ places:
   - area:Shebaa Farms
   - iso:IL-Z
   - iso:SY-QU
-views: [de_facto, US, RU, CN, TW, IN, NP, PK, PS, SA, EG, MA, AR, KO, VN, TR, ID, BD, FR, ES, DE, GB, BR, PT, JP, PL, GR, IT, NL, SE, UA]
+views: [de_facto, US, RU, FR]
+labels:
+  de_facto: "Israel / Northern District: Golan Heights"
+  US: "Israel / Northern District: Golan Heights"
+  RU: "Syria / Quneitra: Golan Heights"
+  FR: "Israel / Northern District: Golan Heights (B16 falls back to de facto)"
+focus: {lat: 33.0, lon: 35.75, zoom: 9}
 proposed: 2026-12-15
 approved: null
 approved_by: null
@@ -65,6 +71,10 @@ What does the Israeli-administered Golan answer by default and per view, and whi
 De facto; Natural Earth's views; [0002](0002-views-and-admin1-under-a-view.md) for admin-1, with
 the claimant's admin-1 where it is clear; [0001](0001-default-english-labels.md) rule 3 for its
 name (CLDR's "Northern District" replaces Natural Earth's transliteration "HaZafon").
+
+[0043](0043-default-assignment-of-disputed-areas.md): stable de facto control (Israeli
+administration since 1967), so de facto Israel. Outcome unchanged. (Israel's positions in Syria
+beyond the Golan since December 2024 are outside Natural Earth's polygon and not decided here.)
 
 ## Rationale
 

@@ -5,6 +5,9 @@ status: proposed
 places:
   - "*"
 views: [de_facto]
+labels:
+  de_facto: "CLDR en, ' & ' → ' and ', 'St.' → 'Saint' (e.g. Saint Lucia, Antigua and Barbuda)"
+focus: {lat: 20, lon: 0, zoom: 2}
 proposed: 2026-12-15
 approved: null
 approved_by: null
@@ -58,7 +61,7 @@ today differ from CLDR's default value:
 1. **CLDR `en` verbatim**: the locked policy's source, applied with no change. Gives "St. Lucia",
    "Antigua & Barbuda", "Congo - Kinshasa": CLDR's display-name style for menus, not the names
    map labels and addresses use.
-2. **CLDR `en`, normalised, plus a small override file** (proposed): CLDR's default value, with two
+2. **CLDR `en`, normalised, plus a small override file** (chosen at G1): CLDR's default value, with two
    mechanical normalisations (" & " → " and ", a leading "St. " → "Saint "), and a curated override
    only where CLDR's default is a status descriptor or a disambiguator rather than a name, where the
    unit has no CLDR code, or where CLDR is wrong. Every override cites an entry here.
@@ -121,17 +124,32 @@ today differ from CLDR's default value:
 4. **Disputed areas**: the area's common English name, unless that name is one claimant's state
    name or status term (then a geographic descriptor). Natural Earth's abbreviations ("W. Sahara",
    "Is.") and cartographic descriptors ("Near Om Parvat") are replaced.
-5. **Contested islands** take the de facto administrator's name by default and each claimant's
-   name under its view ([0029](0029-senkaku-diaoyu.md)); they do not get dual names.
-6. **Contested water bodies** get a dual name: `"<A> (<B>)"`, where `<A>` is the name in the most
-   widely used English reference (the name IHO S-23 (1953) used, which the UN, the US BGN and most
-   atlases still use) and `<B>` the name of the other coastal states. A view whose government
-   uses one name gets that name alone.
-7. **View-specific names** apply only under that view, only where that view's government officially
-   uses another name for a place it contests or renamed, and each is recorded in an entry here.
-   A view never changes a label for a place it does not contest.
+5. **Contested islands** take the de facto administrator's name by default ("Dokdo", "Senkaku
+   Islands", "Southern Kuril Islands", "Falkland Islands") and each claimant's name under its view
+   ([0029](0029-senkaku-diaoyu.md), [0030](0030-dokdo-takeshima.md), [0031](0031-kuril-islands.md),
+   [0024](0024-falklands-malvinas.md)); they do not get dual names.
+6. **Water bodies whose coastal states have long disagreed on the name** get a dual name:
+   `"<A> (<B>)"`, where `<A>` is the name in the most widely used English reference (the name IHO
+   S-23 (1953) used, which the UN, the US BGN and most atlases still use) and `<B>` the name of the
+   other coastal states: "Sea of Japan (East Sea)" ([0033](0033-sea-of-japan.md)), "Persian Gulf
+   (Arabian Gulf)" ([0034](0034-persian-gulf.md)). A view whose government uses one name gets that
+   name alone. A water body that one government has **renamed** keeps its established name alone
+   by default, and the new name only under that government's view: "Gulf of Mexico" (US: "Gulf of
+   America", [0035](0035-gulf-of-mexico.md)), "Lake Ontario" (US: "Lake America",
+   [0036](0036-lake-ontario.md)).
+7. **View-specific names**: a view may use its government's **official geographic name** for a
+   place that government contests or has renamed ("Gulf of America" and "Lake America" under US,
+   "Malvinas Islands" under AR, "Zangnan" under CN), only under that view, each recorded in an
+   entry here. A view **never** shows a characterising term, a word that qualifies the other
+   side's presence or legitimacy rather than naming the place ("occupied", "illegally occupied",
+   "so-called"): where a government's term is one, the view shows the default name
+   ([0007](0007-jammu-and-kashmir.md), [0009](0009-azad-kashmir.md)). A view never changes a label
+   for a place it does not contest.
 8. **Search** finds every name: CLDR's `-alt-short` and `-alt-variant` forms, every view's name and
    the previous default label become aliases of the place, whatever view is applied.
+
+Who an area belongs to by default (as distinct from what it is called) is
+[0043](0043-default-assignment-of-disputed-areas.md)'s rule.
 
 ## Rationale
 
@@ -144,7 +162,16 @@ this batch, most of them units CLDR has no code for) and each row is argued here
 
 Dual names for water bodies follow UNGEGN III/20's principle that no one country's name excludes
 another's; with S-130 the IHO no longer names seas at all, so no international standard settles
-them. View names follow the locked policy (the US view gives "Gulf of America").
+them. Where the disagreement is long-standing between coastal states (Sea of Japan, Persian Gulf),
+both names belong in the default; where one government has recently renamed a shared feature
+(Gulf of Mexico, Lake Ontario), the established name stays the default and the new one is that
+government's view. View names follow the locked policy (the US view gives "Gulf of America"); a
+government's official geographic name is a name, a characterising term is a claim, and only names
+are labels.
+
+Maintainer's answers at gate G1 (2026-12-15) settled: the two normalisations (answer 1); the
+per-view naming rule, with characterising terms excluded (answer 3); islands by administrator's
+name and the four water bodies (answer 4).
 
 ## Per-view answers
 
@@ -152,10 +179,9 @@ Not applicable: this entry is the rule; each place's entry gives its per-view an
 
 ## Open questions
 
-- **Normalisation** (rule 1): accept " & " → " and " and "St. " → "Saint "? Without it, 16
-  labels change to CLDR's display form ("St. Kitts & Nevis"). With it, 15 labels still differ from
-  today: the six overridden here (HK, MO, PS, MM, CD, CG, which keep today's form or CLDR's short
-  form), CI's apostrophe, and eight that would change: BQ "Caribbean Netherlands", CV "Cape Verde",
+- **Normalisation** (rule 1): settled at G1 (accepted); recorded here for the label diff. 15
+  labels still differ from today: the six overridden here (HK, MO, PS, MM, CD, CG, which keep
+  today's form or CLDR's short form), CI's apostrophe, and eight that would change: BQ "Caribbean Netherlands", CV "Cape Verde",
   GS "South Georgia and South Sandwich Islands", PN "Pitcairn Islands", ST "São Tomé and
   Príncipe", TF "French Southern and Antarctic Lands", UM "U.S. Outlying Islands", VC "Saint
   Vincent and Grenadines" (measured with placewise's `COUNTRIES` against CLDR 49).

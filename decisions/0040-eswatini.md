@@ -5,6 +5,9 @@ status: proposed
 places:
   - iso:SZ
 views: [de_facto]
+labels:
+  de_facto: "Eswatini"
+focus: {lat: -26.5, lon: 31.5, zoom: 8}
 proposed: 2026-12-15
 approved: null
 approved_by: null

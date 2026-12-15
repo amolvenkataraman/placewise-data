@@ -6,7 +6,12 @@ places:
   - ne:SOL
   - area:Somaliland
   - iso:SO
-views: [de_facto, TW, IL, "*"]
+views: [de_facto, IL, US]
+labels:
+  de_facto: "Somaliland / Somaliland: Somaliland"
+  IL: "Somaliland / Somaliland: Somaliland (corrected)"
+  US: "Somalia: Somaliland"
+focus: {lat: 9.8, lon: 46.0, zoom: 6}
 proposed: 2026-12-15
 approved: null
 approved_by: null
@@ -56,6 +61,9 @@ December 2025 change the IL view?
 
 De facto; Natural Earth's views, corrected from a government's own act; [0001](0001-default-english-labels.md)
 rule 2b for the name of a unit CLDR has no code for.
+
+[0043](0043-default-assignment-of-disputed-areas.md): stable de facto control (Somaliland's
+administration since 1991), so de facto Somaliland. Outcome unchanged.
 
 ## Rationale
 

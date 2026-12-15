@@ -8,6 +8,11 @@ places:
   - iso:CN-XJ
   - iso:IN-LA
 views: [de_facto, IN, TW]
+labels:
+  de_facto: "China / Xinjiang: Aksai Chin, Shaksgam Valley"
+  IN: "India / Ladakh: Aksai Chin, Shaksgam Valley"
+  TW: "Taiwan: Aksai Chin, Shaksgam Valley"
+focus: {lat: 35.4, lon: 78.5, zoom: 6}
 proposed: 2026-12-15
 approved: null
 approved_by: null
@@ -59,6 +64,10 @@ view? Records the existing `VIEW_ADMIN1["IN"]` rows and `AREA_NAMES` fix.
 
 [0001](0001-default-english-labels.md) rule 4 (an area's geographic name where it is not itself a
 claim) and [0002](0002-views-and-admin1-under-a-view.md).
+
+[0043](0043-default-assignment-of-disputed-areas.md): stable de facto control (Chinese
+administration of Aksai Chin since the 1950s, confirmed in 1962; the Shaksgam Valley under the 1963
+China-Pakistan agreement), so de facto China. Outcome unchanged.
 
 ## Rationale
 

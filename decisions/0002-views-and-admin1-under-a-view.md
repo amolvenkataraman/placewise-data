@@ -4,7 +4,12 @@ title: Which views exist, and the admin-1 a view answers when it moves an area
 status: proposed
 places:
   - "*"
-views: [de_facto, US, FR, RU, ES, CN, TW, IN, NP, PK, DE, GB, BR, IL, PS, SA, EG, MA, PT, AR, JP, KO, VN, TR, ID, PL, GR, IT, NL, SE, BD, UA]
+views: [de_facto, CN, JP]
+labels:
+  de_facto: "31 Natural Earth views; a view that moves an area answers its own admin-1 or none"
+  CN: "Golan: Syria / Quneitra (was Syria / HaZafon)"
+  JP: "Southern Kurils: Japan / Hokkaido (was Japan / Sakhalin)"
+focus: {lat: 30, lon: 60, zoom: 3}
 proposed: 2026-12-15
 approved: null
 approved_by: null

@@ -8,6 +8,11 @@ places:
   - iso:IN-JK
   - iso:IN-LA
 views: [de_facto, PK, TR]
+labels:
+  de_facto: "India / Jammu and Kashmir or Ladakh: Jammu and Kashmir"
+  PK: "Pakistan: Jammu and Kashmir"
+  TR: "Pakistan: Jammu and Kashmir"
+focus: {lat: 33.9, lon: 76.0, zoom: 6}
 proposed: 2026-12-15
 approved: null
 approved_by: null
@@ -38,12 +43,11 @@ Manavadar` area, which the same views give to Pakistan, is decided here too.)
 ## Options considered
 
 Name of the area:
-1. **"Jammu and Kashmir"** in every view (proposed for the default and for every view but PK):
-   the name of the former princely state that the dispute is about, and of the Indian union
-   territory.
+1. **"Jammu and Kashmir"** in every view (chosen at G1): the name of the former princely state
+   that the dispute is about, and of the Indian union territory.
 2. **Under PK, "Indian Illegally Occupied Jammu and Kashmir"**: the term Pakistan's government
-   uses officially, the mirror of India's "Pakistan-occupied Kashmir" under IN
-   ([0009](0009-azad-kashmir.md)).
+   uses officially. Rejected at G1: "illegally occupied" is a characterising term, which no view
+   shows ([0001](0001-default-english-labels.md) rule 7).
 3. **"Indian-administered Kashmir"**: the neutral descriptor of international media; no view's
    government uses it.
 
@@ -67,22 +71,25 @@ Admin-1 under PK and TR:
 ## Rule chosen
 
 [0001](0001-default-english-labels.md) rules 4 and 7: an area's own name by default; a view's
-government's official name under that view.
+government's official geographic name under that view, never a characterising term;
+[0043](0043-default-assignment-of-disputed-areas.md): stable de facto control (the Line of Control
+has held since 1972), so de facto India.
 
 ## Rationale
 
 Under the views that give India the area (every view but PK and TR) there is nothing to rename.
-Under PK, the existing register already applies the IN view's official term to Pakistan-held
-Kashmir ("Pakistan-occupied Kashmir", `VIEW_AREA_NAMES`); symmetry requires the same treatment in
-the other direction, or neither. Proposed: both, since view names are each government's own
-terms and are shown only to callers who ask for that view.
+Under PK, Pakistan's official term "Indian Illegally Occupied Jammu and Kashmir" characterises the
+other side's presence rather than naming the place. The maintainer ruled at G1 (answer 3) that no
+view shows such a term, in either direction: India's "Pakistan-occupied Kashmir" is removed from
+the IN view ([0009](0009-azad-kashmir.md)) and no PK-view term is added here. "Jammu and Kashmir"
+is shown under every view.
 
 ## Per-view answers
 
 | View | Country | Admin-1 | Name shown | `disputed` |
 |---|---|---|---|---|
 | `de_facto` | India | Jammu and Kashmir / Ladakh | Jammu and Kashmir | set ([0003](0003-disputed-flag.md)) |
-| `PK` | Pakistan | none | Indian Illegally Occupied Jammu and Kashmir | set |
+| `PK` | Pakistan | none | Jammu and Kashmir | set |
 | `TR` | Pakistan | none | Jammu and Kashmir | set |
 
 Junagadh and Manavadar: India / Gujarat by default and in every view but PK and TR (Pakistan, no
@@ -90,6 +97,4 @@ admin-1, name "Junagadh and Manavadar"); `disputed` set.
 
 ## Open questions
 
-- Use Pakistan's official term under PK (option 2, proposed for symmetry with 0009), or keep the
-  neutral "Jammu and Kashmir" under every view, and then also drop "Pakistan-occupied Kashmir"
-  under IN? The two should be decided together.
+- None. (Settled at G1 with 0009: neutral names in every view, no characterising terms.)

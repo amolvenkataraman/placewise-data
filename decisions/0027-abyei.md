@@ -6,7 +6,12 @@ places:
   - area:Abyei
   - iso:SD
   - iso:SS
-views: [de_facto, "*"]
+views: [de_facto, RU, US]
+labels:
+  de_facto: "Sudan: Abyei"
+  RU: "Sudan: Abyei"
+  US: "Sudan: Abyei (B13 falls back to de facto)"
+focus: {lat: 9.6, lon: 28.4, zoom: 8}
 proposed: 2026-12-15
 approved: null
 approved_by: null
@@ -32,9 +37,11 @@ What does the Abyei Area, between Sudan and South Sudan and under a UN interim f
 
 ## Options considered
 
-1. **Sudan, flagged** (current country, with the flag added by [0003](0003-disputed-flag.md)).
-2. **No country, flagged** (proposed): Natural Earth's own answer in 29 of 31 views is "neither"
-   (`B13`), the area has a special status and is under a UN interim force (UNISFA); answering Sudan de facto picks a side.
+1. **Sudan, flagged** (current country, with the flag added by [0003](0003-disputed-flag.md);
+   chosen under [0043](0043-default-assignment-of-disputed-areas.md)'s rule).
+2. **No country, flagged** (the first G1 draft): Natural Earth's own answer in 29 of 31 views is
+   "neither" (`B13`), the area has a special status and is under a UN interim force (UNISFA).
+   Superseded by 0043: no country is for claims that cannot be ordered, and these can.
 3. **South Sudan**: no Natural Earth view says so.
 
 ## Sources
@@ -47,27 +54,42 @@ What does the Abyei Area, between Sudan and South Sudan and under a UN interim f
   https://documents.un.org/api/symbol/access?s=S/RES/1990(2011)&l=en&t=pdf (retrieved
   2026-12-15): "Decides to establish, for a period of 6 months, the United Nations Interim Security
   Force for Abyei (UNISFA)".
+- UN General Assembly resolution 65/308, *Admission of the Republic of South Sudan to membership in
+  the United Nations* (14 July 2011),
+  https://documents.un.org/api/symbol/access?s=A/RES/65/308&l=en&t=pdf (retrieved 2026-12-15,
+  SHA-256 `c807206a68443e17d65cfc95fc997873d044a097a0e33901e98e3967bbcfc7b9`).
+- Maintainer's answers to gate G1 (2026-12-15), answer 5.
 
 ## Rule chosen
 
-Natural Earth's views read literally where they name an "indeterminate" unit for an area with a
-special international status; [0003](0003-disputed-flag.md).
+[0043](0043-default-assignment-of-disputed-areas.md): the dispute is fragile (an interim status
+under a UN force, no agreed administration), so de facto leans to the longer claim, Sudan's.
+Natural Earth's `B13` views fall back to de facto, as the Golan's `B16` does
+([0018](0018-golan-heights.md)); [0003](0003-disputed-flag.md) flags the area.
 
 ## Rationale
 
-Unlike the Golan's `B16` ([0018](0018-golan-heights.md)), where one state clearly administers the
-ground, Abyei's administration is itself the dispute, and Natural Earth's de facto `SDN` is the
-weakest of its de facto calls. No country with the area named and both claimants listed is the
-least partisan answer; RU and CN, which Natural Earth gives Sudan, answer Sudan.
+Abyei's administration is itself the dispute: the Abyei Protocol's joint administration was never
+formed, UNISFA has kept the area since 2011, and the facts on the ground since 2022 are not in any
+source cited here. That makes it a fragile dispute under 0043, which leans to the longer claim and
+not to who is present. Sudan has claimed the area as part of the state since independence in 1956
+(it was attached to Kordofan in 1905); South Sudan's claim is a state's
+claim from its independence on 9 July 2011 (admitted to the UN on 14 July 2011). The first G1
+draft answered no country; under 0043 no country is reserved for claims the sources cannot order,
+and here they can. Natural Earth's de facto column (`SDN`) agrees; its `B13` views fall back to de
+facto, as `B16` does for the Golan. The flag lists both claimants.
 
 ## Per-view answers
 
 | View | Country | Admin-1 | Name shown | `disputed` |
 |---|---|---|---|---|
-| `de_facto` and the 29 `B13` views | none | none | Abyei | set (claimants Sudan, South Sudan) |
-| `RU`, `CN` | Sudan | none ([0002](0002-views-and-admin1-under-a-view.md): South Kordufan is not Abyei's unit) | Abyei | set |
+| `de_facto`, every view | Sudan | none (South Kordufan is not Abyei's unit: the area has a special administrative status) | Abyei | set (claimants Sudan, South Sudan) |
 
 ## Open questions
 
-- No country de facto (proposed) or Sudan, as Natural Earth's de facto column says? This is the
-  entry I am least sure of: the facts on the ground since 2022 are not in any source cited here.
+- Changed by [0043](0043-default-assignment-of-disputed-areas.md)'s rule (no country → Sudan), so
+  listed under "Needs a closer look". The longer-claim reading can be argued the other way: the
+  Ngok Dinka area was administered with Bahr el Ghazal (now South Sudan) before 1905. Sudan
+  (proposed, the state's claim since 1956), or keep no country?
+- The `B13` views: fall back to de facto (proposed, as the Golan's `B16`), or answer no country as
+  Natural Earth's column literally says?

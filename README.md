@@ -18,6 +18,8 @@ Beside the datasets, [`research/`](research/) holds the written record of every 
 packs are built from (`research/sources/<id>.md`: what it is, its terms quoted with links,
 coverage, quirks, the hashes of what was archived) and an analysis of every licence in use
 (`research/licences/<id>.md`), which placewise's licence gate relies on. No raw data is kept here.
+[`coverage/`](coverage/) holds the coverage reports computed for each release and the by-hand
+coverage matrix (see "Coverage" below).
 
 [`decisions/`](decisions/) is the decision register: one written record per contested call (a
 disputed area's country or subdivision under each worldview, a contested name, a choice between
@@ -172,6 +174,58 @@ and `lock`. A new source also needs its `research/sources/<id>.md`, and a new li
 4. `uv run python -m packbuild.sources check` must print no problems: every licence in use has an
    accepted analysis whose family the gate agrees with, every source has a record, and every
    locked hash is in its record.
+
+## Coverage
+
+[`coverage/`](coverage/) records how much of the world the packs cover, and how well, two ways:
+
+| File | What it is |
+|---|---|
+| `coverage/computed/<data version>.json` | Every number placewise's `python -m packbuild.coverage` measures on a release's packs. Written by the tool, never by hand |
+| `coverage/computed/<data version>.md` | The same report's generated summary: world shares per key, the largest gaps, feature counts, reference agreement, worldviews |
+| `coverage/manual.csv` | The by-hand matrix: one row per ISO 3166-1 country x layer x admin level x language x worldview, with a status, the pack layers that cover it and notes |
+
+**Reading the computed report.** The world is cut into 2 x 2 km cells of the GHSL population grid
+(GHS-POP 2020, source `ghsl-pop`); a cell's people and land count where its centre falls. A
+*key* is a layer, an admin level and a name language (`admin2:*`: any admin2 feature; `admin1:en`:
+one named in English; `locality:local`: one named in a local language of its country). Per
+country (ISO 3166-1 alpha-2; Natural Earth's code for units without one; `-` for cells no country
+claims) and key, the report gives:
+
+- `population_share`: the share of the country's people living where the packs answer the key;
+- `area_share.land`: the same share of its land area (`area_share.eez` is null until a maritime
+  source exists);
+- `features`: per pack layer and country, how many features have a name in a language, a
+  population, a link to their admin1 or admin2;
+- `references`: how often the engine's admin1 and country agree with the country packs' own
+  states and provinces (US, Canada, India), by people, land and cells.
+
+The formulas are in placewise's `packbuild/coverage/metrics.py`; none is the headline yet. De facto
+is reported in full; every other worldview lists only the countries its figures change (null: the
+view gives the country no ground). Shares are null where there is nothing to divide by (Vatican
+City holds no 2 km cell centre).
+
+**Reading the manual matrix.** `status` is `none`, `partial`, `good` or `verified`; `source` lists
+the pack layers with features there; `notes` say why a level is missing. Rows were seeded from
+the 2026.11.1 report (good from 90% of the people) and say `seeded, unreviewed` in `review`; a
+reviewer who checks a row sets `review` to their name and date (and may set `verified`), and
+re-seeding (`--seed-manual`) keeps every row a reviewer has touched.
+
+**2026.11.1** ([summary](coverage/computed/2026.11.1.md)): of 7.84 billion people,
+
+| Key | People | Land |
+|---|---|---|
+| country (`admin0:*`) | 100.0% | 99.9% |
+| state or province (`admin1:*`) | 100.0% | 99.9% |
+| county or district (`admin2:*`, US, Canada and India only) | 22.5% | 16.2% |
+| municipality (`admin3:*`, Canada only) | 0.5% | 7.1% |
+| locality (`locality:*`) | 95.2% | 41.3% |
+| postcode (`postal:*`) | 68.0% | 40.6% |
+| state name in a local language (`admin1:local`) | 54.0% | 49.2% |
+
+Names are English today, so `local` counts only where English is a local language. The engine's
+admin1 agrees with the Census states on 99.8% of the US's people, StatCan's provinces on 99.9% of
+Canada's and the LGD/PIN states on 99.1% of India's.
 
 ## Licences
 

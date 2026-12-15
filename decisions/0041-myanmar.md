@@ -5,6 +5,9 @@ status: proposed
 places:
   - iso:MM
 views: [de_facto]
+labels:
+  de_facto: "Myanmar"
+focus: {lat: 21.0, lon: 96.0, zoom: 5}
 proposed: 2026-12-15
 approved: null
 approved_by: null
@@ -58,4 +61,6 @@ What is `iso:MM`'s default English label: Myanmar, Burma, or CLDR's "Myanmar (Bu
 
 ## Open questions
 
-- US view "Burma" (not proposed)? If yes, rule 7 of 0001 needs widening.
+- US view "Burma" (not proposed)? G1 answer 3 lets a view use its government's official
+  geographic name, but its examples are all places that government contests or renamed, and 0001
+  rule 7 keeps that limit; "Burma" would widen it to a country the US neither contests nor renamed.

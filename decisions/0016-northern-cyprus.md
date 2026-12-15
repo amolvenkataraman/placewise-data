@@ -7,7 +7,12 @@ places:
   - area:N. Cyprus
   - area:Cyprus U.N. Buffer Zone
   - iso:CY
-views: [de_facto, TR, "*"]
+views: [de_facto, TR, GB]
+labels:
+  de_facto: "Northern Cyprus / Northern Cyprus: Northern Cyprus"
+  TR: "Northern Cyprus / Northern Cyprus: Northern Cyprus"
+  GB: "Cyprus: Northern Cyprus"
+focus: {lat: 35.2, lon: 33.5, zoom: 8}
 proposed: 2026-12-15
 approved: null
 approved_by: null
@@ -61,6 +66,9 @@ default and per view, and what about the UN buffer zone (the Green Line)?
 
 [0001](0001-default-english-labels.md) rule 2b (a unit with no CLDR code gets a curated name) and
 rule 4 (a geographic descriptor where the formal name is itself a claim).
+
+[0043](0043-default-assignment-of-disputed-areas.md): stable de facto control (the north's
+administration since 1974), so de facto Northern Cyprus. Outcome unchanged.
 
 ## Rationale
 

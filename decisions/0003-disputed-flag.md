@@ -18,7 +18,12 @@ places:
   - area:West of Essequibo River
   - area:Halayib Triangle
   - area:Abyei
-views: ["*"]
+views: [de_facto, CN, IN]
+labels:
+  de_facto: "every disputed area flagged, whoever holds it"
+  CN: "Arunachal Pradesh: China / Tibet, flagged (was unflagged)"
+  IN: "Arunachal Pradesh: India / Arunachal Pradesh, flagged"
+focus: {lat: 28, lon: 85, zoom: 4}
 proposed: 2026-12-15
 approved: null
 approved_by: null
@@ -59,7 +64,7 @@ view gives to the same country carries no flag.
 1. **Keep both exemptions**: India-held areas are never flagged, nor are areas no view moves.
    Asymmetric: Pakistan- and China-held parts of the same Kashmir dispute are flagged, India-held
    parts are not.
-2. **Flag every Natural Earth disputed area, in every view** (proposed). `disputed.claimants` lists
+2. **Flag every Natural Earth disputed area, in every view** (chosen at G1). `disputed.claimants` lists
    the claimants Natural Earth's `NOTE_BRK` names even where no view column differs ("Admin. by
    Guyana; Claimed by Venezuela"), and `administered_by` the de facto holder.
 3. **Flag only when the applied view's answer differs from de facto**: hides the dispute from
@@ -89,8 +94,9 @@ administrator. The holder does not matter. `UNFLAGGED_HOLDERS` is retired.
 The flag is a fact about the ground ("someone contests this"), not a judgement on who is right; a
 neutral library reports it the same way for every holder. Flagging India-held Kashmir does not
 change India's answer: under the `IN` view and de facto the country and admin-1 stay India and
-Ladakh / Jammu and Kashmir / Arunachal Pradesh. The current exemption is recorded as "owner policy"
-with an open question; this entry asks for it to be settled.
+Ladakh / Jammu and Kashmir / Arunachal Pradesh. The exemption was recorded as "owner policy" with
+an open question; the maintainer settled it at gate G1 (2026-12-15, answer 2: "Flag every
+disputed area regardless of holder"), retiring the India exception and `UNFLAGGED_HOLDERS`.
 
 ## Per-view answers
 
@@ -100,5 +106,5 @@ with an open question; this entry asks for it to be settled.
 
 ## Open questions
 
-- Retire `UNFLAGGED_HOLDERS` (proposed), or keep it as a deliberate exception? If kept, it should
-  at least not apply under a view that moves the area (Itanagar under `CN` today: China, unflagged).
+- None. (Settled at G1: `UNFLAGGED_HOLDERS` is retired; placewise drops the table when the
+  worldview tables move to data, amolvenkataraman/placewise-data#8.)

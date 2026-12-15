@@ -11,7 +11,13 @@ places:
   - iso:CN-HI
   - iso:VN-34
   - iso:VN-DN
-views: [de_facto, CN, TW, VN]
+views: [de_facto, CN, VN, TW]
+labels:
+  de_facto: "Spratlys: no country; Paracels: China / Hainan; Scarborough: China / Hainan"
+  CN: "China / Hainan: Nansha Islands, Xisha Islands, Huangyan Island"
+  VN: "Vietnam / Khánh Hòa, Da Nang: Truong Sa Islands, Hoang Sa Islands"
+  TW: "Taiwan / Kaohsiung: Nansha Islands, Xisha Islands"
+focus: {lat: 13.0, lon: 114.0, zoom: 5}
 proposed: 2026-12-15
 approved: null
 approved_by: null
@@ -47,7 +53,10 @@ called? Natural Earth draws two of them as pseudo-countries, and one with a wron
 
 1. **Spratlys and Scarborough: no country, flagged; Paracels: China (administrator), flagged;
    claimant views as Natural Earth; English exonyms by default, each claimant's name under its
-   view** (proposed).
+   view** (the first G1 draft).
+1a. **As option 1, but Scarborough: China / Hainan, flagged** (proposed under
+   [0043](0043-default-assignment-of-disputed-areas.md)): China has controlled the shoal since 2012
+   without change, so the dispute is stable and de facto answers the controller.
 2. **Keep Natural Earth's pseudo-countries** (fixing only "Wake Island"): `Result.country` would
    name a reef as if it were a state.
 3. **Spratlys per feature**: each occupied feature answers its occupant (Vietnam, China, the
@@ -75,7 +84,10 @@ called? Natural Earth draws two of them as pseudo-countries, and one with a wron
 ## Rule chosen
 
 [0001](0001-default-english-labels.md) rule 2b (Natural Earth pseudo-units get a curated answer)
-and 2c (fix the "Wake Island" error); de facto where one state holds the whole group; the
+and 2c (fix the "Wake Island" error); [0043](0043-default-assignment-of-disputed-areas.md): stable
+de facto control where one state holds the whole group (Paracels, China since 1974; Scarborough,
+China since 2012), and no country where control is divided and the claims cannot be ordered
+(Spratlys); the
 administrator's or the international English name by default and the claimant's under its view,
 as [0029](0029-senkaku-diaoyu.md).
 
@@ -85,8 +97,13 @@ No single state holds the Spratlys (features are held by several claimants), so 
 country answer at this resolution is none, with every claimant listed; the Paracels are held
 entirely by China, so de facto is China. Scarborough Shoal is controlled by China in practice but
 claimed by the Philippines and Taiwan, and the 2016 arbitral award found against China's claim to
-historic rights; with no Philippine view in Natural Earth, placewise answers no country and flags it
-with all three claimants. "Spratly Islands", "Paracel Islands" and "Scarborough Shoal" are the
+historic rights. The first G1 draft answered no country for it; under 0043's rule (G1 answer 5) a
+stable de facto control is answered whoever's title is contested, as for Crimea, so de facto is
+China / Hainan (the PRC administers its claim through Sansha, a prefecture-level city of Hainan),
+flagged with all three claimants. Were the dispute judged fragile instead (the Philippines contests
+access at sea), the longer claim would not clearly differ: the PRC's and ROC's claims date from
+1947 or earlier, the Philippines' formal claim from later, though it cites older Spanish-era
+maps. "Spratly Islands", "Paracel Islands" and "Scarborough Shoal" are the
 international English names, not any claimant's; under the CN, VN and TW views each government's
 own name is shown, with the admin-1 each places the group in.
 
@@ -96,18 +113,21 @@ own name is shown, with the admin-1 each places the group in.
 |---|---|---|---|---|
 | `de_facto`, Spratlys | none | none | Spratly Islands | set |
 | `de_facto`, Paracels | China | Hainan (`iso:CN-HI`) | Paracel Islands | set |
-| `de_facto`, Scarborough | none | none | Scarborough Shoal | set |
+| `de_facto`, Scarborough | China | Hainan (`iso:CN-HI`) | Scarborough Shoal | set |
 | `CN` | China (all three) | Hainan | Nansha Islands / Xisha Islands / Huangyan Island | set |
 | `VN` | Vietnam (Spratlys, Paracels) | Khánh Hòa (`iso:VN-34`) / Da Nang (`iso:VN-DN`) | Truong Sa Islands / Hoang Sa Islands | set |
 | `TW` | Taiwan (Spratlys, Paracels) | Kaohsiung (`iso:TW-KHH`) | Nansha Islands / Xisha Islands | set |
 
-Scarborough under VN and TW: as `de_facto` except that TW lists itself as claimant.
+Scarborough under VN and TW: as `de_facto` (China / Hainan) except that TW lists itself as
+claimant.
 
 ## Open questions
 
 - Paracels de facto China (proposed) vs Natural Earth's 28 views' "indeterminate" `PFA`?
-- Scarborough: no country (proposed) or China, which controls access to the shoal in practice?
+- Scarborough: changed by [0043](0043-default-assignment-of-disputed-areas.md)'s rule (no country
+  → China / Hainan), so listed under "Needs a closer look". China (proposed) or no country?
+- Scarborough under TW: Natural Earth moves nothing, so TW answers China; acceptable, or none?
 - A `PH` names-and-assignment view (curated, no Natural Earth column) for the Kalayaan Island Group
   and Bajo de Masinloc? Not proposed for 0.3.0.
-- CN view Scarborough as China: Natural Earth's CN column does not move `SCR`; this is an
-  addition by the register, to approve explicitly.
+- CN view Scarborough as China: now the same as de facto, so no addition by the register is needed
+  (only the name "Huangyan Island" differs).

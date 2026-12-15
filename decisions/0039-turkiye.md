@@ -5,6 +5,9 @@ status: proposed
 places:
   - iso:TR
 views: [de_facto]
+labels:
+  de_facto: "Türkiye"
+focus: {lat: 39.0, lon: 35.2, zoom: 5}
 proposed: 2026-12-15
 approved: null
 approved_by: null
