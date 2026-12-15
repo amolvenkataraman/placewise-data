@@ -6,6 +6,13 @@ places:
   - area:Ilemi Triangle
   - iso:KE-43
 views: [de_facto, RU, ES, CN, TW]
+labels:
+  de_facto: "Kenya / Turkana: Ilemi Triangle"
+  RU: "South Sudan: Ilemi Triangle"
+  ES: "South Sudan: Ilemi Triangle"
+  CN: "South Sudan: Ilemi Triangle"
+  TW: "South Sudan: Ilemi Triangle"
+focus: {lat: 4.9, lon: 35.4, zoom: 8}
 proposed: 2026-12-15
 approved: null
 approved_by: null
@@ -56,6 +63,9 @@ per view? Natural Earth has two overlapping polygons for it.
 De facto; Natural Earth's views; [0002](0002-views-and-admin1-under-a-view.md);
 [0001](0001-default-english-labels.md) rule 3 (Kenya's counties since 2013 replace Natural Earth's
 former provinces where a source exists).
+
+[0043](0043-default-assignment-of-disputed-areas.md): stable de facto control (Kenyan
+administration), so de facto Kenya. Outcome unchanged.
 
 ## Rationale
 

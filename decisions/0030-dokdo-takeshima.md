@@ -7,6 +7,11 @@ places:
   - iso:KR-47
   - iso:JP-32
 views: [de_facto, JP, KO]
+labels:
+  de_facto: "South Korea / North Gyeongsang: Dokdo"
+  JP: "Japan / Shimane: Takeshima"
+  KO: "South Korea / North Gyeongsang: Dokdo"
+focus: {lat: 37.24, lon: 131.87, zoom: 12}
 proposed: 2026-12-15
 approved: null
 approved_by: null
@@ -35,7 +40,7 @@ view, and which admin-1?
 
 ## Options considered
 
-1. **The administrator's name by default, the claimant's under its view** (proposed): "Dokdo"; JP
+1. **The administrator's name by default, the claimant's under its view** (chosen at G1): "Dokdo"; JP
    "Takeshima". As [0029](0029-senkaku-diaoyu.md).
 2. **"Liancourt Rocks"** by default: the third-party English name (Natural Earth's `NAME_EN`),
    neutral between the two.
@@ -58,7 +63,8 @@ view, and which admin-1?
 ## Rule chosen
 
 As [0029](0029-senkaku-diaoyu.md): the administrator's name by default; each claimant's name under
-its view.
+its view (G1 answer 4, which names "Dokdo"). [0043](0043-default-assignment-of-disputed-areas.md):
+stable de facto control (Korean administration since 1954), so de facto South Korea.
 
 ## Rationale
 
@@ -78,4 +84,4 @@ claims the islets from: North Gyeongsang (Ulleung County) and Shimane (Oki).
 
 ## Open questions
 
-- "Dokdo" (proposed) or the neutral "Liancourt Rocks" by default? Decide with 0029.
+- None. (Settled at G1: "Dokdo" by default; "Liancourt Rocks" stays an alias.)

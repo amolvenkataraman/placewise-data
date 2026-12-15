@@ -11,7 +11,13 @@ places:
   - area:No Man's Land (Fort Latrun)
   - area:Mount Scopus
   - area:Israel
-views: [de_facto, PK, PS, SA, ID, BD]
+views: [de_facto, PS, PK, IL]
+labels:
+  de_facto: "West Bank, Gaza: Palestine; East Jerusalem: Israel / Jerusalem District"
+  PS: "West Bank, Gaza, East Jerusalem: Palestine"
+  PK: "Palestine, including Natural Earth's area \"Israel\""
+  IL: "West Bank, Gaza: Palestine; East Jerusalem: Israel / Jerusalem District"
+focus: {lat: 31.9, lon: 35.0, zoom: 7}
 proposed: 2026-12-15
 approved: null
 approved_by: null
@@ -67,6 +73,11 @@ name is [0020](0020-palestine-name.md).)
 De facto as Natural Earth draws it; Natural Earth's views; [0002](0002-views-and-admin1-under-a-view.md);
 [0003](0003-disputed-flag.md) (West Bank and Gaza are Natural Earth disputed areas, so they are
 flagged).
+
+[0043](0043-default-assignment-of-disputed-areas.md): the West Bank and East Jerusalem are stable
+(the 1967 line of control; Palestinian administration of Areas A and B since the 1990s); Gaza is
+fragile since 2023, and Palestine is the only claimant of sovereignty there, so the longer claim
+gives Palestine too. Outcome unchanged.
 
 ## Rationale
 

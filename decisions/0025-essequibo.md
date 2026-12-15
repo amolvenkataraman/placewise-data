@@ -6,6 +6,9 @@ places:
   - area:West of Essequibo River
   - iso:GY
 views: [de_facto]
+labels:
+  de_facto: "Guyana / the region: Essequibo"
+focus: {lat: 6.0, lon: -59.5, zoom: 6}
 proposed: 2026-12-15
 approved: null
 approved_by: null
@@ -55,6 +58,10 @@ answer, and what is it called?
 
 De facto; [0003](0003-disputed-flag.md); [0001](0001-default-english-labels.md) rule 4 (the area's
 geographic name, not a claimant's state name).
+
+[0043](0043-default-assignment-of-disputed-areas.md): stable de facto control (Guyana's
+administration; Venezuela's 2023 referendum did not change control), so de facto Guyana. Outcome
+unchanged.
 
 ## Rationale
 

@@ -7,7 +7,13 @@ places:
   - area:W. Sahara
   - iso:MA-15
   - iso:MA-16
-views: [de_facto, US, FR, IN, PS, SA, MA, TR, ID, PL, NL, "*"]
+views: [de_facto, MA, US, ES]
+labels:
+  de_facto: "west of the berm Morocco / the region, east Western Sahara: Western Sahara"
+  MA: "Morocco: Western Sahara"
+  US: "Morocco: Western Sahara (corrected per Proclamation 10126)"
+  ES: "Western Sahara: Western Sahara"
+focus: {lat: 24.5, lon: -13.0, zoom: 5}
 proposed: 2026-12-15
 approved: null
 approved_by: null
@@ -74,6 +80,11 @@ berm, the Polisario-administered east) answer by default and per view?
 De facto; views from Natural Earth, corrected where a view contradicts the government's own
 published act ([0015](0015-kosovo.md)); [0002](0002-views-and-admin1-under-a-view.md) for the
 admin-1.
+
+[0043](0043-default-assignment-of-disputed-areas.md): stable de facto control (the berm has not
+moved since the 1991 ceasefire, though the Polisario Front declared the ceasefire over in 2020), so
+de facto Morocco west of the berm and Western Sahara east of it. Outcome unchanged; the nearest case
+to the stable/fragile line after Scarborough (see 0043's open question).
 
 ## Rationale
 

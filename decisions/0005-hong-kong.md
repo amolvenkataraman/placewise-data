@@ -6,6 +6,10 @@ places:
   - iso:HK
   - iso:CN-HK
 views: [de_facto, CN]
+labels:
+  de_facto: "Hong Kong / the district"
+  CN: "China / Hong Kong"
+focus: {lat: 22.35, lon: 114.15, zoom: 9}
 proposed: 2026-12-15
 approved: null
 approved_by: null

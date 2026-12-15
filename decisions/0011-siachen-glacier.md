@@ -7,7 +7,13 @@ places:
   - area:Siachen Glacier
   - iso:IN-LA
   - iso:PK-GB
-views: [de_facto, US, IN, PK, TR, CN]
+views: [de_facto, PK, TR, US]
+labels:
+  de_facto: "India / Ladakh: Siachen Glacier"
+  PK: "Pakistan / Gilgit-Baltistan: Siachen Glacier"
+  TR: "Pakistan / Gilgit-Baltistan: Siachen Glacier"
+  US: "India / Ladakh: Siachen Glacier"
+focus: {lat: 35.4, lon: 77.1, zoom: 8}
 proposed: 2026-12-15
 approved: null
 approved_by: null
@@ -61,6 +67,9 @@ default and per view? This entry records the existing `DE_FACTO_UNITS` and `VIEW
 Where Natural Earth leaves a unit with no de facto country, de facto is the country that holds the
 ground, and a view that agrees with that country answers the same admin-1 as de facto
 ([0002](0002-views-and-admin1-under-a-view.md)).
+
+[0043](0043-default-assignment-of-disputed-areas.md): stable de facto control (Indian control of the
+glacier since 1984), which is the "who holds the ground" restatement above. Outcome unchanged.
 
 ## Rationale
 

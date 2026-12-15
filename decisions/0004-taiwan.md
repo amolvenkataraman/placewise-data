@@ -8,7 +8,12 @@ places:
   - iso:TW-KIN
   - iso:TW-LIE
   - iso:CN-FJ
-views: [de_facto, CN, RU, NP, PK, EG, MA, ID, BD]
+views: [de_facto, CN, RU]
+labels:
+  de_facto: "Taiwan"
+  CN: "China / Taiwan; Kinmen, Matsu: China / Fujian"
+  RU: "China / Taiwan; Kinmen, Matsu: China / Fujian"
+focus: {lat: 24.0, lon: 120.0, zoom: 6}
 proposed: 2026-12-15
 approved: null
 approved_by: null
@@ -83,6 +88,9 @@ Kinmen and Matsu, under the CN view:
 
 [0001](0001-default-english-labels.md) rule 1 (CLDR `en`), with the locked worldview policy (Hong
 Kong, Macao and Taiwan are separate countries by default; the CN view merges them).
+
+[0043](0043-default-assignment-of-disputed-areas.md): stable de facto control (the ROC has
+administered Taiwan since 1949, Kinmen and Matsu included), so de facto Taiwan. Outcome unchanged.
 
 ## Rationale
 

@@ -6,7 +6,11 @@ places:
   - area:Near Om Parvat
   - iso:IN-UT
   - iso:NP-P7
-views: [de_facto, NP, GB]
+views: [de_facto, NP]
+labels:
+  de_facto: "India / Uttarakhand: Kalapani"
+  NP: "Nepal / Sudurpashchim: Kalapani"
+focus: {lat: 30.2, lon: 80.9, zoom: 9}
 proposed: 2026-12-15
 approved: null
 approved_by: null
@@ -65,6 +69,9 @@ NP-view admin-1:
 
 De facto; Natural Earth's views; [0001](0001-default-english-labels.md) rule 4 for the area's name,
 rule 2c (CLDR out of date) for the Nepali province's name.
+
+[0043](0043-default-assignment-of-disputed-areas.md): stable de facto control (Indian
+administration; Nepal's 2020 map did not change control), so de facto India. Outcome unchanged.
 
 ## Rationale
 

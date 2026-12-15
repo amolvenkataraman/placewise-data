@@ -5,6 +5,10 @@ status: proposed
 places:
   - water:Lake Ontario
 views: [de_facto, US]
+labels:
+  de_facto: "Lake Ontario"
+  US: "Lake America"
+focus: {lat: 43.7, lon: -77.9, zoom: 7}
 proposed: 2026-12-15
 approved: null
 approved_by: null
@@ -31,7 +35,7 @@ are a Sandbox quick-link and the case is the same as [0035](0035-gulf-of-mexico.
 
 ## Options considered
 
-1. **"Lake Ontario" by default, "Lake America" under the US view** (proposed), as for the Gulf.
+1. **"Lake Ontario" by default, "Lake America" under the US view** (chosen at G1), as for the Gulf.
 2. **Dual name by default**, "Lake Ontario (Lake America)".
 3. **US view renames only the US side of the boundary**: the order names "the body of water
    currently named as Lake Ontario", i.e. the whole lake.
@@ -56,7 +60,8 @@ are a Sandbox quick-link and the case is the same as [0035](0035-gulf-of-mexico.
 
 ## Rule chosen
 
-[0001](0001-default-english-labels.md) rule 7, as in [0035](0035-gulf-of-mexico.md).
+[0001](0001-default-english-labels.md) rules 6 and 7, as in [0035](0035-gulf-of-mexico.md). G1
+answers 3 and 4: "Lake Ontario" is single by default, "Lake America" under the US view.
 
 ## Rationale
 
@@ -75,4 +80,4 @@ Views not listed answer as `de_facto`. Both names are aliases everywhere.
 
 ## Open questions
 
-- Confirm that this entry is wanted in this batch (it was not in the brief's list).
+- None. (Settled at G1: the entry is wanted; the maintainer's answers name Lake America.)

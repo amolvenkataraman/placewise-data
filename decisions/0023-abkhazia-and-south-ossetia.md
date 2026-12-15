@@ -7,7 +7,11 @@ places:
   - area:South Ossetia
   - iso:GE-AB
   - iso:GE-SK
-views: [de_facto, RU, US, GB]
+views: [de_facto, RU]
+labels:
+  de_facto: "Georgia / Abkhazia or Shida Kartli: Abkhazia, South Ossetia"
+  RU: "Georgia / Abkhazia or Shida Kartli: Abkhazia, South Ossetia"
+focus: {lat: 42.6, lon: 43.0, zoom: 7}
 proposed: 2026-12-15
 approved: null
 approved_by: null
@@ -60,6 +64,10 @@ What do Abkhazia and South Ossetia answer by default and per view?
 ## Rule chosen
 
 Natural Earth's countries layer for the country; [0003](0003-disputed-flag.md) for the flag.
+
+[0043](0043-default-assignment-of-disputed-areas.md): stable de facto control (Abkhazia and South
+Ossetia's own administrations since 1993 and 2008); placewise has no unit for either, so the country
+falls back to the recognised claimant, Georgia, flagged. Outcome unchanged.
 
 ## Rationale
 

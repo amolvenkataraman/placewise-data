@@ -5,6 +5,11 @@ status: proposed
 places:
   - water:Sea of Japan
 views: [de_facto, JP, KO]
+labels:
+  de_facto: "Sea of Japan (East Sea)"
+  JP: "Sea of Japan"
+  KO: "East Sea"
+focus: {lat: 40.0, lon: 135.0, zoom: 4}
 proposed: 2026-12-15
 approved: null
 approved_by: null
@@ -29,7 +34,7 @@ What is the sea between Japan and the Korean Peninsula called by default and per
 ## Options considered
 
 1. **"Sea of Japan (East Sea)" by default; "Sea of Japan" under JP; "East Sea" under KO**
-   (proposed; the example the maintainer's policy gives).
+   (chosen at G1; the example the maintainer's policy gives).
 2. **"Sea of Japan" alone**: IHO S-23 (1953), the US BGN, Japan's position.
 3. **"East Sea / Sea of Japan"** or **"Sea of Japan / East Sea"** with a slash: the concurrent-use
    form Korea advocates; same content as option 1, different typography.
@@ -60,8 +65,10 @@ What is the sea between Japan and the Korean Peninsula called by default and per
 
 ## Rule chosen
 
-[0001](0001-default-english-labels.md) rule 6: a dual name for a contested water body, the most
-widely used English name first; each view's government's name alone under its view.
+[0001](0001-default-english-labels.md) rule 6: a dual name for a water body whose coastal states
+have long disagreed on its name, the most widely used English name first; each view's
+government's name alone under its view. G1 answer 4: "Sea of Japan (East Sea)" is dual by
+default.
 
 ## Rationale
 
@@ -83,4 +90,5 @@ Views not listed answer as `de_facto`. Both names are aliases everywhere.
 
 ## Open questions
 
-- Parentheses (proposed, as the policy's example) or a slash?
+- None. (Settled at G1: dual by default, written with parentheses as the maintainer's answer
+  writes it.)

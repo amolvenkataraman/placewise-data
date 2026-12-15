@@ -10,7 +10,12 @@ places:
   - area:Bara Hotii Valleys
   - iso:IN-AR
   - iso:CN-XZ
-views: [de_facto, CN, TW, RU, US, GB, IL, PK, TR]
+views: [de_facto, CN, TW]
+labels:
+  de_facto: "India / Arunachal Pradesh: Arunachal Pradesh"
+  CN: "China / Tibet: Zangnan"
+  TW: "Taiwan: Arunachal Pradesh"
+focus: {lat: 28.0, lon: 94.0, zoom: 6}
 proposed: 2026-12-15
 approved: null
 approved_by: null
@@ -45,11 +50,12 @@ Arunachal called under the CN view?
 ## Options considered
 
 CN-view name of Arunachal:
-1. **"Zangnan"** (proposed): the name the PRC government uses (藏南, "South Tibet").
+1. **"Zangnan"** (chosen at G1): the name the PRC government uses (藏南, "South Tibet").
 2. **"South Tibet"**: the English gloss of Zangnan, used in Chinese state media.
-3. **"Arunachal Pradesh"** under every view: neutral by default, but ignores a name one view's
-   government officially uses for an area it claims, unlike the IN view's "Pakistan-occupied
-   Kashmir" ([0009](0009-azad-kashmir.md)).
+3. **"Arunachal Pradesh"** under every view: neutral by default, but ignores a geographic name one
+   view's government officially uses for an area it claims. ("Zangnan" names the place; it is not
+   a characterising term like the "Pakistan-occupied Kashmir" removed from the IN view in
+   [0009](0009-azad-kashmir.md).)
 
 ## Sources
 
@@ -71,14 +77,17 @@ CN-view name of Arunachal:
 
 ## Rule chosen
 
-De facto; Natural Earth's views; [0001](0001-default-english-labels.md) rule 7 (a view's
-government's official name under that view); [0002](0002-views-and-admin1-under-a-view.md) for the
+[0043](0043-default-assignment-of-disputed-areas.md) (stable de facto control: India has
+administered the area since before 1962); Natural Earth's views; [0001](0001-default-english-labels.md)
+rule 7 (a view's government's official geographic name under that view, G1 answer 3, which names
+"Zangnan" as its example); [0002](0002-views-and-admin1-under-a-view.md) for the
 admin-1.
 
 ## Rationale
 
 India administers the area; the CN view answers China and the PRC's own name for it, with the PRC
-admin-1 that claims it (the Tibet Autonomous Region), as the IN view does for Kashmir. The smaller
+admin-1 that claims it (the Tibet Autonomous Region), as the IN view does for Kashmir's
+assignment. The smaller
 areas follow Natural Earth's columns; the US, GB and IL columns giving Demchok to China are
 Natural Earth's, kept as is (no contrary source was checked).
 
@@ -96,5 +105,5 @@ that move them; names unchanged; `disputed` set.
 
 ## Open questions
 
-- CN-view label "Zangnan" (proposed) or "South Tibet"?
+- CN-view label: settled at G1 ("Zangnan").
 - Demchok under US, GB and IL (Natural Earth: China): keep Natural Earth's columns (proposed)?

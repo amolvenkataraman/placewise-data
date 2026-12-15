@@ -7,6 +7,12 @@ places:
   - iso:PK-GB
   - iso:IN-LA
 views: [de_facto, IN, RU, NP]
+labels:
+  de_facto: "Pakistan / Gilgit-Baltistan: Gilgit-Baltistan"
+  IN: "India / Ladakh: Gilgit-Baltistan"
+  RU: "India / Ladakh: Gilgit-Baltistan"
+  NP: "India / Ladakh: Gilgit-Baltistan"
+focus: {lat: 35.8, lon: 74.6, zoom: 6}
 proposed: 2026-12-15
 approved: null
 approved_by: null
@@ -60,6 +66,9 @@ is its admin-1 called? Records the existing `VIEW_ADMIN1["IN"]` row.
 [0001](0001-default-english-labels.md) rule 3 (CLDR `en` subdivision names) and
 [0002](0002-views-and-admin1-under-a-view.md) (a view that agrees with another answers the same
 admin-1).
+
+[0043](0043-default-assignment-of-disputed-areas.md): stable de facto control (Pakistani
+administration since 1947-48, Line of Control since 1972), so de facto Pakistan. Outcome unchanged.
 
 ## Rationale
 
