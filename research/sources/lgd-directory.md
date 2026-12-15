@@ -254,10 +254,10 @@ Inputs, six reports (newest daily CSV of the October 2026 archive; row counts of
 |---|---|---|
 | states | State Code, State Name (In English), State Name (In Local), Census 2011 Code, State or UT | 36 |
 | districts | State Code, District Code, District Name(In English), Census 2011 Code | 790 |
-| subdistricts | State Code, District Code, Sub-district Code, Sub-district Name, Census 2011 Code | not counted |
+| subdistricts | State Code, District Code, Sub-district Code, Sub-district Name, Census 2011 Code | 7,099 |
 | urban_local_bodies | State Code, Local Body Code, Local Body Name (In English), Local Body Name (In Local), Census 2011 Code | 5,050 |
-| pincode_villages | District Code, SubDistrict Code, Pincode (villages counted per PIN, district and sub-district) | not counted |
-| pincode_urban | Localbody Code, Localbody Type Name, Pincode | not counted |
+| pincode_villages | District Code, SubDistrict Code, Pincode (villages counted per PIN, district and sub-district) | 672,600 |
+| pincode_urban | Localbody Code, Localbody Type Name, Pincode | 7,307 |
 
 What ends up in the pack:
 
@@ -333,6 +333,111 @@ the gate refuses. If data.gov.in cannot be reached at all, the fallback is H plu
 - Wikidata (CC0) gives LGD codes and names for states, districts and sub-districts;
 - India Post (GODL) gives each PIN area's district;
 - `cities` and `neighbourhoods` are dropped until an accepted ULB-to-PIN source exists.
+
+### Option A: channels tried (2026-12-15)
+
+Every legitimate channel to the GODL copies was tried from the build machine (a Canadian address)
+on 2026-12-15, in this order. None gave any bytes, so nothing was archived, nothing was compared
+and the six inputs stay `publish: blocked`. No anonymising proxy, VPN or scraping service was used,
+and no identity was given to any form.
+
+1. **data.gov.in, directly and in a headless browser.** `www.data.gov.in` is served by Akamai
+   (`www.data.gov.in.edgesuite.net`). To curl it answered HTTP 503 with an edge error page
+   (reference `#102.8cf32b17...`). To headless Chromium, through placewise's new `datagovin`
+   recipe (packbuild/browser/datagovin.py), it answered HTTP 403 "Access Denied. You don't have
+   permission to access [...] on this server" (reference `#18.8cf32b17...`) for the home page,
+   the catalogue, all the resource pages tried
+   (`/resource/local-government-directory-lgd-states`, `-villages`, `-local-bodies`) and
+   `/datasets_webservices/datasets/7163843`. `data.gov.in` (164.100.61.218, .198) and
+   `api.data.gov.in` refused TCP connections on ports 80 and 443. WebFetch (another network) also
+   got HTTP 403 for the villages-with-PIN resource page. The Internet Archive's crawler got the
+   same 403 (below), so the refusal is not only of Canadian addresses. It is a refusal of the
+   network, not a human check. Nothing the recipe may do gets past it.
+2. **The OGD API (api.data.gov.in).** The host refused the connection, so no key, sample or
+   personal, could be tried. data.gov.in's sample key (prefix `579b464db66ec23bdd000001`, shown on
+   its API pages for testing, as the R package datagovindia's documentation describes) returns
+   10 records per call, so it cannot fetch a 672,600-row table. A search snippet of the
+   villages-with-PIN resource page reports "API for this resource does not exist" with a "Request
+   API" form, and the AIKosh entries point at data.gov.in's "datasets_webservices" pages. The API
+   is therefore probably not a route at all, and a personal key would be needed if it were. Not
+   verified, since the pages could not be read.
+3. **Other official GODL channels.**
+   - AIKosh (aikosh.indiaai.gov.in, reachable) lists seven LGD entries, licence "Open Government
+     License, India", updated 2026-11-26. Each is a link, not a copy. Their records (the page's
+     embedded API response) have `"dataset_source": "External"`, `"pull_source": "url"`, a
+     `fileDownloadableUrl` and `filePath` of null and a size of 0, and point to data.gov.in:
+     States `datasets_webservices/datasets/7163843`, Districts `7163847`, Sub-Districts `7163854`,
+     Villages `7163864`, Local Bodies `7163872`, Villages with PIN `7246503`, Urban with PIN
+     `7246652`. Its API (`aikosha-api.indiaai.gov.in`) answers "Forbidden" outside the page.
+   - The Ministry of Panchayati Raj's LGD page (https://panchayat.gov.in/lgd/) links to
+     lgdirectory.gov.in and to letters, a brochure and a manual. It has no data release. The
+     ministry's "Consolidated LGD codes of panchayats" are documents under the website copyright
+     policy, not GODL, and not these tables.
+4. **Wayback Machine.** The CDX index (intermittently "Temporarily Offline", answered on retry)
+   has, for the LGD resources:
+   - resource pages of 2023-02-01 (JavaScript shells) and of 2026-05-28 (HTTP 403);
+   - `datasets_webservices/datasets/7246652` of 2024-05-08 and 2025-05-06 (a shell, no metadata);
+   - the catalogue of 2025-05-05 (catalogue nid 7166949, uuid
+     `5aefd6b6-f0ed-4b11-aa87-a2f2f7277227`, "Catalog API not available"; no resource list);
+   - the catalogue's resource list call, `backend/dmspublic/v1/resources?filters[catalog_reference]=7166949`
+     (2023-02-01, HTTP 401);
+   - the data files `files/ogdpv2dms/s3fs-public/datafile/lgd_villages.csv` and
+     `files/ogd20/ogdpv2dms/s3fs-public/datafile/lgd_villages.csv` / `lgd_localbodies.csv`, captured
+     2025-06-09: HTTP 403 on www, and a 302 to www on the bare host.
+
+   There is no capture of any LGD data file's content. Those file paths are where data.gov.in keeps
+   the files.
+
+What we have is unchanged: the six mirror archives the pack was built from are in the raw archive
+and in `sources.lock.json` (hashes below), so the India pack builds as before. They are blocked
+only from release.
+
+### Maintainer steps to lift the block
+
+The block can only be lifted from a network www.data.gov.in serves, by a person, with their own
+details in data.gov.in's download form. That form is why the recipe cannot do it.
+
+1. In a normal browser on such a network, open each resource page and download its CSV:
+   - https://www.data.gov.in/resource/local-government-directory-lgd-states
+   - https://www.data.gov.in/resource/local-government-directory-lgd-districts
+   - https://www.data.gov.in/resource/local-government-directory-lgd-sub-districts
+   - https://www.data.gov.in/resource/local-government-directory-lgd-local-bodies
+   - https://www.data.gov.in/resource/local-government-directory-lgd-villages-pin-codes
+   - https://www.data.gov.in/resource/local-government-directory-lgd-local-bodies-pin-codes
+
+   For each, note the page's "Updated On" date and the file's own URL (the download link).
+2. Get the mirror's daily report of the same day. data.gov.in refreshes on the 1st of the month,
+   so for an "Updated On" of 01/12/2026 that is `01Dec2026` in `<table>.Dec2026.7z`, released on
+   the mirror (https://github.com/ramSeraph/opendata/releases/tag/lgd-archive-extra1) after the
+   month ends. Until then, use the nearest day, `30Nov2026` in `<table>.Nov2026.7z`. Then, in
+   placewise, once per table:
+
+       python -m packbuild.ind.lgd_compare TABLE GODL.csv TABLE.Dec2026.7z --day 01Dec2026
+
+   with TABLE = states, districts, subdistricts, urban_local_bodies (with the Local Bodies CSV),
+   pincode_villages (with Villages with PIN) and pincode_urban (with Local Bodies with PIN). If the
+   CSV's headers are spelt differently, add `--rename "<its header>=<LGD's header>"`. The command
+   exits 0 only when the rows are identical over every column the build reads.
+3. **If all six are identical**, this is option A's compare-once variant:
+   - record here, per table, the resource URL, its "Updated On", the file URL, the CSV's SHA-256
+     and the command's output;
+   - in `sources.lock.json`, remove `publish` from the six `lgd-directory` entries;
+   - write the decision as "LGD compare-once of <date>: the mirror's reports equal the data.gov.in
+     GODL resources row for row (research/sources/lgd-directory.md)", in this record and in the
+     commit message.
+
+   The registry credit is already GODL's section 5 statement. Re-check its "(reports of
+   31/10/2026)" against the compared day.
+4. **If any differ**, the GODL bytes must replace the mirror's:
+   - archive the CSVs: `python -m packbuild.sources add lgd-directory <download> <file> --url <the
+     file URL>`, after pointing the registry downloads at those URLs;
+   - teach `lgd.download` to read a CSV as well as a 7z;
+   - cut "Local Bodies" to urban types;
+   - run `lock`;
+   - rebuild ind;
+   - run the golden diff restricted to India points.
+
+   `publish` then goes from those entries only.
 
 ## Archived inputs
 
