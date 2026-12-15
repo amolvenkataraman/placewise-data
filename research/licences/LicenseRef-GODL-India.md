@@ -175,16 +175,14 @@ For example, for the pincode directory:
 Department of Posts, Ministry of Communications, Government of India, <year>, All India Pincode Directory, Open Government Data (OGD) Platform India, <dd/mm>, <catalogue URL>. Published under Government Open Data License - India: https://www.data.gov.in/Godl
 ```
 
-**Gap in the registry.** The three credit lines (`lgd-directory`, `indiapost-pincode-boundary`,
-`indiapost-pincode-directory`) name the provider, the dataset, the platform, the licence and its
-URL. They lack the **year of publication**, the **version or date of publication**, and the
-**URL of the specific dataset** (section 4(a) requires "the DOI ... or the URL ... or the URI ...
-of the data concerned"; the registry gives only the platform's home page and, for LGD,
-lgdirectory.gov.in). Each source record should give the catalogue URL and publication date it
-used, and the credit lines should be extended to the section 5 template. Section 4(b) allows
-pointing to "a separate page/list that includes the attribution statements and specific URL/URI of
-all data used", and ATTRIBUTION.md can serve as that page once it carries the full statements. The
-licence's own name spells it "License".
+**Registry (2026-12-15).** The `indiapost-pincode-boundary` and `indiapost-pincode-directory`
+credits are now the section 5 statement filled in from their catalogue pages: provider, year of
+publication, dataset, platform, date of publication, the catalogue URL of the data, and "Published
+under Government Open Data License - India: https://www.data.gov.in/Godl" (the licence's own
+spelling). placewise's licence table (`placewise.constants.licences`) holds each element as a
+pattern and its tests check every GODL credit against them. ATTRIBUTION.md serves as the page of
+section 4(b). `lgd-directory` is not under GODL as the build obtains it: see
+`sources/lgd-directory.md`.
 
 ## Compatibility
 
@@ -205,6 +203,6 @@ yet meet section 5 and should be completed before release.
 
 | Source id | Note |
 |---|---|
-| `lgd-directory` | Local Government Directory (Ministry of Panchayati Raj), via data.gov.in |
+| `lgd-directory` | Local Government Directory (Ministry of Panchayati Raj). GODL covers its data.gov.in resources; the bytes the build reads are lgdirectory.gov.in's own reports, whose terms are refused (`LicenseRef-GoI-Website-Copyright-Policy`), so the claim is not supported until they are replaced and the lockfile blocks them from releases (`sources/lgd-directory.md`) |
 | `indiapost-pincode-boundary` | All India Pincode Boundary GeoJSON (Department of Posts) |
 | `indiapost-pincode-directory` | All India Pincode Directory (Department of Posts) |

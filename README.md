@@ -113,6 +113,32 @@ An entry with `"archived": false` has no copy yet; its `note` says why and what 
 refuse scripts, such as www12.statcan.gc.ca and data.gov.in, need a browser download and
 `packbuild.sources add`). Notes written by a reviewer are kept when the lockfile is regenerated.
 
+**Builds read only locked bytes.** packbuild checks every input a build reads against its entry
+here and stops on anything else: an input with no entry, an entry with no accepted bytes
+(`"archived": false`), or bytes whose SHA-256 differs (an upstream that changed, a stale cache, a
+file given by hand). The only way in for new bytes is a refresh plus a reviewed change to this file
+(below).
+
+**Release blocks.** An entry may carry a `publish` block that keeps it out of every release until
+the maintainer signs off:
+
+```
+"publish": {"status": "blocked", "reason": "<why>", "decision": "<who decides, and where>",
+            "parts": ["CHN", "MAR"]}
+```
+
+`parts` (ISO 3166-1 alpha-3) narrows the block to those countries of a multi-country file; without
+it the whole input is blocked. Local builds and coverage still read a blocked input. Every pack
+packbuild builds gets a record of its inputs beside it (`<pack>-<version>.inputs.json`), and
+`packbuild.release` refuses a pack whose record is missing, names bytes this file does not accept,
+or meets a block. Signing off is removing the block in a commit that says why.
+
+| Input | Blocked | Why |
+|---|---|---|
+| `ocha-cod-ab` `chn/chn_admin_boundaries.shp.zip` | all | FAO GAUL provenance unclear (`research/china-family.md`) |
+| `ocha-cod-ab` `global_admin2/global_admin2.gdb.zip` | CHN, CUB, MAR, TJK | the same, for the four FAO-contributed countries (`research/admin2-sources.md`) |
+| `lgd-directory`, all six reports | all | lgdirectory.gov.in's own terms are refused; GODL covers the data.gov.in copies, not shown to be these bytes (`research/sources/lgd-directory.md`) |
+
 The commands below run in a placewise checkout beside this one (`../placewise`, with this
 repository at `../placewise-data`; otherwise set `$PACKBUILD_LOCKFILE`).
 

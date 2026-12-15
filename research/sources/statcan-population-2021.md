@@ -36,7 +36,9 @@ read from Internet Archive copies:
 Registry licence id: `LicenseRef-StatCan-Open-Licence`. Registry credit: "Adapted from Statistics
 Canada, Census of Population 2021, Population and dwelling counts (tables 98-10-0002-01,
 98-10-0005-01 and 98-10-0019-01), reference date May 11, 2021. This does not constitute an
-endorsement by Statistics Canada of this product."
+endorsement by Statistics Canada of this product. This data includes information copied with
+permission from Canada Post Corporation. Postal code is an official mark of Canada Post
+Corporation."
 
 The table pages give a "How to cite" line ("Statistics Canada. Table 98-10-0002-01 Population and
 dwelling counts: Canada and census subdivisions (municipalities)", with the DOI) and no licence
@@ -71,11 +73,9 @@ Archived table page for 98-10-0019-01 (link above; retrieved 2026-12-15), from t
 embedded in the page.
 
 Assessment: the licence id is supported. The registry credit is the licence's Value-added Product
-notice with the three tables named. **It is incomplete for 98-10-0019-01**: that table carries
-the same Canada Post notice as the FSA boundary file, and the credit leaves it out. Since the FSA
-counts only appear next to the FSA boundaries, whose credit (statcan-fsa-2021) already carries
-the Canada Post notice, the pack as a whole shows it; the credit of this source should still add
-it so that it stands on its own. The remarks on Canada Post material in statcan-fsa-2021 apply
+notice with the three tables named, followed by table 98-10-0019-01's Canada Post notice (added
+2026-12-15; before then the credit left it out and relied on the FSA boundary file's credit, which
+carries the same notice, appearing in the same pack). The credit now stands on its own. The remarks on Canada Post material in statcan-fsa-2021 apply
 here too.
 
 ## Coverage

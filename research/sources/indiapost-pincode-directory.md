@@ -28,10 +28,13 @@ that commit, per the GitHub API on 2026-12-15), or a manually downloaded current
 
 ## Terms
 
-Registry licence id: `LicenseRef-GODL-India`. Registry credit: "Department of Posts, Ministry of
-Communications, Government of India. All India Pincode Directory, sourced from the Open
-Government Data (OGD) Platform India (data.gov.in), under the Government Open Data Licence -
-India (GODL), https://www.data.gov.in/Godl".
+Registry licence id: `LicenseRef-GODL-India`. Registry credit, GODL's section 5 statement filled in
+(since 2026-12-15): "Department of Posts, Ministry of Communications, Government of India, 2020,
+All India Pincode Directory (resource "All India Pincode Directory till last month", copy of May
+2024), Open Government Data (OGD) Platform India, 04/12/2020,
+https://www.data.gov.in/catalog/all-india-pincode-directory. Published under Government Open Data
+License - India: https://www.data.gov.in/Godl". The year and date are the catalogue's "Published
+On"; the version is the monthly resource's May 2024 copy the build reads.
 
 ### data.gov.in
 
@@ -102,8 +105,8 @@ original contribution, of which a verbatim copy has none); placewise should rely
 repeat the MIT notice. The copy's fidelity rests on the commit message and README; there is no
 official checksum, and the copy is from May 2024, while data.gov.in's resource was updated monthly
 until at least June 2025. A manually downloaded official CSV, hashed into the lockfile, would
-remove both doubts. As with the boundary file, the credit lacks GODL's template fields (year and
-date of publication, and a URL of the data rather than of the portal).
+remove both doubts. The credit gives GODL's template fields (year and date of publication, the
+copy's month, and the catalogue URL of the data rather than the portal's).
 
 ## Coverage
 

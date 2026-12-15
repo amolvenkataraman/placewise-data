@@ -31,10 +31,11 @@ byte-identical in three unrelated repositories), or a manually downloaded offici
 
 ## Terms
 
-Registry licence id: `LicenseRef-GODL-India`. Registry credit: "Department of Posts, Ministry of
-Communications, Government of India. All India Pincode Boundary Geo JSON, sourced from the Open
-Government Data (OGD) Platform India (data.gov.in), under the Government Open Data Licence -
-India (GODL), https://www.data.gov.in/Godl".
+Registry licence id: `LicenseRef-GODL-India`. Registry credit, GODL's section 5 statement filled in
+(since 2026-12-15): "Department of Posts, Ministry of Communications, Government of India, 2025,
+All India Pincode Boundary Geo JSON, Open Government Data (OGD) Platform India, 09/05/2025,
+https://www.data.gov.in/catalog/all-india-pincode-boundary-geo-json. Published under Government
+Open Data License - India: https://www.data.gov.in/Godl".
 
 ### The data.gov.in catalogue page
 
@@ -108,9 +109,9 @@ provider(s) or otherwise" and the mirror claims nothing, provided the mirrored f
 official one; the registry's identity argument (same blob in three unrelated repositories, file
 name and feature count matching the catalogue) is circumstantial, since no official checksum is
 published and data.gov.in could not be fetched to compare. A manually downloaded official copy,
-hashed into the lockfile, would close this. The credit lacks GODL's template fields "Year of
-Publication" (2025) and "Date of Publication" (09/05) and a URL of the data; adding them would
-meet section 5 exactly. Section 7(c) lets the provider withdraw the licence for a dataset it
+hashed into the lockfile, would close this. The credit gives GODL's template fields, including the
+year (2025), the date of publication (09/05/2025) and the catalogue URL of the data, so it meets
+section 5. Section 7(c) lets the provider withdraw the licence for a dataset it
 decides should not have been published; for boundary data touching India's borders that is a
 real, if small, risk.
 

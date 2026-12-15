@@ -36,62 +36,143 @@ All six October 2026 assets exist (published 2026-11-01); November 2026 assets a
 
 ## Terms
 
-Registry licence id: `LicenseRef-GODL-India`. Registry credit: "Ministry of Panchayati Raj,
-Government of India. Local Government Directory (lgdirectory.gov.in), as published on the Open
-Government Data (OGD) Platform India (data.gov.in), under the Government Open Data Licence - India
-(GODL), https://www.data.gov.in/Godl".
+Registry licence id: `LicenseRef-GODL-India`. Registry credit (until 2026-12-15): "Ministry of
+Panchayati Raj, Government of India. Local Government Directory (lgdirectory.gov.in), as published
+on the Open Government Data (OGD) Platform India (data.gov.in), under the Government Open Data
+Licence - India (GODL), https://www.data.gov.in/Godl". Since then the credit is GODL's section 5
+statement for the data.gov.in catalogue (year 2022, published 22/07/2022, the catalogue URL), so
+that it is right once option A below is done, and **`sources.lock.json` blocks all six inputs from
+any release** (`publish`, see the README) until the bytes are replaced or shown identical and the
+maintainer signs off. Local builds still read them.
 
-**Flag: the GODL claim rests on the data.gov.in copy, but the bytes come from lgdirectory.gov.in
-by way of a third-party mirror.** The three layers, in turn:
+**Finding: the licence id does not match the bytes.** The build reads lgdirectory.gov.in's own
+reports, scraped through a captcha by a third-party mirror. Those reports are under the Government
+of India website copyright policy, which this repository analyses as
+`LicenseRef-GoI-Website-Copyright-Policy` (family `restricted`, verdict **refused**: reproduction
+only, no adaptation, "reproduced accurately" and "not [...] derogatory [...] or misleading"). GODL
+(accepted) applies to the copies the same Ministry publishes on data.gov.in, which the build does
+not read. Until the bytes come from, or are shown to equal, the data.gov.in resources, the
+licence of `lgd-directory` is **not accepted**. The three layers follow, then what this means for
+the India pack.
 
 ### (a) lgdirectory.gov.in's own terms
 
-The site does not name GODL or any open licence. Its copyright policy is the standard Government
-of India website clause:
+The site names no open licence. On 2026-12-15 it had no licence page, no data-reuse or API terms,
+no hyperlinking policy and no separate disclaimer. Its footer and site map
+(https://lgdirectory.gov.in/siteMap.do) link "Contact Us", "Site Map", "Privacy Policy",
+"Copyright Policy" and "Terms And Conditions" only. Guessed URLs `hyperlinkingPolicy.do`,
+`disclaimer.do`, `help.do`, `helpDesk.do` and `accessibility.do` returned the site's 404 page, and
+so did `LGD_LETTER.pdf`, which the home page references. `dataRegister.do` ("Data Register")
+serves an XLSX data-entry template for creating units, not terms.
 
-> Material featured on this site may be reproduced free of charge in any format or media without requiring specific permission. This is subject to the material being reproduced accurately and not being used in a derogatory manner or in a misleading context. Where the material is being published or issued to others, the source must be prominently acknowledged. However, the permission to reproduce this material doesn't extend to any material on this site, which is explicitly identified as being the copyright of a third party. Authorisation to reproduce such material must be obtained from the copyright holders concerned.
+The copyright policy is GIGW 2.0's sample statement word for word (guideline 3.1.2; see the
+licence analysis):
 
-https://lgdirectory.gov.in/copyRightPolicy.do (retrieved 2026-12-15, live).
+> Material featured on this site may be reproduced free of charge in any format or media without requiring specific permission.
+> This is subject to the material being reproduced accurately and not being used in a derogatory manner or in a misleading context.
+> Where the material is being published or issued to others, the source must be prominently acknowledged. However, the permission to
+> reproduce this material doesn't extend to any material on this site, which is explicitly identified as being the copyright of a
+> third party. Authorisation to reproduce such material must be obtained from the copyright holders concerned.
 
-Its terms and conditions add a disclaimer and governing law:
+https://lgdirectory.gov.in/copyRightPolicy.do (retrieved 2026-12-15, live, by curl with a browser
+User-Agent and by WebFetch; same text)
 
-> Though all efforts have been made to ensure the accuracy and currency of the content on this website, the same should not be constructed as a statement of law or used for any legal purposes. In case of any ambiguity or doubts, users are advised to verify/check with the State Departments and/or other source(s), and to obtain appropriate professional advice.
+The terms and conditions add a disclaimer, a limitation of liability and governing law:
 
-> These terms and conditions shall be governed by and constructed in accordance with the Indian Laws. Any dispute arising under the terms and conditions shall be subject to the jurisdiction of the courts of India.
+> Though all efforts have been made to ensure the accuracy and currency of the content on this website, the same should not be
+> constructed as a statement of law or used for any legal purposes. In case of any ambiguity or doubts, users are advised to
+> verify/check with the State Departments and/or other source(s), and to obtain appropriate professional advice.
+> Under no circumstances will this Department/Ministry be liable for any expense, loss or damage including, without limitation,
+> indirect or consequential loss or damage, or any expense, loss or damage whatsoever arising from use, or loss of use, of data,
+> arising out of or in connection with the use of this website.
+> These terms and conditions shall be governed by and constructed in accordance with the Indian Laws. Any dispute arising under
+> the terms and conditions shall be subject to the jurisdiction of the courts of India.
 
-https://lgdirectory.gov.in/termsconditions.do (retrieved 2026-12-15, live).
+https://lgdirectory.gov.in/termsconditions.do (retrieved 2026-12-15, live)
 
-This permission is attribution-like (reproduce free of charge, accurately, not derogatory or
-misleading, acknowledge the source). It says "reproduced", not adapted; it is not a formal
-licence and has no termination or versioning terms. The site does not state terms for its
-download section, which sits behind a captcha.
+The privacy policy forbids only "Unauthorised attempts to upload information or change
+information on this service", which "may be punishable under the Indian IT Act"
+(https://lgdirectory.gov.in/privacyPolicy.do, retrieved 2026-12-15). Every page's footer says:
+"Contents on this website is owned, updated and managed by the Panchayats and State Panchayati Raj
+Department as a part of e-Panchayat MMP of Ministry of Panchayati Raj."
+
+The Download Directory (https://lgdirectory.gov.in/downloadDirectory.do, retrieved 2026-12-15)
+offers PDF, HTML, XLS and ODT reports ("All States of India", "All Districts of India", "Pincode to
+Village Mapping", "Pincode to Urban Mapping", and so on) behind an image or audio captcha. It
+states no terms. LGD's About page puts the directory's purpose as to "provide the same info in
+public domain" (https://lgdirectory.gov.in/aboutLGD.do, retrieved 2026-12-15). That describes
+publication, not a licence. The web-service route is NIC's API gateway
+(https://dev.napix.gov.in/nic/lgd/, linked from the home page as "NAPIX API Provider"). It did
+not answer on 2026-12-15, and its listed consumers are government applications
+(https://lgdirectory.gov.in/napixWebservicesConsume.do).
+
+Classification: `LicenseRef-GoI-Website-Copyright-Policy`, refused. The permission is to
+reproduce accurately. What the pack ships are adaptations: PIN-area polygons under LGD codes,
+renamed units, merged cities. Read the same way as in the StatCan analysis, accuracy conditions
+are acceptable only beside an express adaptation grant, and here there is none. Whether names,
+codes and PIN mappings are protected at all under the Copyright Act (no database right; *Modak*'s
+creativity test) is argued in the licence analysis. It is not relied on.
 
 ### (b) LGD on data.gov.in
 
-data.gov.in has a catalogue "Local Government Directory (LGD)", contributor Ministry of Panchayati
-Raj, "Released Under: National Data Sharing and Accessibility Policy (NDSAP)", published
-22/07/2022, updated 05/05/2025 (Internet Archive copy of
-https://www.data.gov.in/catalog/local-government-directory-lgd of 2025-05-05:
+The catalogue "Local Government Directory (LGD)" on data.gov.in:
+
+> Released Under:
+> National Data Sharing and Accessibility Policy
+> (NDSAP)
+> Contributor:
+> Ministry of Panchayati Raj
+> [...]
+> Published On:
+> 22/07/2022
+> Updated On:
+> 05/05/2025
+
+with the site-wide footer:
+
+> The content published on data.gov.in are owned by the respective
+> Ministry/State/Department/Organization licensed under the
+> Government Open Data License -
+> India
+
+(https://www.data.gov.in/catalog/local-government-directory-lgd, read from
 http://web.archive.org/web/20250505180942/https://www.data.gov.in/catalog/local-government-directory-lgd,
-retrieved 2026-12-15). A web search on 2026-12-15 found resources in it named "Local Government
-Directory (LGD) - States", "- Sub-Districts", "- Local Bodies", "- Villages" and "- Villages with
-PIN Codes". The live pages return HTTP 403 to scripts and the Internet Archive holds no readable
-copy of the resource pages, so I could not confirm which reports, which dates, or whether an
-urban (ULB) PIN report and a districts resource are among them. The catalogue page itself names
-NDSAP, not GODL; GODL comes from the site-wide footer:
+retrieved 2026-12-15). NDSAP itself names no licence. Its para. 10 keeps the data "the property
+of the agency/department/ ministry/ entity which collected them". GODL (2017) is the licence that
+gives NDSAP data on data.gov.in a grant, through the footer.
 
-> The content published on data.gov.in are owned by the respective Ministry/State/Department/Organization licensed under the Government Open Data License - India
+Resources. The archived catalogue renders its resource list in JavaScript, so no copy shows it.
+The Internet Archive's URL index has seven resource pages under the catalogue, all captured
+2023-02-01:
 
-(same archived page, footer). AIKosh (IndiaAI) also lists "Local Government Directory (LGD) -
-States", with "LICENSE Open Government License, India"
+- https://data.gov.in/resource/local-government-directory-lgd-states
+- https://data.gov.in/resource/local-government-directory-lgd-districts
+- https://data.gov.in/resource/local-government-directory-lgd-sub-districts
+- https://data.gov.in/resource/local-government-directory-lgd-villages
+- https://data.gov.in/resource/local-government-directory-lgd-local-bodies
+- https://data.gov.in/resource/local-government-directory-lgd-villages-pin-codes
+- https://data.gov.in/resource/local-government-directory-lgd-local-bodies-pin-codes
+
+(http://web.archive.org/cdx/search/cdx?url=data.gov.in/resource/local-government-directory-lgd&matchType=prefix,
+queried 2026-12-15). These correspond to all six reports the build reads. ULBs are a subset of
+"Local Bodies", which also lists panchayats. The captured pages are JavaScript shells with no
+metadata, so the field lists, dates and resource-level licence lines could not be read. A web
+search on 2026-12-15 describes the villages-with-PIN resource as refreshed monthly, "on 1st day of
+every month". AIKosh (IndiaAI) republishes the same resources, for example "Local Government
+Directory (LGD) - States", "LGD with PIN Codes (Local Government Directory) - Villages" and "Local
+Government Directory (LGD) - Urban with PIN Code". Each is shown with "LICENSE Open Government
+License, India" and "updated 26 Nov 2026"
 (https://aikosh.indiaai.gov.in/home/datasets/details/local_government_directory_lgd_states.html,
-retrieved 2026-12-15).
+https://aikosh.indiaai.gov.in/home/datasets/details/local_government_directory_lgd_villages_with_pin_codes.html,
+https://aikosh.indiaai.gov.in/home/datasets/details/local_government_directory_lgd_urban_with_pin_code.html,
+retrieved 2026-12-15 by WebFetch). The urban page's description is a copy-paste error about the
+PMEGP scheme.
 
-GODL itself (Gazette of India notification of 10 February 2017) is attribution-only plus
-non-endorsement; see the indiapost-pincode-boundary doc for the operative clauses. Its
-definition of "User" covers data "obtained directly from the data provider(s) or otherwise",
-which helps a user who takes the same data from another copy, but only for data that the provider
-has published under GODL.
+GODL (accepted; `research/licences/LicenseRef-GODL-India.md`) grants use, adaptation and
+derivative works, on condition of attribution in the section 5 template and non-endorsement. Its
+"User" covers data obtained "directly from the data provider(s) or otherwise". That helps only for
+data shown to be what the provider published under GODL. A daily lgdirectory.gov.in report of
+31 October 2026 is not shown to be any data.gov.in resource's content.
 
 ### (c) The mirror's licence
 
@@ -101,31 +182,43 @@ The mirror repository's licence file is an Unlicense dedication limited to its o
 > Anything which was copied and cannot be covered under this has an
 > explicit license mentioned in the file or in its proximity.
 
-https://github.com/ramSeraph/opendata/blob/master/UNLICENSE (retrieved 2026-12-15). The README
-(https://github.com/ramSeraph/opendata/blob/master/README.md) and `lgd/README.md` describe code
-"for pulling data from Local Government Directory" and state no licence for the data. The mirror's
-data page says only "Public data collected from Indian government sources"
+https://github.com/ramSeraph/opendata/blob/master/UNLICENSE (retrieved 2026-12-15). GitHub reports
+the repository licence as "Other" (`NOASSERTION`; GitHub API, retrieved 2026-12-15). The release's
+description says only "Extension of [lgd-archive](https://github.com/ramSeraph/opendata/releases/tag/lgd-archive)"
+and links a file listing (GitHub API, release `lgd-archive-extra1`, retrieved 2026-12-15). The
+scraper's README:
+
+> Contains code to scrape and parse data from Local Government Directory site - https://lgdirectory.gov.in
+>
+> Has code to to pull data from Download Directory Section and the Reports section. Can be extended to pull data from anywhere on that site.
+>
+> Uses google tesseract to break the captchas - https://tesseract-ocr.github.io/tessdoc/Home.html
+
+https://github.com/ramSeraph/opendata/blob/master/lgd/README.md (retrieved 2026-12-15). The
+mirror's data page says only "Public data collected from Indian government sources"
 (https://ramseraph.github.io/opendata/lgd, retrieved 2026-12-15). The mirror claims no rights over
-the data, so its terms neither add nor remove anything.
+the data, so its terms neither add nor remove anything. The captcha breaking does not change the
+copyright analysis, because the policy covers "material featured on this site" however it was
+obtained. It is a provenance and supply risk: the build depends on a scraper that defeats the
+site's access control, run by one person.
 
-Assessment: the licence id is **only partly supported**. The rights in the bytes the build reads
-come from lgdirectory.gov.in, whose own terms are the Government of India website copyright
-policy (free reproduction with accuracy, no derogatory or misleading use, and acknowledgement),
-not GODL. The same Ministry does publish LGD reports on data.gov.in, where the site-wide footer
-puts them under GODL, but I could not confirm that every report the build uses (in particular the
-ULB PIN report and districts) is among them, nor that the data.gov.in copies are current. Both
-regimes are attribution-only in substance, so the pack's family does not change, but the
-registry's credit says "as published on [...] data.gov.in", which is not where the bytes come
-from. Options: (1) keep GODL and record that the identical reports are on data.gov.in, after
-confirming each report there by hand; or (2) give the source its own licence id for the
-lgdirectory.gov.in copyright policy (an attribution-family LicenseRef) and change the credit to
-"Ministry of Panchayati Raj, Government of India, Local Government Directory
-(https://lgdirectory.gov.in/), reproduced under its copyright policy". GODL's attribution
-template (provider, year, data name, repository, version or date, URL) is not met by the
-current credit either: it lacks the year, the report date and a URL of the data.
+### Fetches that failed (2026-12-15)
 
-The mirror breaks the site's captchas to download; that is the mirror's conduct, not a licence
-term, but it is worth knowing that the build depends on it.
+- `www.data.gov.in`: HTTP 503 for the catalogue, `/Godl` and `/sites/default/files/NDSAP.pdf`.
+  `data.gov.in`: connection refused. `api.data.gov.in`: connection refused. Resource pages: HTTP
+  403 to WebFetch.
+- Internet Archive: the CDX index answered "Temporarily Offline" on several attempts, and worked
+  on retry. The 2023-02-01 resource captures are JavaScript shells. Captures of the villages-PIN
+  resource from 2026-05-28 are 403 pages. The NDSAP.pdf capture of 2026-09-14 is a scan with no
+  text layer, so the policy text was read from Annexure I of the NDSAP Implementation Guidelines
+  2.1 (Wayback, 2024-09-12).
+- `dev.napix.gov.in` (LGD API gateway): curl timed out after 40 s, and WebFetch got "No data for
+  30s". No Wayback copy could be listed.
+- https://directory.apisetu.gov.in/api-collection/lgd: JavaScript shell, no content.
+- A copy of NDSAP on transdev.assam.gov.in timed out.
+- copyright.gov.in failed TLS verification, so the Copyright Act was read from the Wayback copy of
+  2026-11-23. indiankanoon.org answered 403. indiacode.nic.in returned an HTML page in place of
+  the PDF.
 
 ## Coverage
 
@@ -145,6 +238,101 @@ Vintage: LGD daily reports as of the newest day in the October 2026 archive.
 - Also decides which city each neighbourhood point belongs to (its PIN area's city in the
   crosswalk).
 - Feeds `ind/states`, `ind/districts`, `ind/cities`, `ind/pincodes`, `ind/neighbourhoods`.
+
+## What the ind pack takes from LGD, and replacements
+
+### What LGD contributes
+
+Read from the placewise code (packbuild/ind/lgd.py, packbuild/india.py, packbuild/ind/layers.py,
+packbuild/ind/crosswalk.py, packbuild/ind/names.py; registry entries `lgd-directory` in
+src/placewise/sources/boundaries.json and places.json; packbuild/README.md, "India pack").
+
+Inputs, six reports (newest daily CSV of the October 2026 archive; row counts of the 31 October
+2026 files):
+
+| Report | Columns used | Rows |
+|---|---|---|
+| states | State Code, State Name (In English), State Name (In Local), Census 2011 Code, State or UT | 36 |
+| districts | State Code, District Code, District Name(In English), Census 2011 Code | 790 |
+| subdistricts | State Code, District Code, Sub-district Code, Sub-district Name, Census 2011 Code | not counted |
+| urban_local_bodies | State Code, Local Body Code, Local Body Name (In English), Local Body Name (In Local), Census 2011 Code | 5,050 |
+| pincode_villages | District Code, SubDistrict Code, Pincode (villages counted per PIN, district and sub-district) | not counted |
+| pincode_urban | Localbody Code, Localbody Type Name, Pincode | not counted |
+
+What ends up in the pack:
+
+- **`states`**: one row per LGD state. Id `lgd:state:<State Code>` (with `#india-view` rows),
+  column `lgd`, `kind` (state or union territory, from LGD's "State or UT"), `iso` (ISO 3166-2,
+  derived from LGD's English name), `name` (curated name, else LGD's) and `aliases`. The geometry is
+  the union of the PIN areas whose crosswalk district lies in the state.
+- **`districts`**: id `lgd:district:<District Code>`, columns `lgd`, `lgd_name` (LGD's English
+  name), `census2011` (LGD's Census 2011 code), `state_code`, `name` (curated or LGD's) and
+  `aliases`. The geometry is the union of the PIN areas the crosswalk puts in the district.
+- **`cities`**: id `lgd:ulb:<Local Body Code>`, columns `lgd`, `official_name` (LGD's ULB name),
+  `name` (LGD's name without type words, or curated), `type` (LGD's ULB type from the PIN table),
+  `census2011`, `local_name` (LGD's local-language name), `members` (LGD codes), `state_code`,
+  `district` and `aliases`. The geometry is the PIN areas LGD's `pincode_urban` lists for the ULB
+  (rule "lgd"), extended by the neighbour and enclosure rules. LGD's village table decides which
+  areas are rural.
+- **`pincodes`**: per PIN area, `lgd_district`, `lgd_subdistrict` and `city` (`lgd:ulb:<code>`).
+  These come from the crosswalk. Its first district rule is "the district (then sub-district) most
+  of the PIN code's LGD villages are in", which answered for 17,143 areas against 2,039 for the
+  India Post fallback (packbuild/README.md).
+- **`neighbourhoods`**: a post office point is a neighbourhood only if its PIN area is in a city.
+  It takes that city's id and names (`city_of_pin`, `city_names`), all from LGD.
+- **`regions`**: datasets/regions/ind.json's `lgd_units` (`district:<code>`,
+  `subdistrict:<code>`; Mumbai Metropolitan Region) are checked against the crosswalk's LGD
+  district and sub-district per PIN area.
+- **Curated data keyed by LGD codes**: datasets/names/ind.json (99 units, 5 cities) is keyed by LGD
+  code, and `names.check(directory)` fails the build if a code or `lgd_name` no longer matches LGD.
+- **Engine**: src/placewise/engine/naming/ind.py reads the `lgd` column for states, districts and
+  cities. The tests and the e2e cases use `lgd:` ids.
+
+What removing LGD breaks:
+
+| Layer | Without LGD |
+|---|---|
+| `states` | Rebuildable from India Post's state per office (`state_code` already ISO), at the cost of the `lgd:state:` ids, `kind` and local names |
+| `districts` | Rebuildable from India Post's district per office, which is already crosswalk rule 2. But the names are India Post's (upper case, May 2024, pre-rename forms such as Aurangabad and Osmanabad), not every LGD district has offices filed under it, and the ids, `census2011` and `lgd_name` go |
+| sub-districts | Lost. Used only for regions' `lgd_units` (MMR's talukas) |
+| `cities` | Lost. No accepted source gives ULBs with their PIN areas, so the layer cannot be drawn |
+| `pincodes` | Loses `lgd_district`, `lgd_subdistrict` and `city` |
+| `neighbourhoods` | Lost as defined: membership is "inside a city" |
+| `regions` | District-based regions survive on India Post districts. `lgd_units` regions need sub-districts |
+
+### Replacement options
+
+| Option | Licence | Covers | Effort |
+|---|---|---|---|
+| **A. The same LGD reports from data.gov.in** (catalogue above: States, Districts, Sub-Districts, Villages, Local Bodies, Villages with PIN Codes, Local Bodies with PIN Codes; monthly) | GODL, accepted. Catalogue "Released Under: NDSAP", footer GODL; AIKosh copies "Open Government License, India" | Everything LGD provides today: the same Ministry, the same tables, the same codes | Low to moderate. data.gov.in refuses scripts, so the maintainer downloads by hand (or through the API with a key) and hashes into the lockfile. The headers may differ from the lgdirectory CSVs (lgd.py checks them). "Local Bodies" must be filtered to urban types. The credit changes to GODL's section 5 template. A variant: keep the mirror bytes but compare them once with a data.gov.in download of the same month. If the rows are identical, GODL's "or otherwise" covers them |
+| B. Census of India 2011 (Village/Town-wise Primary Census Abstract on data.gov.in, one resource per district, for example https://www.data.gov.in/resource/villagetown-wise-primary-census-abstract-2011-thane-district-maharashtra) | GODL (data.gov.in footer). Not checked per resource | 2011 states, districts, sub-districts, villages and towns with Census 2011 codes. No PIN mapping, no ULB codes, 2011 units (about 640 districts; no Telangana or Ladakh; many districts created since) | High. About 640 resource downloads, a 2011-to-current concordance, and no city to PIN link |
+| C. India Post directory (`indiapost-pincode-directory`, already in the pack) | GODL, accepted | State and district names per office. No codes, no sub-districts, no ULBs | Low for states and districts (the code path exists as crosswalk rule 2). Cities and neighbourhoods are lost |
+| D. Natural Earth admin1 (`naturalearth`) | Public domain, accepted | States as de facto surveyed-ish polygons, ISO codes. No districts, no codes beyond ISO, no PINs | Low for states. The world pack already answers admin1 from it |
+| E. Survey of India / Bhuvan | No licence (Bhuvan). SoI: account and order, "consultative, research and education" use (packbuild/README.md, "Not here") | Official boundaries | Refused |
+| F. OCHA COD-AB IND (`ocha-cod-ab`; FAO GAUL from Survey of India, 2023-10-23) | CC-BY-3.0-IGO, accepted | Admin 1 38, admin 2 701 polygons, English names, GAUL `srcid` codes. Not India's view (GAUL's Kashmir split and disputed units, `research/sources/ocha-cod-ab.md`). No LGD codes, no ULBs, no PINs | Moderate. Districts would be 701 against LGD's 790, and polygons, not PIN unions |
+| G. geoBoundaries IND (`geoboundaries`) | ADM1 `LicenseRef-CC-BY-2.5-IN` (accepted); ADM2 ODbL (`-sa` packs only) | States in India's view (DataMeet); districts (2021) only under share-alike. No ULBs, no PINs | Moderate (ADM1). ADM2 is not usable in attribution packs |
+| H. Wikidata (`wikidata`) | CC0, accepted | LGD codes as properties: P12747 LGD State or UT Code (36 items), P12746 LGD District Code (791), P12748 LGD Subdistrict Code (7,227), P12745 LGD Village Code (78,705, of which 20,925 also have a postal code P281), P6425 LGD local body code (7,720, mostly gram panchayats: 6,124; urban types only about 250: 90 municipal councils, 87 municipalities, 59 cantonment boards, 14 municipal corporations ...). Counts from the Wikidata Query Service, 2026-12-15 | Moderate for states, districts and sub-districts: it keeps the `lgd:` ids and names, with India Post or Wikidata village PINs as the crosswalk. Cities are mostly missing (about 250 of LGD's 5,050 ULBs) and village PIN coverage is about a quarter |
+
+### Recommendation
+
+**Option A.** It is the only option that keeps every layer, id and column as built today. The
+Ministry already publishes the same seven tables on data.gov.in, where GODL grants adaptation. The
+work is mostly logistics:
+
+1. download the data.gov.in resources (or the AIKosh copies, after checking that they are
+   identical) by hand;
+2. record their resource URLs and dates in this record;
+3. point the registry's downloads at the archived files, or keep the mirror after a row-for-row
+   comparison with them;
+4. replace the credit with GODL's section 5 statement.
+
+Until then the registry's `LicenseRef-GODL-India` claim for `lgd-directory` is not supported, and
+the honest licence id for the current bytes is `LicenseRef-GoI-Website-Copyright-Policy`, which
+the gate refuses. If data.gov.in cannot be reached at all, the fallback is H plus C:
+
+- Wikidata (CC0) gives LGD codes and names for states, districts and sub-districts;
+- India Post (GODL) gives each PIN area's district;
+- `cities` and `neighbourhoods` are dropped until an accepted ULB-to-PIN source exists.
 
 ## Archived inputs
 

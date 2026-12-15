@@ -28,8 +28,12 @@ and the Quellenvermerk (source note):
 
 with "BKG" and "dl-de/by-2-0" to be linked in web display. The upstream sources are listed at
 https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_vg_nuts.pdf (product page
-retrieved 2026-12-15). The registry credit is the source note for 2026, plus "Daten geändert" for
-the simplification (dl-de/by-2-0 asks for a note of changes).
+retrieved 2026-12-15). The registry credit is the source note for 2026, the dataset's name and
+edition, its URI (the product page; dl-de/by-2-0 clause (2) 3 asks for "einen Verweis auf den
+Datensatz (URI)", added 2026-12-15), plus "Daten geändert" for the simplification (clause (3)):
+"© BKG (2026) dl-de/by-2-0 (www.govdata.de/dl-de/by-2-0), Verwaltungsgebiete 1:250 000 (VG250),
+Stand 01.01.2026, https://gdz.bkg.bund.de/index.php/default/verwaltungsgebiete-1-250-000-ebenen-stand-01-01-vg250-ebenen-01-01.html;
+Daten geändert".
 
 ## Coverage
 
