@@ -57,6 +57,9 @@ December 2025 change the IL view?
 De facto; Natural Earth's views, corrected from a government's own act; [0001](0001-default-english-labels.md)
 rule 2b for the name of a unit CLDR has no code for.
 
+[0043](0043-default-assignment-of-disputed-areas.md): stable de facto control (Somaliland's
+administration since 1991), so de facto Somaliland. Outcome unchanged.
+
 ## Rationale
 
 Somaliland has governed itself since 1991 and Natural Earth's default draws it apart; "Somaliland"

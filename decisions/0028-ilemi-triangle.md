@@ -57,6 +57,9 @@ De facto; Natural Earth's views; [0002](0002-views-and-admin1-under-a-view.md);
 [0001](0001-default-english-labels.md) rule 3 (Kenya's counties since 2013 replace Natural Earth's
 former provinces where a source exists).
 
+[0043](0043-default-assignment-of-disputed-areas.md): stable de facto control (Kenyan
+administration), so de facto Kenya. Outcome unchanged.
+
 ## Rationale
 
 Kenya administers the triangle as part of Turkana County. The views Natural Earth gives to South

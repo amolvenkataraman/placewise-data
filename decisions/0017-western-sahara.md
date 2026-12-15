@@ -75,6 +75,11 @@ De facto; views from Natural Earth, corrected where a view contradicts the gover
 published act ([0015](0015-kosovo.md)); [0002](0002-views-and-admin1-under-a-view.md) for the
 admin-1.
 
+[0043](0043-default-assignment-of-disputed-areas.md): stable de facto control (the berm has not
+moved since the 1991 ceasefire, though the Polisario Front declared the ceasefire over in 2020), so
+de facto Morocco west of the berm and Western Sahara east of it. Outcome unchanged; the nearest case
+to the stable/fragile line after Scarborough (see 0043's open question).
+
 ## Rationale
 
 The berm is the de facto line; Natural Earth draws it and placewise keeps it. Under a view that

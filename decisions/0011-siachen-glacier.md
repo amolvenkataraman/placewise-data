@@ -62,6 +62,9 @@ Where Natural Earth leaves a unit with no de facto country, de facto is the coun
 ground, and a view that agrees with that country answers the same admin-1 as de facto
 ([0002](0002-views-and-admin1-under-a-view.md)).
 
+[0043](0043-default-assignment-of-disputed-areas.md): stable de facto control (Indian control of the
+glacier since 1984), which is the "who holds the ground" restatement above. Outcome unchanged.
+
 ## Rationale
 
 The current choice is kept but restated: not "leaning towards India" but "who holds the ground",

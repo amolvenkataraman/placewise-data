@@ -61,6 +61,9 @@ is its admin-1 called? Records the existing `VIEW_ADMIN1["IN"]` row.
 [0002](0002-views-and-admin1-under-a-view.md) (a view that agrees with another answers the same
 admin-1).
 
+[0043](0043-default-assignment-of-disputed-areas.md): stable de facto control (Pakistani
+administration since 1947-48, Line of Control since 1972), so de facto Pakistan. Outcome unchanged.
+
 ## Rationale
 
 The admin-1 rename is a correction, not a contested call: Pakistan renamed the region, and CLDR

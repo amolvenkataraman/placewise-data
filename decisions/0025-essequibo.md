@@ -56,6 +56,10 @@ answer, and what is it called?
 De facto; [0003](0003-disputed-flag.md); [0001](0001-default-english-labels.md) rule 4 (the area's
 geographic name, not a claimant's state name).
 
+[0043](0043-default-assignment-of-disputed-areas.md): stable de facto control (Guyana's
+administration; Venezuela's 2023 referendum did not change control), so de facto Guyana. Outcome
+unchanged.
+
 ## Rationale
 
 Guyana administers the area and no Natural Earth view says otherwise. The flag records the claim,

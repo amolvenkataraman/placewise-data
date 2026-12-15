@@ -60,6 +60,9 @@ under the views that give it to Serbia?
 [0001](0001-default-english-labels.md) rule 1; de facto; views from Natural Earth, except where a
 view's column contradicts that government's documented position (then the entry corrects it).
 
+[0043](0043-default-assignment-of-disputed-areas.md): stable de facto control (Kosovo's own
+administration since 1999, independence declared 2008), so de facto Kosovo. Outcome unchanged.
+
 ## Rationale
 
 Kosovo governs itself and has its own (user-assigned) code in ISO-based systems; CLDR, placewise

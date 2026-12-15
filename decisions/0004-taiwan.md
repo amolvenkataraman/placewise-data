@@ -84,6 +84,9 @@ Kinmen and Matsu, under the CN view:
 [0001](0001-default-english-labels.md) rule 1 (CLDR `en`), with the locked worldview policy (Hong
 Kong, Macao and Taiwan are separate countries by default; the CN view merges them).
 
+[0043](0043-default-assignment-of-disputed-areas.md): stable de facto control (the ROC has
+administered Taiwan since 1949, Kinmen and Matsu included), so de facto Taiwan. Outcome unchanged.
+
 ## Rationale
 
 "Taiwan" is what CLDR, Taiwan's own government and ordinary English usage all say, so it needs no

@@ -61,6 +61,10 @@ What do Abkhazia and South Ossetia answer by default and per view?
 
 Natural Earth's countries layer for the country; [0003](0003-disputed-flag.md) for the flag.
 
+[0043](0043-default-assignment-of-disputed-areas.md): stable de facto control (Abkhazia and South
+Ossetia's own administrations since 1993 and 2008); placewise has no unit for either, so the country
+falls back to the recognised claimant, Georgia, flagged. Outcome unchanged.
+
 ## Rationale
 
 As for Transnistria ([0022](0022-transnistria.md)): placewise has no country polygon for either

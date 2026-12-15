@@ -66,6 +66,10 @@ De facto; Natural Earth's views; [0002](0002-views-and-admin1-under-a-view.md) f
 the claimant's admin-1 where it is clear; [0001](0001-default-english-labels.md) rule 3 for its
 name (CLDR's "Northern District" replaces Natural Earth's transliteration "HaZafon").
 
+[0043](0043-default-assignment-of-disputed-areas.md): stable de facto control (Israeli
+administration since 1967), so de facto Israel. Outcome unchanged. (Israel's positions in Syria
+beyond the Golan since December 2024 are outside Natural Earth's polygon and not decided here.)
+
 ## Rationale
 
 Israel administers the Golan, and the US view follows the 2019 proclamation, so both answer Israel

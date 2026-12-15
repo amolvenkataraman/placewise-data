@@ -68,6 +68,11 @@ De facto as Natural Earth draws it; Natural Earth's views; [0002](0002-views-and
 [0003](0003-disputed-flag.md) (West Bank and Gaza are Natural Earth disputed areas, so they are
 flagged).
 
+[0043](0043-default-assignment-of-disputed-areas.md): the West Bank and East Jerusalem are stable
+(the 1967 line of control; Palestinian administration of Areas A and B since the 1990s); Gaza is
+fragile since 2023, and Palestine is the only claimant of sovereignty there, so the longer claim
+gives Palestine too. Outcome unchanged.
+
 ## Rationale
 
 Natural Earth's de facto drawing is the most defensible answer available at 1:10m: the West Bank

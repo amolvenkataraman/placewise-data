@@ -62,6 +62,9 @@ default and per view, and what about the UN buffer zone (the Green Line)?
 [0001](0001-default-english-labels.md) rule 2b (a unit with no CLDR code gets a curated name) and
 rule 4 (a geographic descriptor where the formal name is itself a claim).
 
+[0043](0043-default-assignment-of-disputed-areas.md): stable de facto control (the north's
+administration since 1974), so de facto Northern Cyprus. Outcome unchanged.
+
 ## Rationale
 
 De facto, the north is administered separately from the Republic of Cyprus, which is why Natural

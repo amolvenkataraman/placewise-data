@@ -65,6 +65,10 @@ Bir Tawil:
 De facto; [0003](0003-disputed-flag.md); [0001](0001-default-english-labels.md) rule 2b (Natural
 Earth pseudo-units get a curated answer).
 
+[0043](0043-default-assignment-of-disputed-areas.md): Hala'ib is stable (Egyptian administration
+since the 1990s), so de facto Egypt; Bir Tawil has no claimant, so no country (0043 point 3).
+Outcomes unchanged.
+
 ## Rationale
 
 Egypt administers Hala'ib; the flag records Sudan's standing claim. Bir Tawil is the one place in

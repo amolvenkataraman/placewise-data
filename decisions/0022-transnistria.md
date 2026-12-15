@@ -52,6 +52,10 @@ What does Transnistria (the self-administered left bank of the Dniester) answer?
 Natural Earth's de facto country; [0003](0003-disputed-flag.md) for the flag;
 [0001](0001-default-english-labels.md) rule 3 for the admin-1 name.
 
+[0043](0043-default-assignment-of-disputed-areas.md): stable de facto control (Transnistria's own
+administration since 1992); placewise has no Transnistria unit (Natural Earth draws none), so the
+country falls back to the recognised claimant, Moldova, flagged. Outcome unchanged.
+
 ## Rationale
 
 placewise follows Natural Earth's de facto drawing, which keeps Transnistria in Moldova; the flag
