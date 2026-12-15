@@ -5,7 +5,11 @@ status: proposed
 places:
   - area:Transnistria
   - iso:MD-SN
-views: [de_facto]
+views: [de_facto, RU]
+labels:
+  de_facto: "Moldova / the polygon's: Transnistria"
+  RU: "Moldova / the polygon's: Transnistria"
+focus: {lat: 47.2, lon: 29.4, zoom: 8}
 proposed: 2026-12-15
 approved: null
 approved_by: null

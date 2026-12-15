@@ -7,7 +7,12 @@ places:
   - area:N. Cyprus
   - area:Cyprus U.N. Buffer Zone
   - iso:CY
-views: [de_facto, TR, "*"]
+views: [de_facto, TR, GB]
+labels:
+  de_facto: "Northern Cyprus / Northern Cyprus: Northern Cyprus"
+  TR: "Northern Cyprus / Northern Cyprus: Northern Cyprus"
+  GB: "Cyprus: Northern Cyprus"
+focus: {lat: 35.2, lon: 33.5, zoom: 8}
 proposed: 2026-12-15
 approved: null
 approved_by: null

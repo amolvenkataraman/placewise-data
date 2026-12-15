@@ -32,7 +32,12 @@ places:                     # ids the decision covers (see "Place ids")
   - iso:TW
   - iso:TW-KIN
   - area:Taiwan
-views: [de_facto, CN, TW]   # views whose answer the entry fixes (de_facto = the default)
+views: [de_facto, CN, RU]   # view codes worth comparing in the Sandbox, de_facto first
+labels:                     # one short answer per code in `views`: "Country / Admin-1: Name"
+  de_facto: "Taiwan"
+  CN: "China / Taiwan; Kinmen, Matsu: China / Fujian"
+  RU: "China / Taiwan; Kinmen, Matsu: China / Fujian"
+focus: {lat: 24.0, lon: 120.0, zoom: 6}   # the map view framing the place(s)
 proposed: 2026-12-15
 approved: null              # date, set when approved
 approved_by: null           # the approver, set when approved
@@ -40,6 +45,26 @@ supersedes: []              # ids this entry replaces
 superseded_by: null         # id of the entry that replaced this one
 ---
 ```
+
+`views`, `labels` and `focus` are navigation: the Sandbox reads them (through `index.json`) to
+jump to an entry and compare its views. `views` lists `de_facto` and then the codes whose answer
+differs or is otherwise worth a look, as concrete Natural Earth codes (no wildcards); the full
+per-view answer stays in the body's table. `labels` summarises each listed view's answer in one
+line, and must have exactly the codes in `views`. `focus` is a centre and a web-map zoom level
+(0-22).
+
+## Machine-readable index
+
+`decisions/index.json` is generated from the front matter by
+[`scripts/decisions_index.py`](../scripts/decisions_index.py) and committed with it:
+
+```sh
+python3 scripts/decisions_index.py          # rewrite decisions/index.json
+python3 scripts/decisions_index.py --check  # fail if index.json is stale or a front matter is invalid
+```
+
+Run it in the same commit as any front-matter change. The Sandbox
+(`http://127.0.0.1:8771/#decision=<id>`) reads `index.json` and frames `focus`.
 
 ## Statuses
 

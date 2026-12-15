@@ -13,6 +13,11 @@ places:
   - iso:UA-23
   - iso:UA-65
 views: [de_facto, RU, UA]
+labels:
+  de_facto: "Crimea: Russia / Crimea; Donetsk, Luhansk, Zaporizhzhia, Kherson: Ukraine / the oblast"
+  RU: "Crimea and the four oblasts: Russia"
+  UA: "Crimea and the four oblasts: Ukraine"
+focus: {lat: 46.5, lon: 35.5, zoom: 5}
 proposed: 2026-12-15
 approved: null
 approved_by: null

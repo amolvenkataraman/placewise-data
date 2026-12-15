@@ -11,7 +11,13 @@ places:
   - iso:CN-HI
   - iso:VN-34
   - iso:VN-DN
-views: [de_facto, CN, TW, VN]
+views: [de_facto, CN, VN, TW]
+labels:
+  de_facto: "Spratlys: no country; Paracels: China / Hainan; Scarborough: China / Hainan"
+  CN: "China / Hainan: Nansha Islands, Xisha Islands, Huangyan Island"
+  VN: "Vietnam / Khánh Hòa, Da Nang: Truong Sa Islands, Hoang Sa Islands"
+  TW: "Taiwan / Kaohsiung: Nansha Islands, Xisha Islands"
+focus: {lat: 13.0, lon: 114.0, zoom: 5}
 proposed: 2026-12-15
 approved: null
 approved_by: null

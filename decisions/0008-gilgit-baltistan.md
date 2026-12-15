@@ -7,6 +7,12 @@ places:
   - iso:PK-GB
   - iso:IN-LA
 views: [de_facto, IN, RU, NP]
+labels:
+  de_facto: "Pakistan / Gilgit-Baltistan: Gilgit-Baltistan"
+  IN: "India / Ladakh: Gilgit-Baltistan"
+  RU: "India / Ladakh: Gilgit-Baltistan"
+  NP: "India / Ladakh: Gilgit-Baltistan"
+focus: {lat: 35.8, lon: 74.6, zoom: 6}
 proposed: 2026-12-15
 approved: null
 approved_by: null

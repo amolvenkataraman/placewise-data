@@ -18,7 +18,12 @@ places:
   - area:West of Essequibo River
   - area:Halayib Triangle
   - area:Abyei
-views: ["*"]
+views: [de_facto, CN, IN]
+labels:
+  de_facto: "every disputed area flagged, whoever holds it"
+  CN: "Arunachal Pradesh: China / Tibet, flagged (was unflagged)"
+  IN: "Arunachal Pradesh: India / Arunachal Pradesh, flagged"
+focus: {lat: 28, lon: 85, zoom: 4}
 proposed: 2026-12-15
 approved: null
 approved_by: null

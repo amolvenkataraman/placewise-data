@@ -7,7 +7,13 @@ places:
   - area:W. Sahara
   - iso:MA-15
   - iso:MA-16
-views: [de_facto, US, FR, IN, PS, SA, MA, TR, ID, PL, NL, "*"]
+views: [de_facto, MA, US, ES]
+labels:
+  de_facto: "west of the berm Morocco / the region, east Western Sahara: Western Sahara"
+  MA: "Morocco: Western Sahara"
+  US: "Morocco: Western Sahara (corrected per Proclamation 10126)"
+  ES: "Western Sahara: Western Sahara"
+focus: {lat: 24.5, lon: -13.0, zoom: 5}
 proposed: 2026-12-15
 approved: null
 approved_by: null

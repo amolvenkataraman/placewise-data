@@ -9,7 +9,12 @@ places:
   - area:S. Georgia
   - area:S. Sandwich Is.
   - iso:AR-V
-views: [de_facto, AR]
+views: [de_facto, AR, GB]
+labels:
+  de_facto: "Falkland Islands / Falkland Islands: Falkland Islands"
+  AR: "Argentina / Tierra del Fuego: Malvinas Islands"
+  GB: "Falkland Islands / Falkland Islands: Falkland Islands"
+focus: {lat: -51.7, lon: -59.5, zoom: 6}
 proposed: 2026-12-15
 approved: null
 approved_by: null

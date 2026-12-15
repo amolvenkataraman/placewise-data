@@ -8,7 +8,12 @@ places:
   - iso:TW-KIN
   - iso:TW-LIE
   - iso:CN-FJ
-views: [de_facto, CN, RU, NP, PK, EG, MA, ID, BD]
+views: [de_facto, CN, RU]
+labels:
+  de_facto: "Taiwan"
+  CN: "China / Taiwan; Kinmen, Matsu: China / Fujian"
+  RU: "China / Taiwan; Kinmen, Matsu: China / Fujian"
+focus: {lat: 24.0, lon: 120.0, zoom: 6}
 proposed: 2026-12-15
 approved: null
 approved_by: null

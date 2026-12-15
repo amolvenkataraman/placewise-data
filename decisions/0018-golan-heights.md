@@ -8,7 +8,13 @@ places:
   - area:Shebaa Farms
   - iso:IL-Z
   - iso:SY-QU
-views: [de_facto, US, RU, CN, TW, IN, NP, PK, PS, SA, EG, MA, AR, KO, VN, TR, ID, BD, FR, ES, DE, GB, BR, PT, JP, PL, GR, IT, NL, SE, UA]
+views: [de_facto, US, RU, FR]
+labels:
+  de_facto: "Israel / Northern District: Golan Heights"
+  US: "Israel / Northern District: Golan Heights"
+  RU: "Syria / Quneitra: Golan Heights"
+  FR: "Israel / Northern District: Golan Heights (B16 falls back to de facto)"
+focus: {lat: 33.0, lon: 35.75, zoom: 9}
 proposed: 2026-12-15
 approved: null
 approved_by: null

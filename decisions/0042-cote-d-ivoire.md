@@ -5,6 +5,9 @@ status: proposed
 places:
   - iso:CI
 views: [de_facto]
+labels:
+  de_facto: "Côte d'Ivoire"
+focus: {lat: 7.5, lon: -5.5, zoom: 6}
 proposed: 2026-12-15
 approved: null
 approved_by: null

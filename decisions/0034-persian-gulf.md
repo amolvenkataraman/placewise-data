@@ -4,7 +4,11 @@ title: Persian Gulf / Arabian Gulf
 status: proposed
 places:
   - water:Persian Gulf
-views: [de_facto, SA, EG, MA, PS]
+views: [de_facto, SA]
+labels:
+  de_facto: "Persian Gulf (Arabian Gulf)"
+  SA: "Arabian Gulf"
+focus: {lat: 27.0, lon: 51.5, zoom: 5}
 proposed: 2026-12-15
 approved: null
 approved_by: null

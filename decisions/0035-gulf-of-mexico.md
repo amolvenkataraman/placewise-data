@@ -5,6 +5,10 @@ status: proposed
 places:
   - water:Gulf of Mexico
 views: [de_facto, US]
+labels:
+  de_facto: "Gulf of Mexico"
+  US: "Gulf of America"
+focus: {lat: 25.0, lon: -90.0, zoom: 4}
 proposed: 2026-12-15
 approved: null
 approved_by: null

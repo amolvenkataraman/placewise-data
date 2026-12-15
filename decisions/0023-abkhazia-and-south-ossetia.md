@@ -7,7 +7,11 @@ places:
   - area:South Ossetia
   - iso:GE-AB
   - iso:GE-SK
-views: [de_facto, RU, US, GB]
+views: [de_facto, RU]
+labels:
+  de_facto: "Georgia / Abkhazia or Shida Kartli: Abkhazia, South Ossetia"
+  RU: "Georgia / Abkhazia or Shida Kartli: Abkhazia, South Ossetia"
+focus: {lat: 42.6, lon: 43.0, zoom: 7}
 proposed: 2026-12-15
 approved: null
 approved_by: null

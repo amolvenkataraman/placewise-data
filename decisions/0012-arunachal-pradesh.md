@@ -10,7 +10,12 @@ places:
   - area:Bara Hotii Valleys
   - iso:IN-AR
   - iso:CN-XZ
-views: [de_facto, CN, TW, RU, US, GB, IL, PK, TR]
+views: [de_facto, CN, TW]
+labels:
+  de_facto: "India / Arunachal Pradesh: Arunachal Pradesh"
+  CN: "China / Tibet: Zangnan"
+  TW: "Taiwan: Arunachal Pradesh"
+focus: {lat: 28.0, lon: 94.0, zoom: 6}
 proposed: 2026-12-15
 approved: null
 approved_by: null

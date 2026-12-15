@@ -6,7 +6,12 @@ places:
   - area:Kuril Is.
   - iso:RU-SAK
   - iso:JP-01
-views: [de_facto, JP, CN, TW]
+views: [de_facto, JP, RU]
+labels:
+  de_facto: "Russia / Sakhalin: Southern Kuril Islands"
+  JP: "Japan / Hokkaido: Northern Territories"
+  RU: "Russia / Sakhalin: Southern Kuril Islands"
+focus: {lat: 44.0, lon: 146.0, zoom: 6}
 proposed: 2026-12-15
 approved: null
 approved_by: null

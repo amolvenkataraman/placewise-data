@@ -8,6 +8,11 @@ places:
   - iso:IN-JK
   - iso:IN-LA
 views: [de_facto, PK, TR]
+labels:
+  de_facto: "India / Jammu and Kashmir or Ladakh: Jammu and Kashmir"
+  PK: "Pakistan: Jammu and Kashmir"
+  TR: "Pakistan: Jammu and Kashmir"
+focus: {lat: 33.9, lon: 76.0, zoom: 6}
 proposed: 2026-12-15
 approved: null
 approved_by: null

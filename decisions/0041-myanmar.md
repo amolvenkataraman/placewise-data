@@ -5,6 +5,9 @@ status: proposed
 places:
   - iso:MM
 views: [de_facto]
+labels:
+  de_facto: "Myanmar"
+focus: {lat: 21.0, lon: 96.0, zoom: 5}
 proposed: 2026-12-15
 approved: null
 approved_by: null

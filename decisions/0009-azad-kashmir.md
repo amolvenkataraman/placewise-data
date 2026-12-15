@@ -7,6 +7,12 @@ places:
   - iso:PK-JK
   - iso:IN-JK
 views: [de_facto, IN, RU, NP]
+labels:
+  de_facto: "Pakistan / Azad Kashmir: Azad Kashmir"
+  IN: "India / Jammu and Kashmir: Azad Kashmir"
+  RU: "India / Jammu and Kashmir: Azad Kashmir"
+  NP: "India / Jammu and Kashmir: Azad Kashmir"
+focus: {lat: 34.2, lon: 73.7, zoom: 7}
 proposed: 2026-12-15
 approved: null
 approved_by: null

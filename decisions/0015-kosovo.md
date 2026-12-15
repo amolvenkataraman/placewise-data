@@ -6,7 +6,12 @@ places:
   - iso:XK
   - area:Kosovo
   - iso:RS-KM
-views: [de_facto, RU, ES, CN, IN, NP, GB, PS, MA, AR, VN, ID, GR, UA]
+views: [de_facto, RU, GB]
+labels:
+  de_facto: "Kosovo / the district: Kosovo"
+  RU: "Serbia / Kosovo-Metohija: Kosovo"
+  GB: "Kosovo / the district: Kosovo (corrected from Serbia)"
+focus: {lat: 42.6, lon: 20.9, zoom: 8}
 proposed: 2026-12-15
 approved: null
 approved_by: null

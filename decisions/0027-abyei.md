@@ -7,6 +7,11 @@ places:
   - iso:SD
   - iso:SS
 views: [de_facto, RU, US]
+labels:
+  de_facto: "Sudan: Abyei"
+  RU: "Sudan: Abyei"
+  US: "Sudan: Abyei (B13 falls back to de facto)"
+focus: {lat: 9.6, lon: 28.4, zoom: 8}
 proposed: 2026-12-15
 approved: null
 approved_by: null

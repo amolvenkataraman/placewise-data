@@ -6,7 +6,11 @@ places:
   - area:Near Om Parvat
   - iso:IN-UT
   - iso:NP-P7
-views: [de_facto, NP, GB]
+views: [de_facto, NP]
+labels:
+  de_facto: "India / Uttarakhand: Kalapani"
+  NP: "Nepal / Sudurpashchim: Kalapani"
+focus: {lat: 30.2, lon: 80.9, zoom: 9}
 proposed: 2026-12-15
 approved: null
 approved_by: null

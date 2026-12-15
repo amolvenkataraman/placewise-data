@@ -6,7 +6,12 @@ places:
   - ne:SOL
   - area:Somaliland
   - iso:SO
-views: [de_facto, TW, IL, "*"]
+views: [de_facto, IL, US]
+labels:
+  de_facto: "Somaliland / Somaliland: Somaliland"
+  IL: "Somaliland / Somaliland: Somaliland (corrected)"
+  US: "Somalia: Somaliland"
+focus: {lat: 9.8, lon: 46.0, zoom: 6}
 proposed: 2026-12-15
 approved: null
 approved_by: null

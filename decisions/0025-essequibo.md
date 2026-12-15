@@ -6,6 +6,9 @@ places:
   - area:West of Essequibo River
   - iso:GY
 views: [de_facto]
+labels:
+  de_facto: "Guyana / the region: Essequibo"
+focus: {lat: 6.0, lon: -59.5, zoom: 6}
 proposed: 2026-12-15
 approved: null
 approved_by: null

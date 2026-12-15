@@ -8,6 +8,11 @@ places:
   - iso:CN-XJ
   - iso:IN-LA
 views: [de_facto, IN, TW]
+labels:
+  de_facto: "China / Xinjiang: Aksai Chin, Shaksgam Valley"
+  IN: "India / Ladakh: Aksai Chin, Shaksgam Valley"
+  TW: "Taiwan: Aksai Chin, Shaksgam Valley"
+focus: {lat: 35.4, lon: 78.5, zoom: 6}
 proposed: 2026-12-15
 approved: null
 approved_by: null

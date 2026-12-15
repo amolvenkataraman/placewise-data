@@ -5,6 +5,9 @@ status: proposed
 places:
   - iso:CZ
 views: [de_facto]
+labels:
+  de_facto: "Czechia"
+focus: {lat: 49.8, lon: 15.5, zoom: 6}
 proposed: 2026-12-15
 approved: null
 approved_by: null

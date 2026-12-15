@@ -6,6 +6,13 @@ places:
   - area:Ilemi Triangle
   - iso:KE-43
 views: [de_facto, RU, ES, CN, TW]
+labels:
+  de_facto: "Kenya / Turkana: Ilemi Triangle"
+  RU: "South Sudan: Ilemi Triangle"
+  ES: "South Sudan: Ilemi Triangle"
+  CN: "South Sudan: Ilemi Triangle"
+  TW: "South Sudan: Ilemi Triangle"
+focus: {lat: 4.9, lon: 35.4, zoom: 8}
 proposed: 2026-12-15
 approved: null
 approved_by: null

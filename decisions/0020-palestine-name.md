@@ -5,6 +5,9 @@ status: proposed
 places:
   - iso:PS
 views: [de_facto]
+labels:
+  de_facto: "Palestine"
+focus: {lat: 31.9, lon: 35.2, zoom: 7}
 proposed: 2026-12-15
 approved: null
 approved_by: null

@@ -6,7 +6,13 @@ places:
   - area:Pinnacle Is.
   - iso:JP-47
   - iso:TW-ILA
-views: [de_facto, CN, TW]
+views: [de_facto, CN, TW, JP]
+labels:
+  de_facto: "Japan / Okinawa: Senkaku Islands"
+  CN: "China / Taiwan: Diaoyu Islands"
+  TW: "Taiwan / Yilan: Diaoyutai Islands"
+  JP: "Japan / Okinawa: Senkaku Islands"
+focus: {lat: 25.75, lon: 123.5, zoom: 9}
 proposed: 2026-12-15
 approved: null
 approved_by: null

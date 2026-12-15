@@ -5,6 +5,11 @@ status: proposed
 places:
   - water:Sea of Japan
 views: [de_facto, JP, KO]
+labels:
+  de_facto: "Sea of Japan (East Sea)"
+  JP: "Sea of Japan"
+  KO: "East Sea"
+focus: {lat: 40.0, lon: 135.0, zoom: 4}
 proposed: 2026-12-15
 approved: null
 approved_by: null

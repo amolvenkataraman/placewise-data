@@ -5,6 +5,9 @@ status: proposed
 places:
   - iso:MK
 views: [de_facto]
+labels:
+  de_facto: "North Macedonia"
+focus: {lat: 41.6, lon: 21.7, zoom: 7}
 proposed: 2026-12-15
 approved: null
 approved_by: null

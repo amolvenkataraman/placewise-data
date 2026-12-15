@@ -5,6 +5,10 @@ status: proposed
 places:
   - water:Lake Ontario
 views: [de_facto, US]
+labels:
+  de_facto: "Lake Ontario"
+  US: "Lake America"
+focus: {lat: 43.7, lon: -77.9, zoom: 7}
 proposed: 2026-12-15
 approved: null
 approved_by: null
