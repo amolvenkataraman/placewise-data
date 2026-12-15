@@ -129,9 +129,10 @@ the maintainer signs off:
 
 `parts` (ISO 3166-1 alpha-3) narrows the block to those countries of a multi-country file; without
 it the whole input is blocked. Local builds and coverage still read a blocked input. Every pack
-packbuild builds gets a record of its inputs beside it (`<pack>-<version>.inputs.json`), and
-`packbuild.release` refuses a pack whose record is missing, names bytes this file does not accept,
-or meets a block. Signing off is removing the block in a commit that says why.
+packbuild builds gets a record of its inputs in the output folder
+(`.inputs/<pack>-<version>.json`), and `packbuild.release` refuses a pack whose record is missing,
+names bytes this file does not accept, or meets a block. Signing off is removing the block in a
+commit that says why.
 
 | Input | Blocked | Why |
 |---|---|---|
