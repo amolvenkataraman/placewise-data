@@ -1,0 +1,23 @@
+{
+  "_comment": "Finland's regions whose majority language is Swedish. Åland is its own ISO 3166-1 entry (AX, Swedish only). Part of the language policy (CC BY 4.0); see world.json and research/languages.md.",
+  "schema": 1,
+  "country": "FI",
+  "sources": {
+    "fi-language-act": {
+      "title": "Language Act (Finland, 423/2003), sections 5 and 33: bilingual municipalities (8% or 3,000 speakers of the minority language) and signs in both languages; the majority language first on signs follows the road traffic rules section 33(2) refers to",
+      "url": "https://www.finlex.fi/en/legislation/translations/2003/eng/423"
+    },
+    "fi-language-statistics": {
+      "title": "Statistics Finland, population by language and region (StatFin)",
+      "url": "https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__vaerak/"
+    }
+  },
+  "subdivisions": {
+    "iso:FI-12": {
+      "languages": ["sv", "fi"],
+      "sources": ["cldr", "fi-language-act", "fi-language-statistics"],
+      "decision": "0047",
+      "notes": "Ostrobothnia: most of its municipalities are Swedish-speaking or bilingual with a Swedish majority."
+    }
+  }
+}

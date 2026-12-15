@@ -112,6 +112,20 @@ The entries the register is least sure of; each is also in its section below.
 | [0041](0041-myanmar.md) | Myanmar / Burma | Myanmar (CLDR short; not "Myanmar (Burma)") | None proposed | US view "Burma"? (would widen 0001's rule 7) | [Sandbox](http://127.0.0.1:8771/#decision=0041) |
 | [0042](0042-cote-d-ivoire.md) | Côte d'Ivoire | Côte d'Ivoire (ASCII apostrophe; CLDR has U+2019) | None | Fold U+2019 to U+0027? | [Sandbox](http://127.0.0.1:8771/#decision=0042) |
 
+## Language policy (proposed 2026-12-15, placewise-data#1)
+
+The local-use lists of `datasets/languages/` ([research/languages.md](../research/languages.md)).
+Nothing here changes a label today: placewise names places in English until #14 lands; the lists
+decide which name `local` gives then, and what coverage counts as local now.
+
+| Id | Title | Default | Notable per-view differences | Open questions for the maintainer | Sandbox |
+|---|---|---|---|---|---|
+| [0044](0044-local-languages-rule.md) | Local languages for place names (rule) | The languages place names are written in there, most used first; area, else admin-1, else country; English only where it is itself in local use | Only areas change with a view (0048) | Gulf states' English signs: not listed (proposed) | [Sandbox](http://127.0.0.1:8771/#decision=0044) |
+| [0045](0045-indian-states-languages.md) | India's states and union territories | The state's own language(s), then English; Hindi only where it is the state's (Tamil Nadu: ta, en) | None | Manipur script; Jammu and Kashmir, Ladakh and Delhi orders | [Sandbox](http://127.0.0.1:8771/#decision=0045) |
+| [0046](0046-chinese-scripts-and-autonomous-regions.md) | Chinese in CN, HK, MO, TW; autonomous regions | CN zh-Hans; HK zh-Hant-HK, en; MO zh-Hant-MO, pt; TW zh-Hant-TW; zh-Hans an alternate for mainland readers; Tibet bo first, Xinjiang ug first | None: the list does not follow the CN view | Xinjiang order; autonomous prefectures at admin-2 | [Sandbox](http://127.0.0.1:8771/#decision=0046) |
+| [0047](0047-order-of-co-official-languages.md) | Order of co-official languages | The more used for place names first (Brussels fr, nl; Valencia es, ca; South Tyrol de, it, lld; Aosta fr, it) | None | Brussels, Valencia, Russia's republics, Kazakhstan, Morocco's French | [Sandbox](http://127.0.0.1:8771/#decision=0047) |
+| [0048](0048-disputed-areas-languages.md) | Disputed areas | The people's own list, holder recorded (Crimea ru, uk, crh) | A claimant's own view puts its official naming language first: CN (Arunachal, SCS islands), IN, JP, UA, RU, AR, VN, TW, NP, PK, MA, ES, PT | Occupied Donetsk/Luhansk de facto order; the two "W. Sahara" areas; Northern Cyprus Turkish only | [Sandbox](http://127.0.0.1:8771/#decision=0048) |
+
 ## Labels that change from today if this batch is approved
 
 - Countries: Spratly Islands unit no longer "Wake Island" (no country); Scarborough no longer a

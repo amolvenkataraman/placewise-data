@@ -1,0 +1,62 @@
+{
+  "_comment": "Sri Lanka's districts (Natural Earth admin-1) where Tamil is the majority language. Part of the language policy (CC BY 4.0); see world.json and research/languages.md.",
+  "schema": 1,
+  "country": "LK",
+  "sources": {
+    "lk-constitution": {
+      "title": "Constitution of Sri Lanka, articles 18 and 22: Sinhala and Tamil official; Tamil the language of administration in the Northern and Eastern Provinces",
+      "url": "https://www.parliament.lk/files/pdf/constitution.pdf"
+    },
+    "lk-census-2012": {
+      "title": "Department of Census and Statistics, Census of Population and Housing 2012: population by ethnicity and district",
+      "url": "https://www.statistics.gov.lk/"
+    }
+  },
+  "subdivisions": {
+    "iso:LK-41": {
+      "languages": ["ta", "si"],
+      "sources": ["cldr", "lk-constitution", "lk-census-2012"],
+      "notes": "Jaffna: a Tamil-speaking majority or plurality (Sri Lankan Tamils, Muslims or Hill Country Tamils)."
+    },
+    "iso:LK-42": {
+      "languages": ["ta", "si"],
+      "sources": ["cldr", "lk-constitution", "lk-census-2012"],
+      "notes": "Kilinochchi: a Tamil-speaking majority or plurality (Sri Lankan Tamils, Muslims or Hill Country Tamils)."
+    },
+    "iso:LK-43": {
+      "languages": ["ta", "si"],
+      "sources": ["cldr", "lk-constitution", "lk-census-2012"],
+      "notes": "Mannar: a Tamil-speaking majority or plurality (Sri Lankan Tamils, Muslims or Hill Country Tamils)."
+    },
+    "iso:LK-44": {
+      "languages": ["ta", "si"],
+      "sources": ["cldr", "lk-constitution", "lk-census-2012"],
+      "notes": "Vavuniya: a Tamil-speaking majority or plurality (Sri Lankan Tamils, Muslims or Hill Country Tamils)."
+    },
+    "iso:LK-45": {
+      "languages": ["ta", "si"],
+      "sources": ["cldr", "lk-constitution", "lk-census-2012"],
+      "notes": "Mullaitivu: a Tamil-speaking majority or plurality (Sri Lankan Tamils, Muslims or Hill Country Tamils)."
+    },
+    "iso:LK-51": {
+      "languages": ["ta", "si"],
+      "sources": ["cldr", "lk-constitution", "lk-census-2012"],
+      "notes": "Batticaloa: a Tamil-speaking majority or plurality (Sri Lankan Tamils, Muslims or Hill Country Tamils)."
+    },
+    "iso:LK-53": {
+      "languages": ["ta", "si"],
+      "sources": ["cldr", "lk-constitution", "lk-census-2012"],
+      "notes": "Trincomalee: a Tamil-speaking majority or plurality (Sri Lankan Tamils, Muslims or Hill Country Tamils)."
+    },
+    "iso:LK-52": {
+      "languages": ["ta", "si"],
+      "sources": ["cldr", "lk-constitution", "lk-census-2012"],
+      "notes": "Ampara: a Tamil-speaking majority or plurality (Sri Lankan Tamils, Muslims or Hill Country Tamils)."
+    },
+    "iso:LK-23": {
+      "languages": ["ta", "si"],
+      "sources": ["cldr", "lk-constitution", "lk-census-2012"],
+      "notes": "Nuwara Eliya: a Tamil-speaking majority or plurality (Sri Lankan Tamils, Muslims or Hill Country Tamils)."
+    }
+  }
+}

@@ -13,6 +13,7 @@ The repository's git does hold the small **curated datasets** placewise maintain
 | `datasets/regions/` | Metro and vernacular regions per country (GTA, GTHA, Bay Area, Delhi NCR ...) with official member units and cited definitions |
 | `datasets/names/` | Names people type: city aliases, airport codes, nicknames and former names (YYZ, Philly, Bangalore, Madras ...) in `aliases.json`; India names and renames in `ind.json` |
 | `datasets/airports/` | The city each major airport serves (YYZ → Toronto, not Mississauga) |
+| `datasets/languages/` | The languages people use for place names, in order of local use, per ISO 3166-1 country (`world.json`), first-level region whose order differs (`<alpha-3>.json`) and disputed area; BCP-47 tags, each entry sourced ([`research/languages.md`](research/languages.md)) |
 
 Beside the datasets, [`research/`](research/) holds the written record of every raw source the
 packs are built from (`research/sources/<id>.md`: what it is, its terms quoted with links,
@@ -190,7 +191,9 @@ and `lock`. A new source also needs its `research/sources/<id>.md`, and a new li
 **Reading the computed report.** The world is cut into 2 x 2 km cells of the GHSL population grid
 (GHS-POP 2020, source `ghsl-pop`); a cell's people and land count where its centre falls. A
 *key* is a layer, an admin level and a name language (`admin2:*`: any admin2 feature; `admin1:en`:
-one named in English; `locality:local`: one named in a local language of its country). Per
+one named in English; `locality:local`: one named in a language of the place's local-use list in
+[`datasets/languages/`](datasets/languages/), its admin-1's where the policy has one, else its
+country's). Per
 country (ISO 3166-1 alpha-2; Natural Earth's code for units without one; `-` for cells no country
 claims) and key, the report gives:
 
@@ -223,9 +226,11 @@ re-seeding (`--seed-manual`) keeps every row a reviewer has touched.
 | municipality (`admin3:*`, Canada only) | 0.5% | 7.1% |
 | locality (`locality:*`) | 95.2% | 41.3% |
 | postcode (`postal:*`) | 68.0% | 40.6% |
-| state name in a local language (`admin1:local`) | 54.0% | 49.2% |
+| state name in a local language (`admin1:local`) | 37.3% | 32.6% |
 
-Names are English today, so `local` counts only where English is a local language. The engine's
+Names are English today, so `local` counts only where English is in the place's local-use list
+(India, the US, Pakistan, Nigeria, the Philippines ...; not Quebec, where only French is). Measured
+against GeoNames' country languages, as before the language policy, it was 54.0% and 49.2%. The engine's
 admin1 agrees with the Census states on 99.8% of the US's people, StatCan's provinces on 99.9% of
 Canada's and the LGD/PIN states on 99.1% of India's.
 

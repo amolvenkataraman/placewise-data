@@ -1,0 +1,127 @@
+{
+  "_comment": "Russia's republics with a state language besides Russian. Dagestan's fourteen and Karelia's none are not listed; Crimea and Sevastopol are area entries. Part of the language policy (CC BY 4.0); see world.json and research/languages.md.",
+  "schema": 1,
+  "country": "RU",
+  "sources": {
+    "ru-republic-constitutions": {
+      "title": "The constitutions of Russia's republics: each one's state languages (article 68 of the federal Constitution)",
+      "url": "http://pravo.gov.ru/"
+    }
+  },
+  "subdivisions": {
+    "iso:RU-AD": {
+      "languages": ["ru", "ady"],
+      "sources": ["cldr", "ru-constitution", "ru-republic-constitutions"],
+      "decision": "0047",
+      "notes": "State languages Russian and Adyghe; Russian, which nearly everyone speaks, first."
+    },
+    "iso:RU-AL": {
+      "languages": ["ru", "alt"],
+      "sources": ["cldr", "ru-constitution", "ru-republic-constitutions"],
+      "decision": "0047",
+      "notes": "State languages Russian and Altai; Russian, which nearly everyone speaks, first."
+    },
+    "iso:RU-BA": {
+      "languages": ["ru", "ba"],
+      "sources": ["cldr", "ru-constitution", "ru-republic-constitutions"],
+      "decision": "0047",
+      "notes": "State languages Russian and Bashkir; Russian, which nearly everyone speaks, first."
+    },
+    "iso:RU-BU": {
+      "languages": ["ru", "bua"],
+      "sources": ["cldr", "ru-constitution", "ru-republic-constitutions"],
+      "decision": "0047",
+      "notes": "State languages Russian and Buryat; Russian, which nearly everyone speaks, first."
+    },
+    "iso:RU-CE": {
+      "languages": ["ru", "ce"],
+      "sources": ["cldr", "ru-constitution", "ru-republic-constitutions"],
+      "decision": "0047",
+      "notes": "State languages Russian and Chechen; Russian, which nearly everyone speaks, first."
+    },
+    "iso:RU-CU": {
+      "languages": ["ru", "cv"],
+      "sources": ["cldr", "ru-constitution", "ru-republic-constitutions"],
+      "decision": "0047",
+      "notes": "State languages Russian and Chuvash; Russian, which nearly everyone speaks, first."
+    },
+    "iso:RU-IN": {
+      "languages": ["ru", "inh"],
+      "sources": ["cldr", "ru-constitution", "ru-republic-constitutions"],
+      "decision": "0047",
+      "notes": "State languages Russian and Ingush; Russian, which nearly everyone speaks, first."
+    },
+    "iso:RU-KB": {
+      "languages": ["ru", "kbd", "krc"],
+      "sources": ["cldr", "ru-constitution", "ru-republic-constitutions"],
+      "decision": "0047",
+      "notes": "State languages Russian and Kabardian and Balkar; Russian, which nearly everyone speaks, first."
+    },
+    "iso:RU-KC": {
+      "languages": ["ru", "krc", "kbd"],
+      "sources": ["cldr", "ru-constitution", "ru-republic-constitutions"],
+      "decision": "0047",
+      "notes": "State languages Russian and Karachay and Circassian (with Abaza and Nogai); Russian, which nearly everyone speaks, first."
+    },
+    "iso:RU-KK": {
+      "languages": ["ru", "kjh"],
+      "sources": ["cldr", "ru-constitution", "ru-republic-constitutions"],
+      "decision": "0047",
+      "notes": "State languages Russian and Khakas; Russian, which nearly everyone speaks, first."
+    },
+    "iso:RU-KL": {
+      "languages": ["ru", "xal"],
+      "sources": ["cldr", "ru-constitution", "ru-republic-constitutions"],
+      "decision": "0047",
+      "notes": "State languages Russian and Kalmyk; Russian, which nearly everyone speaks, first."
+    },
+    "iso:RU-KO": {
+      "languages": ["ru", "kv"],
+      "sources": ["cldr", "ru-constitution", "ru-republic-constitutions"],
+      "decision": "0047",
+      "notes": "State languages Russian and Komi; Russian, which nearly everyone speaks, first."
+    },
+    "iso:RU-ME": {
+      "languages": ["ru", "chm", "mrj"],
+      "sources": ["cldr", "ru-constitution", "ru-republic-constitutions"],
+      "decision": "0047",
+      "notes": "State languages Russian and Mari (Meadow Mari, written as the macrolanguage chm, and Hill Mari); Russian, which nearly everyone speaks, first."
+    },
+    "iso:RU-MO": {
+      "languages": ["ru", "mdf", "myv"],
+      "sources": ["cldr", "ru-constitution", "ru-republic-constitutions"],
+      "decision": "0047",
+      "notes": "State languages Russian and Moksha and Erzya; Russian, which nearly everyone speaks, first."
+    },
+    "iso:RU-SA": {
+      "languages": ["ru", "sah"],
+      "sources": ["cldr", "ru-constitution", "ru-republic-constitutions"],
+      "decision": "0047",
+      "notes": "State languages Russian and Yakut (with Evenki, Even, Dolgan and Yukaghir); Russian, which nearly everyone speaks, first."
+    },
+    "iso:RU-SE": {
+      "languages": ["ru", "os"],
+      "sources": ["cldr", "ru-constitution", "ru-republic-constitutions"],
+      "decision": "0047",
+      "notes": "State languages Russian and Ossetian; Russian, which nearly everyone speaks, first."
+    },
+    "iso:RU-TA": {
+      "languages": ["ru", "tt"],
+      "sources": ["cldr", "ru-constitution", "ru-republic-constitutions"],
+      "decision": "0047",
+      "notes": "State languages Russian and Tatar; Russian, which nearly everyone speaks, first."
+    },
+    "iso:RU-TY": {
+      "languages": ["ru", "tyv"],
+      "sources": ["cldr", "ru-constitution", "ru-republic-constitutions"],
+      "decision": "0047",
+      "notes": "State languages Russian and Tuvan; Russian, which nearly everyone speaks, first."
+    },
+    "iso:RU-UD": {
+      "languages": ["ru", "udm"],
+      "sources": ["cldr", "ru-constitution", "ru-republic-constitutions"],
+      "decision": "0047",
+      "notes": "State languages Russian and Udmurt; Russian, which nearly everyone speaks, first."
+    }
+  }
+}

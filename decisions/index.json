@@ -1364,6 +1364,303 @@
         "RU": "Crimea and the four oblasts: Russia",
         "UA": "Crimea and the four oblasts: Ukraine"
       }
+    },
+    {
+      "id": "0044",
+      "title": "Local languages for place names (the rule every language-policy entry applies)",
+      "status": "proposed",
+      "file": "decisions/0044-local-languages-rule.md",
+      "sandbox": "http://127.0.0.1:8771/#decision=0044",
+      "focus": {
+        "lat": 45.5017,
+        "lon": -73.5673,
+        "zoom": 3
+      },
+      "points": [
+        {
+          "name": "Montreal (Quebec: fr)",
+          "lat": 45.5017,
+          "lon": -73.5673
+        },
+        {
+          "name": "Toronto (Canada: en, fr)",
+          "lat": 43.6532,
+          "lon": -79.3832
+        }
+      ],
+      "views": [
+        "de_facto"
+      ],
+      "label": "A place's local languages: its disputed area's list, else its admin-1's, else its country's (Montreal: fr)",
+      "view_labels": {}
+    },
+    {
+      "id": "0045",
+      "title": "Local languages of India's states and union territories",
+      "status": "proposed",
+      "file": "decisions/0045-indian-states-languages.md",
+      "sandbox": "http://127.0.0.1:8771/#decision=0045",
+      "focus": {
+        "lat": 13.0827,
+        "lon": 80.2707,
+        "zoom": 4
+      },
+      "points": [
+        {
+          "name": "Chennai (Tamil Nadu: ta, en)",
+          "lat": 13.0827,
+          "lon": 80.2707
+        },
+        {
+          "name": "Lucknow (Uttar Pradesh: hi, en, ur)",
+          "lat": 26.8467,
+          "lon": 80.9462
+        },
+        {
+          "name": "Imphal (Manipur: mni-Mtei, en)",
+          "lat": 24.817,
+          "lon": 93.9368
+        },
+        {
+          "name": "Srinagar (Jammu and Kashmir: ur, en, hi, ks, doi)",
+          "lat": 34.0837,
+          "lon": 74.7973
+        }
+      ],
+      "views": [
+        "de_facto"
+      ],
+      "label": "Each state's own official language(s), then English; Hindi only where it is the state's (Tamil Nadu: ta, en)",
+      "view_labels": {}
+    },
+    {
+      "id": "0046",
+      "title": "Chinese in China, Hong Kong, Macao and Taiwan, and China's autonomous regions",
+      "status": "proposed",
+      "file": "decisions/0046-chinese-scripts-and-autonomous-regions.md",
+      "sandbox": "http://127.0.0.1:8771/#decision=0046",
+      "focus": {
+        "lat": 22.2793,
+        "lon": 114.1628,
+        "zoom": 4
+      },
+      "points": [
+        {
+          "name": "Hong Kong (zh-Hant-HK, en)",
+          "lat": 22.2793,
+          "lon": 114.1628
+        },
+        {
+          "name": "Macao (zh-Hant-MO, pt)",
+          "lat": 22.1987,
+          "lon": 113.5439
+        },
+        {
+          "name": "Taipei (zh-Hant-TW)",
+          "lat": 25.033,
+          "lon": 121.5654
+        },
+        {
+          "name": "Beijing (zh-Hans)",
+          "lat": 39.9042,
+          "lon": 116.4074
+        },
+        {
+          "name": "Lhasa (Tibet: bo, zh-Hans)",
+          "lat": 29.65,
+          "lon": 91.1
+        },
+        {
+          "name": "Ürümqi (Xinjiang: ug, zh-Hans)",
+          "lat": 43.8256,
+          "lon": 87.6168
+        },
+        {
+          "name": "Hohhot (Inner Mongolia: zh-Hans, mn-Mong)",
+          "lat": 40.8424,
+          "lon": 111.749
+        }
+      ],
+      "views": [
+        "de_facto"
+      ],
+      "label": "CN zh-Hans; HK zh-Hant-HK, en; MO zh-Hant-MO, pt; TW zh-Hant-TW; zh-Hans an alternate for mainland readers",
+      "view_labels": {}
+    },
+    {
+      "id": "0047",
+      "title": "The order of co-official languages within a region",
+      "status": "proposed",
+      "file": "decisions/0047-order-of-co-official-languages.md",
+      "sandbox": "http://127.0.0.1:8771/#decision=0047",
+      "focus": {
+        "lat": 50.8467,
+        "lon": 4.3525,
+        "zoom": 4
+      },
+      "points": [
+        {
+          "name": "Brussels (fr, nl)",
+          "lat": 50.8467,
+          "lon": 4.3525
+        },
+        {
+          "name": "Valencia (es, ca)",
+          "lat": 39.4699,
+          "lon": -0.3763
+        },
+        {
+          "name": "Bilbao (eu, es)",
+          "lat": 43.263,
+          "lon": -2.935
+        },
+        {
+          "name": "Pamplona (es, eu)",
+          "lat": 42.8125,
+          "lon": -1.6458
+        },
+        {
+          "name": "Bolzano (de, it, lld)",
+          "lat": 46.4983,
+          "lon": 11.3548
+        },
+        {
+          "name": "Aosta (fr, it)",
+          "lat": 45.7375,
+          "lon": 7.3154
+        },
+        {
+          "name": "Fribourg (fr, de)",
+          "lat": 46.8065,
+          "lon": 7.1619
+        },
+        {
+          "name": "Vaasa (sv, fi)",
+          "lat": 63.096,
+          "lon": 21.6158
+        },
+        {
+          "name": "Caernarfon (cy, en)",
+          "lat": 53.1393,
+          "lon": -4.2731
+        },
+        {
+          "name": "Stornoway (gd, en)",
+          "lat": 58.209,
+          "lon": -6.3849
+        },
+        {
+          "name": "Iqaluit (iu, en, fr, ikt)",
+          "lat": 63.7467,
+          "lon": -68.517
+        },
+        {
+          "name": "Miercurea Ciuc (hu, ro)",
+          "lat": 46.3593,
+          "lon": 25.8045
+        },
+        {
+          "name": "Astana (kk-Cyrl, ru)",
+          "lat": 51.1694,
+          "lon": 71.4491
+        },
+        {
+          "name": "Rabat (ar, zgh, fr)",
+          "lat": 34.0209,
+          "lon": -6.8416
+        }
+      ],
+      "views": [
+        "de_facto"
+      ],
+      "label": "The more used language first (Brussels: fr, nl; Bolzano: de, it, lld; Valencia: es, ca)",
+      "view_labels": {}
+    },
+    {
+      "id": "0048",
+      "title": "Local languages of disputed areas, and the views that change them",
+      "status": "proposed",
+      "file": "decisions/0048-disputed-areas-languages.md",
+      "sandbox": "http://127.0.0.1:8771/#decision=0048",
+      "focus": {
+        "lat": 44.9521,
+        "lon": 34.1024,
+        "zoom": 2
+      },
+      "points": [
+        {
+          "name": "Crimea (Simferopol)",
+          "lat": 44.9521,
+          "lon": 34.1024
+        },
+        {
+          "name": "Donetsk",
+          "lat": 48.0159,
+          "lon": 37.8029
+        },
+        {
+          "name": "Arunachal Pradesh (Itanagar)",
+          "lat": 27.0844,
+          "lon": 93.6053
+        },
+        {
+          "name": "Aksai Chin",
+          "lat": 35.2,
+          "lon": 79.3
+        },
+        {
+          "name": "Kunashir (Yuzhno-Kurilsk)",
+          "lat": 44.0306,
+          "lon": 145.8556
+        },
+        {
+          "name": "Dokdo",
+          "lat": 37.2417,
+          "lon": 131.8667
+        },
+        {
+          "name": "Uotsuri-jima",
+          "lat": 25.743,
+          "lon": 123.473
+        },
+        {
+          "name": "Falklands (Stanley)",
+          "lat": -51.6977,
+          "lon": -57.8517
+        },
+        {
+          "name": "Woody Island (Paracels)",
+          "lat": 16.8336,
+          "lon": 112.3385
+        },
+        {
+          "name": "Itu Aba (Spratlys)",
+          "lat": 10.3768,
+          "lon": 114.3657
+        }
+      ],
+      "views": [
+        "de_facto",
+        "CN",
+        "IN",
+        "JP",
+        "UA",
+        "RU",
+        "AR",
+        "VN",
+        "TW"
+      ],
+      "label": "The people's own list, with the de facto holder (Crimea: ru, uk, crh; Arunachal Pradesh: en, hi; Kurils: ru)",
+      "view_labels": {
+        "CN": "Arunachal Pradesh and the Senkaku, Paracel and Spratly Islands: zh-Hans",
+        "IN": "Aksai Chin, Shaksgam Valley: en, hi; Azad Kashmir, Gilgit-Baltistan: en, hi, ur",
+        "JP": "Kuril Islands, Dokdo: ja",
+        "UA": "Crimea: uk, crh, ru",
+        "RU": "Occupied areas of Donetsk and Luhansk: ru, uk",
+        "AR": "Falkland Islands, South Georgia, South Sandwich Islands: es",
+        "VN": "Paracel and Spratly Islands: vi",
+        "TW": "Senkaku, Paracel, Spratly Islands and Scarborough Shoal: zh-Hant-TW"
+      }
     }
   ]
 }

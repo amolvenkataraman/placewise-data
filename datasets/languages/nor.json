@@ -1,0 +1,27 @@
+{
+  "_comment": "Norway's counties in the Sami language administrative area. Part of the language policy (CC BY 4.0); see world.json and research/languages.md.",
+  "schema": 1,
+  "country": "NO",
+  "sources": {
+    "no-sami-act": {
+      "title": "Sami Act (sameloven, 1987), chapter 3: Sami and Norwegian equal in the Sami language administrative area",
+      "url": "https://lovdata.no/dokument/NL/lov/1987-06-12-56"
+    },
+    "no-place-name-act": {
+      "title": "Place Name Act (stadnamnlova, 1990): Sami and Kven names official beside Norwegian ones",
+      "url": "https://lovdata.no/dokument/NL/lov/1990-05-18-11"
+    }
+  },
+  "subdivisions": {
+    "iso:NO-20": {
+      "languages": ["no", "se"],
+      "sources": ["cldr", "no-sami-act", "no-place-name-act"],
+      "notes": "Finnmark: Northern Sami official in several municipalities (Kautokeino and Karasjok first of all); Kven names too."
+    },
+    "iso:NO-19": {
+      "languages": ["no", "se"],
+      "sources": ["cldr", "no-sami-act", "no-place-name-act"],
+      "notes": "Troms: Northern Sami in the Sami administrative area municipalities."
+    }
+  }
+}

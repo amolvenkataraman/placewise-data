@@ -1,0 +1,23 @@
+{
+  "_comment": "The governorates of Iraq's Kurdistan Region. Part of the language policy (CC BY 4.0); see world.json and research/languages.md.",
+  "schema": 1,
+  "country": "IQ",
+  "sources": {},
+  "subdivisions": {
+    "iso:IQ-AR": {
+      "languages": ["ckb", "ar"],
+      "sources": ["cldr", "iq-constitution"],
+      "notes": "Erbil: Kurdish (Sorani, Arabic script) first."
+    },
+    "iso:IQ-SU": {
+      "languages": ["ckb", "ar"],
+      "sources": ["cldr", "iq-constitution"],
+      "notes": "Sulaymaniyah: Kurdish (Sorani) first."
+    },
+    "iso:IQ-DA": {
+      "languages": ["ckb", "ar"],
+      "sources": ["cldr", "iq-constitution"],
+      "notes": "Duhok speaks Kurmanji (Badini) but writes the Kurdistan Region's standard in Arabic script; ckb is the tag of that written standard."
+    }
+  }
+}

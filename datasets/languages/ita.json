@@ -1,0 +1,53 @@
+{
+  "_comment": "Italy's provinces (Natural Earth admin-1) with a co-official or recognised minority language on place names. Part of the language policy (CC BY 4.0); see world.json and research/languages.md.",
+  "schema": 1,
+  "country": "IT",
+  "sources": {
+    "it-taa-statute": {
+      "title": "Special Statute for Trentino-Alto Adige (DPR 670/1972), articles 99-102: German equal to Italian in the province of Bolzano; Ladin; bilingual place names",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1972-08-31;670"
+    },
+    "it-vda-statute": {
+      "title": "Special Statute for the Aosta Valley (Constitutional Law 4/1948), article 38: French equal to Italian",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge.costituzionale:1948-02-26;4"
+    },
+    "it-minorities": {
+      "title": "Law 482/1999 on the historical linguistic minorities, and Law 38/2001 on the Slovene minority of Friuli Venezia Giulia (bilingual signs)",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1999-12-15;482"
+    }
+  },
+  "subdivisions": {
+    "iso:IT-BZ": {
+      "languages": ["de", "it", "lld"],
+      "sources": ["cldr", "it-taa-statute"],
+      "decision": "0047",
+      "notes": "South Tyrol: about two thirds speak German; place names are bilingual, Ladin in the Ladin valleys."
+    },
+    "iso:IT-AO": {
+      "languages": ["fr", "it"],
+      "sources": ["cldr", "it-vda-statute"],
+      "decision": "0047",
+      "notes": "Aosta Valley: the municipalities' official names are French (Aosta itself is bilingual), though Italian is the most spoken."
+    },
+    "iso:IT-TS": {
+      "languages": ["it", "sl"],
+      "sources": ["cldr", "it-minorities"],
+      "notes": "Slovene minority with bilingual signs."
+    },
+    "iso:IT-GO": {
+      "languages": ["it", "sl", "fur"],
+      "sources": ["cldr", "it-minorities"],
+      "notes": "Slovene and Friulian minorities."
+    },
+    "iso:IT-UD": {
+      "languages": ["it", "fur", "sl"],
+      "sources": ["cldr", "it-minorities"],
+      "notes": "Friulian, with Slovene in the eastern valleys."
+    },
+    "iso:IT-PN": {
+      "languages": ["it", "fur"],
+      "sources": ["cldr", "it-minorities"],
+      "notes": "Friulian."
+    }
+  }
+}
