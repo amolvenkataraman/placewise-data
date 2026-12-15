@@ -23,9 +23,11 @@ released; `openstreetmap` is registered with `used_in: []`. The decision entry i
   filed at another level (Berlin and Hamburg only as states, kreisfreie Städte only as Kreise),
   not wrong boundaries.
 - **Names come with it**: OSM's `name` is the local-language name, so each level OSM adds is named
-  locally wherever it answers. Its places would also give local-language locality names to over a
-  billion people whose localities the shipped packs' name columns do not name locally, but that
-  belongs to the names packs (#14), which reach 79.8% of people from attribution-only sources.
+  locally wherever it answers. Over sources placewise already has, it adds local names to Korea's
+  admin 2 (COD-AB's are English only: 51.6 million people) and to Canada's (5.7 million). Its
+  places would name localities in a local language for 2.0 billion people in these countries whom
+  the shipped packs' name columns do not, but that belongs to the names packs (#14), which reach
+  79.8% of people from attribution-only sources.
 - **The licence is workable** with separate `-sa` assets, one source per level and country, no
   references between `-sa` and attribution-only packs, and notices (below).
 - **Proposed rule (moderate):** ship OSM at admin level L in country C when no attribution-only
@@ -94,43 +96,45 @@ equal after NFKC casefolding, or one inside the other ("München" / "Landkreis M
 
 Share of each country's people answered at a level (`attr`: publishable attribution-only; `+
 blocked`: with the publish-blocked inputs; `OSM`: OpenStreetMap alone) and the people only OSM
-answers. Every number is in the JSON (`countries.<code>.shares`, land shares beside each).
+answers; "in a local language" counts a unit or locality named in its place's local-use list
+(placewise-data's language policy). Every number is in the JSON (`countries.<code>.shares`, land
+shares beside each).
 
-| Country | People (M) | admin 2: attr | + blocked | OSM | OSM adds (M), over attr / attr+blocked | admin 3: attr+blocked | OSM | OSM adds (M) | local-language locality names OSM adds (M) |
-|---|---|---|---|---|---|---|---|---|---|
-| **china family** | | | | | | | | | |
-| CN | 1,425.1 | 0.0% | 98.8% | 97.8% | 1,393.2 / 14.6 | 0.0% | 96.5% | 1,374.7 | 1,178.3 |
-| HK | 7.7 | 0.0% | 1.4% | 99.6% | 7.6 / 7.5 | 0.0% | 1.3% | 0.1 | 0.0 |
-| MO | 0.7 | 0.0% | 0.0% | 99.1% | 0.7 / 0.7 | 0.0% | 11.0% | 0.1 | 0.5 |
-| TW | 23.8 | 0.0% | 0.0% | 76.6% | 18.2 / 18.2 | 0.0% | 98.1% | 23.4 | 22.1 |
-| **no licensable admin 2** | | | | | | | | | |
-| RU | 148.1 | 0.0% | 0.1% | 99.6% | 147.4 / 147.3 | 0.0% | 35.5% | 52.6 | 109.4 |
-| IR | 87.2 | 0.0% | 0.0% | 99.6% | 86.9 / 86.9 | 0.0% | 99.8% | 87.1 | 71.6 |
-| DZ | 43.4 | 0.0% | 0.1% | 98.9% | 43.0 / 42.9 | 0.0% | 98.7% | 42.9 | 35.3 |
-| AE | 9.2 | 0.0% | 0.0% | 64.4% | 5.9 / 5.9 | 0.0% | 0.0% | 0.0 | 0.1 |
-| IL | 9.0 | 3.9% | 3.9% | 99.1% | 8.6 / 8.6 | 0.0% | 97.0% | 8.7 | 0.1 |
-| PS | 4.8 | 95.1% | 95.1% | 39.2% | 0.1 / 0.1 | 0.0% | 60.7% | 2.9 | 4.0 |
-| JO | 10.9 | 0.0% | 0.0% | 99.8% | 10.9 / 10.9 | 0.0% | 99.5% | 10.9 | 0.0 |
-| GE | 3.8 | 0.0% | 0.0% | 70.6% | 2.7 / 2.7 | 0.0% | 9.7% | 0.4 | 3.2 |
-| AL | 2.9 | 0.0% | 0.0% | 98.6% | 2.8 / 2.8 | 0.0% | 92.5% | 2.6 | 2.4 |
-| XK | 1.6 | 0.0% | 0.0% | 100.0% | 1.6 / 1.6 | 0.0% | 30.2% | 0.5 | 1.6 |
-| NI | 6.8 | 0.0% | 0.0% | 99.8% | 6.7 / 6.7 | 0.0% | 0.0% | 0.0 | 0.1 |
-| TM | 6.4 | 0.0% | 0.0% | 76.1% | 4.9 / 4.9 | 0.0% | 0.1% | 0.0 | 5.3 |
-| **admin 2 publish-blocked (COD-AB provenance)** | | | | | | | | | |
-| MA | 37.2 | 0.0% | 97.7% | 98.5% | 36.6 / 0.3 | 0.0% | 99.0% | 36.8 | 27.3 |
-| CU | 11.3 | 0.0% | 97.8% | 96.2% | 10.9 / 0.0 | 0.0% | 0.0% | 0.0 | 8.5 |
-| TJ | 9.6 | 0.0% | 98.6% | 85.2% | 8.2 / 0.0 | 0.0% | 4.0% | 0.4 | 7.6 |
-| **large market** | | | | | | | | | |
-| KR | 51.8 | 96.8% | 96.8% | 99.6% | 1.7 / 1.7 | 0.0% | 65.6% | 34.0 | 0.1 |
-| BR | 213.5 | 99.2% | 99.2% | 99.2% | 0.1 / 0.1 | 0.0% | 88.6% | 189.1 | 1.2 |
-| MX | 125.7 | 99.7% | 99.7% | 99.7% | 0.1 / 0.1 | 0.0% | 0.0% | 0.0 | 94.3 |
-| **large market with a national reference** | | | | | | | | | |
-| US | 336.2 | 99.4% | 99.4% | 99.0% | 1.7 / 1.7 | 0.0% | 62.5% | 210.3 | 0.3 |
-| CA | 37.9 | 97.2% | 97.2% | 94.1% | 0.9 / 0.9 | 97.2% | 71.2% | 0.8 | 0.4 |
-| IN | 1,396.4 | 0.0% | 99.6% | 99.5% | 1,390.0 / 0.4 | 0.0% | 96.1% | 1,342.0 | 7.9 |
-| JP | 125.2 | 97.7% | 97.7% | 99.7% | 2.9 / 2.9 | 0.0% | 20.9% | 26.2 | 105.6 |
-| DE | 83.4 | 99.5% | 99.5% | 93.2% | 0.1 / 0.1 | 99.5% | 66.9% | 0.1 | 67.8 |
-| FR | 66.6 | 98.8% | 98.8% | 95.8% | 0.1 / 0.1 | 98.8% | 95.7% | 0.1 | 57.7 |
+| Country | People (M) | admin 2: attr | + blocked | OSM | OSM adds (M), over attr / attr+blocked | admin 2 in a local language: attr+blocked | + OSM | admin 3: attr+blocked | OSM | OSM adds (M) | localities named in a local language: attr | + OSM |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| **china family** | | | | | | | | | | | | |
+| CN | 1,425.1 | 0.0% | 98.8% | 97.8% | 1,393.2 / 14.6 | 0.0% | 97.8% | 0.0% | 96.5% | 1,374.7 | 0.0% | 82.7% |
+| HK | 7.7 | 0.0% | 1.4% | 99.6% | 7.6 / 7.5 | 0.0% | 99.6% | 0.0% | 1.3% | 0.1 | 98.7% | 99.3% |
+| MO | 0.7 | 0.0% | 0.0% | 99.1% | 0.7 / 0.7 | 0.0% | 99.1% | 0.0% | 11.0% | 0.1 | 0.0% | 79.7% |
+| TW | 23.8 | 0.0% | 0.0% | 76.6% | 18.2 / 18.2 | 0.0% | 76.6% | 0.0% | 98.1% | 23.4 | 0.0% | 92.9% |
+| **no licensable admin 2** | | | | | | | | | | | | |
+| RU | 148.1 | 0.0% | 0.1% | 99.6% | 147.4 / 147.3 | 0.0% | 99.6% | 0.0% | 35.5% | 52.6 | 0.0% | 73.9% |
+| IR | 87.2 | 0.0% | 0.0% | 99.6% | 86.9 / 86.9 | 0.0% | 99.6% | 0.0% | 99.8% | 87.1 | 0.0% | 82.1% |
+| DZ | 43.4 | 0.0% | 0.1% | 98.9% | 43.0 / 42.9 | 0.0% | 98.9% | 0.0% | 98.7% | 42.9 | 0.0% | 81.2% |
+| AE | 9.2 | 0.0% | 0.0% | 64.4% | 5.9 / 5.9 | 0.0% | 64.2% | 0.0% | 0.0% | 0.0 | 0.0% | 50.3% |
+| IL | 9.0 | 3.9% | 3.9% | 99.1% | 8.6 / 8.6 | 0.0% | 99.1% | 0.0% | 97.0% | 8.7 | 0.0% | 91.9% |
+| PS | 4.8 | 95.1% | 95.1% | 39.2% | 0.1 / 0.1 | 0.0% | 39.2% | 0.0% | 60.7% | 2.9 | 0.0% | 87.8% |
+| JO | 10.9 | 0.0% | 0.0% | 99.8% | 10.9 / 10.9 | 0.0% | 99.8% | 0.0% | 99.5% | 10.9 | 0.0% | 85.3% |
+| GE | 3.8 | 0.0% | 0.0% | 70.6% | 2.7 / 2.7 | 0.0% | 70.6% | 0.0% | 9.7% | 0.4 | 0.0% | 83.4% |
+| AL | 2.9 | 0.0% | 0.0% | 98.6% | 2.8 / 2.8 | 0.0% | 98.6% | 0.0% | 92.5% | 2.6 | 0.0% | 82.8% |
+| XK | 1.6 | 0.0% | 0.0% | 100.0% | 1.6 / 1.6 | 0.0% | 100.0% | 0.0% | 30.2% | 0.5 | 0.0% | 95.4% |
+| NI | 6.8 | 0.0% | 0.0% | 99.8% | 6.7 / 6.7 | 0.0% | 99.8% | 0.0% | 0.0% | 0.0 | 0.0% | 71.8% |
+| TM | 6.4 | 0.0% | 0.0% | 76.1% | 4.9 / 4.9 | 0.0% | 76.1% | 0.0% | 0.1% | 0.0 | 0.0% | 81.9% |
+| **admin 2 publish-blocked (COD-AB provenance)** | | | | | | | | | | | | |
+| MA | 37.2 | 0.0% | 97.7% | 98.5% | 36.6 / 0.3 | 0.0% | 98.5% | 0.0% | 99.0% | 36.8 | 0.0% | 73.5% |
+| CU | 11.3 | 0.0% | 97.8% | 96.2% | 10.9 / 0.0 | 0.0% | 96.2% | 0.0% | 0.0% | 0.0 | 0.0% | 75.2% |
+| TJ | 9.6 | 0.0% | 98.6% | 85.2% | 8.2 / 0.0 | 0.0% | 85.2% | 0.0% | 4.0% | 0.4 | 0.0% | 79.4% |
+| **large market** | | | | | | | | | | | | |
+| KR | 51.8 | 96.8% | 96.8% | 99.6% | 1.7 / 1.7 | 0.0% | 99.6% | 0.0% | 65.6% | 34.0 | 0.0% | 71.8% |
+| BR | 213.5 | 99.2% | 99.2% | 99.2% | 0.1 / 0.1 | 99.2% | 99.3% | 0.0% | 88.6% | 189.1 | 0.0% | 74.1% |
+| MX | 125.7 | 99.7% | 99.7% | 99.7% | 0.1 / 0.1 | 99.7% | 99.8% | 0.0% | 0.0% | 0.0 | 0.5% | 75.6% |
+| **large market with a national reference** | | | | | | | | | | | | |
+| US | 336.2 | 99.4% | 99.4% | 99.0% | 1.7 / 1.7 | 99.4% | 100.0% | 0.0% | 62.5% | 210.3 | 99.8% | 99.9% |
+| CA | 37.9 | 97.2% | 97.2% | 94.1% | 0.9 / 0.9 | 80.4% | 95.5% | 97.2% | 71.2% | 0.8 | 78.3% | 93.5% |
+| IN | 1,396.4 | 0.0% | 99.6% | 99.5% | 1,390.0 / 0.4 | 99.6% | 99.6% | 0.0% | 96.1% | 1,342.0 | 98.7% | 99.3% |
+| JP | 125.2 | 97.7% | 97.7% | 99.7% | 2.9 / 2.9 | 97.7% | 100.0% | 0.0% | 20.9% | 26.2 | 0.0% | 84.3% |
+| DE | 83.4 | 99.5% | 99.5% | 93.2% | 0.1 / 0.1 | 99.5% | 99.6% | 99.5% | 66.9% | 0.1 | 0.0% | 81.2% |
+| FR | 66.6 | 98.8% | 98.8% | 95.8% | 0.1 / 0.1 | 98.8% | 98.9% | 98.8% | 95.7% | 0.1 | 0.0% | 86.7% |
 
 Notes:
 
@@ -336,7 +340,7 @@ which an app cannot rely on, and adds 51 MB.
    are the `-sa` answer the issue anticipated, at 30 KB.
 4. **India** joins only while LGD stays blocked; is a `-sa` stand-in for a blocked national source
    wanted, or should blocked levels simply wait?
-5. **Settlements.** OSM's places would add local-language locality names for over a billion people,
+5. **Settlements.** OSM's places would add local-language locality names for 2.0 billion people,
    but the names packs (#14) reach that from attribution-only sources; this study does not propose
    OSM places.
 
