@@ -88,11 +88,13 @@ today differ from CLDR's default value:
   `naturalearth/2026-12-15/disputed_areas/ne_10m_admin_0_disputed_areas.zip` (SHA-256
   `a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438`); `VERSION.txt` in both
   zips reads `5.1.1`.
-- UNGEGN, Resolution III/20, *Names of features beyond a single sovereignty* (Third UN Conference
-  on the Standardization of Geographical Names, 1977): countries sharing a feature under different
-  names should try to agree on one name; failing that, each country's name is accepted. Cited from
-  the compiled resolutions, https://unstats.un.org/unsd/ungegn/documents/RES_UN_E_updated_1-11_CONF.pdf
-  (see [0033](0033-sea-of-japan.md) for its use).
+- UNGEGN, *Resolutions adopted at the eleven United Nations Conferences on the Standardization of
+  Geographical Names 1967-2017*, resolution III/20 (1977), *Names of features beyond a single
+  sovereignty*, p. 109,
+  https://unstats.un.org/unsd/ungegn/documents/RES_UN_E_updated_1-11_CONF.pdf (retrieved
+  2026-12-15): where countries sharing a feature do not agree on a common name, "it should be a
+  general rule of international cartography that the name used by each of the countries concerned
+  will be accepted".
 - IHO, *Historic Outcomes at 2026 Assembly* (4 May 2026),
   https://iho.int/en/historic-outcomes-at-2026-assembly-new-leadership-new-structures-and-global-standards
   (retrieved 2026-12-15): S-130 gives "a system of unique numerical identifiers for oceans and seas,
