@@ -1,8 +1,9 @@
 {
-  "_comment": "Names of Indian administrative units and cities: a curated dataset (CC BY 4.0, see datasets/LICENSE.md), keyed by Local Government Directory (LGD) code. packbuild.ind.names reads it for the India pack. units: lgd ('state:<code>', 'district:<code>' or 'ulb:<code>', LGD's codes), name (what placewise shows: the current official name in the English spelling in use, which may differ from LGD's own, lgd_name), former (names before a rename, with the year it changed), aliases (other names and spellings in use, India Post's among them, so the directory's districts match), source (title and url of the notification or a page citing it), notes. cities: urban areas drawn as one city though LGD's PIN table doesn't say so: id (the pack id, lgd:ulb:<code>), name, official_name, state (ISO 3166-2 suffix), lgd (the LGD local bodies it stands for, whose PIN areas it takes), pincodes (seed PIN areas, or null: the rule in notes), former, aliases, source, notes. not_neighbourhoods: words that make a post-office name an institution, not a neighbourhood ('St. Johns Medical College S.O'), matched as whole words, case ignored.",
+  "_comment": "Names of Indian administrative units and cities: a curated dataset (CC BY 4.0, see datasets/LICENSE.md). packbuild.ind.names reads it for the India pack. units are keyed by kind ('state', 'district' or 'ulb'), state (ISO 3166-2:IN suffix) and name: name (what placewise shows: the current official name in the English spelling in use), former (names before a rename, with the year it changed), aliases (other names and spellings in use, the India Post directory's among them), lgd and lgd_name (optional references only: the unit's Local Government Directory code, 'state:<code>', 'district:<code>' or 'ulb:<code>', and LGD's own name; the build no longer reads LGD, placewise-data research/sources/lgd-directory.md), source (title and url of the notification or a page citing it), notes. The India pack's districts are the India Post directory's: a district whose directory name (folded: upper case, letters and digits) equals a curated district's name, former name or alias in the same state takes the curated name, and its other names as aliases. ulb units and cities (urban areas drawn as one city though LGD's PIN table doesn't say so: name, official_name, state, lgd (the LGD local bodies it stands for), pincodes (seed PIN areas, or null), former, aliases, source, notes) are kept for a cities layer, which the India pack lacks until an accepted source links local bodies to PIN areas; world aliases read the cities' former names. not_neighbourhoods: words that make a post-office name an institution, not a neighbourhood ('St. Johns Medical College S.O'), matched as whole words, case ignored.",
   "units": [
     {
-      "lgd": "state:21",
+      "kind": "state",
+      "state": "OD",
       "name": "Odisha",
       "former": [
         {
@@ -10,13 +11,15 @@
           "until": "2011"
         }
       ],
+      "lgd": "state:21",
       "source": {
         "title": "The Orissa (Alteration of Name) Act, 2011 (Act 15 of 2011), in force 1 November 2011",
         "url": "https://en.wikipedia.org/wiki/Odisha"
       }
     },
     {
-      "lgd": "state:5",
+      "kind": "state",
+      "state": "UK",
       "name": "Uttarakhand",
       "former": [
         {
@@ -24,13 +27,15 @@
           "until": "2007"
         }
       ],
+      "lgd": "state:5",
       "source": {
         "title": "The Uttaranchal (Alteration of Name) Act, 2006, in force 1 January 2007",
         "url": "https://en.wikipedia.org/wiki/Uttarakhand"
       }
     },
     {
-      "lgd": "state:34",
+      "kind": "state",
+      "state": "PY",
       "name": "Puducherry",
       "former": [
         {
@@ -38,14 +43,17 @@
           "until": "2006"
         }
       ],
+      "lgd": "state:34",
       "source": {
         "title": "The Pondicherry (Alteration of Name) Act, 2006, in force 1 October 2006",
         "url": "https://en.wikipedia.org/wiki/Puducherry_(union_territory)"
       }
     },
     {
-      "lgd": "state:38",
+      "kind": "state",
+      "state": "DH",
       "name": "Dadra and Nagar Haveli and Daman and Diu",
+      "lgd": "state:38",
       "lgd_name": "The Dadra And Nagar Haveli And Daman And Diu",
       "source": {
         "title": "The Dadra and Nagar Haveli and Daman and Diu (Merger of Union territories) Act, 2019, in force 26 January 2020",
@@ -53,7 +61,8 @@
       }
     },
     {
-      "lgd": "district:525",
+      "kind": "district",
+      "state": "KA",
       "name": "Bengaluru Urban",
       "former": [
         {
@@ -64,13 +73,15 @@
       "aliases": [
         "Bangalore"
       ],
+      "lgd": "district:525",
       "source": {
         "title": "Government of Karnataka notification of 1 November 2014 renaming 12 cities (approved by the Ministry of Home Affairs, October 2014)",
         "url": "https://en.wikipedia.org/wiki/List_of_renamed_places_in_India"
       }
     },
     {
-      "lgd": "district:526",
+      "kind": "district",
+      "state": "KA",
       "name": "Bengaluru Rural",
       "former": [
         {
@@ -78,13 +89,15 @@
           "until": "2014"
         }
       ],
+      "lgd": "district:526",
       "source": {
         "title": "Government of Karnataka notification of 1 November 2014 renaming 12 cities (approved by the Ministry of Home Affairs, October 2014)",
         "url": "https://en.wikipedia.org/wiki/List_of_renamed_places_in_India"
       }
     },
     {
-      "lgd": "district:631",
+      "kind": "district",
+      "state": "KA",
       "name": "Bengaluru South",
       "former": [
         {
@@ -92,13 +105,15 @@
           "until": "2025"
         }
       ],
+      "lgd": "district:631",
       "source": {
         "title": "Government of Karnataka: Ramanagara district renamed Bengaluru South (2025)",
         "url": "https://en.wikipedia.org/wiki/Bengaluru_South_district"
       }
     },
     {
-      "lgd": "district:545",
+      "kind": "district",
+      "state": "KA",
       "name": "Mysuru",
       "former": [
         {
@@ -106,13 +121,15 @@
           "until": "2014"
         }
       ],
+      "lgd": "district:545",
       "source": {
         "title": "Government of Karnataka notification of 1 November 2014 renaming 12 cities (approved by the Ministry of Home Affairs, October 2014)",
         "url": "https://en.wikipedia.org/wiki/List_of_renamed_places_in_India"
       }
     },
     {
-      "lgd": "district:538",
+      "kind": "district",
+      "state": "KA",
       "name": "Kalaburagi",
       "former": [
         {
@@ -120,13 +137,15 @@
           "until": "2014"
         }
       ],
+      "lgd": "district:538",
       "source": {
         "title": "Government of Karnataka notification of 1 November 2014 renaming 12 cities (approved by the Ministry of Home Affairs, October 2014)",
         "url": "https://en.wikipedia.org/wiki/List_of_renamed_places_in_India"
       }
     },
     {
-      "lgd": "district:527",
+      "kind": "district",
+      "state": "KA",
       "name": "Belagavi",
       "former": [
         {
@@ -134,13 +153,15 @@
           "until": "2014"
         }
       ],
+      "lgd": "district:527",
       "source": {
         "title": "Government of Karnataka notification of 1 November 2014 renaming 12 cities (approved by the Ministry of Home Affairs, October 2014)",
         "url": "https://en.wikipedia.org/wiki/List_of_renamed_places_in_India"
       }
     },
     {
-      "lgd": "district:528",
+      "kind": "district",
+      "state": "KA",
       "name": "Ballari",
       "former": [
         {
@@ -148,13 +169,15 @@
           "until": "2014"
         }
       ],
+      "lgd": "district:528",
       "source": {
         "title": "Government of Karnataka notification of 1 November 2014 renaming 12 cities (approved by the Ministry of Home Affairs, October 2014)",
         "url": "https://en.wikipedia.org/wiki/List_of_renamed_places_in_India"
       }
     },
     {
-      "lgd": "district:530",
+      "kind": "district",
+      "state": "KA",
       "name": "Vijayapura",
       "former": [
         {
@@ -162,13 +185,15 @@
           "until": "2014"
         }
       ],
+      "lgd": "district:530",
       "source": {
         "title": "Government of Karnataka notification of 1 November 2014 renaming 12 cities (approved by the Ministry of Home Affairs, October 2014)",
         "url": "https://en.wikipedia.org/wiki/List_of_renamed_places_in_India"
       }
     },
     {
-      "lgd": "district:547",
+      "kind": "district",
+      "state": "KA",
       "name": "Shivamogga",
       "former": [
         {
@@ -176,13 +201,15 @@
           "until": "2014"
         }
       ],
+      "lgd": "district:547",
       "source": {
         "title": "Government of Karnataka notification of 1 November 2014 renaming 12 cities (approved by the Ministry of Home Affairs, October 2014)",
         "url": "https://en.wikipedia.org/wiki/List_of_renamed_places_in_India"
       }
     },
     {
-      "lgd": "district:548",
+      "kind": "district",
+      "state": "KA",
       "name": "Tumakuru",
       "former": [
         {
@@ -190,13 +217,15 @@
           "until": "2014"
         }
       ],
+      "lgd": "district:548",
       "source": {
         "title": "Government of Karnataka notification of 1 November 2014 renaming 12 cities (approved by the Ministry of Home Affairs, October 2014)",
         "url": "https://en.wikipedia.org/wiki/List_of_renamed_places_in_India"
       }
     },
     {
-      "lgd": "district:532",
+      "kind": "district",
+      "state": "KA",
       "name": "Chikkamagaluru",
       "former": [
         {
@@ -204,24 +233,28 @@
           "until": "2014"
         }
       ],
+      "lgd": "district:532",
       "source": {
         "title": "Government of Karnataka notification of 1 November 2014 renaming 12 cities (approved by the Ministry of Home Affairs, October 2014)",
         "url": "https://en.wikipedia.org/wiki/List_of_renamed_places_in_India"
       }
     },
     {
-      "lgd": "district:524",
+      "kind": "district",
+      "state": "KA",
       "name": "Bagalkote",
       "aliases": [
         "Bagalkot"
       ],
+      "lgd": "district:524",
       "source": {
         "title": "Government of Karnataka notification of 1 November 2014 renaming 12 cities (approved by the Ministry of Home Affairs, October 2014)",
         "url": "https://en.wikipedia.org/wiki/List_of_renamed_places_in_India"
       }
     },
     {
-      "lgd": "district:62",
+      "kind": "district",
+      "state": "HR",
       "name": "Gurugram",
       "former": [
         {
@@ -229,13 +262,15 @@
           "until": "2016"
         }
       ],
+      "lgd": "district:62",
       "source": {
         "title": "Government of Haryana: Gurgaon city and district renamed Gurugram (notified 27 September 2016)",
         "url": "https://en.wikipedia.org/wiki/Gurgaon_district"
       }
     },
     {
-      "lgd": "district:604",
+      "kind": "district",
+      "state": "HR",
       "name": "Nuh",
       "former": [
         {
@@ -243,13 +278,15 @@
           "until": "2016"
         }
       ],
+      "lgd": "district:604",
       "source": {
         "title": "Government of Haryana: Mewat district renamed Nuh (April 2016)",
         "url": "https://en.wikipedia.org/wiki/Nuh_district"
       }
     },
     {
-      "lgd": "district:469",
+      "kind": "district",
+      "state": "MH",
       "name": "Chhatrapati Sambhajinagar",
       "former": [
         {
@@ -257,13 +294,15 @@
           "until": "2023"
         }
       ],
+      "lgd": "district:469",
       "source": {
         "title": "Government of Maharashtra gazette notification of 15 September 2023 renaming Aurangabad district and division (city renamed with the Ministry of Home Affairs' approval, 24 February 2023)",
         "url": "https://en.wikipedia.org/wiki/Chhatrapati_Sambhajinagar_district"
       }
     },
     {
-      "lgd": "district:488",
+      "kind": "district",
+      "state": "MH",
       "name": "Dharashiv",
       "former": [
         {
@@ -271,13 +310,15 @@
           "until": "2023"
         }
       ],
+      "lgd": "district:488",
       "source": {
         "title": "Government of Maharashtra gazette notification of 15 September 2023 renaming Osmanabad district (city renamed with the Ministry of Home Affairs' approval, 24 February 2023)",
         "url": "https://en.wikipedia.org/wiki/Dharashiv_district"
       }
     },
     {
-      "lgd": "district:466",
+      "kind": "district",
+      "state": "MH",
       "name": "Ahilyanagar",
       "former": [
         {
@@ -289,13 +330,15 @@
           "until": "2024"
         }
       ],
+      "lgd": "district:466",
       "source": {
         "title": "Government of Maharashtra notification of 4 October 2024 renaming Ahmednagar (Ministry of Home Affairs approval, 1 October 2024); LGD lists the district as Ahilyanagar",
         "url": "https://www.deccanherald.com/india/maharashtra/maharashtras-ahmednagar-officially-renamed-to-ahilyanagar-3220795"
       }
     },
     {
-      "lgd": "district:409",
+      "kind": "district",
+      "state": "MP",
       "name": "Narmadapuram",
       "former": [
         {
@@ -303,13 +346,15 @@
           "until": "2022"
         }
       ],
+      "lgd": "district:409",
       "source": {
         "title": "Government of Madhya Pradesh: Hoshangabad renamed Narmadapuram (2022)",
         "url": "https://en.wikipedia.org/wiki/Narmadapuram_district"
       }
     },
     {
-      "lgd": "district:120",
+      "kind": "district",
+      "state": "UP",
       "name": "Prayagraj",
       "former": [
         {
@@ -317,13 +362,15 @@
           "until": "2018"
         }
       ],
+      "lgd": "district:120",
       "source": {
         "title": "Government of Uttar Pradesh: Allahabad district renamed Prayagraj (October 2018)",
         "url": "https://en.wikipedia.org/wiki/Prayagraj_district"
       }
     },
     {
-      "lgd": "district:140",
+      "kind": "district",
+      "state": "UP",
       "name": "Ayodhya",
       "former": [
         {
@@ -331,13 +378,15 @@
           "until": "2018"
         }
       ],
+      "lgd": "district:140",
       "source": {
         "title": "Government of Uttar Pradesh: Faizabad district renamed Ayodhya (November 2018)",
         "url": "https://en.wikipedia.org/wiki/Ayodhya_district"
       }
     },
     {
-      "lgd": "district:482",
+      "kind": "district",
+      "state": "MH",
       "name": "Mumbai",
       "former": [
         {
@@ -348,13 +397,15 @@
       "aliases": [
         "Mumbai City"
       ],
+      "lgd": "district:482",
       "source": {
         "title": "Government of Maharashtra: Bombay renamed Mumbai (1995)",
         "url": "https://en.wikipedia.org/wiki/Mumbai_City_district"
       }
     },
     {
-      "lgd": "district:483",
+      "kind": "district",
+      "state": "MH",
       "name": "Mumbai Suburban",
       "former": [
         {
@@ -362,13 +413,15 @@
           "until": "1995"
         }
       ],
+      "lgd": "district:483",
       "source": {
         "title": "Government of Maharashtra: Bombay renamed Mumbai (1995)",
         "url": "https://en.wikipedia.org/wiki/Mumbai_Suburban_district"
       }
     },
     {
-      "lgd": "district:568",
+      "kind": "district",
+      "state": "TN",
       "name": "Chennai",
       "former": [
         {
@@ -376,13 +429,15 @@
           "until": "1996"
         }
       ],
+      "lgd": "district:568",
       "source": {
         "title": "Government of Tamil Nadu: Madras renamed Chennai (17 July 1996)",
         "url": "https://en.wikipedia.org/wiki/Chennai_district"
       }
     },
     {
-      "lgd": "district:315",
+      "kind": "district",
+      "state": "WB",
       "name": "Kolkata",
       "former": [
         {
@@ -390,13 +445,15 @@
           "until": "2001"
         }
       ],
+      "lgd": "district:315",
       "source": {
         "title": "Government of West Bengal: Calcutta renamed Kolkata (1 January 2001)",
         "url": "https://en.wikipedia.org/wiki/Kolkata_district"
       }
     },
     {
-      "lgd": "district:565",
+      "kind": "district",
+      "state": "KL",
       "name": "Thiruvananthapuram",
       "former": [
         {
@@ -404,24 +461,28 @@
           "until": "1991"
         }
       ],
+      "lgd": "district:565",
       "source": {
         "title": "Government of Kerala: Trivandrum renamed Thiruvananthapuram (1991)",
         "url": "https://en.wikipedia.org/wiki/Thiruvananthapuram_district"
       }
     },
     {
-      "lgd": "district:561",
+      "kind": "district",
+      "state": "KL",
       "name": "Kozhikode",
       "aliases": [
         "Calicut"
       ],
+      "lgd": "district:561",
       "source": {
         "title": "Wikipedia: Kozhikode district (Calicut is the English name still in use)",
         "url": "https://en.wikipedia.org/wiki/Kozhikode_district"
       }
     },
     {
-      "lgd": "district:490",
+      "kind": "district",
+      "state": "MH",
       "name": "Pune",
       "former": [
         {
@@ -429,13 +490,15 @@
           "until": "1978"
         }
       ],
+      "lgd": "district:490",
       "source": {
         "title": "Pune: the English spelling Poona was replaced by Pune (1978)",
         "url": "https://en.wikipedia.org/wiki/Pune_district"
       }
     },
     {
-      "lgd": "district:461",
+      "kind": "district",
+      "state": "GJ",
       "name": "Vadodara",
       "former": [
         {
@@ -443,13 +506,15 @@
           "until": "1974"
         }
       ],
+      "lgd": "district:461",
       "source": {
         "title": "Government of Gujarat: Baroda renamed Vadodara (1974)",
         "url": "https://en.wikipedia.org/wiki/Vadodara_district"
       }
     },
     {
-      "lgd": "district:23",
+      "kind": "district",
+      "state": "HP",
       "name": "Shimla",
       "former": [
         {
@@ -457,13 +522,15 @@
           "until": "1972"
         }
       ],
+      "lgd": "district:23",
       "source": {
         "title": "Shimla: the spelling Simla was replaced by Shimla",
         "url": "https://en.wikipedia.org/wiki/Shimla_district"
       }
     },
     {
-      "lgd": "district:600",
+      "kind": "district",
+      "state": "PY",
       "name": "Puducherry",
       "former": [
         {
@@ -471,13 +538,15 @@
           "until": "2006"
         }
       ],
+      "lgd": "district:600",
       "source": {
         "title": "The Pondicherry (Alteration of Name) Act, 2006",
         "url": "https://en.wikipedia.org/wiki/Puducherry_district"
       }
     },
     {
-      "lgd": "district:594",
+      "kind": "district",
+      "state": "TN",
       "name": "Thoothukkudi",
       "former": [
         {
@@ -488,13 +557,15 @@
       "aliases": [
         "Thoothukudi"
       ],
+      "lgd": "district:594",
       "source": {
         "title": "Government of Tamil Nadu: Tuticorin renamed Thoothukudi (1997); LGD spells it Thoothukkudi",
         "url": "https://en.wikipedia.org/wiki/Thoothukudi_district"
       }
     },
     {
-      "lgd": "district:293",
+      "kind": "district",
+      "state": "AS",
       "name": "Sribhumi",
       "former": [
         {
@@ -502,13 +573,15 @@
           "until": "2024"
         }
       ],
+      "lgd": "district:293",
       "source": {
         "title": "Government of Assam: Karimganj district renamed Sribhumi (November 2024)",
         "url": "https://en.wikipedia.org/wiki/Sribhumi_district"
       }
     },
     {
-      "lgd": "district:686",
+      "kind": "district",
+      "state": "TS",
       "name": "Hanumakonda",
       "former": [
         {
@@ -516,13 +589,15 @@
           "until": "2021"
         }
       ],
+      "lgd": "district:686",
       "source": {
         "title": "Government of Telangana: Warangal Urban district renamed Hanumakonda (August 2021)",
         "url": "https://en.wikipedia.org/wiki/Hanumakonda_district"
       }
     },
     {
-      "lgd": "district:225",
+      "kind": "district",
+      "state": "SK",
       "name": "Gangtok",
       "former": [
         {
@@ -534,15 +609,16 @@
           "until": "2021"
         }
       ],
+      "lgd": "district:225",
       "source": {
         "title": "Government of Sikkim: districts renamed after their headquarters (East District -> Gangtok, 2021)",
         "url": "https://en.wikipedia.org/wiki/Gangtok_district"
       }
     },
     {
-      "lgd": "district:504",
+      "kind": "district",
+      "state": "AP",
       "name": "YSR Kadapa",
-      "lgd_name": "Y.S.R. Kadapa",
       "former": [
         {
           "name": "Cuddapah",
@@ -556,274 +632,321 @@
       "aliases": [
         "Kadapa"
       ],
+      "lgd": "district:504",
+      "lgd_name": "Y.S.R. Kadapa",
       "source": {
         "title": "Government of Andhra Pradesh: Cuddapah district renamed YSR (2010) and YSR Kadapa (2023)",
         "url": "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
       }
     },
     {
-      "lgd": "district:502",
+      "kind": "district",
+      "state": "AP",
       "name": "Ananthapuramu",
       "aliases": [
         "Anantapur"
       ],
+      "lgd": "district:502",
       "source": {
         "title": "Government of Andhra Pradesh: Anantapur spelt Ananthapuramu",
         "url": "https://en.wikipedia.org/wiki/Anantapur_district"
       }
     },
     {
-      "lgd": "district:515",
+      "kind": "district",
+      "state": "AP",
       "name": "Sri Potti Sriramulu Nellore",
       "aliases": [
         "SPSR Nellore",
         "Nellore"
       ],
+      "lgd": "district:515",
       "source": {
         "title": "Government of Andhra Pradesh: Nellore district renamed Sri Potti Sriramulu Nellore (2008)",
         "url": "https://en.wikipedia.org/wiki/Nellore_district"
       }
     },
     {
-      "lgd": "district:520",
+      "kind": "district",
+      "state": "AP",
       "name": "Visakhapatnam",
       "aliases": [
         "Visakhapatanam",
         "Vizag"
       ],
+      "lgd": "district:520",
       "source": {
         "title": "Wikipedia: Visakhapatnam district (Vizag is the common short name)",
         "url": "https://en.wikipedia.org/wiki/Visakhapatnam_district"
       }
     },
     {
-      "lgd": "district:438",
+      "kind": "district",
+      "state": "GJ",
       "name": "Ahmedabad",
       "aliases": [
         "Ahmadabad",
         "Amdavad"
       ],
+      "lgd": "district:438",
       "source": {
         "title": "Wikipedia: Ahmedabad district (Ahmadabad is the Census spelling)",
         "url": "https://en.wikipedia.org/wiki/Ahmedabad_district"
       }
     },
     {
-      "lgd": "district:303",
+      "kind": "district",
+      "state": "WB",
       "name": "North 24 Parganas",
       "aliases": [
         "24 Paraganas North",
         "North Twenty Four Parganas"
       ],
+      "lgd": "district:303",
       "source": {
         "title": "Wikipedia: North 24 Parganas district",
         "url": "https://en.wikipedia.org/wiki/North_24_Parganas_district"
       }
     },
     {
-      "lgd": "district:304",
+      "kind": "district",
+      "state": "WB",
       "name": "South 24 Parganas",
       "aliases": [
         "24 Paraganas South",
         "South Twenty Four Parganas"
       ],
+      "lgd": "district:304",
       "source": {
         "title": "Wikipedia: South 24 Parganas district",
         "url": "https://en.wikipedia.org/wiki/South_24_Parganas_district"
       }
     },
     {
-      "lgd": "district:317",
+      "kind": "district",
+      "state": "WB",
       "name": "Purba Medinipur",
       "aliases": [
         "Medinipur East",
         "East Midnapore"
       ],
+      "lgd": "district:317",
       "source": {
         "title": "Wikipedia: Purba Medinipur district",
         "url": "https://en.wikipedia.org/wiki/Purba_Medinipur_district"
       }
     },
     {
-      "lgd": "district:318",
+      "kind": "district",
+      "state": "WB",
       "name": "Paschim Medinipur",
       "aliases": [
         "Medinipur West",
         "West Midnapore"
       ],
+      "lgd": "district:318",
       "source": {
         "title": "Wikipedia: Paschim Medinipur district",
         "url": "https://en.wikipedia.org/wiki/Paschim_Medinipur_district"
       }
     },
     {
-      "lgd": "district:310",
+      "kind": "district",
+      "state": "WB",
       "name": "Dakshin Dinajpur",
       "aliases": [
         "Dinajpur Dakshin",
         "South Dinajpur"
       ],
+      "lgd": "district:310",
       "source": {
         "title": "Wikipedia: Dakshin Dinajpur district",
         "url": "https://en.wikipedia.org/wiki/Dakshin_Dinajpur_district"
       }
     },
     {
-      "lgd": "district:356",
+      "kind": "district",
+      "state": "OD",
       "name": "Jajpur",
       "aliases": [
         "Jajapur"
       ],
+      "lgd": "district:356",
       "source": {
         "title": "Wikipedia: Jajpur district",
         "url": "https://en.wikipedia.org/wiki/Jajpur_district"
       }
     },
     {
-      "lgd": "district:31",
+      "kind": "district",
+      "state": "PB",
       "name": "Ferozepur",
       "aliases": [
         "Firozepur",
         "Firozpur"
       ],
+      "lgd": "district:31",
       "source": {
         "title": "Wikipedia: Firozpur district",
         "url": "https://en.wikipedia.org/wiki/Firozpur_district"
       }
     },
     {
-      "lgd": "district:181",
+      "kind": "district",
+      "state": "UP",
       "name": "Shrawasti",
       "aliases": [
         "Shravasti"
       ],
+      "lgd": "district:181",
       "source": {
         "title": "Wikipedia: Shravasti district",
         "url": "https://en.wikipedia.org/wiki/Shravasti_district"
       }
     },
     {
-      "lgd": "district:445",
+      "kind": "district",
+      "state": "GJ",
       "name": "Dahod",
       "aliases": [
         "Dohad"
       ],
+      "lgd": "district:445",
       "source": {
         "title": "Wikipedia: Dahod district",
         "url": "https://en.wikipedia.org/wiki/Dahod_district"
       }
     },
     {
-      "lgd": "district:596",
+      "kind": "district",
+      "state": "TN",
       "name": "Viluppuram",
       "aliases": [
         "Villupuram"
       ],
+      "lgd": "district:596",
       "source": {
         "title": "Wikipedia: Viluppuram district",
         "url": "https://en.wikipedia.org/wiki/Viluppuram_district"
       }
     },
     {
-      "lgd": "district:350",
+      "kind": "district",
+      "state": "OD",
       "name": "Cuttack",
-      "lgd_name": "Kataka",
       "aliases": [
         "Kataka"
       ],
+      "lgd": "district:350",
+      "lgd_name": "Kataka",
       "source": {
         "title": "Government of Odisha district names; LGD lists the Odia transliteration",
         "url": "https://en.wikipedia.org/wiki/List_of_districts_of_Odisha"
       }
     },
     {
-      "lgd": "district:347",
+      "kind": "district",
+      "state": "OD",
       "name": "Bargarh",
-      "lgd_name": "Baragada",
       "aliases": [
         "Baragada"
       ],
+      "lgd": "district:347",
+      "lgd_name": "Baragada",
       "source": {
         "title": "Government of Odisha district names; LGD lists the Odia transliteration",
         "url": "https://en.wikipedia.org/wiki/List_of_districts_of_Odisha"
       }
     },
     {
-      "lgd": "district:373",
+      "kind": "district",
+      "state": "OD",
       "name": "Sundargarh",
-      "lgd_name": "Sundaragada",
       "aliases": [
         "Sundaragada"
       ],
+      "lgd": "district:373",
+      "lgd_name": "Sundaragada",
       "source": {
         "title": "Government of Odisha district names; LGD lists the Odia transliteration",
         "url": "https://en.wikipedia.org/wiki/List_of_districts_of_Odisha"
       }
     },
     {
-      "lgd": "district:344",
+      "kind": "district",
+      "state": "OD",
       "name": "Angul",
-      "lgd_name": "Anugola",
       "aliases": [
-        "Anugola"
+        "Anugola",
+        "Anugul"
       ],
+      "lgd": "district:344",
+      "lgd_name": "Anugola",
       "source": {
         "title": "Government of Odisha district names; LGD lists the Odia transliteration",
         "url": "https://en.wikipedia.org/wiki/List_of_districts_of_Odisha"
       }
     },
     {
-      "lgd": "district:351",
+      "kind": "district",
+      "state": "OD",
       "name": "Deogarh",
-      "lgd_name": "Debagada",
       "aliases": [
         "Debagada"
       ],
+      "lgd": "district:351",
+      "lgd_name": "Debagada",
       "source": {
         "title": "Government of Odisha district names; LGD lists the Odia transliteration",
         "url": "https://en.wikipedia.org/wiki/List_of_districts_of_Odisha"
       }
     },
     {
-      "lgd": "district:367",
+      "kind": "district",
+      "state": "OD",
       "name": "Nayagarh",
-      "lgd_name": "Nayagada",
       "aliases": [
         "Nayagada"
       ],
+      "lgd": "district:367",
+      "lgd_name": "Nayagada",
       "source": {
         "title": "Government of Odisha district names; LGD lists the Odia transliteration",
         "url": "https://en.wikipedia.org/wiki/List_of_districts_of_Odisha"
       }
     },
     {
-      "lgd": "district:359",
+      "kind": "district",
+      "state": "OD",
       "name": "Kandhamal",
-      "lgd_name": "Kandhamala",
       "aliases": [
         "Kandhamala"
       ],
+      "lgd": "district:359",
+      "lgd_name": "Kandhamala",
       "source": {
         "title": "Government of Odisha district names; LGD lists the Odia transliteration",
         "url": "https://en.wikipedia.org/wiki/List_of_districts_of_Odisha"
       }
     },
     {
-      "lgd": "district:346",
+      "kind": "district",
+      "state": "OD",
       "name": "Balasore",
-      "lgd_name": "Baleshwar",
       "aliases": [
         "Baleshwar"
       ],
+      "lgd": "district:346",
+      "lgd_name": "Baleshwar",
       "source": {
         "title": "Government of Odisha district names; LGD lists the Odia transliteration",
         "url": "https://en.wikipedia.org/wiki/List_of_districts_of_Odisha"
       }
     },
     {
-      "lgd": "ulb:251488",
+      "kind": "ulb",
+      "state": "MH",
       "name": "Mumbai",
-      "lgd_name": "Greater Mumbai",
       "former": [
         {
           "name": "Bombay",
@@ -836,15 +959,17 @@
         "BMC",
         "MCGM"
       ],
+      "lgd": "ulb:251488",
+      "lgd_name": "Greater Mumbai",
       "source": {
         "title": "Brihanmumbai Municipal Corporation (Municipal Corporation of Greater Mumbai); Bombay renamed Mumbai 1995",
         "url": "https://en.wikipedia.org/wiki/Brihanmumbai_Municipal_Corporation"
       }
     },
     {
-      "lgd": "ulb:252294",
+      "kind": "ulb",
+      "state": "TN",
       "name": "Chennai",
-      "lgd_name": "Greater Chennai Corporation",
       "former": [
         {
           "name": "Madras",
@@ -855,13 +980,16 @@
         "Greater Chennai Corporation",
         "GCC"
       ],
+      "lgd": "ulb:252294",
+      "lgd_name": "Greater Chennai Corporation",
       "source": {
         "title": "Greater Chennai Corporation; Madras renamed Chennai 1996",
         "url": "https://en.wikipedia.org/wiki/Greater_Chennai_Corporation"
       }
     },
     {
-      "lgd": "ulb:250299",
+      "kind": "ulb",
+      "state": "WB",
       "name": "Kolkata",
       "former": [
         {
@@ -873,38 +1001,44 @@
         "Kolkata Municipal Corporation",
         "KMC"
       ],
+      "lgd": "ulb:250299",
       "source": {
         "title": "Kolkata Municipal Corporation; Calcutta renamed Kolkata 2001",
         "url": "https://en.wikipedia.org/wiki/Kolkata_Municipal_Corporation"
       }
     },
     {
-      "lgd": "ulb:251664",
+      "kind": "ulb",
+      "state": "TS",
       "name": "Hyderabad",
       "aliases": [
         "Greater Hyderabad Municipal Corporation",
         "GHMC"
       ],
+      "lgd": "ulb:251664",
       "source": {
         "title": "Greater Hyderabad Municipal Corporation (LGD: Hyderabad)",
         "url": "https://en.wikipedia.org/wiki/Greater_Hyderabad_Municipal_Corporation"
       }
     },
     {
-      "lgd": "ulb:276447",
+      "kind": "ulb",
+      "state": "DL",
       "name": "New Delhi",
-      "lgd_name": "New Delhi Municipal Council",
       "aliases": [
         "New Delhi Municipal Council",
         "NDMC"
       ],
+      "lgd": "ulb:276447",
+      "lgd_name": "New Delhi Municipal Council",
       "source": {
         "title": "New Delhi Municipal Council (NDMC Act, 1994)",
         "url": "https://en.wikipedia.org/wiki/New_Delhi_Municipal_Council"
       }
     },
     {
-      "lgd": "ulb:252260",
+      "kind": "ulb",
+      "state": "KL",
       "name": "Thiruvananthapuram",
       "former": [
         {
@@ -912,24 +1046,28 @@
           "until": "1991"
         }
       ],
+      "lgd": "ulb:252260",
       "source": {
         "title": "Thiruvananthapuram Municipal Corporation",
         "url": "https://en.wikipedia.org/wiki/Thiruvananthapuram_Municipal_Corporation"
       }
     },
     {
-      "lgd": "ulb:252160",
+      "kind": "ulb",
+      "state": "KL",
       "name": "Kozhikode",
       "aliases": [
         "Calicut"
       ],
+      "lgd": "ulb:252160",
       "source": {
         "title": "Kozhikode Municipal Corporation",
         "url": "https://en.wikipedia.org/wiki/Kozhikode_Corporation"
       }
     },
     {
-      "lgd": "ulb:252220",
+      "kind": "ulb",
+      "state": "KL",
       "name": "Kochi",
       "former": [
         {
@@ -937,13 +1075,15 @@
           "until": "1996"
         }
       ],
+      "lgd": "ulb:252220",
       "source": {
         "title": "Kochi Municipal Corporation; Cochin renamed Kochi 1996",
         "url": "https://en.wikipedia.org/wiki/Kochi_Municipal_Corporation"
       }
     },
     {
-      "lgd": "ulb:251530",
+      "kind": "ulb",
+      "state": "MH",
       "name": "Pune",
       "former": [
         {
@@ -955,13 +1095,15 @@
         "Pune Municipal Corporation",
         "PMC"
       ],
+      "lgd": "ulb:251530",
       "source": {
         "title": "Pune Municipal Corporation",
         "url": "https://en.wikipedia.org/wiki/Pune_Municipal_Corporation"
       }
     },
     {
-      "lgd": "ulb:251209",
+      "kind": "ulb",
+      "state": "GJ",
       "name": "Vadodara",
       "former": [
         {
@@ -969,28 +1111,32 @@
           "until": "1974"
         }
       ],
+      "lgd": "ulb:251209",
       "source": {
         "title": "Vadodara Municipal Corporation",
         "url": "https://en.wikipedia.org/wiki/Vadodara_Municipal_Corporation"
       }
     },
     {
-      "lgd": "ulb:251096",
+      "kind": "ulb",
+      "state": "GJ",
       "name": "Ahmedabad",
-      "lgd_name": "Ahmadabad",
       "aliases": [
         "Ahmadabad",
         "Amdavad",
         "Ahmedabad Municipal Corporation",
         "AMC"
       ],
+      "lgd": "ulb:251096",
+      "lgd_name": "Ahmadabad",
       "source": {
         "title": "Ahmedabad Municipal Corporation (LGD: Ahmadabad)",
         "url": "https://en.wikipedia.org/wiki/Ahmedabad_Municipal_Corporation"
       }
     },
     {
-      "lgd": "ulb:252045",
+      "kind": "ulb",
+      "state": "KA",
       "name": "Mysuru",
       "former": [
         {
@@ -1001,28 +1147,32 @@
       "aliases": [
         "Mysuru City Corporation"
       ],
+      "lgd": "ulb:252045",
       "source": {
         "title": "Government of Karnataka notification of 1 November 2014 renaming 12 cities (approved by the Ministry of Home Affairs, October 2014)",
         "url": "https://en.wikipedia.org/wiki/List_of_renamed_places_in_India"
       }
     },
     {
-      "lgd": "ulb:248127",
+      "kind": "ulb",
+      "state": "KA",
       "name": "Kalaburagi",
-      "lgd_name": "Kalaburagi City Corporation",
       "former": [
         {
           "name": "Gulbarga",
           "until": "2014"
         }
       ],
+      "lgd": "ulb:248127",
+      "lgd_name": "Kalaburagi City Corporation",
       "source": {
         "title": "Government of Karnataka notification of 1 November 2014 renaming 12 cities (approved by the Ministry of Home Affairs, October 2014)",
         "url": "https://en.wikipedia.org/wiki/List_of_renamed_places_in_India"
       }
     },
     {
-      "lgd": "ulb:251824",
+      "kind": "ulb",
+      "state": "KA",
       "name": "Belagavi",
       "former": [
         {
@@ -1030,13 +1180,15 @@
           "until": "2014"
         }
       ],
+      "lgd": "ulb:251824",
       "source": {
         "title": "Government of Karnataka notification of 1 November 2014 renaming 12 cities (approved by the Ministry of Home Affairs, October 2014)",
         "url": "https://en.wikipedia.org/wiki/List_of_renamed_places_in_India"
       }
     },
     {
-      "lgd": "ulb:251927",
+      "kind": "ulb",
+      "state": "KA",
       "name": "Ballari",
       "former": [
         {
@@ -1044,13 +1196,15 @@
           "until": "2014"
         }
       ],
+      "lgd": "ulb:251927",
       "source": {
         "title": "Government of Karnataka notification of 1 November 2014 renaming 12 cities (approved by the Ministry of Home Affairs, October 2014)",
         "url": "https://en.wikipedia.org/wiki/List_of_renamed_places_in_India"
       }
     },
     {
-      "lgd": "ulb:251893",
+      "kind": "ulb",
+      "state": "KA",
       "name": "Hubballi-Dharwad",
       "former": [
         {
@@ -1058,13 +1212,15 @@
           "until": "2014"
         }
       ],
+      "lgd": "ulb:251893",
       "source": {
         "title": "Government of Karnataka notification of 1 November 2014 renaming 12 cities (approved by the Ministry of Home Affairs, October 2014)",
         "url": "https://en.wikipedia.org/wiki/List_of_renamed_places_in_India"
       }
     },
     {
-      "lgd": "ulb:252021",
+      "kind": "ulb",
+      "state": "KA",
       "name": "Mangaluru",
       "former": [
         {
@@ -1072,13 +1228,15 @@
           "until": "2014"
         }
       ],
+      "lgd": "ulb:252021",
       "source": {
         "title": "Government of Karnataka notification of 1 November 2014 renaming 12 cities (approved by the Ministry of Home Affairs, October 2014)",
         "url": "https://en.wikipedia.org/wiki/List_of_renamed_places_in_India"
       }
     },
     {
-      "lgd": "ulb:251951",
+      "kind": "ulb",
+      "state": "KA",
       "name": "Shivamogga",
       "former": [
         {
@@ -1086,13 +1244,15 @@
           "until": "2014"
         }
       ],
+      "lgd": "ulb:251951",
       "source": {
         "title": "Government of Karnataka notification of 1 November 2014 renaming 12 cities (approved by the Ministry of Home Affairs, October 2014)",
         "url": "https://en.wikipedia.org/wiki/List_of_renamed_places_in_India"
       }
     },
     {
-      "lgd": "ulb:251973",
+      "kind": "ulb",
+      "state": "KA",
       "name": "Tumakuru",
       "former": [
         {
@@ -1100,13 +1260,15 @@
           "until": "2014"
         }
       ],
+      "lgd": "ulb:251973",
       "source": {
         "title": "Government of Karnataka notification of 1 November 2014 renaming 12 cities (approved by the Ministry of Home Affairs, October 2014)",
         "url": "https://en.wikipedia.org/wiki/List_of_renamed_places_in_India"
       }
     },
     {
-      "lgd": "ulb:251993",
+      "kind": "ulb",
+      "state": "KA",
       "name": "Vijayapura",
       "former": [
         {
@@ -1114,13 +1276,15 @@
           "until": "2014"
         }
       ],
+      "lgd": "ulb:251993",
       "source": {
         "title": "Government of Karnataka notification of 1 November 2014 renaming 12 cities (approved by the Ministry of Home Affairs, October 2014)",
         "url": "https://en.wikipedia.org/wiki/List_of_renamed_places_in_India"
       }
     },
     {
-      "lgd": "ulb:248576",
+      "kind": "ulb",
+      "state": "HR",
       "name": "Gurugram",
       "former": [
         {
@@ -1132,30 +1296,33 @@
         "Municipal Corporation of Gurugram",
         "MCG"
       ],
+      "lgd": "ulb:248576",
       "source": {
         "title": "Government of Haryana: Gurgaon renamed Gurugram (27 September 2016)",
         "url": "https://en.wikipedia.org/wiki/Municipal_Corporation_of_Gurugram"
       }
     },
     {
-      "lgd": "ulb:251428",
+      "kind": "ulb",
+      "state": "MH",
       "name": "Chhatrapati Sambhajinagar",
-      "lgd_name": "Aurangabad",
       "former": [
         {
           "name": "Aurangabad",
           "until": "2023"
         }
       ],
+      "lgd": "ulb:251428",
+      "lgd_name": "Aurangabad",
       "source": {
         "title": "Ministry of Home Affairs approval of 24 February 2023 and Government of Maharashtra notification renaming Aurangabad city (LGD still lists the corporation as Aurangabad)",
         "url": "https://en.wikipedia.org/wiki/Chhatrapati_Sambhajinagar"
       }
     },
     {
-      "lgd": "ulb:251548",
+      "kind": "ulb",
+      "state": "MH",
       "name": "Ahilyanagar",
-      "lgd_name": "Ahmadnagar",
       "former": [
         {
           "name": "Ahmednagar",
@@ -1166,13 +1333,16 @@
           "until": "2024"
         }
       ],
+      "lgd": "ulb:251548",
+      "lgd_name": "Ahmadnagar",
       "source": {
         "title": "Government of Maharashtra notification of 4 October 2024 renaming Ahmednagar city (LGD still lists the corporation as Ahmadnagar)",
         "url": "https://www.deccanherald.com/india/maharashtra/maharashtras-ahmednagar-officially-renamed-to-ahilyanagar-3220795"
       }
     },
     {
-      "lgd": "ulb:249369",
+      "kind": "ulb",
+      "state": "UP",
       "name": "Prayagraj",
       "former": [
         {
@@ -1180,41 +1350,47 @@
           "until": "2018"
         }
       ],
+      "lgd": "ulb:249369",
       "source": {
         "title": "Government of Uttar Pradesh: Allahabad renamed Prayagraj (October 2018)",
         "url": "https://en.wikipedia.org/wiki/Prayagraj"
       }
     },
     {
-      "lgd": "ulb:250501",
+      "kind": "ulb",
+      "state": "OD",
       "name": "Cuttack",
-      "lgd_name": "Kataka",
       "aliases": [
         "Kataka",
         "Cuttack Municipal Corporation"
       ],
+      "lgd": "ulb:250501",
+      "lgd_name": "Kataka",
       "source": {
         "title": "Government of Odisha district names; LGD lists the Odia transliteration",
         "url": "https://en.wikipedia.org/wiki/List_of_districts_of_Odisha"
       }
     },
     {
-      "lgd": "ulb:251782",
+      "kind": "ulb",
+      "state": "AP",
       "name": "Kadapa",
-      "lgd_name": "Cuddapah",
       "former": [
         {
           "name": "Cuddapah",
           "until": "2005"
         }
       ],
+      "lgd": "ulb:251782",
+      "lgd_name": "Cuddapah",
       "source": {
         "title": "Kadapa Municipal Corporation (LGD: Cuddapah)",
         "url": "https://en.wikipedia.org/wiki/Kadapa"
       }
     },
     {
-      "lgd": "ulb:252970",
+      "kind": "ulb",
+      "state": "TN",
       "name": "Thoothukudi",
       "former": [
         {
@@ -1222,63 +1398,72 @@
           "until": "1997"
         }
       ],
+      "lgd": "ulb:252970",
       "source": {
         "title": "Thoothukudi City Municipal Corporation",
         "url": "https://en.wikipedia.org/wiki/Thoothukudi"
       }
     },
     {
-      "lgd": "ulb:248156",
+      "kind": "ulb",
+      "state": "JK",
       "name": "Srinagar",
-      "lgd_name": "Srinagar Municipal Corporation",
       "aliases": [
         "Srinagar Municipal Corporation"
       ],
+      "lgd": "ulb:248156",
+      "lgd_name": "Srinagar Municipal Corporation",
       "source": {
         "title": "Srinagar Municipal Corporation",
         "url": "https://en.wikipedia.org/wiki/Srinagar_Municipal_Corporation"
       }
     },
     {
-      "lgd": "ulb:248194",
+      "kind": "ulb",
+      "state": "JK",
       "name": "Jammu",
-      "lgd_name": "Jammu Municipal Corporation",
       "aliases": [
         "Jammu Municipal Corporation"
       ],
+      "lgd": "ulb:248194",
+      "lgd_name": "Jammu Municipal Corporation",
       "source": {
         "title": "Jammu Municipal Corporation",
         "url": "https://en.wikipedia.org/wiki/Jammu_Municipal_Corporation"
       }
     },
     {
-      "lgd": "ulb:249694",
+      "kind": "ulb",
+      "state": "SK",
       "name": "Gangtok",
-      "lgd_name": "Gangtok (M Corp.)",
       "aliases": [
         "Gangtok Municipal Corporation"
       ],
+      "lgd": "ulb:249694",
+      "lgd_name": "Gangtok (M Corp.)",
       "source": {
         "title": "Gangtok Municipal Corporation",
         "url": "https://en.wikipedia.org/wiki/Gangtok"
       }
     },
     {
-      "lgd": "ulb:277318",
+      "kind": "ulb",
+      "state": "MZ",
       "name": "Aizawl",
-      "lgd_name": "Aizawl Municipal Co-Operation",
       "aliases": [
         "Aizawl Municipal Corporation"
       ],
+      "lgd": "ulb:277318",
+      "lgd_name": "Aizawl Municipal Co-Operation",
       "source": {
         "title": "Aizawl Municipal Corporation",
         "url": "https://en.wikipedia.org/wiki/Aizawl"
       }
     },
     {
-      "lgd": "ulb:252071",
+      "kind": "ulb",
+      "state": "GA",
       "name": "Panaji",
-      "lgd_name": "City Corporation Panaji",
       "former": [
         {
           "name": "Panjim",
@@ -1288,93 +1473,441 @@
       "aliases": [
         "Corporation of the City of Panaji"
       ],
+      "lgd": "ulb:252071",
+      "lgd_name": "City Corporation Panaji",
       "source": {
         "title": "Corporation of the City of Panaji",
         "url": "https://en.wikipedia.org/wiki/Panaji"
       }
     },
     {
-      "lgd": "ulb:248325",
+      "kind": "ulb",
+      "state": "PB",
       "name": "Mohali",
-      "lgd_name": "S.A.S.Nagar - Mohali",
       "aliases": [
         "Sahibzada Ajit Singh Nagar",
         "S.A.S. Nagar"
       ],
+      "lgd": "ulb:248325",
+      "lgd_name": "S.A.S.Nagar - Mohali",
       "source": {
         "title": "Municipal Corporation Mohali",
         "url": "https://en.wikipedia.org/wiki/Mohali"
       }
     },
     {
-      "lgd": "ulb:248459",
+      "kind": "ulb",
+      "state": "UK",
       "name": "Haldwani",
-      "lgd_name": "Haldwani-Cumkathgodam",
       "aliases": [
         "Haldwani-Kathgodam"
       ],
+      "lgd": "ulb:248459",
+      "lgd_name": "Haldwani-Cumkathgodam",
       "source": {
         "title": "Haldwani Municipal Corporation",
         "url": "https://en.wikipedia.org/wiki/Haldwani"
       }
     },
     {
-      "lgd": "ulb:250979",
+      "kind": "ulb",
+      "state": "MP",
       "name": "Katni",
-      "lgd_name": "Murwara - Katni",
       "aliases": [
         "Murwara"
       ],
+      "lgd": "ulb:250979",
+      "lgd_name": "Murwara - Katni",
       "source": {
         "title": "Katni Municipal Corporation (Murwara)",
         "url": "https://en.wikipedia.org/wiki/Katni"
       }
     },
     {
-      "lgd": "ulb:253094",
+      "kind": "ulb",
+      "state": "PY",
       "name": "Puducherry",
-      "lgd_name": "Pondicherry",
       "former": [
         {
           "name": "Pondicherry",
           "until": "2006"
         }
       ],
+      "lgd": "ulb:253094",
+      "lgd_name": "Pondicherry",
       "source": {
         "title": "The Pondicherry (Alteration of Name) Act, 2006 (LGD still lists the municipality as Pondicherry)",
         "url": "https://en.wikipedia.org/wiki/Puducherry"
       }
     },
     {
-      "lgd": "ulb:274823",
+      "kind": "ulb",
+      "state": "UP",
       "name": "Greater Noida",
-      "lgd_name": "Gnida",
       "aliases": [
         "Greater Noida Industrial Development Authority",
         "GNIDA"
       ],
+      "lgd": "ulb:274823",
+      "lgd_name": "Gnida",
       "source": {
         "title": "Greater Noida Industrial Development Authority (LGD: Gnida)",
         "url": "https://en.wikipedia.org/wiki/Greater_Noida"
       }
     },
     {
-      "lgd": "ulb:274822",
+      "kind": "ulb",
+      "state": "UP",
       "name": "Yamuna Expressway",
-      "lgd_name": "Yeida",
       "aliases": [
         "Yamuna Expressway Industrial Development Authority",
         "YEIDA"
       ],
+      "lgd": "ulb:274822",
+      "lgd_name": "Yeida",
       "source": {
         "title": "Yamuna Expressway Industrial Development Authority (LGD: Yeida)",
         "url": "https://en.wikipedia.org/wiki/Yamuna_Expressway_Industrial_Development_Authority"
       }
+    },
+    {
+      "kind": "district",
+      "state": "TS",
+      "name": "Warangal",
+      "former": [
+        {
+          "name": "Warangal Rural",
+          "until": "2021"
+        }
+      ],
+      "lgd": "district:522",
+      "source": {
+        "title": "Government of Telangana, August 2021: Warangal Rural district renamed Warangal district",
+        "url": "https://en.wikipedia.org/wiki/Warangal_district"
+      }
+    },
+    {
+      "kind": "district",
+      "state": "SK",
+      "name": "Mangan",
+      "former": [
+        {
+          "name": "North District",
+          "until": "2021"
+        },
+        {
+          "name": "North Sikkim",
+          "until": "2021"
+        }
+      ],
+      "lgd": "district:226",
+      "source": {
+        "title": "Government of Sikkim, 21 December 2021: North Sikkim district renamed Mangan",
+        "url": "https://en.wikipedia.org/wiki/List_of_districts_of_Sikkim"
+      }
+    },
+    {
+      "kind": "district",
+      "state": "SK",
+      "name": "Namchi",
+      "former": [
+        {
+          "name": "South District",
+          "until": "2021"
+        },
+        {
+          "name": "South Sikkim",
+          "until": "2021"
+        }
+      ],
+      "lgd": "district:227",
+      "source": {
+        "title": "Government of Sikkim, 21 December 2021: South Sikkim district renamed Namchi",
+        "url": "https://en.wikipedia.org/wiki/List_of_districts_of_Sikkim"
+      }
+    },
+    {
+      "kind": "district",
+      "state": "SK",
+      "name": "Gyalshing",
+      "former": [
+        {
+          "name": "West District",
+          "until": "2021"
+        },
+        {
+          "name": "West Sikkim",
+          "until": "2021"
+        }
+      ],
+      "lgd": "district:228",
+      "source": {
+        "title": "Government of Sikkim, 21 December 2021: West Sikkim district renamed Gyalshing",
+        "url": "https://en.wikipedia.org/wiki/List_of_districts_of_Sikkim"
+      }
+    },
+    {
+      "kind": "district",
+      "state": "MZ",
+      "name": "Siaha",
+      "former": [
+        {
+          "name": "Saiha",
+          "until": "2016"
+        }
+      ],
+      "lgd": "district:267",
+      "source": {
+        "title": "Saiha district renamed Siaha in 2016, after the town's rename of 2015",
+        "url": "https://en.wikipedia.org/wiki/Siaha_district"
+      }
+    },
+    {
+      "kind": "district",
+      "state": "MP",
+      "name": "Khandwa",
+      "former": [
+        {
+          "name": "East Nimar"
+        }
+      ],
+      "aliases": [
+        "Khandwa (East Nimar)"
+      ],
+      "lgd": "district:405",
+      "source": {
+        "title": "Khandwa district, formerly known as East Nimar district",
+        "url": "https://en.wikipedia.org/wiki/Khandwa_district"
+      }
+    },
+    {
+      "kind": "district",
+      "state": "OD",
+      "name": "Subarnapur",
+      "aliases": [
+        "Sonepur"
+      ],
+      "lgd": "district:372",
+      "source": {
+        "title": "Subarnapur district, also called Sonepur district after its headquarters",
+        "url": "https://en.wikipedia.org/wiki/Subarnapur_district"
+      },
+      "notes": "India Post files it as SONEPUR, the headquarters town."
+    },
+    {
+      "kind": "district",
+      "state": "UK",
+      "name": "Udham Singh Nagar",
+      "aliases": [
+        "Udam Singh Nagar"
+      ],
+      "lgd": "district:56",
+      "source": {
+        "title": "Udham Singh Nagar district, Government of Uttarakhand",
+        "url": "https://en.wikipedia.org/wiki/Udham_Singh_Nagar_district"
+      },
+      "notes": "India Post spells it UDAM SINGH NAGAR."
+    },
+    {
+      "kind": "district",
+      "state": "HR",
+      "name": "Charkhi Dadri",
+      "aliases": [
+        "Charki Dadri"
+      ],
+      "lgd": "district:701",
+      "source": {
+        "title": "Charkhi Dadri district, Government of Haryana (created 2016)",
+        "url": "https://en.wikipedia.org/wiki/Charkhi_Dadri_district"
+      },
+      "notes": "India Post spells it CHARKI DADRI."
+    },
+    {
+      "kind": "district",
+      "state": "UP",
+      "name": "Sant Kabir Nagar",
+      "aliases": [
+        "Sant Kabeer Nagar"
+      ],
+      "lgd": "district:178",
+      "source": {
+        "title": "Sant Kabir Nagar district, Government of Uttar Pradesh",
+        "url": "https://en.wikipedia.org/wiki/Sant_Kabir_Nagar_district"
+      },
+      "notes": "India Post spells it SANT KABEER NAGAR."
+    },
+    {
+      "kind": "district",
+      "state": "HP",
+      "name": "Lahaul and Spiti",
+      "aliases": [
+        "Lahul and Spiti"
+      ],
+      "lgd": "district:21",
+      "source": {
+        "title": "Lahaul and Spiti district, Government of Himachal Pradesh",
+        "url": "https://en.wikipedia.org/wiki/Lahaul_and_Spiti_district"
+      },
+      "notes": "India Post spells it LAHUL AND SPITI."
+    },
+    {
+      "kind": "district",
+      "state": "WB",
+      "name": "Uttar Dinajpur",
+      "aliases": [
+        "Dinajpur Uttar",
+        "North Dinajpur"
+      ],
+      "lgd": "district:311",
+      "source": {
+        "title": "Uttar Dinajpur district, Government of West Bengal",
+        "url": "https://en.wikipedia.org/wiki/Uttar_Dinajpur_district"
+      },
+      "notes": "India Post files it as DINAJPUR UTTAR."
+    },
+    {
+      "kind": "district",
+      "state": "UK",
+      "name": "Uttarkashi",
+      "aliases": [
+        "Uttar Kashi"
+      ],
+      "lgd": "district:57",
+      "source": {
+        "title": "Uttarkashi district, Government of Uttarakhand",
+        "url": "https://en.wikipedia.org/wiki/Uttarkashi_district"
+      },
+      "notes": "India Post spells it UTTAR KASHI."
+    },
+    {
+      "kind": "district",
+      "state": "UK",
+      "name": "Rudraprayag",
+      "aliases": [
+        "Rudra Prayag"
+      ],
+      "lgd": "district:54",
+      "source": {
+        "title": "Rudraprayag district, Government of Uttarakhand",
+        "url": "https://en.wikipedia.org/wiki/Rudraprayag_district"
+      },
+      "notes": "India Post spells it RUDRA PRAYAG."
+    },
+    {
+      "kind": "district",
+      "state": "UP",
+      "name": "Kushinagar",
+      "aliases": [
+        "Kushi Nagar"
+      ],
+      "lgd": "district:160",
+      "source": {
+        "title": "Kushinagar district, Government of Uttar Pradesh",
+        "url": "https://en.wikipedia.org/wiki/Kushinagar_district"
+      },
+      "notes": "India Post spells it KUSHI NAGAR."
+    },
+    {
+      "kind": "district",
+      "state": "WB",
+      "name": "Cooch Behar",
+      "aliases": [
+        "Coochbehar"
+      ],
+      "lgd": "district:308",
+      "source": {
+        "title": "Cooch Behar district, Government of West Bengal",
+        "url": "https://en.wikipedia.org/wiki/Cooch_Behar_district"
+      },
+      "notes": "India Post spells it COOCHBEHAR."
+    },
+    {
+      "kind": "district",
+      "state": "WB",
+      "name": "Malda",
+      "aliases": [
+        "Maldah"
+      ],
+      "lgd": "district:316",
+      "source": {
+        "title": "Malda district, Government of West Bengal",
+        "url": "https://en.wikipedia.org/wiki/Malda_district"
+      },
+      "notes": "India Post spells it MALDAH."
+    },
+    {
+      "kind": "district",
+      "state": "KA",
+      "name": "Chamarajanagar",
+      "aliases": [
+        "Chamarajanagara"
+      ],
+      "lgd": "district:531",
+      "source": {
+        "title": "Chamarajanagar district, Government of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/Chamarajanagar_district"
+      },
+      "notes": "India Post spells it CHAMARAJANAGARA."
+    },
+    {
+      "kind": "district",
+      "state": "KA",
+      "name": "Davanagere",
+      "aliases": [
+        "Davangere"
+      ],
+      "lgd": "district:535",
+      "source": {
+        "title": "Davanagere district, Government of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/Davanagere_district"
+      },
+      "notes": "India Post spells it DAVANGERE."
+    },
+    {
+      "kind": "district",
+      "state": "UP",
+      "name": "Siddharthnagar",
+      "aliases": [
+        "Siddharth Nagar"
+      ],
+      "lgd": "district:182",
+      "source": {
+        "title": "Siddharthnagar district, Government of Uttar Pradesh",
+        "url": "https://en.wikipedia.org/wiki/Siddharthnagar_district"
+      },
+      "notes": "India Post spells it SIDDHARTH NAGAR."
+    },
+    {
+      "kind": "district",
+      "state": "TN",
+      "name": "Kancheepuram",
+      "aliases": [
+        "Kanchipuram"
+      ],
+      "lgd": "district:574",
+      "source": {
+        "title": "Kancheepuram district, Government of Tamil Nadu",
+        "url": "https://en.wikipedia.org/wiki/Kancheepuram_district"
+      },
+      "notes": "India Post spells it KANCHIPURAM."
+    },
+    {
+      "kind": "district",
+      "state": "CG",
+      "name": "Gaurela-Pendra-Marwahi",
+      "aliases": [
+        "Gaurella Pendra Marwahi"
+      ],
+      "lgd": "district:734",
+      "source": {
+        "title": "Gaurela-Pendra-Marwahi district, Government of Chhattisgarh",
+        "url": "https://en.wikipedia.org/wiki/Gaurela-Pendra-Marwahi_district"
+      },
+      "notes": "India Post spells it GAURELLA PENDRA MARWAHI."
     }
   ],
   "cities": [
     {
-      "id": "lgd:ulb:276600",
       "name": "Bengaluru",
       "official_name": "Bruhat Bengaluru Mahanagara Palike",
       "state": "KA",
@@ -1495,7 +2028,6 @@
       "notes": "Drawn as the BBMP area: the delivery PIN areas of Bengaluru (5600xx) of at most 40 km2, leaving out the bigger fringe areas (560049, 560060, 560064, 560074, 560083, 560087, 560089, 560099, 560105, 560116, 560117, 560119), Electronic City (560100, run by ELCITA, outside BBMP) and the airport (560300, Devanahalli). Until LGD's PIN table lists the five corporations, Bengaluru is one city here, as people name it."
     },
     {
-      "id": "lgd:ulb:276402",
       "name": "Delhi",
       "official_name": "Municipal Corporation of Delhi",
       "state": "DL",
@@ -1515,7 +2047,6 @@
       "notes": "One city with the id of LGD's South Delhi Municipal Corporation, the first listed."
     },
     {
-      "id": "lgd:ulb:301210",
       "name": "Noida",
       "official_name": "New Okhla Industrial Development Authority",
       "state": "UP",
@@ -1543,7 +2074,6 @@
       "notes": "Drawn as the India Post PIN areas named after Noida's sectors and its head office (Noida H.O 201301, Sec37 201303, Maharshi Nagar 201304, NEPZ 201305, Sec34 201307, Sec62 201309, Amity University 201313, Sec 122 201316); Greater Noida's (201306, 201308, 201310, 201318 ...) are left to its own authority."
     },
     {
-      "id": "lgd:ulb:251472",
       "name": "Navi Mumbai",
       "official_name": "Navi Mumbai Municipal Corporation",
       "state": "MH",
@@ -1572,7 +2102,6 @@
       "notes": "Drawn as the PIN areas of the corporation's nodes in Thane district (Belapur/Konkan Bhavan 400614, Ghansoli 400701, Vashi 400703, Sanpada 400705, Nerul 400706, Airoli 400708, Kopar Khairane 400709, Millennium Business Park 400710); the CIDCO nodes in Raigad (Kharghar, Panvel, Uran) are outside the corporation."
     },
     {
-      "id": "lgd:ulb:252220",
       "name": "Kochi",
       "official_name": "Kochi Municipal Corporation",
       "state": "KL",
