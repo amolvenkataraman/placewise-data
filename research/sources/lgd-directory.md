@@ -10,8 +10,35 @@ to PIN codes. LGD describes itself as "A collaborative work initiative between M
 Panchayati Raj (MoPR) and Office of the Registrar General of India (ORGI), Ministry of Home
 Affairs (MHA)" (https://lgdirectory.gov.in/, retrieved 2026-12-15).
 
-The build uses six reports: states, districts, sub-districts, urban local bodies, villages by PIN
-code and ULBs by PIN code, in the October 2026 monthly archive (the newest daily CSV in it).
+Packs up to 2026.11.1 used six reports: states, districts, sub-districts, urban local bodies,
+villages by PIN code and ULBs by PIN code, in the October 2026 monthly archive (the newest daily
+CSV in it).
+
+## Decision (2026-12-15): the ind pack no longer reads LGD
+
+The licence is refused (below), and data.gov.in, whose copies GODL covers, could not be fetched or
+compared. The maintainer chose to rebuild the India pack without LGD, from India Post's
+directory (option C below, without H):
+
+- **states**: the directory's state per PIN area, ids `iso:IN-KA` (ISO 3166-2:IN);
+- **districts**: the directory's district per PIN area (the crosswalk's former rule 2), ids
+  `indiapost:district:<ISO 3166-2>:<slug>`, with the curated names (`datasets/names/ind.json`, now
+  keyed by kind, state and name; LGD codes stay as optional references); 733 districts against
+  LGD's 786, the 56 the directory lacks and the 17 names it has outdated listed in
+  `research/ind-districts.md`;
+- **pincodes** and **post_offices**: kept, without the `lgd_district`, `lgd_subdistrict` and
+  `city` columns;
+- **regions**: rebuilt from PIN areas and districts; the Mumbai Metropolitan Region lists its PIN
+  areas instead of LGD talukas, two more than before (`research/sources/placewise-regions.md`);
+- **cities** and **neighbourhoods**: dropped, a known gap until an accepted source links urban
+  local bodies to PIN areas (option A would). India's locality and city come from the world rules
+  (GeoNames).
+
+The ids change from `lgd:` (placewise 0.3.0, a breaking change: placewise `CHANGELOG.md`). The six
+inputs stay archived and locked with `publish: blocked`; no build reads them, and
+`packbuild.ind.lgd` stays for the compare tool below. Coverage of India's people (GHS-POP, de
+facto, world and ind packs): admin2 99.6% and postal 99.6%, against 99.6% and 99.8% in
+`coverage/computed/2026.11.1.json` (every pack).
 
 ## Where it comes from
 
@@ -228,6 +255,8 @@ Vintage: LGD daily reports as of the newest day in the October 2026 archive.
 
 ## Quirks and how packbuild uses it
 
+How packs up to 2026.11.1 used it (no build reads it since 2026.12, above):
+
 - data.gov.in blocks scripted downloads, so the build reads the mirror's monthly 7z archives of
   the daily CSVs (one CSV per day; the newest day is read). The mirror adds nothing to the
   reports.
@@ -237,7 +266,7 @@ Vintage: LGD daily reports as of the newest day in the October 2026 archive.
   unions of the PIN areas LGD's tables put in each unit (packbuild/README.md, India pack).
 - Also decides which city each neighbourhood point belongs to (its PIN area's city in the
   crosswalk).
-- Feeds `ind/states`, `ind/districts`, `ind/cities`, `ind/pincodes`, `ind/neighbourhoods`.
+- Fed `ind/states`, `ind/districts`, `ind/cities`, `ind/pincodes`, `ind/neighbourhoods`.
 
 ## What the ind pack takes from LGD, and replacements
 
