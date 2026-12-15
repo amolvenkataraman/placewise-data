@@ -3,11 +3,11 @@
 The method, sources and curation rules behind `datasets/languages/` (placewise-data#1), the
 dataset placewise reads to decide which of a place's names is *local*
 (amolvenkataraman/placewise#14). The rule the curation applies is decision
-[0044](../decisions/0044-local-languages-rule.md); the contested calls are
-[0045](../decisions/0045-indian-states-languages.md) (India),
-[0046](../decisions/0046-chinese-scripts-and-autonomous-regions.md) (Chinese, China's autonomous
-regions), [0047](../decisions/0047-order-of-co-official-languages.md) (order of co-official
-languages) and [0048](../decisions/0048-disputed-areas-languages.md) (disputed areas), all
+[0044](../decisions/0044-local-languages-rule.pkl); the contested calls are
+[0045](../decisions/0045-indian-states-languages.pkl) (India),
+[0046](../decisions/0046-chinese-scripts-and-autonomous-regions.pkl) (Chinese, China's autonomous
+regions), [0047](../decisions/0047-order-of-co-official-languages.pkl) (order of co-official
+languages) and [0048](../decisions/0048-disputed-areas-languages.pkl) (disputed areas), all
 proposed.
 
 ## What the dataset answers

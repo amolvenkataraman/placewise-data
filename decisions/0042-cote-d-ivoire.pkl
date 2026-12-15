@@ -1,0 +1,146 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0042"
+title = "Côte d'Ivoire"
+heading = "Côte d'Ivoire"
+status = "proposed"
+proposed = "2026-12-15"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn { "0001" }
+inputs {
+  new {
+    source = "naturalearth"
+    download = "countries"
+    file = "countries/ne_10m_admin_0_countries.zip"
+    sha256 = "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6"
+  }
+  new {
+    source = "cldr"
+    download = "common"
+    file = "common/cldr-common-49.zip"
+    sha256 = "78403d8d6fb1fed6e208bf9001bf5be00bb5abfd9f8110dae062bf49309d6a89"
+  }
+}
+datasets {
+}
+
+// ----- index -----
+
+group = "Country names"
+summary {
+  title = "Côte d'Ivoire"
+  defaultAnswer = "Côte d'Ivoire (ASCII apostrophe; CLDR has U+2019)"
+  differences = "None"
+  questions = "Fold U+2019 to U+0027?"
+}
+closerLook = null
+
+// ----- where the Sandbox looks -----
+
+focus { lat = 7.5; lon = -5.5; zoom = 6 }
+points {
+}
+
+// ----- the question -----
+
+question = "What is `iso:CI`'s default English label, and with which apostrophe?"
+
+places {
+  new Places.Country { code = "CI"; name = "Côte d’Ivoire" }
+}
+
+placesNote = "- `iso:CI`. Sandbox: naming questions."
+
+currentBehaviour = #""Côte d'Ivoire" with an ASCII apostrophe (placewise `COUNTRIES`, replacing Natural Earth's `NAME_EN` "Ivory Coast"; alias "Ivory Coast")."#
+
+options {
+  new {
+    number = "1"
+    title = #""Côte d’Ivoire""#
+    colon = false
+    text = "with U+2019 (CLDR verbatim, UN M49)."
+  }
+  new {
+    number = "2"
+    title = #""Côte d'Ivoire""#
+    colon = false
+    text = "with U+0027 (proposed: today's label; what users type)."
+  }
+  new {
+    number = "3"
+    title = #""Ivory Coast""#
+    text = "CLDR's variant and common English; the government asks for the French name in every language."
+  }
+}
+
+sources {
+  new {
+    text = #"Unicode CLDR 49 `en` territories (see [0001](0001-default-english-labels.pkl#sources)): `CI` "Côte d’Ivoire" (U+2019), `CI-alt-variant` "Ivory Coast"."#
+    urls {}
+    quotes {
+      "Côte d’Ivoire"
+      "Ivory Coast"
+    }
+  }
+  new {
+    text = #"""
+      UN Statistics Division, M49, https://unstats.un.org/unsd/methodology/m49/ (retrieved
+      2026-12-15): 384 "Côte d’Ivoire" (U+2019).
+      """#
+    urls {
+      "https://unstats.un.org/unsd/methodology/m49/"
+    }
+    retrieved = "2026-12-15"
+    quotes {
+      "Côte d’Ivoire"
+    }
+  }
+  new {
+    text = #"Natural Earth 1:10m countries, archived (SHA-256 in 0001): `CIV` `NAME` "Côte d'Ivoire" (U+0027), `NAME_EN` "Ivory Coast", `FORMAL_EN` "Republic of Ivory Coast"."#
+    urls {}
+    quotes {
+      "Côte d'Ivoire"
+      "Ivory Coast"
+      "Republic of Ivory Coast"
+    }
+  }
+}
+
+rule = #"[0001](0001-default-english-labels.pkl) rule 1, with typographic apostrophes in CLDR strings folded to U+0027 (a mechanical normalisation like rule 1's "&" and "St.")."#
+
+rationale = "The name is not in question; the character is. placewise's labels and the other names in its packs use the ASCII apostrophe, and a label that differs from what users type invites mismatches in exact comparisons, even though search folds both. Folding is mechanical and reversible, so it belongs in the rule rather than in an override row."
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = "Côte d'Ivoire"
+  }
+}
+
+perView {
+  new {
+    rows {
+      new {
+        view = "every view"
+        views {}
+        country = "n/a"
+        admin1 = "n/a"
+        name = "Côte d'Ivoire"
+        disputed = "n/a"
+      }
+    }
+  }
+}
+perViewNote = null
+
+openQuestions {
+  "Fold U+2019 to U+0027 in CLDR names (proposed), or keep CLDR's character? If folded, 0001 rule 1 gains a third normalisation. `CI` is the only CLDR 49 `en` territory name containing U+2019."
+}

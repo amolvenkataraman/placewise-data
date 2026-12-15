@@ -1,0 +1,223 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0010"
+title = "Aksai Chin and the Shaksgam Valley"
+heading = "Aksai Chin and the Shaksgam Valley"
+status = "proposed"
+proposed = "2026-12-15"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn { "0001" "0002" "0043" }
+inputs {
+  new {
+    source = "naturalearth"
+    download = "disputed_areas"
+    file = "disputed_areas/ne_10m_admin_0_disputed_areas.zip"
+    sha256 = "a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438"
+  }
+  new {
+    source = "naturalearth"
+    download = "admin1"
+    file = "admin1/ne_10m_admin_1_states_provinces.zip"
+    sha256 = "efc59726337323058f9446210adc96673179cd344e053666ee3d28cb58ba2b05"
+  }
+  new {
+    source = "cldr"
+    download = "common"
+    file = "common/cldr-common-49.zip"
+    sha256 = "78403d8d6fb1fed6e208bf9001bf5be00bb5abfd9f8110dae062bf49309d6a89"
+  }
+}
+datasets {
+}
+
+// ----- index -----
+
+group = "South Asia"
+summary {
+  title = "Aksai Chin and the Shaksgam Valley"
+  defaultAnswer = #"China / Xinjiang; "Shaksgam Valley" (alias "Trans-Karakoram Tract")"#
+  differences = "IN: India / Ladakh (existing); TW: Taiwan, no admin-1"
+  questions = "Accept Natural Earth's Xinjiang/Tibet admin-1 split"
+}
+closerLook = null
+
+// ----- where the Sandbox looks -----
+
+focus { lat = 35.4; lon = 78.5; zoom = 6 }
+points {
+  new { name = "Aksai Chin"; lat = 35.2; lon = 79.4 }
+  new { name = "Shaksgam Valley"; lat = 36.05; lon = 76.6 }
+}
+
+// ----- the question -----
+
+question = #"""
+  Which country, admin-1 and name do Aksai Chin and the Shaksgam Valley answer, by default and per
+  view? Records the existing `VIEW_ADMIN1["IN"]` rows and `AREA_NAMES` fix.
+  """#
+
+places {
+  new Places.DisputedArea { name = "Aksai Chin" }
+  new Places.DisputedArea { name = "Shaksgam Valley" }
+  new Places.Subdivision { code = "CN-XJ"; name = "Xinjiang" }
+  new Places.Subdivision { code = "IN-LA"; name = "Ladakh" }
+}
+
+placesNote = #"""
+  - `area:Aksai Chin`, `area:Shaksgam Valley` (Natural Earth spells it "Shaksam Valley"; corrected at
+    build time by `AREA_NAMES`); admin-1 `iso:CN-XJ` Xinjiang, `iso:IN-LA` Ladakh. Quick-link: South
+    Asia.
+  """#
+
+currentBehaviour = #"""
+  - De facto: China / Xinjiang, `disputed` set ("Aksai Chin"). Same in every view except IN and TW.
+  - `IN`: India / Ladakh (`VIEW_ADMIN1["IN"]`), for both areas.
+  - `TW`: Natural Earth gives both areas to Taiwan (`TWN`), reflecting the Republic of China's
+    historical claims; placewise answers Taiwan with the polygon's admin-1 (Xinjiang).
+  """#
+
+options {
+  new {
+    number = "1"
+    title = "Keep"
+    colon = false
+    text = #"""
+      de facto China / Xinjiang and IN India / Ladakh (proposed), with TW's admin-1 dropped
+      per [0002](0002-views-and-admin1-under-a-view.pkl).
+      """#
+  }
+  new {
+    number = "2"
+    title = #"Use Natural Earth's English name "Trans-Karakoram Tract""#
+    colon = false
+    text = #"""
+      for the Shaksgam Valley: the name
+      of the 1963 China-Pakistan boundary agreement's tract, used in Pakistani and Chinese English,
+      while "Shaksgam Valley" is the geographic name used by India and most English references.
+      """#
+  }
+}
+
+sources {
+  new {
+    text = #"""
+      Natural Earth 1:10m disputed areas, archived
+      `naturalearth/2026-12-15/disputed_areas/ne_10m_admin_0_disputed_areas.zip` (SHA-256 in
+      [0001](0001-default-english-labels.pkl#sources)): Aksai Chin `ADM0_A3` CHN, `NOTE_BRK` "Admin. by
+      China; Claimed by India", `IND` in IN, `TWN` in TW; Shaksam Valley `NAME_EN` "Trans-Karakoram
+      Tract", `NOTE_BRK` "Admin. by China; Ceded to China by Pakistan; Claimed by India", `IND` in IN,
+      `TWN` in TW.
+      """#
+    urls {}
+    quotes {
+      "Admin. by China; Claimed by India"
+      "Trans-Karakoram Tract"
+      "Admin. by China; Ceded to China by Pakistan; Claimed by India"
+    }
+  }
+  new {
+    text = #"Unicode CLDR 49 `en` subdivisions (see 0001): `cnxj` "Xinjiang", `inla` "Ladakh"."#
+    urls {}
+    quotes {
+      "Xinjiang"
+      "Ladakh"
+    }
+  }
+  new {
+    text = #"""
+      placewise `src/placewise/constants/worldviews.py` (`VIEW_ADMIN1`, `AREA_NAMES`) at master
+      `5fc97ae`.
+      """#
+    urls {}
+    quotes {}
+  }
+}
+
+rule = #"""
+  [0001](0001-default-english-labels.pkl) rule 4 (an area's geographic name where it is not itself a
+  claim) and [0002](0002-views-and-admin1-under-a-view.pkl).
+
+  [0043](0043-default-assignment-of-disputed-areas.pkl): stable de facto control (Chinese
+  administration of Aksai Chin since the 1950s, confirmed in 1962; the Shaksgam Valley under the 1963
+  China-Pakistan agreement), so de facto China. Outcome unchanged.
+  """#
+
+rationale = #"""
+  China administers both areas; India claims both as part of Ladakh, which is exactly what the
+  existing table answers under IN. "Aksai Chin" is the only English name in use. For the Shaksgam,
+  the valley's geographic name is neutral; "Trans-Karakoram Tract" names a treaty construct and is an
+  alias. Under TW, Natural Earth's assignment is kept but the admin-1 is dropped, since Xinjiang is a
+  PRC subdivision and the ROC's own subdivision for these areas is not documented in any source here.
+  """#
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = "China / Xinjiang: Aksai Chin, Shaksgam Valley"
+    country = "China"
+    admin1 = "Xinjiang (`iso:CN-XJ`)"
+    name = "Aksai Chin / Shaksgam Valley"
+    disputed = "set"
+  }
+  ["IN"] {
+    label = "India / Ladakh: Aksai Chin, Shaksgam Valley"
+    country = "India"
+    admin1 = "Ladakh (`iso:IN-LA`)"
+    name = "Aksai Chin / Shaksgam Valley"
+    disputed = "set"
+  }
+  ["TW"] {
+    label = "Taiwan: Aksai Chin, Shaksgam Valley"
+    country = "Taiwan"
+    admin1 = "none"
+    name = "Aksai Chin / Shaksgam Valley"
+    disputed = "set"
+  }
+}
+
+perView {
+  new {
+    rows {
+      new {
+        view = "`de_facto`"
+        views { "de_facto" }
+        country = "China"
+        admin1 = "Xinjiang (`iso:CN-XJ`)"
+        name = "Aksai Chin / Shaksgam Valley"
+        disputed = "set"
+      }
+      new {
+        view = "`IN`"
+        views { "IN" }
+        country = "India"
+        admin1 = "Ladakh (`iso:IN-LA`)"
+        name = "Aksai Chin / Shaksgam Valley"
+        disputed = "set"
+      }
+      new {
+        view = "`TW`"
+        views { "TW" }
+        country = "Taiwan"
+        admin1 = "none"
+        name = "Aksai Chin / Shaksgam Valley"
+        disputed = "set"
+      }
+    }
+  }
+}
+perViewNote = null
+
+openQuestions {
+  #"""
+    Parts of Aksai Chin are administered from Tibet's Ngari prefecture, not Xinjiang; Natural Earth's
+    admin-1 polygons decide which. Accept the polygon's answer (proposed)?
+    """#
+}

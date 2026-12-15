@@ -1,0 +1,321 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0004"
+title = "Taiwan, Kinmen and Matsu"
+heading = "Taiwan, Kinmen and Matsu"
+status = "proposed"
+proposed = "2026-12-15"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn { "0001" "0043" }
+inputs {
+  new {
+    source = "naturalearth"
+    download = "disputed_areas"
+    file = "disputed_areas/ne_10m_admin_0_disputed_areas.zip"
+    sha256 = "a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438"
+  }
+  new {
+    source = "naturalearth"
+    download = "countries"
+    file = "countries/ne_10m_admin_0_countries.zip"
+    sha256 = "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6"
+  }
+  new {
+    source = "naturalearth"
+    download = "admin1"
+    file = "admin1/ne_10m_admin_1_states_provinces.zip"
+    sha256 = "efc59726337323058f9446210adc96673179cd344e053666ee3d28cb58ba2b05"
+  }
+  new {
+    source = "cldr"
+    download = "common"
+    file = "common/cldr-common-49.zip"
+    sha256 = "78403d8d6fb1fed6e208bf9001bf5be00bb5abfd9f8110dae062bf49309d6a89"
+  }
+}
+datasets {
+}
+
+// ----- index -----
+
+group = "China, SARs, Taiwan and seas"
+summary {
+  title = "Taiwan, Kinmen and Matsu"
+  defaultAnswer = #"Taiwan (CLDR; ISO's "Taiwan, Province of China" an alias only)"#
+  differences = #"CN (and RU NP PK EG MA ID BD): China / "Taiwan" (`CN-TW`); Kinmen, Matsu / Fujian"#
+  questions = "CN-view admin-1 for Taiwan proper and Kinmen/Matsu: as proposed, or none? Should the other views giving China follow CN's admin-1?"
+}
+closerLook = null
+
+// ----- where the Sandbox looks -----
+
+focus { lat = 24.15; lon = 120.67; zoom = 6 }
+points {
+  new { name = "Taiwan (Taipei)"; lat = 25.033; lon = 121.5654 }
+  new { name = "Kinmen"; lat = 24.44; lon = 118.35 }
+  new { name = "Matsu (Nangan)"; lat = 26.1582; lon = 119.9329 }
+}
+
+// ----- the question -----
+
+question = #"""
+  What is Taiwan's default English name, which country does it answer by default and per view, and
+  what do Kinmen and Matsu (the islands off Fujian that Taiwan administers) answer?
+  """#
+
+places {
+  new Places.Country { code = "TW"; name = "Taiwan" }
+  new Places.DisputedArea { name = "Taiwan" }
+  new Places.Subdivision { code = "TW-KIN"; name = "Kinmen" }
+  new Places.Subdivision { code = "TW-LIE"; name = "Lienchiang" }
+  new Places.Subdivision { code = "CN-FJ"; name = "Fujian" }
+}
+
+placesNote = #"""
+  - `iso:TW` (Natural Earth `TWN`, which is also a disputed area, `area:Taiwan`), admin-1
+    `iso:TW-KIN` Kinmen County and `iso:TW-LIE` Lienchiang County (Matsu), and `iso:CN-FJ` Fujian.
+    Quick-link: China, SARs, Taiwan and seas (Taiwan, Kinmen and Matsu).
+  """#
+
+currentBehaviour = #"""
+  - De facto (2026.11 packs): Taipei answers **Taiwan** / Taipei City, Kinmen answers Taiwan /
+    Kinmen; `disputed` set ("Taiwan").
+  - `CN` (and RU, NP, PK, EG, MA, ID, BD, which Natural Earth gives `CHN`): China, with the Taiwanese
+    admin-1 under it (China / Taipei City, China / Kinmen).
+  - Country name: Natural Earth `NAME_EN` "Taiwan", unchanged by the ISO short-name step (placewise's
+    `COUNTRIES` names TW "Taiwan" with ISO's "Taiwan, Province of China" as an alias).
+  """#
+
+options {
+  new {
+    heading = "Name"
+    number = "1"
+    title = #""Taiwan""#
+    colon = false
+    text = #"""
+      (proposed): CLDR `en`'s only value for TW, the name Taiwan's own government uses in
+      English, and the name in general English usage.
+      """#
+  }
+  new {
+    number = "2"
+    title = #""Taiwan, Province of China""#
+    text = #"""
+      ISO 3166-1's short name, following UN practice; the PRC's
+      position, which the people and government of Taiwan reject.
+      """#
+  }
+  new {
+    number = "3"
+    title = #""Republic of China"** / **"Republic of China (Taiwan)""#
+    text = #"""
+      the formal name; rarely used as a
+      label, and confusable with the People's Republic.
+      """#
+  }
+  new {
+    number = "4"
+    title = #""Chinese Taipei""#
+    text = #"""
+      the Olympic and some international-organisation designation; a
+      membership compromise, not a place name.
+      """#
+  }
+  new {
+    heading = "Kinmen and Matsu, under the CN view"
+    number = "5"
+    title = "Fujian"
+    colon = false
+    text = #"""
+      (proposed): the PRC administers its claim to both island groups as counties of its
+      Fujian province (Jinmen under Quanzhou, Matsu under Lianjiang, Fuzhou), not of its notional
+      "Taiwan Province"; the ROC also groups them as its (streamlined) Fujian Province.
+      """#
+  }
+  new {
+    number = "6"
+    title = "No admin-1"
+    colon = false
+    text = "under CN, as for Taiwan proper ([0002](0002-views-and-admin1-under-a-view.pkl))."
+  }
+}
+
+sources {
+  new {
+    text = #"""
+      Unicode CLDR 49 `en` territories (see [0001](0001-default-english-labels.pkl#sources)): `TW`
+      "Taiwan", no alternative forms. CLDR 49 `en` subdivisions: `twkin` "Kinmen", `twlie`
+      "Lienchiang", `cnfj` "Fujian"; no `cntw` subdivision.
+      """#
+    urls {}
+    quotes {
+      "Taiwan"
+      "Kinmen"
+      "Lienchiang"
+      "Fujian"
+    }
+  }
+  new {
+    text = #"""
+      Natural Earth 1:10m countries and disputed areas, archived (SHA-256 in 0001): `TWN` `NAME_EN`
+      "Taiwan", `ISO_A2` "CN-TW", `ISO_A2_EH` "TW", `TYPE` "Sovereign country"; disputed area "Taiwan",
+      `NOTE_BRK` "Self admin.; Claimed by China", `CHN` in RU CN NP PK EG MA ID BD. Kinmen and Matsu
+      are part of the `TWN` polygon; Natural Earth has no separate area for them.
+      """#
+    urls {}
+    quotes {
+      "Taiwan"
+      "CN-TW"
+      "TW"
+      "Sovereign country"
+      "Taiwan"
+      "Self admin.; Claimed by China"
+    }
+  }
+  new {
+    text = #"""
+      UN Statistics Division, M49, https://unstats.un.org/unsd/methodology/m49/ (retrieved
+      2026-12-15): no entry for Taiwan.
+      """#
+    urls {
+      "https://unstats.un.org/unsd/methodology/m49/"
+    }
+    retrieved = "2026-12-15"
+    quotes {}
+  }
+  new {
+    text = #"""
+      Office of the President, Republic of China (Taiwan), https://english.president.gov.tw/ (retrieved
+      2026-12-15): site title "Office of the President Republic of China(Taiwan)". Government portal,
+      https://www.taiwan.gov.tw/content_1.php (retrieved 2026-12-15), "Government Portal of the Republic
+      of China (Taiwan)": "Its jurisdiction extends to the archipelagos of Penghu, Kinmen and Matsu, as
+      well as numerous other islets." (The Ministry of the Interior's English county names "Kinmen
+      County" and "Lienchiang County" could not be confirmed from its script-driven site; CLDR's
+      `twkin` and `twlie` are cited instead.)
+      """#
+    urls {
+      "https://english.president.gov.tw/"
+      "https://www.taiwan.gov.tw/content_1.php"
+    }
+    retrieved = "2026-12-15"
+    quotes {
+      "Office of the President Republic of China(Taiwan)"
+      "Government Portal of the Republic of China (Taiwan)"
+      "Its jurisdiction extends to the archipelagos of Penghu, Kinmen and Matsu, as well as numerous other islets."
+      "Kinmen County"
+      "Lienchiang County"
+    }
+  }
+  new {
+    text = #"""
+      Debian iso-codes, `data/iso_3166-1.json`,
+      https://salsa.debian.org/iso-codes-team/iso-codes/-/raw/main/data/iso_3166-1.json (retrieved
+      2026-12-15): `"alpha_2": "TW", "common_name": "Taiwan", "name": "Taiwan, Province of China"`. ISO's
+      short name is "Taiwan, Province of China"; iso-codes itself gives "Taiwan" as the common name.
+      """#
+    urls {
+      "https://salsa.debian.org/iso-codes-team/iso-codes/-/raw/main/data/iso_3166-1.json"
+    }
+    retrieved = "2026-12-15"
+    quotes {
+      "alpha_2"
+      "TW"
+      "common_name"
+      "Taiwan"
+      "name"
+      "Taiwan, Province of China"
+      "Taiwan, Province of China"
+      "Taiwan"
+    }
+  }
+}
+
+rule = #"""
+  [0001](0001-default-english-labels.pkl) rule 1 (CLDR `en`), with the locked worldview policy (Hong
+  Kong, Macao and Taiwan are separate countries by default; the CN view merges them).
+
+  [0043](0043-default-assignment-of-disputed-areas.pkl): stable de facto control (the ROC has
+  administered Taiwan since 1949, Kinmen and Matsu included), so de facto Taiwan. Outcome unchanged.
+  """#
+
+rationale = #"""
+  "Taiwan" is what CLDR, Taiwan's own government and ordinary English usage all say, so it needs no
+  override; the maintainer's policy note asks for exactly this ("standard usage even though the PRC
+  doesn't recognise it"). ISO's "Province of China" is a sovereignty claim and stays an alias for
+  search only. Under the CN view the country is China (Natural Earth and the locked policy); the
+  admin-1 there is the PRC's notional province for Taiwan proper, which has no ISO 3166-2 entry in
+  CLDR, and Fujian for Kinmen and Matsu. Names of places inside Taiwan are not changed by any view.
+  """#
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = "Taiwan"
+    country = "Taiwan"
+    admin1 = "as the polygon (Taipei City, Kinmen, Lienchiang ...)"
+    name = "Taiwan"
+    disputed = "set"
+  }
+  ["CN"] {
+    label = "China / Taiwan; Kinmen, Matsu: China / Fujian"
+    country = "China"
+    admin1 = #"Taiwan proper: "Taiwan" (`iso:CN-TW`, ISO 3166-2:CN's code); Kinmen and Matsu: Fujian (`iso:CN-FJ`)"#
+    name = "Taiwan"
+    disputed = "set"
+  }
+  ["RU"] {
+    label = "China / Taiwan; Kinmen, Matsu: China / Fujian"
+    country = "China"
+    admin1 = #"Taiwan proper: "Taiwan" (`iso:CN-TW`, ISO 3166-2:CN's code); Kinmen and Matsu: Fujian (`iso:CN-FJ`)"#
+    name = "Taiwan"
+    disputed = "set"
+  }
+}
+
+perView {
+  new {
+    rows {
+      new {
+        view = "`de_facto`"
+        views { "de_facto" }
+        country = "Taiwan"
+        admin1 = "as the polygon (Taipei City, Kinmen, Lienchiang ...)"
+        name = "Taiwan"
+        disputed = "set"
+      }
+      new {
+        view = "`CN` (and RU, NP, PK, EG, MA, ID, BD)"
+        views { "CN" "RU" "NP" "PK" "EG" "MA" "ID" "BD" }
+        country = "China"
+        admin1 = #"Taiwan proper: "Taiwan" (`iso:CN-TW`, ISO 3166-2:CN's code); Kinmen and Matsu: Fujian (`iso:CN-FJ`)"#
+        name = "Taiwan"
+        disputed = "set"
+      }
+    }
+  }
+}
+perViewNote = "Views not listed answer as `de_facto`."
+
+openQuestions {
+  #"""
+    CN-view admin-1 for Taiwan proper: "Taiwan" (`iso:CN-TW`, as ISO 3166-2:CN lists it) as
+    proposed, or none? The ISO 3166-2:CN entry itself was not fetched for this batch (the ISO OBP is
+    not scriptable); confirm before approval.
+    """#
+  #"""
+    Kinmen and Matsu under CN: Fujian (proposed) or none? The PRC's county listings for Jinmen and
+    Lianjiang were not fetched for this batch; cite them before approval.
+    """#
+  #"""
+    Should the views other than CN that give `CHN` (RU, NP, PK, EG, MA, ID, BD) also answer CN's
+    admin-1, or none? Proposed: the same as CN, since they adopt the PRC's position.
+    """#
+}

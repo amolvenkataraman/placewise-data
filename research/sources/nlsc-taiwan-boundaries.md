@@ -68,7 +68,8 @@ Generated from `sources.lock.json` by `python -m packbuild.sources lock`; do not
 
 | File | Retrieved | Size (bytes) | SHA-256 | Archived |
 |---|---|---|---|---|
-| `county/直轄市、縣(市)界線1140318.zip` | - | - | - | no |
-| `town/鄉(鎮、市、區)界線1140318.zip` | - | - | - | no |
-| `village/村里界_TWD97經緯度.zip` | - | - | - | no |
+| `county_gml/COUNTY_MOI_1140318_.zip` | 2026-12-15 | 4,014,969 | `f4589a7c65bbb905e40b1eaee332df71f4000a366f2a6f2221a64f64ef314d61` | yes |
+| `county/直轄市、縣(市)界線1140318.zip` | 2026-12-15 | 3,762,381 | `9ff4d337e03a711d7e17caaf4d0c46a0fe2c6bd3660b321a2e35123030d8491c` | yes |
+| `town/鄉(鎮、市、區)界線1140318.zip` | 2026-12-15 | 12,801,023 | `c5dc6c0f9a8cc1aad6758a0a6fb81b203718b37f42c5aa8e684262ca24a7d9dd` | yes |
+| `village/村里界_TWD97經緯度.zip` | 2026-12-15 | 22,899,957 | `7bc55401f57c4e942639b97bfcae4dbfa356de43437c71b30454f773d4ae98cb` | yes |
 <!-- lock:end -->

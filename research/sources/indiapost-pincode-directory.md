@@ -119,15 +119,16 @@ and state names upper case, as published. Vintage: May 2024 (mirror copy).
 - Coordinates are WGS84; placeholder values (NA, 1/1, blanks) and points outside India's extent
   are dropped, not repaired.
 - Districts and states are the Department of Posts' own assignment of each office.
-- Gives each PIN code area its district and state (the boundary file has neither); where LGD
-  lists no village for a PIN code, the directory's district, matched to LGD by name and curated
-  former names, gives the PIN area's district. The district column also decides which PIN areas
-  make up each curated region.
-- Neighbourhood points: post offices inside cities, named without their type words ("Koramangala
-  S.O" -> Koramangala); institutional offices (colleges, courts, hospitals) are left out by the
-  curated `not_neighbourhoods` words.
-- Feeds `ind/pincodes`, `ind/post_offices`, `ind/states`, `ind/districts`, `ind/cities`,
-  `ind/neighbourhoods`, `ind/regions`.
+- Gives each PIN code area its district and state (the boundary file has neither): the ones most
+  of its offices are filed under; a PIN area without offices takes its neighbour's by longest
+  shared border. Since 2026.12 these are the India pack's states and districts
+  (`indiapost:district:<ISO 3166-2>:<slug>`), with curated names where the directory's are outdated
+  (`research/ind-districts.md`); before, LGD's tables decided and the directory filled gaps. The
+  district column also decides which PIN areas make up each curated region.
+- The directory (May 2024) lacks 56 districts created since; their PIN areas stay with the
+  district they came from (`research/ind-districts.md`).
+- Packs up to 2026.11.1 also took neighbourhood points from it: post offices inside LGD cities.
+- Feeds `ind/pincodes`, `ind/post_offices`, `ind/states`, `ind/districts`, `ind/regions`.
 
 ## Archived inputs
 

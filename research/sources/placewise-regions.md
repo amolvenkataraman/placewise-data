@@ -5,7 +5,7 @@
 Curated data made by the placewise project itself and kept in this repository (placewise-data):
 metro and vernacular regions (metro areas, planning regions, regions people name such as the Bay
 Area or the Mumbai Metropolitan Region), each with its name, aliases, kind, a cited definition and
-its member units (counties, census divisions, districts or talukas). There is no raw upstream: the
+its member units (counties, census divisions, districts, or PIN areas listed outright). There is no raw upstream: the
 files are the source.
 
 Files (in `datasets/regions/`): `usa.json`, `can.json`, `ind.json`, and `gbr.json`.
@@ -58,6 +58,12 @@ From the registry (`sources/regions.json`) and packbuild's README:
   as the union of the region's `members`, which are features of the same pack. Every country
   builder calls it last.
 - Region ids are stable (`region:<slug>`).
+- India's regions name the India Post directory's districts (`districts`), or list their PIN areas
+  outright where the definition names units below districts: the Mumbai Metropolitan Region lists
+  the PIN areas whose post office is in its talukas (Wikipedia's taluka of each office's village).
+  Packs up to 2026.11.1 took the MMR from LGD sub-districts (`lgd_units`, with the members checked against them), which the build no
+  longer reads (`research/sources/lgd-directory.md`); the change added PIN 401204 (Vajreshwari,
+  Bhiwandi taluka) and 402202 (Revdanda, Alibag taluka): 7,101 to 7,290 km².
 
 ## Archived inputs
 

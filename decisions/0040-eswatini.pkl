@@ -1,0 +1,150 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0040"
+title = "Eswatini"
+heading = "Eswatini"
+status = "proposed"
+proposed = "2026-12-15"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn { "0001" }
+inputs {
+  new {
+    source = "naturalearth"
+    download = "countries"
+    file = "countries/ne_10m_admin_0_countries.zip"
+    sha256 = "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6"
+  }
+  new {
+    source = "cldr"
+    download = "common"
+    file = "common/cldr-common-49.zip"
+    sha256 = "78403d8d6fb1fed6e208bf9001bf5be00bb5abfd9f8110dae062bf49309d6a89"
+  }
+}
+datasets {
+}
+
+// ----- index -----
+
+group = "Country names"
+summary {
+  title = "Eswatini"
+  defaultAnswer = "Eswatini"
+  differences = "None"
+  questions = "None"
+}
+closerLook = null
+
+// ----- where the Sandbox looks -----
+
+focus { lat = -26.5; lon = 31.5; zoom = 8 }
+points {
+}
+
+// ----- the question -----
+
+question = "What is `iso:SZ`'s default English label: Eswatini, eSwatini or Swaziland?"
+
+places {
+  new Places.Country { code = "SZ"; name = "Eswatini" }
+}
+
+placesNote = "- `iso:SZ`. Sandbox: naming questions."
+
+currentBehaviour = #""Eswatini" (placewise `COUNTRIES`; Natural Earth `NAME` "eSwatini", `NAME_EN` "Eswatini"; alias "Swaziland")."#
+
+options {
+  new {
+    number = "1"
+    title = #""Eswatini""#
+    colon = false
+    text = "(proposed): CLDR `en`, UN M49."
+  }
+  new {
+    number = "2"
+    title = #""eSwatini""#
+    text = "Natural Earth's capitalisation (the siSwati form)."
+  }
+  new {
+    number = "3"
+    title = #""Swaziland""#
+    text = "the name before 2018; an alias."
+  }
+}
+
+sources {
+  new {
+    text = #"Unicode CLDR 49 `en` territories (see [0001](0001-default-english-labels.pkl#sources)): `SZ` "Eswatini", `SZ-alt-variant` "Swaziland"."#
+    urls {}
+    quotes {
+      "Eswatini"
+      "Swaziland"
+    }
+  }
+  new {
+    text = #"""
+      UN Statistics Division, M49, https://unstats.un.org/unsd/methodology/m49/ (retrieved
+      2026-12-15): 748 "Eswatini".
+      """#
+    urls {
+      "https://unstats.un.org/unsd/methodology/m49/"
+    }
+    retrieved = "2026-12-15"
+    quotes {
+      "Eswatini"
+    }
+  }
+  new {
+    text = "The UN's notice of the 2018 change could not be fetched (un.org returned 403)."
+    urls {}
+    quotes {}
+  }
+  new {
+    text = #"Natural Earth 1:10m countries, archived (SHA-256 in 0001): `SWZ` `NAME` "eSwatini", `NAME_EN` "Eswatini", `FORMAL_EN` "Kingdom of eSwatini"."#
+    urls {}
+    quotes {
+      "eSwatini"
+      "Eswatini"
+      "Kingdom of eSwatini"
+    }
+  }
+}
+
+rule = "[0001](0001-default-english-labels.pkl) rule 1."
+
+rationale = "CLDR and the UN agree, and the label is unchanged from today."
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = "Eswatini"
+  }
+}
+
+perView {
+  new {
+    rows {
+      new {
+        view = "every view"
+        views {}
+        country = "n/a"
+        admin1 = "n/a"
+        name = "Eswatini"
+        disputed = "n/a"
+      }
+    }
+  }
+}
+perViewNote = null
+
+openQuestions {
+  "None."
+}

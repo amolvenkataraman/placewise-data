@@ -1,0 +1,5 @@
+# Tools the repository's scripts run (`mise install`). Pkl evaluates the decision register
+# (decisions/, scripts/decisions.py); keep the version in step with scripts/decisions.py's
+# PKL_VERSION and .github/workflows/decisions.yml.
+[tools]
+pkl = "0.33.1"

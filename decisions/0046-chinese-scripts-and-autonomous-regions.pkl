@@ -1,0 +1,198 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0046"
+title = "Chinese in China, Hong Kong, Macao and Taiwan, and China's autonomous regions"
+heading = "Chinese in China, Hong Kong, Macao and Taiwan, and China's autonomous regions"
+status = "proposed"
+proposed = "2026-12-15"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn { "0044" }
+inputs {
+  new {
+    source = "cldr"
+    download = "territory_info"
+    file = "territory_info/territoryInfo.json"
+    sha256 = "c8aa7654c87de234118f14ada0e1466eb09467bed4048da7eab3e7e63ffe335d"
+  }
+}
+datasets {
+  new { path = "datasets/languages/chn.json"; sha256 = "75595fad6c30772ee19831b3391ff4a1050a741d723fd1430e244b35ed63813a" }
+  new { path = "datasets/languages/world.json"; sha256 = "ea1630269b105f1668ba3d3f170e38583a97572834121d80f64f4451b2dce736" }
+}
+
+// ----- index -----
+
+group = "Language policy"
+summary {
+  title = "Chinese in CN, HK, MO, TW; autonomous regions"
+  defaultAnswer = "CN zh-Hans; HK zh-Hant-HK, en; MO zh-Hant-MO, pt; TW zh-Hant-TW; zh-Hans an alternate for mainland readers; Tibet bo first, Xinjiang ug first"
+  differences = "None: the list does not follow the CN view"
+  questions = "Xinjiang order; autonomous prefectures at admin-2"
+}
+closerLook = null
+
+// ----- where the Sandbox looks -----
+
+focus { lat = 22.2793; lon = 114.1628; zoom = 4 }
+points {
+  new { name = "Hong Kong (zh-Hant-HK, en)"; lat = 22.2793; lon = 114.1628 }
+  new { name = "Macao (zh-Hant-MO, pt)"; lat = 22.1987; lon = 113.5439 }
+  new { name = "Taipei (zh-Hant-TW)"; lat = 25.033; lon = 121.5654 }
+  new { name = "Beijing (zh-Hans)"; lat = 39.9042; lon = 116.4074 }
+  new { name = "Lhasa (Tibet: bo, zh-Hans)"; lat = 29.65; lon = 91.1 }
+  new { name = "Ürümqi (Xinjiang: ug, zh-Hans)"; lat = 43.8256; lon = 87.6168 }
+  new { name = "Hohhot (Inner Mongolia: zh-Hans, mn-Mong)"; lat = 40.8424; lon = 111.749 }
+}
+
+// ----- the question -----
+
+question = #"""
+  Which Chinese does each of China, Hong Kong, Macao and Taiwan write place names in, how is a
+  mainland reader's preference for Simplified characters expressed, and do China's autonomous
+  regions list their titular languages, in which order?
+  """#
+
+places {
+  new Places.Country { code = "CN"; name = "China" }
+  new Places.Country { code = "HK"; name = "Hong Kong" }
+  new Places.Country { code = "MO"; name = "Macao" }
+  new Places.Country { code = "TW"; name = "Taiwan" }
+  new Places.Subdivision { code = "CN-XZ"; name = "Tibet" }
+  new Places.Subdivision { code = "CN-XJ"; name = "Xinjiang" }
+  new Places.Subdivision { code = "CN-NM"; name = "Inner Mongolia" }
+  new Places.Subdivision { code = "CN-GX"; name = "Guangxi" }
+}
+
+placesNote = #"""
+  - `iso:CN`, `iso:HK`, `iso:MO`, `iso:TW`: each its own `world.json` entry (and `area:Taiwan`).
+    Quick-link: China, SARs, Taiwan and seas.
+  - `iso:CN-XZ` (Tibet), `iso:CN-XJ` (Xinjiang), `iso:CN-NM` (Inner Mongolia), `iso:CN-GX`
+    (Guangxi), in `chn.json`.
+  """#
+
+currentBehaviour = #"""
+  English only. Under the CN view Hong Kong, Macao and Taiwan answer China
+  ([0004](0004-taiwan.pkl)-[0006](0006-macao.pkl)); no language follows the view.
+  """#
+
+options {
+  new {
+    number = "1"
+    title = "One `zh` list for all four"
+    text = #"""
+      wrong for every reader; the four write different scripts and,
+      for Traditional characters, different character standards.
+      """#
+  }
+  new {
+    number = "2"
+    title = "Script and region subtags, each its own entry"
+    colon = false
+    text = #"""
+      (proposed): `zh-Hans` (CN), `zh-Hant-HK` and
+      `en` (HK), `zh-Hant-MO` and `pt` (MO), `zh-Hant-TW` (TW). Mainland readers' `zh-Hans` is an
+      *alternate* of each Traditional entry, and Taiwanese and Hong Kong readers' `zh-Hant` an
+      alternate of China's: the resolver may substitute it when a reader asks, the default order
+      stays what locals use.
+      """#
+  }
+  new {
+    number = "3"
+    title = "Follow the view"
+    colon = false
+    text = #"""
+      (CN view gives Hong Kong, Macao and Taiwan `zh-Hans`): a view is a
+      government's position on sovereignty, not on how people there write; script preference belongs
+      to the reader.
+      """#
+  }
+}
+optionsNote = #"""
+  For the autonomous regions: (a) Chinese only, (b) the titular language first everywhere, (c) by
+  the share of people using each language (proposed): Tibetan first in Tibet (about nine in ten
+  Tibetan) and Uyghur in Xinjiang (Uyghurs the largest group), Chinese first in Inner Mongolia and
+  Guangxi (Han the majority).
+  """#
+
+sources {
+  new {
+    text = #"""
+      `cn-language-law`, `hk-basic-law`, `hk-official-languages`, `mo-basic-law`,
+      `tw-national-languages` (`world.json`); `cn-autonomy-law`, `cn-census-2020` (`chn.json`).
+      """#
+    urls {}
+    quotes {}
+  }
+  new {
+    text = #"""
+      CLDR 49 territoryInfo: HK `zh_Hant` 95% official, `en` 51% official; MO `zh_Hant` official,
+      `pt` official; TW `zh_Hant` official.
+      """#
+    urls {}
+    quotes {}
+  }
+}
+
+rule = "[0044](0044-local-languages-rule.pkl) rules 2, 4 and 5, with option 2; for the regions, option (c)."
+
+rationale = #"""
+  The maintainer's locked decisions: HK, MO and TW are separate entries, never inherited; the default
+  order is what locals use; mainland readers' Simplified preference must be expressible. Alternates
+  do exactly that without changing the default. Ordering the regions by use applies the same rule as
+  everywhere else ([0047](0047-order-of-co-official-languages.pkl)).
+  """#
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = "CN zh-Hans; HK zh-Hant-HK, en; MO zh-Hant-MO, pt; TW zh-Hant-TW; zh-Hans an alternate for mainland readers"
+    country = "as today"
+    admin1 = "as today"
+    name = "Hong Kong: its zh-Hant-HK name, then English"
+    disputed = "as today"
+  }
+}
+
+perView {
+  new {
+    rows {
+      new {
+        view = "`de_facto`"
+        views { "de_facto" }
+        country = "as today"
+        admin1 = "as today"
+        name = "Hong Kong: its zh-Hant-HK name, then English"
+        disputed = "as today"
+      }
+      new {
+        view = "`CN`"
+        views { "CN" }
+        country = "China (for HK, MO, TW)"
+        admin1 = "as [0004](0004-taiwan.pkl)-[0006](0006-macao.pkl)"
+        name = "as `de_facto`: the language list does not follow the view"
+        disputed = "as today"
+      }
+    }
+  }
+}
+perViewNote = null
+
+openQuestions {
+  #"""
+    Xinjiang: Uyghur first (proposed, by the 2020 census) or Chinese first (the language of most
+    official toponymy and of the regional capital)?
+    """#
+  #"""
+    Should Yanbian (Korean), the Tibetan prefectures of Qinghai, Sichuan, Gansu and Yunnan, and
+    other autonomous prefectures be listed when admin-2 lands (amolvenkataraman/placewise#20)?
+    """#
+  "Taiwan: indigenous townships' official romanised names: record them when admin-3 exists?"
+}

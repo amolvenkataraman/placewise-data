@@ -966,6 +966,7 @@
         "pin:401201",
         "pin:401202",
         "pin:401203",
+        "pin:401204",
         "pin:401206",
         "pin:401207",
         "pin:401208",
@@ -987,6 +988,7 @@
         "pin:402107",
         "pin:402108",
         "pin:402201",
+        "pin:402202",
         "pin:402203",
         "pin:402204",
         "pin:402207",
@@ -1031,23 +1033,6 @@
         "pin:421506",
         "pin:421605"
       ],
-      "lgd_units": [
-        "district:482",
-        "district:483",
-        "subdistrict:4165",
-        "subdistrict:4168",
-        "subdistrict:4169",
-        "subdistrict:4170",
-        "subdistrict:4166",
-        "subdistrict:4163",
-        "subdistrict:4164",
-        "subdistrict:4173",
-        "subdistrict:4172",
-        "subdistrict:4174",
-        "subdistrict:4175",
-        "subdistrict:4176",
-        "subdistrict:4177"
-      ],
       "definition": {
         "title": "Mumbai Metropolitan Region Development Authority Act, 1974, as extended by the Government of Maharashtra in 2019 (Palghar and Vasai talukas of Palghar district, and parts of Panvel, Uran, Karjat, Khalapur, Pen and Alibag talukas of Raigad)",
         "url": "https://housing.com/news/maharashtra-legislature-approves-expansion-of-mmrda-into-raigad-palghar/"
@@ -1057,7 +1042,7 @@
         "Thane": "MH",
         "Navi Mumbai": "MH"
       },
-      "notes": "The Mumbai Metropolitan Region, Maharashtra, as MMRDA's jurisdiction stands since the 2019 extension (about 6,355 km2): Mumbai City and Mumbai Suburban districts; Thane, Kalyan, Ulhasnagar, Ambarnath and Bhiwandi talukas of Thane district; Palghar and Vasai talukas of Palghar district; and Panvel, Uran, Karjat, Khalapur, Pen and Alibag talukas of Raigad district. lgd_units lists them by Local Government Directory code (district:<code>, subdistrict:<code>); members are exactly the PIN code areas the India pack's crosswalk puts in those units (a PIN area's sub-district is the one most of its LGD villages are in), so the outline is the postal approximation at taluka level (about 7,100 km2): talukas MMRDA covers only in part, and their scheduled (tribal) areas, which the Act excludes, are drawn whole. Shahapur and Murbad talukas, of which MMR has only small parts, are left out."
+      "notes": "The Mumbai Metropolitan Region, Maharashtra, as MMRDA's jurisdiction stands since the 2019 extension (about 6,355 km2): Mumbai City and Mumbai Suburban districts; Thane, Kalyan, Ulhasnagar, Ambarnath and Bhiwandi talukas of Thane district; Palghar and Vasai talukas of Palghar district; and Panvel, Uran, Karjat, Khalapur, Pen and Alibag talukas of Raigad district. India has no openly licensed taluka (sub-district) units, so members list the India Post PIN code areas whose post office (the area's head or sub office, its `name` in the pack) is in those talukas: every PIN area the directory files under MUMBAI and MUMBAI SUBURBAN; those under THANE but Shahapur taluka's (421601 Shahapur, 421602 Kasara, 421603 Bhatsanagar, 421403 Kinholi) and Murbad taluka's (421401 Murbad, 421402 Dhasai), of which MMR has only small parts; and, under PALGHAR and RAIGAD, those whose office is in the listed talukas (Vasai: Bassein, Sopara, Papdi, Agashi, Arnala, Virar, Nallasopara ...; Palghar: Palghar H.O, Boisar, Tarapur, Kelwa, Satpati, Manor, Umbarpada; Bhiwandi's Vajreshwari 401204 and Mira-Bhayandar's Bhayander East 401105, which the directory files under PALGHAR; Panvel, Kharghar, Kamothe, Kalamboli, Taloja, Rasayani; Uran, Karanja, JNPT; Karjat, Neral, Matheran; Khalapur, Khopoli, Patalganga, Mohopada; Pen; Alibag, Chaul, Nagaon, Thal, Kurul, Poynad, Revdanda). PIN areas cross taluka lines and the talukas MMRDA covers only in part (and their scheduled tribal areas, which the Act excludes) are drawn whole, so the outline is a postal approximation (about 7,290 km2). Until the 2026.12 data the members were the PIN areas the Local Government Directory's villages put in those talukas; the office rule adds 401204 (Vajreshwari, Bhiwandi taluka) and 402202 (Revdanda, Alibag taluka)."
     },
     {
       "id": "region:bengaluru",

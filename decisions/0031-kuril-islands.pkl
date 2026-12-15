@@ -1,0 +1,221 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0031"
+title = "Kuril Islands / Northern Territories"
+heading = "Kuril Islands / Northern Territories"
+status = "proposed"
+proposed = "2026-12-15"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn { "0002" "0029" "0043" }
+inputs {
+  new {
+    source = "naturalearth"
+    download = "disputed_areas"
+    file = "disputed_areas/ne_10m_admin_0_disputed_areas.zip"
+    sha256 = "a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438"
+  }
+  new {
+    source = "naturalearth"
+    download = "admin1"
+    file = "admin1/ne_10m_admin_1_states_provinces.zip"
+    sha256 = "efc59726337323058f9446210adc96673179cd344e053666ee3d28cb58ba2b05"
+  }
+  new {
+    source = "cldr"
+    download = "common"
+    file = "common/cldr-common-49.zip"
+    sha256 = "78403d8d6fb1fed6e208bf9001bf5be00bb5abfd9f8110dae062bf49309d6a89"
+  }
+}
+datasets {
+}
+
+// ----- index -----
+
+group = "China, SARs, Taiwan and seas"
+summary {
+  title = "Kuril Islands / Northern Territories"
+  defaultAnswer = #"Russia / Sakhalin; "Southern Kuril Islands" (G1)"#
+  differences = #"JP: Japan / Hokkaido, "Northern Territories"; CN, TW: Japan / Hokkaido"#
+  questions = #"CLDR's "Hokkaidō" macron"#
+}
+closerLook = null
+
+// ----- where the Sandbox looks -----
+
+focus { lat = 44.03; lon = 145.86; zoom = 6 }
+points {
+  new { name = "Iturup (Kurilsk)"; lat = 45.0288; lon = 147.7536 }
+  new { name = "Kunashir (Yuzhno-Kurilsk)"; lat = 44.03; lon = 145.86 }
+  new { name = "Shikotan"; lat = 43.7929; lon = 146.7759 }
+  new { name = "Habomai Islands"; lat = 43.5094; lon = 146.1626 }
+}
+
+// ----- the question -----
+
+question = #"""
+  What do the southern Kuril Islands (administered by Russia, claimed by Japan) answer by default and
+  per view, and what are they called?
+  """#
+
+places {
+  new Places.DisputedArea { name = "Kuril Is." }
+  new Places.Subdivision { code = "RU-SAK"; name = "Sakhalin" }
+  new Places.Subdivision { code = "JP-01"; name = "Hokkaidō" }
+}
+
+placesNote = #"""
+  - `area:Kuril Is.` (Natural Earth's area for the islands Japan claims), admin-1 `iso:RU-SAK`
+    Sakhalin and, under JP, `iso:JP-01` Hokkaido. Quick-link: Kurils.
+  """#
+
+currentBehaviour = #"""
+  - De facto (2026.11 packs, Iturup 45.0, 147.8): Russia / Sakhalin, `disputed` "Kuril Is.".
+  - `JP`, `CN`, `TW` (Natural Earth `JPN`): **Japan / Sakhalin** (a Russian admin-1 under Japan; see
+    [0002](0002-views-and-admin1-under-a-view.pkl)).
+  """#
+
+options {
+  new {
+    number = "1"
+    title = #"Area name "Southern Kuril Islands" by default, "Northern Territories" under JP; island names per view"#
+    colon = false
+    text = #"""
+      (chosen at G1): Iturup, Kunashir, Shikotan, Habomai by default; Etorofu, Kunashiri,
+      Shikotan, Habomai under JP.
+      """#
+  }
+  new {
+    number = "2"
+    title = #""Kuril Islands""#
+    colon = false
+    text = #"""
+      for the area: the whole chain is the Kurils, but only the southern islands
+      are disputed, and Japan does not count them as Kurils.
+      """#
+  }
+}
+
+sources {
+  new {
+    text = #"""
+      Natural Earth 1:10m disputed areas, archived (SHA-256 in
+      [0001](0001-default-english-labels.pkl#sources)): "Kuril Is.", `NAME_EN` "Kuril Islands",
+      `ADM0_A3` RUS, `NOTE_BRK` "Admin. by Russia; Claimed by Japan", `JPN` in CN, TW and JP.
+      """#
+    urls {}
+    quotes {
+      "Kuril Is."
+      "Kuril Islands"
+      "Admin. by Russia; Claimed by Japan"
+    }
+  }
+  new {
+    text = #"Unicode CLDR 49 `en` subdivisions (see 0001): `rusak` "Sakhalin", `jp01` "Hokkaidō"."#
+    urls {}
+    quotes {
+      "Sakhalin"
+      "Hokkaidō"
+    }
+  }
+  new {
+    text = #"""
+      Cabinet Secretariat of Japan, https://www.cas.go.jp/jp/ryodo_eg/taiou/index.html (retrieved
+      2026-12-15): "The Northern Territories, which consist of Etorofu Island, Kunashiri Island,
+      Shikotan Island, and the Habomai Islands, ... are inherent territories of Japan." The office's
+      pamphlet of 2 March 2026, https://www.cas.go.jp/jp/ryodo_eg/img/data/260302-hoppou-en.pdf, lists
+      the same names (found, not separately quoted).
+      """#
+    urls {
+      "https://www.cas.go.jp/jp/ryodo_eg/taiou/index.html"
+      "https://www.cas.go.jp/jp/ryodo_eg/img/data/260302-hoppou-en.pdf"
+    }
+    retrieved = "2026-12-15"
+    quotes {
+      "The Northern Territories, which consist of Etorofu Island, Kunashiri Island, Shikotan Island, and the Habomai Islands, ... are inherent territories of Japan."
+    }
+  }
+}
+
+rule = #"""
+  As [0029](0029-senkaku-diaoyu.pkl): the administrator's names by default, the claimant's under its
+  view (G1 answer 4, which names "Southern Kuril Islands"); [0002](0002-views-and-admin1-under-a-view.pkl)
+  for the admin-1; [0043](0043-default-assignment-of-disputed-areas.pkl): stable de facto control
+  (Soviet, then Russian, administration since 1945), so de facto Russia.
+  """#
+
+rationale = #"""
+  Russia administers the islands as part of Sakhalin Oblast; Japan claims them as part of Hokkaido
+  (Nemuro Subprefecture) and calls them the Northern Territories. "Southern Kuril Islands" describes
+  exactly the disputed part in the administrator's terms. CN and TW follow Natural Earth (Japan) and
+  so answer Japan's admin-1 too; their own names for the islands are not researched.
+  """#
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = "Russia / Sakhalin: Southern Kuril Islands"
+    country = "Russia"
+    admin1 = "Sakhalin (`iso:RU-SAK`)"
+    name = "Southern Kuril Islands"
+    disputed = "set"
+  }
+  ["JP"] {
+    label = "Japan / Hokkaido: Northern Territories"
+    country = "Japan"
+    admin1 = #"Hokkaido (`iso:JP-01`; CLDR "Hokkaidō")"#
+    name = "Northern Territories"
+    disputed = "set"
+  }
+  ["RU"] {
+    label = "Russia / Sakhalin: Southern Kuril Islands"
+  }
+}
+
+perView {
+  new {
+    rows {
+      new {
+        view = "`de_facto`"
+        views { "de_facto" }
+        country = "Russia"
+        admin1 = "Sakhalin (`iso:RU-SAK`)"
+        name = "Southern Kuril Islands"
+        disputed = "set"
+      }
+      new {
+        view = "`JP`"
+        views { "JP" }
+        country = "Japan"
+        admin1 = #"Hokkaido (`iso:JP-01`; CLDR "Hokkaidō")"#
+        name = "Northern Territories"
+        disputed = "set"
+      }
+      new {
+        view = "`CN`, `TW`"
+        views { "CN" "TW" }
+        country = "Japan"
+        admin1 = "Hokkaido"
+        name = "Southern Kuril Islands"
+        disputed = "set"
+      }
+    }
+  }
+}
+perViewNote = null
+
+openQuestions {
+  #"Area name: settled at G1 ("Southern Kuril Islands")."#
+  #"""
+    CLDR's "Hokkaidō" (macron) vs today's "Hokkaido": a CLDR-wide question for Japanese prefectures
+    (rule 3 of 0001 takes CLDR's spelling); confirm.
+    """#
+}

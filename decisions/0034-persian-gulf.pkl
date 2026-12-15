@@ -1,0 +1,216 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0034"
+title = "Persian Gulf / Arabian Gulf"
+heading = "Persian Gulf / Arabian Gulf"
+status = "proposed"
+proposed = "2026-12-15"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn { "0001" }
+inputs {
+  new {
+    source = "naturalearth-physical"
+    download = "marine"
+    file = "marine/ne_10m_geography_marine_polys.zip"
+    sha256 = "a2d3395904c41e718e02c3ec5bc988712164c524c236fad32d95d282ca303b2a"
+  }
+}
+datasets {
+}
+
+// ----- index -----
+
+group = "Europe, Middle East, Africa"
+summary {
+  title = "Persian Gulf / Arabian Gulf"
+  defaultAnswer = "Persian Gulf (Arabian Gulf) (G1)"
+  differences = "SA, EG, MA, PS: Arabian Gulf"
+  questions = #"Which views are "Arab views"? Arab governments' usage not yet cited"#
+}
+closerLook = null
+
+// ----- where the Sandbox looks -----
+
+focus { lat = 27.0; lon = 51.5; zoom = 5 }
+points {
+}
+
+// ----- the question -----
+
+question = "What is the gulf between the Arabian Peninsula and Iran called by default and per view?"
+
+places {
+  new Places.WaterBody { name = "Persian Gulf" }
+}
+
+placesNote = #"""
+  - `water:Persian Gulf` (Natural Earth marine area). Quick-link: Europe, Middle East, Africa,
+    Persian/Arabian Gulf.
+  """#
+
+currentBehaviour = #""Persian Gulf" under every view (Natural Earth's marine-area name)."#
+
+options {
+  new {
+    number = "1"
+    title = #"Dual name by default, "Persian Gulf (Arabian Gulf)"; "Arabian Gulf" under the Arab views"#
+    colon = false
+    text = "(chosen at G1)."
+  }
+  new {
+    number = "2"
+    title = #""Persian Gulf" alone by default"#
+    text = #"""
+      UN editorial practice, IHO S-23 (1953) and the US BGN; the
+      name Arab coastal states reject.
+      """#
+  }
+  new {
+    number = "3"
+    title = #""The Gulf""#
+    text = #"""
+      the short form some governments and organisations use to avoid the dispute;
+      ambiguous on a map (the Gulf of Oman, the Gulf of Aden, the Gulf of Mexico).
+      """#
+  }
+}
+
+sources {
+  new {
+    text = #"""
+      UN Secretariat editorial directive ST/CS/SER.A/29, *Use of the terms "Persian Gulf" and
+      "Shatt al-Arab"* (10 January 1990),
+      https://documents.un.org/api/symbol/access?s=ST/CS/SER.A/29&l=en&t=pdf (retrieved 2026-12-15):
+      "The term 'Persian Gulf' is used ... as the standard geographical designation for the body of
+      water lying between the Arabian Peninsula and the Islamic Republic of Iran".
+      """#
+    urls {
+      "https://documents.un.org/api/symbol/access?s=ST/CS/SER.A/29&l=en&t=pdf"
+    }
+    retrieved = "2026-12-15"
+    quotes {
+      "Persian Gulf"
+      "Shatt al-Arab"
+      "The term 'Persian Gulf' is used ... as the standard geographical designation for the body of water lying between the Arabian Peninsula and the Islamic Republic of Iran"
+    }
+  }
+  new {
+    text = #"""
+      UN Secretariat editorial directive ST/CS/SER.A/29/Add.2, *Use of the term "Persian Gulf" -
+      Addendum* (18 August 1994),
+      https://documents.un.org/api/symbol/access?s=ST/CS/SER.A/29/Add.2&l=en&t=pdf (retrieved
+      2026-12-15): "The full term 'Persian Gulf' should be used in every case instead of the shorter
+      term 'Gulf'".
+      """#
+    urls {
+      "https://documents.un.org/api/symbol/access?s=ST/CS/SER.A/29/Add.2&l=en&t=pdf"
+    }
+    retrieved = "2026-12-15"
+    quotes {
+      "Persian Gulf"
+      "The full term 'Persian Gulf' should be used in every case instead of the shorter term 'Gulf'"
+    }
+  }
+  new {
+    text = #"""
+      UNGEGN resolution III/20 (see [0001](0001-default-english-labels.pkl#sources)): where countries
+      sharing a feature do not agree, "the name used by each of the countries concerned will be
+      accepted".
+      """#
+    urls {}
+    quotes {
+      "the name used by each of the countries concerned will be accepted"
+    }
+  }
+  new {
+    text = #"""
+      IHO, *Historic Outcomes at 2026 Assembly* (4 May 2026), https://iho.int/en/historic-outcomes-at-2026-assembly-new-leadership-new-structures-and-global-standards
+      (retrieved 2026-12-15): S-130 identifies sea areas by number, leaving names to each country.
+      """#
+    urls {
+      "https://iho.int/en/historic-outcomes-at-2026-assembly-new-leadership-new-structures-and-global-standards"
+    }
+    retrieved = "2026-12-15"
+    quotes {}
+  }
+  new {
+    text = "Natural Earth's views (see 0001): the Arab governments with a view are SA, EG, MA and PS."
+    urls {}
+    quotes {}
+  }
+}
+
+rule = #"""
+  [0001](0001-default-english-labels.pkl) rule 6 (dual names for water bodies whose coastal states
+  have long disagreed on the name, the most widely used English name first) and rule 7 (a view's
+  government's official geographic name under its view). G1 answer 4: "Persian Gulf (Arabian Gulf)"
+  is dual by default.
+  """#
+
+rationale = #"""
+  The name is contested between the coastal states on each side. "Persian Gulf" is the name of the
+  UN Secretariat, the 1953 IHO limits and most English references, so it comes first; the Arab
+  states' "Arabian Gulf" follows in parentheses, as UNGEGN III/20 asks when the states concerned do
+  not agree. Under the Arab governments' views the Arabian name alone is shown. There is no IR view in
+  Natural Earth; if one is added it shows "Persian Gulf".
+  """#
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = "Persian Gulf (Arabian Gulf)"
+    country = "n/a (water)"
+    admin1 = "n/a"
+    name = "Persian Gulf (Arabian Gulf)"
+    disputed = "not set"
+  }
+  ["SA"] {
+    label = "Arabian Gulf"
+    country = "n/a"
+    admin1 = "n/a"
+    name = "Arabian Gulf"
+    disputed = "not set"
+  }
+}
+
+perView {
+  new {
+    rows {
+      new {
+        view = "`de_facto`"
+        views { "de_facto" }
+        country = "n/a (water)"
+        admin1 = "n/a"
+        name = "Persian Gulf (Arabian Gulf)"
+        disputed = "not set"
+      }
+      new {
+        view = "`SA`, `EG`, `MA`, `PS`"
+        views { "SA" "EG" "MA" "PS" }
+        country = "n/a"
+        admin1 = "n/a"
+        name = "Arabian Gulf"
+        disputed = "not set"
+      }
+    }
+  }
+}
+perViewNote = "Views not listed answer as `de_facto`. Both names are aliases everywhere."
+
+openQuestions {
+  #"Default name: settled at G1 (dual, "Persian Gulf (Arabian Gulf)")."#
+  #"""
+    Which views count as "Arab views": SA, EG, MA, PS (proposed: Natural Earth's views whose
+    government is a member of the Arab League). The PS view's government (the Palestinian Authority)
+    is assumed to use "Arabian Gulf"; no source was fetched for it or for any Arab government's
+    usage in this batch.
+    """#
+}

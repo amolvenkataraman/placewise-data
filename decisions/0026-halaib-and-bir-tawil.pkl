@@ -1,0 +1,216 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0026"
+title = "Hala'ib Triangle and Bir Tawil"
+heading = "Hala'ib Triangle and Bir Tawil"
+status = "proposed"
+proposed = "2026-12-15"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn { "0001" "0003" "0043" }
+inputs {
+  new {
+    source = "naturalearth"
+    download = "disputed_areas"
+    file = "disputed_areas/ne_10m_admin_0_disputed_areas.zip"
+    sha256 = "a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438"
+  }
+  new {
+    source = "naturalearth"
+    download = "countries"
+    file = "countries/ne_10m_admin_0_countries.zip"
+    sha256 = "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6"
+  }
+  new {
+    source = "cldr"
+    download = "common"
+    file = "common/cldr-common-49.zip"
+    sha256 = "78403d8d6fb1fed6e208bf9001bf5be00bb5abfd9f8110dae062bf49309d6a89"
+  }
+}
+datasets {
+}
+
+// ----- index -----
+
+group = "Europe, Middle East, Africa"
+summary {
+  title = "Hala'ib and Bir Tawil"
+  defaultAnswer = #"Hala'ib: Egypt, flagged; Bir Tawil: **no country** (today a pseudo-country "Bir Tawil")"#
+  differences = "None"
+  questions = "Empty country on land for Bir Tawil: acceptable?"
+}
+closerLook {
+  order = 5
+  title = "Bir Tawil"
+  why = "No country on land (no claimant at all): `Result.country` empty"
+}
+
+// ----- where the Sandbox looks -----
+
+focus { lat = 22.2; lon = 34.6; zoom = 7 }
+points {
+  new { name = "Halayib Triangle (Hala'ib)"; lat = 22.22; lon = 36.64 }
+  new { name = "Bir Tawil"; lat = 21.8876; lon = 33.6465 }
+}
+
+// ----- the question -----
+
+question = #"""
+  What do the Hala'ib Triangle (administered by Egypt, claimed by Sudan) and Bir Tawil (claimed by
+  neither) answer?
+  """#
+
+places {
+  new Places.DisputedArea { name = "Halayib Triangle" }
+  new Places.DisputedArea { name = "Bir Tawil" }
+  new Places.NaturalEarthUnit { adm0a3 = "BRT"; name = "Bir Tawil" }
+  new Places.Country { code = "EG"; name = "Egypt" }
+  new Places.Country { code = "SD"; name = "Sudan" }
+}
+
+placesNote = #"""
+  - `area:Halayib Triangle` (Natural Earth's spelling; `NAME_EN` "Hala'ib Triangle"), `area:Bir
+    Tawil` and Natural Earth's admin-0 unit `ne:BRT`. Quick-link: Hala'ib / Bir Tawil.
+  """#
+
+currentBehaviour = #"""
+  - Hala'ib (22.2, 36.3), every view: Egypt / Al Bahr al Ahmar, `disputed` **not set** (no view
+    differs; Natural Earth has no SD view).
+  - Bir Tawil (21.9, 33.7), every view: country **"Bir Tawil"** (Natural Earth's unit `BRT`, `TYPE`
+    "Indeterminate", shown as if it were a country) / Red Sea (a Sudanese admin-1 polygon).
+  """#
+
+options {
+  new {
+    heading = "Hala'ib"
+    number = "1"
+    title = "Egypt, flagged"
+    colon = false
+    text = #"(proposed), area name "Hala'ib Triangle"."#
+  }
+  new {
+    heading = "Bir Tawil"
+    number = "2"
+    title = "No country, flagged"
+    colon = false
+    text = #"""
+      (proposed): the area is claimed by neither Egypt nor Sudan (each
+      claims Hala'ib instead); a country answer of "Bir Tawil" invents a state.
+      """#
+  }
+  new {
+    number = "3"
+    title = #"Keep "Bir Tawil" as the country"#
+    colon = false
+    text = "(current)."
+  }
+  new {
+    number = "4"
+    title = "Egypt or Sudan"
+    text = "picks a side neither side asks for."
+  }
+}
+
+sources {
+  new {
+    text = #"""
+      Natural Earth 1:10m countries and disputed areas, archived (SHA-256 in
+      [0001](0001-default-english-labels.pkl#sources)): Halayib Triangle `ADM0_A3` EGY, `NOTE_BRK`
+      "Admin. by Egypt; Claimed by Sudan"; Bir Tawil `ADM0_A3` BRT, `NOTE_BRK` "Between Egypt and
+      Sudan"; countries-layer unit `BRT` `TYPE` "Indeterminate".
+      """#
+    urls {}
+    quotes {
+      "Admin. by Egypt; Claimed by Sudan"
+      "Between Egypt and Sudan"
+      "Indeterminate"
+    }
+  }
+  new {
+    text = #"""
+      Letter dated 16 March 2016 from the Permanent Representative of the Sudan to the President of the
+      Security Council (S/2016/252),
+      https://documents.un.org/api/symbol/access?s=S/2016/252&l=en&t=pdf (retrieved 2026-12-15): on
+      "measures taken by the Egyptian Government in the context of Egyptianization of the Sudanese
+      Hala'ib Triangle".
+      """#
+    urls {
+      "https://documents.un.org/api/symbol/access?s=S/2016/252&l=en&t=pdf"
+    }
+    retrieved = "2026-12-15"
+    quotes {
+      "measures taken by the Egyptian Government in the context of Egyptianization of the Sudanese Hala'ib Triangle"
+    }
+  }
+  new {
+    text = #"""
+      No primary source on Bir Tawil's unclaimed status was found in this batch; Natural Earth's own
+      note ("Between Egypt and Sudan") is the cited basis.
+      """#
+    urls {}
+    quotes {
+      "Between Egypt and Sudan"
+    }
+  }
+}
+
+rule = #"""
+  De facto; [0003](0003-disputed-flag.pkl); [0001](0001-default-english-labels.pkl) rule 2b (Natural
+  Earth pseudo-units get a curated answer).
+
+  [0043](0043-default-assignment-of-disputed-areas.pkl): Hala'ib is stable (Egyptian administration
+  since the 1990s), so de facto Egypt; Bir Tawil has no claimant, so no country (0043 point 3).
+  Outcomes unchanged.
+  """#
+
+rationale = #"""
+  Egypt administers Hala'ib; the flag records Sudan's standing claim. Bir Tawil is the one place in
+  the brief that has no claimant at all, so the honest answer is no country, with `disputed` set and
+  the area named; a pseudo-country "Bir Tawil" in `Result.country` would be read as a state.
+  """#
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = "Hala'ib: Egypt / Red Sea: Hala'ib Triangle; Bir Tawil: no country: Bir Tawil"
+  }
+}
+
+perView {
+  new {
+    rows {
+      new {
+        view = "every view, Hala'ib"
+        views {}
+        country = "Egypt"
+        admin1 = "Red Sea (`iso:EG-BA`; CLDR name)"
+        name = "Hala'ib Triangle"
+        disputed = "set"
+      }
+      new {
+        view = "every view, Bir Tawil"
+        views {}
+        country = "none"
+        admin1 = "none"
+        name = "Bir Tawil"
+        disputed = "set (claimants: none; administered by: none)"
+      }
+    }
+  }
+}
+perViewNote = null
+
+openQuestions {
+  #"""
+    Bir Tawil with no country (proposed): `Result.country` would be empty on land, which callers may
+    not expect; acceptable?
+    """#
+}

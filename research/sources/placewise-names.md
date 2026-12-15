@@ -12,11 +12,14 @@ Files (in `datasets/`):
 - `names/aliases.json`: names people type for places (IATA airport and metro codes, short forms,
   nicknames, former names with the year of the rename, exonyms), and GeoNames alternate names to
   drop; each code cites its OurAirports page and each former name a page on the rename.
-- `names/ind.json`: Indian states, districts and urban local bodies keyed by Local Government
-  Directory (LGD) code: the name placewise shows, former names with the year of the rename and other
-  names in use, each citing the notification or a page citing it; cities LGD's PIN table does not
-  draw (Bengaluru as the former BBMP area, Delhi's reunified corporation); words that make a
-  post-office name an institution (`not_neighbourhoods`).
+- `names/ind.json`: Indian states, districts and urban local bodies keyed by kind, state (ISO
+  3166-2:IN) and name: the name placewise shows, former names with the year of the rename and other
+  spellings in use (the India Post directory's among them), each citing the notification or a page
+  citing it; Local Government Directory (LGD) codes are kept only as references, the build reading
+  no LGD since 2026.12 (`research/sources/lgd-directory.md`). Also cities LGD's PIN table did not
+  draw (Bengaluru as the former BBMP area, Delhi's reunified corporation) and words that make a
+  post-office name an institution (`not_neighbourhoods`), both kept for a cities layer the pack no
+  longer has.
 - `names/admin1.json`: English names of first-level subdivisions where Natural Earth's `name_en`
   is wrong or misleading.
 - `airports/served.json`: the city each major airport serves (YYZ -> Toronto, not Mississauga):
@@ -59,11 +62,12 @@ data is used).
 ## Coverage
 
 - Aliases: 198 entries, worldwide but weighted to the US, Canada and India.
-- India: 99 units, 5 extra cities, 42 institution words.
+- India: 111 units (4 states, 69 districts, 38 urban local bodies), 5 extra cities, 42
+  institution words.
 - Admin-1 English names: 5 corrections.
 - Airports: 1,702 served-city entries.
 
-(Counts at commit `bc2fa30`.)
+(Counts at commit `bc2fa30`; India's at the ind-without-lgd merge.)
 
 ## Quirks and how packbuild uses it
 
@@ -74,8 +78,10 @@ From the registry (`sources/places.json`, `boundaries.json`) and packbuild's REA
 - `world/admin1` English names from `names/admin1.json`, else Natural Earth's `name_en`.
 - `world/airports` `served_city` from `airports/served.json`.
 - The generated `src/placewise/constants/countries/city_aliases.py` in the placewise package.
-- India pack (`ind/states`, `ind/districts`, `ind/cities`): names from `names/ind.json`
-  (`packbuild.ind.names`).
+- India pack (`ind/states`, `ind/districts`): names from `names/ind.json`
+  (`packbuild.ind.names`); a directory district whose name, folded, is a curated district's name,
+  former name or alias in the same state takes the curated name. Districts whose directory name is
+  outdated: `research/ind-districts.md`.
 
 ## Archived inputs
 

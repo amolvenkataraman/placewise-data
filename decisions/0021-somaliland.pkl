@@ -1,0 +1,221 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0021"
+title = "Somaliland"
+heading = "Somaliland"
+status = "proposed"
+proposed = "2026-12-15"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn { "0001" "0043" }
+inputs {
+  new {
+    source = "naturalearth"
+    download = "disputed_areas"
+    file = "disputed_areas/ne_10m_admin_0_disputed_areas.zip"
+    sha256 = "a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438"
+  }
+  new {
+    source = "naturalearth"
+    download = "countries"
+    file = "countries/ne_10m_admin_0_countries.zip"
+    sha256 = "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6"
+  }
+  new {
+    source = "cldr"
+    download = "common"
+    file = "common/cldr-common-49.zip"
+    sha256 = "78403d8d6fb1fed6e208bf9001bf5be00bb5abfd9f8110dae062bf49309d6a89"
+  }
+}
+datasets {
+}
+
+// ----- index -----
+
+group = "Europe, Middle East, Africa"
+summary {
+  title = "Somaliland"
+  defaultAnswer = "Somaliland (de facto unit)"
+  differences = "All views but TW: Somalia; IL corrected to Somaliland"
+  questions = "IL correction needs Israel's own statement cited (gov.il blocks scripts)"
+}
+closerLook {
+  order = 8
+  title = "Somaliland under IL"
+  why = "Corrects Natural Earth's view data (→ Somaliland); Israel's own statement not yet cited"
+}
+
+// ----- where the Sandbox looks -----
+
+focus { lat = 9.8; lon = 46.0; zoom = 6 }
+points {
+}
+
+// ----- the question -----
+
+question = #"""
+  Which country does Somaliland answer by default and per view, and does Israel's recognition in
+  December 2025 change the IL view?
+  """#
+
+places {
+  new Places.NaturalEarthUnit { adm0a3 = "SOL"; name = "Somaliland" }
+  new Places.DisputedArea { name = "Somaliland" }
+  new Places.Country { code = "SO"; name = "Somalia" }
+}
+
+placesNote = #"""
+  - `ne:SOL` (Natural Earth unit "Somaliland", no ISO code), `area:Somaliland`, `iso:SO`.
+    Quick-link: Somaliland.
+  """#
+
+currentBehaviour = #"""
+  - De facto (2026.11 packs, Hargeisa 9.56, 44.06): **Somaliland** / Somaliland, `disputed`
+    "Somaliland".
+  - Every Natural Earth view but TW (and the empty UN/WB columns): Somalia / Somaliland. Natural
+    Earth's TW column keeps `SOL`.
+  """#
+
+options {
+  new {
+    number = "1"
+    title = "De facto Somaliland, views Somalia"
+    colon = false
+    text = #"(current, proposed), name "Somaliland"."#
+  }
+  new {
+    number = "2"
+    title = "IL view: Somaliland"
+    colon = false
+    text = #"""
+      , following Israel's recognition of 26 December 2025 (proposed as a
+      correction, like [0015](0015-kosovo.pkl)'s GB and [0017](0017-western-sahara.pkl)'s US).
+      """#
+  }
+  new {
+    number = "3"
+    title = "De facto Somalia"
+    text = "contradicts who administers the ground."
+  }
+}
+
+sources {
+  new {
+    text = #"""
+      Natural Earth 1:10m countries and disputed areas, archived (SHA-256 in
+      [0001](0001-default-english-labels.pkl#sources)): `SOL` `NAME` "Somaliland", `FORMAL_EN`
+      "Republic of Somaliland", `NOTE_ADM0` "Disputed", `NOTE_BRK` "Self admin.; Claimed by Somalia";
+      `ADM0_A3_XX` `SOM` in every view but TW (IL included, as of 5.1.1).
+      """#
+    urls {}
+    quotes {
+      "Somaliland"
+      "Republic of Somaliland"
+      "Disputed"
+      "Self admin.; Claimed by Somalia"
+    }
+  }
+  new {
+    text = #"""
+      Al Jazeera, *Israel becomes first country to recognise Somaliland* (26 December 2025),
+      https://www.aljazeera.com/news/2025/12/26/israel-becomes-first-country-to-recognise-somaliland
+      (found by search on 2026-12-15; **secondary**: the Israeli Prime Minister's Office statement on
+      gov.il refused automated fetches). Reports a signed joint declaration of mutual recognition.
+      """#
+    urls {
+      "https://www.aljazeera.com/news/2025/12/26/israel-becomes-first-country-to-recognise-somaliland"
+    }
+    quotes {}
+  }
+  new {
+    text = #"Unicode CLDR 49 `en` territories (see 0001): `SO` "Somalia"; no code for Somaliland."#
+    urls {}
+    quotes {
+      "Somalia"
+    }
+  }
+}
+
+rule = #"""
+  De facto; Natural Earth's views, corrected from a government's own act; [0001](0001-default-english-labels.pkl)
+  rule 2b for the name of a unit CLDR has no code for.
+
+  [0043](0043-default-assignment-of-disputed-areas.pkl): stable de facto control (Somaliland's
+  administration since 1991), so de facto Somaliland. Outcome unchanged.
+  """#
+
+rationale = #"""
+  Somaliland has governed itself since 1991 and Natural Earth's default draws it apart; "Somaliland"
+  is the name both sides use for the territory. Israel's recognition is a government act of the same
+  kind as the US proclamation on Western Sahara; if the register corrects one view from such an act it
+  should correct the other, provided a primary source is cited.
+  """#
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = "Somaliland / Somaliland: Somaliland"
+    country = "Somaliland"
+    admin1 = "Somaliland (Natural Earth's admin-1, as today)"
+    name = "Somaliland"
+    disputed = "set"
+  }
+  ["IL"] {
+    label = "Somaliland / Somaliland: Somaliland (corrected)"
+    country = "Somaliland"
+    admin1 = "as `de_facto`"
+    name = "Somaliland"
+    disputed = "set"
+  }
+  ["US"] {
+    label = "Somalia: Somaliland"
+  }
+}
+
+perView {
+  new {
+    rows {
+      new {
+        view = "`de_facto`, `TW`"
+        views { "de_facto" "TW" }
+        country = "Somaliland"
+        admin1 = "Somaliland (Natural Earth's admin-1, as today)"
+        name = "Somaliland"
+        disputed = "set"
+      }
+      new {
+        view = "`IL` (corrected)"
+        views { "IL" }
+        country = "Somaliland"
+        admin1 = "as `de_facto`"
+        name = "Somaliland"
+        disputed = "set"
+      }
+      new {
+        view = "every other view"
+        views {}
+        country = "Somalia"
+        admin1 = "none ([0002](0002-views-and-admin1-under-a-view.pkl))"
+        name = "Somaliland"
+        disputed = "set"
+      }
+    }
+  }
+}
+perViewNote = null
+
+openQuestions {
+  #"""
+    The IL correction rests on a secondary source here; approve only once the Prime Minister's Office
+    or Israel MFA statement is cited (gov.il blocks scripts: a browser fetch is needed)?
+    """#
+  "Natural Earth's `TW` column keeps Somaliland separate (not researched here); keep, as Natural Earth has it (proposed)?"
+}

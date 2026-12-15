@@ -128,10 +128,11 @@ India's official view, as published by a Government of India body.
   Directory (indiapost-pincode-directory).
 - The areas are delivery zones, not administrative units, and do not nest inside states or
   districts.
-- India's states, districts and cities, and its curated regions, are drawn as unions of PIN code
-  areas (each area's LGD unit from the crosswalk, regions grouped by district), unsimplified so
-  they answer exactly as the PIN areas do; no district polygons are openly licensed.
-- Feeds `ind/pincodes`, `ind/states`, `ind/districts`, `ind/cities`, `ind/regions`.
+- India's states and districts, and its curated regions, are drawn as unions of PIN code areas
+  (each area's district and state from the India Post directory, regions grouped by district or
+  listed), unsimplified so they answer exactly as the PIN areas do; no district polygons are
+  openly licensed. Packs up to 2026.11.1 drew LGD-keyed units and cities the same way.
+- Feeds `ind/pincodes`, `ind/states`, `ind/districts`, `ind/regions`.
 
 ## Archived inputs
 

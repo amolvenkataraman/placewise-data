@@ -1,0 +1,330 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0014"
+title = "Crimea (and the other Russian-occupied areas of Ukraine)"
+heading = "Crimea, and the other Russian-occupied areas of Ukraine"
+status = "proposed"
+proposed = "2026-12-15"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn { "0001" "0043" }
+inputs {
+  new {
+    source = "naturalearth"
+    download = "disputed_areas"
+    file = "disputed_areas/ne_10m_admin_0_disputed_areas.zip"
+    sha256 = "a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438"
+  }
+  new {
+    source = "naturalearth"
+    download = "admin1"
+    file = "admin1/ne_10m_admin_1_states_provinces.zip"
+    sha256 = "efc59726337323058f9446210adc96673179cd344e053666ee3d28cb58ba2b05"
+  }
+  new {
+    source = "cldr"
+    download = "common"
+    file = "common/cldr-common-49.zip"
+    sha256 = "78403d8d6fb1fed6e208bf9001bf5be00bb5abfd9f8110dae062bf49309d6a89"
+  }
+}
+datasets {
+}
+
+// ----- index -----
+
+group = "Europe, Middle East, Africa"
+summary {
+  title = "Crimea and occupied Ukraine"
+  defaultAnswer = "Crimea: Russia / Crimea (stable since 2014); Donetsk, Luhansk, Zaporizhzhia, Kherson: **Ukraine**, flagged (fragile: longer claim, 0043)"
+  differences = "RU: Russia for Crimea and the four oblasts; UA and every other view: Ukraine"
+  questions = #"RU view for the whole oblasts or only NE's DPR/LPR areas? Oblast names vs CLDR's "Donechchyna" ... (see Needs a closer look)"#
+}
+closerLook {
+  order = 2
+  title = "Occupied Ukraine"
+  why = "Changed by 0043: four oblasts Ukraine de facto, flagged as whole oblasts (no licensed line of control); RU view Russia for the **whole** oblasts, not only the occupied parts"
+}
+
+// ----- where the Sandbox looks -----
+
+focus { lat = 44.952; lon = 34.102; zoom = 5 }
+points {
+  new { name = "Crimea (Simferopol)"; lat = 44.952; lon = 34.102 }
+  new { name = "Sevastopol"; lat = 44.6; lon = 33.52 }
+  new { name = "Donetsk People's Republic (Donetsk)"; lat = 48.0159; lon = 37.8028 }
+  new { name = "Luhansk People's Republic (Luhansk)"; lat = 48.574; lon = 39.3078 }
+  new { name = "Zaporizhzhia, occupied (Melitopol)"; lat = 46.8489; lon = 35.3675 }
+  new { name = "Kherson, occupied (Nova Kakhovka)"; lat = 46.755; lon = 33.348 }
+}
+
+// ----- the question -----
+
+question = #"""
+  What do Crimea and Sevastopol answer by default and per view, and what do the areas of Donetsk,
+  Luhansk, Zaporizhzhia and Kherson oblasts occupied by Russia since 2022 answer, while placewise's
+  boundaries predate 2022? The two are the worked examples of
+  [0043](0043-default-assignment-of-disputed-areas.pkl).
+  """#
+
+places {
+  new Places.DisputedArea { name = "Crimea" }
+  new Places.Subdivision { code = "UA-43"; name = "Crimea" }
+  new Places.Subdivision { code = "UA-40"; name = "Sevastopol" }
+  new Places.DisputedArea { name = "Donetsk People's Republic" }
+  new Places.DisputedArea { name = "Luhansk People's Republic" }
+  new Places.Subdivision { code = "UA-14"; name = "Donechchyna" }
+  new Places.Subdivision { code = "UA-09"; name = "Luhanshchyna" }
+  new Places.Subdivision { code = "UA-23"; name = "Zaporizhzhya" }
+  new Places.Subdivision { code = "UA-65"; name = "Khersonshchyna" }
+}
+
+placesNote = #"""
+  - `area:Crimea` (Natural Earth "Crimea", `NAME_EN` "Crimean Peninsula"), admin-1 `iso:UA-43`
+    (Autonomous Republic of Crimea) and `iso:UA-40` (Sevastopol); Natural Earth's 2014-era areas
+    "Donetsk People's Republic" and "Luhansk People's Republic"; admin-1 `iso:UA-14` (Donetsk),
+    `iso:UA-09` (Luhansk), `iso:UA-23` (Zaporizhzhia), `iso:UA-65` (Kherson). Quick-link: Crimea and
+    occupied Ukraine.
+  """#
+
+currentBehaviour = #"""
+  - Crimea, de facto (2026.11 packs, Simferopol 44.95, 34.1): **Russia** / Crimea (`iso:UA-43`),
+    `disputed` "Crimea"; `RU` the same. Every other view: Ukraine / Crimea. The `disputed` flag is
+    also set because the admin-1 is coded for Ukraine while the point lies in Russia (the "Crimea's
+    existing suppression of `iso:UA-43`" named in amolvenkataraman/placewise#20).
+  - Donetsk city (48.0, 37.8): **Ukraine** / Donets'k under every view, `disputed` not set: Natural
+    Earth's "Donetsk People's Republic" area has `ADM0_A3` UKR (only `RU` gives its own unit, `C02`),
+    and Natural Earth 5.1.1 (2022) draws no line for the occupation that followed February 2022.
+  """#
+
+options {
+  new {
+    number = "1"
+    title = "Crimea: de facto Russia, every view but RU Ukraine"
+    colon = false
+    text = #"""
+      (current, kept at G1), admin-1
+      "Crimea" / "Sevastopol" under both.
+      """#
+  }
+  new {
+    number = "2"
+    title = "Crimea: de facto Ukraine"
+    text = #"""
+      contradicts the de facto rule (Russia has administered it since
+      2014) and every other de facto answer placewise gives.
+      """#
+  }
+  new {
+    number = "3"
+    title = "Occupied areas beyond Crimea, de facto Russia"
+    text = #"""
+      needs a line of control under a licence
+      placewise accepts and that is updated as the front moves; none is in the lockfile. Rejected at
+      G1 on principle too: the dispute is fragile, so de facto leans to the longer claim (0043).
+      """#
+  }
+  new {
+    number = "4"
+    title = "Occupied areas beyond Crimea, de facto Ukraine, flagged; RU view Russia"
+    colon = false
+    text = #"""
+      (chosen at G1):
+      keep the country, set `disputed` with claimant Russia and administrator "Russia (in part)"
+      over the four oblasts Russia claims (whole admin-1 polygons, so no new geometry is needed);
+      the RU view answers Russia there.
+      """#
+  }
+}
+
+sources {
+  new {
+    text = #"""
+      Natural Earth 1:10m disputed areas, archived (SHA-256 in
+      [0001](0001-default-english-labels.pkl#sources)): Crimea `ADM0_A3` RUS, `NOTE_BRK` "Admin. by
+      Russia; Claimed by Ukraine", `UKR` in all 30 views but RU; "Donetsk People's Republic" and
+      "Luhansk People's Republic" `ADM0_A3` UKR, `NOTE_BRK` "Self admin.; Claimed by Ukraine", `C02` /
+      `C03` under RU.
+      """#
+    urls {}
+    quotes {
+      "Admin. by Russia; Claimed by Ukraine"
+      "Donetsk People's Republic"
+      "Luhansk People's Republic"
+      "Self admin.; Claimed by Ukraine"
+    }
+  }
+  new {
+    text = #"""
+      UN General Assembly resolution 68/262, *Territorial integrity of Ukraine* (Distr. 1 April 2014),
+      https://documents.un.org/api/symbol/access?s=A/RES/68/262&l=en&t=pdf (retrieved 2026-12-15): the
+      referendum "on 16 March 2014, having no validity, cannot form the basis for any alteration of the
+      status of the Autonomous Republic of Crimea".
+      """#
+    urls {
+      "https://documents.un.org/api/symbol/access?s=A/RES/68/262&l=en&t=pdf"
+    }
+    retrieved = "2026-12-15"
+    quotes {
+      "on 16 March 2014, having no validity, cannot form the basis for any alteration of the status of the Autonomous Republic of Crimea"
+    }
+  }
+  new {
+    text = #"""
+      UN General Assembly resolution ES-11/4 (12 October 2022),
+      https://documents.un.org/api/symbol/access?s=A/RES/ES-11/4&l=en&t=pdf (retrieved 2026-12-15,
+      SHA-256 `5e4b62e23e16664cd3fef53772fdff452ab705aa7c0be6d0203c81250f92f1d6`): the four regions
+      "in part, are or have been under the temporary military control of the Russian Federation".
+      """#
+    urls {
+      "https://documents.un.org/api/symbol/access?s=A/RES/ES-11/4&l=en&t=pdf"
+    }
+    retrieved = "2026-12-15"
+    quotes {
+      "in part, are or have been under the temporary military control of the Russian Federation"
+    }
+    sha256 = "5e4b62e23e16664cd3fef53772fdff452ab705aa7c0be6d0203c81250f92f1d6"
+  }
+  new {
+    text = #"""
+      Unicode CLDR 49 `en` subdivisions (see 0001): `ua43` "Crimea", `ua40` "Sevastopol"; `ua14`
+      "Donechchyna", `ua09` "Luhanshchyna", `ua23` "Zaporizhzhya", `ua65` "Khersonshchyna".
+      """#
+    urls {}
+    quotes {
+      "Crimea"
+      "Sevastopol"
+      "Donechchyna"
+      "Luhanshchyna"
+      "Zaporizhzhya"
+      "Khersonshchyna"
+    }
+  }
+  new {
+    text = "Maintainer's answers to gate G1 (2026-12-15), answer 5."
+    urls {}
+    quotes {}
+  }
+}
+
+rule = #"""
+  [0043](0043-default-assignment-of-disputed-areas.pkl): stable de facto control (Crimea, Russia
+  since 2014); the longer claim for fragile disputes (the post-2022 areas, Ukraine). Views follow
+  Natural Earth, and the RU view answers Russia's claim to the four oblasts, which Natural Earth does
+  not draw. [0001](0001-default-english-labels.pkl) rule 3 for the admin-1 names ("Crimea",
+  "Sevastopol" under every view: Russia's "Republic of Crimea" is an alias) and rule 4 for the area
+  names: Natural Earth's "Donetsk People's Republic" and "Luhansk People's Republic" are a
+  claimant's state names, so the areas are shown as "Donetsk" and "Luhansk".
+  """#
+
+rationale = #"""
+  Crimea's answers are the existing ones: Russia has administered it without interruption since
+  2014 and the front has not reached it, so the dispute is stable and de facto answers the
+  administrator; 30 of Natural Earth's 31 views and the UN General Assembly hold it to be Ukraine,
+  and those views say so. The admin-1 keeps the ISO 3166-2:UA ids in every view because ISO
+  3166-2:RU has no code for it and ids are keys, not claims.
+
+  The areas occupied since 2022 are the opposite case: the front still moves, so the dispute is
+  fragile and de facto leans to the longer claim, Ukraine's (the oblasts were Ukraine's before
+  2022). The maintainer set this at G1 (answer 5). It also matches what placewise can draw: no
+  licensed, maintained line of control exists, but the four oblasts are whole admin-1 polygons, so
+  flagging them and answering Russia under RU needs no new geometry. Flagging the whole oblasts
+  (including the parts Ukraine holds) is right under [0003](0003-disputed-flag.pkl): Russia claims
+  all four in full, and the RU view moves all four.
+  """#
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = "Crimea: Russia / Crimea; Donetsk, Luhansk, Zaporizhzhia, Kherson: Ukraine / the oblast"
+  }
+  ["RU"] {
+    label = "Crimea and the four oblasts: Russia"
+  }
+  ["UA"] {
+    label = "Crimea and the four oblasts: Ukraine"
+  }
+}
+
+perView {
+  new {
+    rows {
+      new {
+        view = "`de_facto`"
+        views { "de_facto" }
+        country = "Russia"
+        admin1 = "Crimea / Sevastopol"
+        name = "Crimea"
+        disputed = "set"
+      }
+      new {
+        view = "`RU`"
+        views { "RU" }
+        country = "Russia"
+        admin1 = "Crimea / Sevastopol"
+        name = "Crimea"
+        disputed = "set"
+      }
+      new {
+        view = "`UA` and every other view"
+        views { "UA" }
+        country = "Ukraine"
+        admin1 = "Crimea / Sevastopol"
+        name = "Crimea"
+        disputed = "set"
+      }
+    }
+  }
+  new {
+    caption = "Donetsk, Luhansk, Zaporizhzhia and Kherson oblasts (including Natural Earth's DPR/LPR areas):"
+    rows {
+      new {
+        view = "`de_facto`"
+        views { "de_facto" }
+        country = "Ukraine"
+        admin1 = "the oblast"
+        name = "Donetsk / Luhansk / Zaporizhzhia / Kherson"
+        disputed = "set (claimant Russia; administered in part by Russia)"
+      }
+      new {
+        view = "`RU`"
+        views { "RU" }
+        country = "Russia"
+        admin1 = "none ([0002](0002-views-and-admin1-under-a-view.pkl))"
+        name = "as `de_facto`"
+        disputed = "set"
+      }
+      new {
+        view = "`UA` and every other view"
+        views { "UA" }
+        country = "Ukraine"
+        admin1 = "the oblast"
+        name = "as `de_facto`"
+        disputed = "set"
+      }
+    }
+  }
+}
+perViewNote = null
+
+openQuestions {
+  "Settled at G1: post-2022 areas Ukraine de facto, flagged; RU view Russia; Crimea Russia de facto."
+  #"""
+    Changed by [0043](0043-default-assignment-of-disputed-areas.pkl)'s rule, so listed under "Needs a
+    closer look": the RU view answers Russia for the **whole** of the four oblasts (Russia's claim,
+    and the only form placewise can draw without a line of control), not only the occupied parts.
+    Confirm, or answer Russia under RU only inside Natural Earth's DPR/LPR areas?
+    """#
+  #"""
+    The flagged areas' names: "Donetsk" / "Luhansk" / "Zaporizhzhia" / "Kherson" (proposed), while
+    CLDR's admin-1 forms are "Donechchyna", "Luhanshchyna", "Zaporizhzhya", "Khersonshchyna" (a CLDR
+    question for all Ukrainian oblasts under 0001 rule 3, not decided here).
+    """#
+}

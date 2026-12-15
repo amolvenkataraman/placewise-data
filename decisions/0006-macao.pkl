@@ -1,0 +1,216 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0006"
+title = "Macao"
+heading = "Macao"
+status = "proposed"
+proposed = "2026-12-15"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn { "0001" "0005" }
+inputs {
+  new {
+    source = "naturalearth"
+    download = "countries"
+    file = "countries/ne_10m_admin_0_countries.zip"
+    sha256 = "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6"
+  }
+  new {
+    source = "naturalearth"
+    download = "admin1"
+    file = "admin1/ne_10m_admin_1_states_provinces.zip"
+    sha256 = "efc59726337323058f9446210adc96673179cd344e053666ee3d28cb58ba2b05"
+  }
+  new {
+    source = "cldr"
+    download = "common"
+    file = "common/cldr-common-49.zip"
+    sha256 = "78403d8d6fb1fed6e208bf9001bf5be00bb5abfd9f8110dae062bf49309d6a89"
+  }
+}
+datasets {
+  new { path = "datasets/names/admin1.json"; sha256 = "2f9993c709c87516b3bcb3a6ac19dc3948fd7b9f5a94a9f612e8c6dde35e19f8" }
+}
+
+// ----- index -----
+
+group = "China, SARs, Taiwan and seas"
+summary {
+  title = "Macao"
+  defaultAnswer = #"Macao (alias Macau; admin-1 renamed from NE's "Macau")"#
+  differences = "CN: China / Macao (existing)"
+  questions = "None"
+}
+closerLook = null
+
+// ----- where the Sandbox looks -----
+
+focus { lat = 22.1987; lon = 113.5439; zoom = 11 }
+points {
+}
+
+// ----- the question -----
+
+question = #"""
+  What is Macao's default English label (Macao or Macau), and what does it answer by default and
+  under the CN view? Records the existing `VIEW_UNITS["CN"]` row.
+  """#
+
+places {
+  new Places.Country { code = "MO"; name = "Macao" }
+  new Places.Subdivision { code = "CN-MO"; name = "Macau" }
+}
+
+placesNote = "- `iso:MO` (Natural Earth `MAC`); under CN, `iso:CN-MO`. Quick-link: Zhuhai-Macau."
+
+currentBehaviour = #"""
+  - De facto (2026.11 packs, 22.19, 113.54): **Macao** / Macau (the country label comes from
+    placewise's ISO-derived `COUNTRIES`, "Macao"; Natural Earth's `NAME_EN` is "Macau" and its
+    admin-1 polygon is named "Macau"); `disputed` not set.
+  - `CN`: China / Macau (`VIEW_UNITS`).
+  """#
+
+options {
+  new {
+    number = "1"
+    title = #""Macao""#
+    colon = false
+    text = #"""
+      (proposed): CLDR's `-alt-short` form, ISO 3166-1, UN M49 and the SAR government's
+      official English spelling.
+      """#
+  }
+  new {
+    number = "2"
+    title = #""Macau""#
+    text = "the Portuguese spelling, common in English journalism and in Natural Earth."
+  }
+  new {
+    number = "3"
+    title = #""Macao SAR China""#
+    text = "CLDR's default value, with a status descriptor."
+  }
+}
+
+sources {
+  new {
+    text = #"""
+      Unicode CLDR 49 `en` territories (see [0001](0001-default-english-labels.pkl#sources)): `MO`
+      "Macao SAR China", `MO-alt-short` "Macao".
+      """#
+    urls {}
+    quotes {
+      "Macao SAR China"
+      "Macao"
+    }
+  }
+  new {
+    text = #"""
+      UN Statistics Division, M49, https://unstats.un.org/unsd/methodology/m49/ (retrieved
+      2026-12-15): code 446, "China, Macao Special Administrative Region".
+      """#
+    urls {
+      "https://unstats.un.org/unsd/methodology/m49/"
+    }
+    retrieved = "2026-12-15"
+    quotes {
+      "China, Macao Special Administrative Region"
+    }
+  }
+  new {
+    text = #"""
+      Natural Earth 1:10m countries, archived (SHA-256 in 0001): `MAC` `NAME` "Macao", `NAME_EN`
+      "Macau", `FORMAL_EN` "Macao Special Administrative Region, PRC"; `ADM0_A3_CN` is `MAC`.
+      """#
+    urls {}
+    quotes {
+      "Macao"
+      "Macau"
+      "Macao Special Administrative Region, PRC"
+    }
+  }
+  new {
+    text = #"""
+      Macao SAR Government Portal, https://www.gov.mo/en/ (retrieved 2026-12-15): "All information on
+      this site is based on the official language of the Macao Special Administrative Region"; the
+      government spells the name "Macao" in English.
+      """#
+    urls {
+      "https://www.gov.mo/en/"
+    }
+    retrieved = "2026-12-15"
+    quotes {
+      "All information on this site is based on the official language of the Macao Special Administrative Region"
+      "Macao"
+    }
+  }
+  new {
+    text = "placewise `src/placewise/constants/worldviews.py` (`VIEW_UNITS`) at master `5fc97ae`."
+    urls {}
+    quotes {}
+  }
+}
+
+rule = #"""
+  [0001](0001-default-english-labels.pkl) rule 2a, and the locked policy (separate by default, merged
+  under CN). As [0005](0005-hong-kong.pkl).
+  """#
+
+rationale = #"""
+  As for Hong Kong. "Macao" is the spelling of CLDR, ISO, the UN and the SAR government; "Macau"
+  stays an alias so search finds both. The admin-1 polygon's name ("Macau", from Natural Earth)
+  should follow the same spelling: `datasets/names/admin1.json` gets a row citing this entry.
+  """#
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = "Macao / Macao"
+    country = "Macao"
+    admin1 = #"Macao (renamed from NE's "Macau")"#
+    name = "Macao"
+    disputed = "not set"
+  }
+  ["CN"] {
+    label = "China / Macao"
+    country = "China"
+    admin1 = "Macao (`iso:CN-MO`)"
+    name = "Macao"
+    disputed = "not set"
+  }
+}
+
+perView {
+  new {
+    rows {
+      new {
+        view = "`de_facto`"
+        views { "de_facto" }
+        country = "Macao"
+        admin1 = #"Macao (renamed from NE's "Macau")"#
+        name = "Macao"
+        disputed = "not set"
+      }
+      new {
+        view = "`CN`"
+        views { "CN" }
+        country = "China"
+        admin1 = "Macao (`iso:CN-MO`)"
+        name = "Macao"
+        disputed = "not set"
+      }
+    }
+  }
+}
+perViewNote = null
+
+openQuestions {
+  "None beyond those of [0005](0005-hong-kong.pkl)."
+}

@@ -1,0 +1,212 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0047"
+title = "The order of co-official languages within a region"
+heading = "The order of co-official languages within a region"
+status = "proposed"
+proposed = "2026-12-15"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn { "0044" }
+inputs {
+  new {
+    source = "cldr"
+    download = "territory_info"
+    file = "territory_info/territoryInfo.json"
+    sha256 = "c8aa7654c87de234118f14ada0e1466eb09467bed4048da7eab3e7e63ffe335d"
+  }
+}
+datasets {
+  new { path = "datasets/languages/bel.json"; sha256 = "e25c051ac8e9ce3b5aa3c9cf9315a8f8852b0b297ebc19a2afe0dcdf1ce04974" }
+  new { path = "datasets/languages/can.json"; sha256 = "dbf6d53d0fa50c720935fa18fd502dda2a8a7ac29838c2ef93f5e57de1769cad" }
+  new { path = "datasets/languages/che.json"; sha256 = "e7abfbb30591993b86b1cc76f7ab33cb05619c2139c115d399e77092fb7278d7" }
+  new { path = "datasets/languages/esp.json"; sha256 = "98f9539e7580d2d9a1520f4b521eb10e54b1c312806097afc16dc6a47926c832" }
+  new { path = "datasets/languages/fin.json"; sha256 = "04a446985742ae30357de150a606cda109653f5cfca106af972d29904b212c25" }
+  new { path = "datasets/languages/gbr.json"; sha256 = "de4e860feec7585b9a94d0656ed2f6d93a78463ff0ffff00cab22605b72856d3" }
+  new { path = "datasets/languages/ita.json"; sha256 = "a2a33ffcfdd7fc7bd247e0d28e460d8568a1076798298db7e4142c0e7774881a" }
+  new { path = "datasets/languages/rou.json"; sha256 = "67387a70c93b5d3ca9c2361a3a5628d75639b65dae58369051bd9b72661a0957" }
+  new { path = "datasets/languages/rus.json"; sha256 = "dc4b255c98d32607047af07e281f715f114e2c0ff658d385b4ff8e2aa94d0abb" }
+  new { path = "datasets/languages/world.json"; sha256 = "ea1630269b105f1668ba3d3f170e38583a97572834121d80f64f4451b2dce736" }
+}
+
+// ----- index -----
+
+group = "Language policy"
+summary {
+  title = "Order of co-official languages"
+  defaultAnswer = "The more used for place names first (Brussels fr, nl; Valencia es, ca; South Tyrol de, it, lld; Aosta fr, it)"
+  differences = "None"
+  questions = "Brussels, Valencia, Russia's republics, Kazakhstan, Morocco's French"
+}
+closerLook = null
+
+// ----- where the Sandbox looks -----
+
+focus { lat = 50.8467; lon = 4.3525; zoom = 4 }
+points {
+  new { name = "Brussels (fr, nl)"; lat = 50.8467; lon = 4.3525 }
+  new { name = "Valencia (es, ca)"; lat = 39.4699; lon = -0.3763 }
+  new { name = "Bilbao (eu, es)"; lat = 43.263; lon = -2.935 }
+  new { name = "Pamplona (es, eu)"; lat = 42.8125; lon = -1.6458 }
+  new { name = "Bolzano (de, it, lld)"; lat = 46.4983; lon = 11.3548 }
+  new { name = "Aosta (fr, it)"; lat = 45.7375; lon = 7.3154 }
+  new { name = "Fribourg (fr, de)"; lat = 46.8065; lon = 7.1619 }
+  new { name = "Vaasa (sv, fi)"; lat = 63.096; lon = 21.6158 }
+  new { name = "Caernarfon (cy, en)"; lat = 53.1393; lon = -4.2731 }
+  new { name = "Stornoway (gd, en)"; lat = 58.209; lon = -6.3849 }
+  new { name = "Iqaluit (iu, en, fr, ikt)"; lat = 63.7467; lon = -68.517 }
+  new { name = "Miercurea Ciuc (hu, ro)"; lat = 46.3593; lon = 25.8045 }
+  new { name = "Astana (kk-Cyrl, ru)"; lat = 51.1694; lon = 71.4491 }
+  new { name = "Rabat (ar, zgh, fr)"; lat = 34.0209; lon = -6.8416 }
+}
+
+// ----- the question -----
+
+question = #"""
+  Where two or more languages are official for place names in one region, which goes first? The
+  first is the `local` name a lookup shows by default.
+  """#
+
+places {
+  new Places.Subdivision { code = "BE-BRU"; name = "Brussels" }
+  new Places.Subdivision { code = "CH-FR"; name = "Fribourg" }
+  new Places.Subdivision { code = "CH-VS"; name = "Valais" }
+  new Places.Subdivision { code = "CH-GR"; name = "Graubünden" }
+  new Places.Subdivision { code = "CA-NB"; name = "New Brunswick" }
+  new Places.Subdivision { code = "CA-NU"; name = "Nunavut" }
+  new Places.Subdivision { code = "ES-BI"; name = "Biscay" }
+  new Places.Subdivision { code = "ES-SS"; name = "Gipuzkoa" }
+  new Places.Subdivision { code = "ES-VI"; name = "Álava" }
+  new Places.Subdivision { code = "ES-NA"; name = "Navarra" }
+  new Places.Subdivision { code = "ES-V"; name = "Valencia" }
+  new Places.Subdivision { code = "ES-A"; name = "Alicante" }
+  new Places.Subdivision { code = "ES-CS"; name = "Castellón" }
+  new Places.Subdivision { code = "IT-BZ"; name = "South Tyrol" }
+  new Places.Subdivision { code = "IT-AO"; name = "Aosta" }
+  new Places.Subdivision { code = "FI-12"; name = "Ostrobothnia" }
+  new Places.Subdivision { code = "GB-GWN"; name = "Gwynedd" }
+  new Places.Subdivision { code = "GB-ELS"; name = "Outer Hebrides" }
+  new Places.Subdivision { code = "RO-HR"; name = "Harghita" }
+  new Places.Subdivision { code = "RO-CV"; name = "Covasna" }
+  new Places.Country { code = "KZ"; name = "Kazakhstan" }
+  new Places.Country { code = "MA"; name = "Morocco" }
+}
+
+placesNote = #"""
+  The regions in `places` above, in `bel.json`, `che.json`, `can.json`, `esp.json`, `ita.json`,
+  `fin.json`, `gbr.json`, `rou.json`, `rus.json` (every republic: Russian first) and `world.json`
+  (Kazakhstan, Morocco). Quick-links: Europe, Middle East, Africa.
+  """#
+
+currentBehaviour = "English only."
+
+options {
+  new {
+    number = "1"
+    title = "The state's own order"
+    colon = false
+    text = #"""
+      (constitution or statute order): often alphabetical or historical,
+      and silent for regions.
+      """#
+  }
+  new {
+    number = "2"
+    title = "The region's titular or protected language first"
+    text = #"""
+      Basque, Catalan, Welsh, Romansh, Tibetan
+      first everywhere they are official; right for some regions (the Western Isles), wrong where few
+      people use it (Graubünden's Romansh, about 15%).
+      """#
+  }
+  new {
+    number = "3"
+    title = "The more used language for place names first"
+    colon = false
+    text = #"""
+      (proposed), judged from the region's census or
+      survey and from the form its official names take: Brussels French then Dutch; Fribourg and
+      Valais French then German; Graubünden German, Romansh, Italian; the Basque Country Basque first
+      (its official names are Basque or bilingual); Navarre Castilian first (Basque only in the north);
+      the Valencian Community Castilian first (Valencian official, Castilian more spoken and the inland
+      districts' only language); South Tyrol German first; the Aosta Valley French first (its
+      municipalities' official names are French); Ostrobothnia Swedish first; Gwynedd, Anglesey,
+      Ceredigion and Carmarthenshire Welsh first, the rest of Wales English first; the Western Isles
+      Gaelic first; Harghita and Covasna Hungarian first; Nunavut Inuktitut first; Kazakhstan Kazakh
+      first (the state language, first on signs); Morocco Arabic, Tamazight, French; Russia's
+      republics Russian first.
+      """#
+  }
+}
+
+sources {
+  new {
+    text = #"""
+      The sources each entry names: `be-constitution`, `be-language-laws`, `ch-constitution`,
+      `ch-geonv`, `ch-cantonal-languages`, `nb-ola`, `nu-ola`, `es-*`, `it-taa-statute`,
+      `it-vda-statute`, `fi-language-act`, `fi-language-statistics`, `gb-welsh-measure`,
+      `gb-welsh-census`, `gb-gaelic-act`, `ro-administrative-code`, `ro-census-2021`,
+      `ru-republic-constitutions`, `kz-languages-law`, `ma-constitution`.
+      """#
+    urls {}
+    quotes {}
+    listed = false
+  }
+}
+
+rule = "[0044](0044-local-languages-rule.pkl) rule 7, with option 3."
+
+rationale = #"""
+  `local` is meant to give the name most people there would read and write. Where the official
+  forms themselves are in one language (Aosta, Galicia, Catalonia), that language goes first even
+  when another is more spoken; otherwise the more used language does. Every other co-official
+  language stays in the list, so its names are found and shown when the first has none.
+  """#
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = "The more used language first (Brussels: fr, nl; Bolzano: de, it, lld; Valencia: es, ca)"
+    country = "as today"
+    admin1 = "as today"
+    name = "the first name in the region's list"
+    disputed = "as today"
+  }
+}
+
+perView {
+  new {
+    rows {
+      new {
+        view = "`de_facto`"
+        views { "de_facto" }
+        country = "as today"
+        admin1 = "as today"
+        name = "the first name in the region's list"
+        disputed = "as today"
+      }
+    }
+  }
+}
+perViewNote = null
+
+openQuestions {
+  #"""
+    Brussels: French first (proposed) or Dutch first? Both are equal in law; French is spoken by far
+    more residents.
+    """#
+  "Valencian Community: Castilian first (proposed) or Valencian first?"
+  #"""
+    Russia's republics: Russian first everywhere (proposed), or the titular language first where it
+    is the majority's (Chechnya, Tuva, Chuvashia)?
+    """#
+  "Kazakhstan: Kazakh first (proposed, the state language) or Russian first (more spoken, as CLDR)?"
+  "Morocco: is French, not official but the language of most romanised names, rightly listed?"
+}
