@@ -23,7 +23,22 @@ labels:
   de_facto: "every disputed area flagged, whoever holds it"
   CN: "Arunachal Pradesh: China / Tibet, flagged (was unflagged)"
   IN: "Arunachal Pradesh: India / Arunachal Pradesh, flagged"
-focus: {lat: 28, lon: 85, zoom: 4}
+focus: {lat: 27.08, lon: 93.61, zoom: 4}
+points:
+  - {name: "Arunachal Pradesh (Itanagar)", lat: 27.08, lon: 93.61}
+  - {name: "Jammu and Kashmir (Srinagar)", lat: 34.0837, lon: 74.7973}
+  - {name: "Demchok", lat: 32.887, lon: 79.318}
+  - {name: "Samdu Valleys", lat: 32.0683, lon: 78.5873}
+  - {name: "Tirpani Valleys", lat: 31.2541, lon: 79.1208}
+  - {name: "Bara Hotii Valleys", lat: 30.7213, lon: 80.1167}
+  - {name: "Near Om Parvat (Kalapani)", lat: 30.2167, lon: 80.99}
+  - {name: "Junagadh and Manavadar (Junagadh)", lat: 21.5222, lon: 70.4579}
+  - {name: "Abkhazia (Sukhumi)", lat: 43.0015, lon: 41.0234}
+  - {name: "South Ossetia (Tskhinvali)", lat: 42.2257, lon: 43.9701}
+  - {name: "Transnistria (Tiraspol)", lat: 46.8403, lon: 29.6433}
+  - {name: "West of Essequibo River", lat: 6.0, lon: -59.5}
+  - {name: "Halayib Triangle (Hala'ib)", lat: 22.22, lon: 36.64}
+  - {name: "Abyei", lat: 9.596, lon: 28.436}
 proposed: 2026-12-15
 approved: null
 approved_by: null

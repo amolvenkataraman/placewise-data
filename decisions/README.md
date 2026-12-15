@@ -37,7 +37,11 @@ labels:                     # one short answer per code in `views`: "Country / A
   de_facto: "Taiwan"
   CN: "China / Taiwan; Kinmen, Matsu: China / Fujian"
   RU: "China / Taiwan; Kinmen, Matsu: China / Fujian"
-focus: {lat: 24.0, lon: 120.0, zoom: 6}   # the map view framing the place(s)
+focus: {lat: 24.15, lon: 120.67, zoom: 6} # a point on the place, and a zoom framing all of it
+points:                     # optional: one point per place when the entry covers several
+  - {name: Taiwan (Taipei), lat: 25.033, lon: 121.5654}
+  - {name: Kinmen, lat: 24.44, lon: 118.35}
+  - {name: Matsu (Nangan), lat: 26.1582, lon: 119.9329}
 proposed: 2026-12-15
 approved: null              # date, set when approved
 approved_by: null           # the approver, set when approved
@@ -52,6 +56,18 @@ differs or is otherwise worth a look, as concrete Natural Earth codes (no wildca
 per-view answer stays in the body's table. `labels` summarises each listed view's answer in one
 line, and must have exactly the codes in `views`. `focus` is a centre and a web-map zoom level
 (0-22).
+
+The Sandbox also looks the focus point up under each listed view and tabulates the answers, so the
+point must lie **on** the place: inside the disputed area (the lookup's `disputed` is set, or, for
+an area placewise leaves unflagged, inside its Natural Earth polygon), on the named country or
+island, or on the water body; never in open sea beside an island group or just outside an area.
+The zoom frames the whole of what the entry covers.
+
+`points` is optional: when an entry covers several places (Crimea and four oblasts, an island
+group, an area and its buffer zone), it lists one point per place, each a `name` (what the point
+stands for, with the town it sits on where that helps) and a `lat`/`lon` on that place, the same
+rule as `focus`. The focus place is usually the first. The Sandbox can show one per-view table per
+point. `index.json` carries `points` for every entry (`[]` when there are none).
 
 ## Machine-readable index
 

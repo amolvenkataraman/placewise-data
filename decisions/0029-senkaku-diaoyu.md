@@ -12,7 +12,11 @@ labels:
   CN: "China / Taiwan: Diaoyu Islands"
   TW: "Taiwan / Yilan: Diaoyutai Islands"
   JP: "Japan / Okinawa: Senkaku Islands"
-focus: {lat: 25.75, lon: 123.5, zoom: 9}
+focus: {lat: 25.7672, lon: 123.5294, zoom: 9}
+points:
+  - {name: "Uotsuri-jima / Diaoyu Dao", lat: 25.7672, lon: 123.5294}
+  - {name: "Kuba-jima / Huangwei Yu", lat: 25.9233, lon: 123.6806}
+  - {name: "Taisho-jima / Chiwei Yu", lat: 25.8966, lon: 124.5671}
 proposed: 2026-12-15
 approved: null
 approved_by: null

@@ -13,7 +13,11 @@ labels:
   de_facto: "Taiwan"
   CN: "China / Taiwan; Kinmen, Matsu: China / Fujian"
   RU: "China / Taiwan; Kinmen, Matsu: China / Fujian"
-focus: {lat: 24.0, lon: 120.0, zoom: 6}
+focus: {lat: 24.15, lon: 120.67, zoom: 6}
+points:
+  - {name: "Taiwan (Taipei)", lat: 25.033, lon: 121.5654}
+  - {name: "Kinmen", lat: 24.44, lon: 118.35}
+  - {name: "Matsu (Nangan)", lat: 26.1582, lon: 119.9329}
 proposed: 2026-12-15
 approved: null
 approved_by: null

@@ -17,7 +17,14 @@ labels:
   de_facto: "Crimea: Russia / Crimea; Donetsk, Luhansk, Zaporizhzhia, Kherson: Ukraine / the oblast"
   RU: "Crimea and the four oblasts: Russia"
   UA: "Crimea and the four oblasts: Ukraine"
-focus: {lat: 46.5, lon: 35.5, zoom: 5}
+focus: {lat: 44.952, lon: 34.102, zoom: 5}
+points:
+  - {name: "Crimea (Simferopol)", lat: 44.952, lon: 34.102}
+  - {name: "Sevastopol", lat: 44.6, lon: 33.52}
+  - {name: "Donetsk People's Republic (Donetsk)", lat: 48.0159, lon: 37.8028}
+  - {name: "Luhansk People's Republic (Luhansk)", lat: 48.574, lon: 39.3078}
+  - {name: "Zaporizhzhia, occupied (Melitopol)", lat: 46.8489, lon: 35.3675}
+  - {name: "Kherson, occupied (Nova Kakhovka)", lat: 46.755, lon: 33.348}
 proposed: 2026-12-15
 approved: null
 approved_by: null

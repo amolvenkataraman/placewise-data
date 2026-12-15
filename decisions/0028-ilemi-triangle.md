@@ -13,6 +13,9 @@ labels:
   CN: "South Sudan: Ilemi Triangle"
   TW: "South Sudan: Ilemi Triangle"
 focus: {lat: 4.9, lon: 35.4, zoom: 8}
+points:
+  - {name: "Ilemi Triangle, Kenya-held", lat: 4.9, lon: 35.4}
+  - {name: "Ilemi Triangle, South Sudan-held strip", lat: 4.6093, lon: 35.6761}
 proposed: 2026-12-15
 approved: null
 approved_by: null

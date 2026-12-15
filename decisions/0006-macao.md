@@ -9,7 +9,7 @@ views: [de_facto, CN]
 labels:
   de_facto: "Macao / Macao"
   CN: "China / Macao"
-focus: {lat: 22.17, lon: 113.55, zoom: 11}
+focus: {lat: 22.1987, lon: 113.5439, zoom: 11}
 proposed: 2026-12-15
 approved: null
 approved_by: null
