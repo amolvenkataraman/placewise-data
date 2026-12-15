@@ -165,6 +165,10 @@ IGO licensor; they impose no condition on use beyond attribution.
 
 ## Sources using it
 
-None yet. Candidates: OCHA Common Operational Datasets for administrative boundaries (COD-AB) on
-HDX (https://data.humdata.org/), many of which are released under CC BY 3.0 IGO (others under CC BY
-4.0; check each country's dataset page), needed for admin2-worldwide packs.
+| Source id | Note |
+|---|---|
+| `ocha-cod-ab` | OCHA COD-AB on HDX: the edge-matched global admin 2 and per-country datasets (CHN, KOR, BRA, MEX, IDN, IND, UKR, PAK). HDX labels 229 of the 232 COD-AB datasets CC BY-IGO (2 CC BY, 1 "Other", 2026-12-15). OCHA is the licensor of its compilation; countries whose upstream is GADM or OpenStreetMap are not used from it whatever the label says (`research/admin2-sources.md`) |
+
+Section 4(b)(iv) asks for "a credit identifying the use of the Work in the Adaptation" and 3(b)
+for labelling changes: the `ocha-cod-ab` credit names COD-AB, and the licence notice carries the
+changes statement.

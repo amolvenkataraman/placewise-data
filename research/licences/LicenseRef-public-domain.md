@@ -166,3 +166,4 @@ a source whose record has no quoted basis as failing.
 | `naturalearth` | publisher dedication | |
 | `naturalearth-physical` | publisher dedication | same terms page as `naturalearth` |
 | `ourairports` | publisher dedication | |
+| `lsib` | 17 U.S.C. 105 (U.S. Department of State); metadata use limitation `other-pd` | the US official view of international boundaries |

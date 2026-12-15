@@ -174,3 +174,7 @@ The no-downstream-restrictions rule does not limit how placewise ships open pack
 | `placewise-names` | placewise curated datasets (placewise is the licensor) |
 | `placewise-regions` | placewise curated datasets (placewise is the licensor) |
 | `placewise-timezones` | placewise curated datasets (placewise is the licensor) |
+| `mlit-ksj-n03` | MLIT National Land Numerical Information N03 (Japan); page states "オープンデータ（CC_BY_4.0）" |
+| `abs-asgs` | ABS ASGS Edition 3 boundaries (Australia) |
+| `geoboundaries` | geoBoundaries gbOpen, ADM2 of the countries whose stated licence is CC BY 4.0 |
+| `marineregions-eez` | Marine Regions maritime boundaries (CC BY since Maritime Boundaries v11, 2019) |
