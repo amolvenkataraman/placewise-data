@@ -1,0 +1,58 @@
+{
+  "_comment": "South Africa's provinces: English, then the province's main languages by home speakers (Census 2022) and its language act; English and Afrikaans first where they are the main languages of written place names. Part of the language policy (CC BY 4.0); see world.json and research/languages.md.",
+  "schema": 1,
+  "country": "ZA",
+  "sources": {
+    "za-census-2022": {
+      "title": "Statistics South Africa, Census 2022: language spoken most often at home, by province",
+      "url": "https://census.statssa.gov.za/"
+    }
+  },
+  "subdivisions": {
+    "iso:ZA-WC": {
+      "languages": ["af", "en", "xh"],
+      "sources": ["cldr", "za-constitution", "za-census-2022"],
+      "notes": "Western Cape Provincial Languages Act, 1998: Afrikaans, English and isiXhosa."
+    },
+    "iso:ZA-EC": {
+      "languages": ["xh", "en", "af"],
+      "sources": ["cldr", "za-constitution", "za-census-2022"],
+      "notes": "isiXhosa the majority language."
+    },
+    "iso:ZA-NC": {
+      "languages": ["af", "en", "tn"],
+      "sources": ["cldr", "za-constitution", "za-census-2022"],
+      "notes": "Afrikaans the majority language, then Setswana."
+    },
+    "iso:ZA-FS": {
+      "languages": ["st", "af", "en"],
+      "sources": ["cldr", "za-constitution", "za-census-2022"],
+      "notes": "Sesotho the majority language."
+    },
+    "iso:ZA-NL": {
+      "languages": ["zu", "en"],
+      "sources": ["cldr", "za-constitution", "za-census-2022"],
+      "notes": "isiZulu the majority language."
+    },
+    "iso:ZA-NW": {
+      "languages": ["tn", "af", "en"],
+      "sources": ["cldr", "za-constitution", "za-census-2022"],
+      "notes": "Setswana the majority language."
+    },
+    "iso:ZA-GT": {
+      "languages": ["en", "zu", "af", "st", "nso"],
+      "sources": ["cldr", "za-constitution", "za-census-2022"],
+      "notes": "No majority language; English the common one."
+    },
+    "iso:ZA-LP": {
+      "languages": ["nso", "ts", "ve", "en"],
+      "sources": ["cldr", "za-constitution", "za-census-2022"],
+      "notes": "Sepedi, Xitsonga and Tshivenda."
+    },
+    "iso:ZA-MP": {
+      "languages": ["ss", "zu", "en", "nr"],
+      "sources": ["cldr", "za-constitution", "za-census-2022"],
+      "notes": "siSwati, isiZulu and isiNdebele."
+    }
+  }
+}

@@ -1,0 +1,2310 @@
+{
+  "_comment": "The language policy: per ISO 3166-1 country (and Natural Earth's Kosovo), disputed area and Natural Earth unit without an ISO code, the languages people there use for place names, in order of local use, as BCP-47 tags. A curated dataset (CC BY 4.0, see datasets/LICENSE.md) seeded from Unicode CLDR's territoryInfo and curated as research/languages.md says; per-country files <alpha-3>.json hold the first-level regions whose order differs. Every entry cites `sources`; contested calls name their `decision`. placewise's packbuild.languages validates it.",
+  "schema": 1,
+  "cldr": "49.0.0",
+  "sources": {
+    "cldr": {
+      "title": "Unicode CLDR 49 (cldr-json 49.0.0), supplemental/territoryInfo.json: each territory's languages with their population share and official status",
+      "url": "https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-core/supplemental/territoryInfo.json",
+      "archived": "cldr/2026-12-15/territory_info/territoryInfo.json",
+      "sha256": "c8aa7654c87de234118f14ada0e1466eb09467bed4048da7eab3e7e63ffe335d",
+      "licence": "Unicode-3.0"
+    },
+    "cn-language-law": {
+      "title": "Law of the People's Republic of China on the Standard Spoken and Written Chinese Language (2000, revised 2025, in force 1 January 2026), articles 2, 3, 9 and 19 of the revised text (8 and 17 of the 2000 text): standardised (simplified) characters are the national written standard; minority languages are used under the Constitution and the autonomy law",
+      "url": "https://subsites.chinadaily.com.cn/npc/2025-12/28/c_1151056.htm"
+    },
+    "hk-basic-law": {
+      "title": "Basic Law of the Hong Kong Special Administrative Region, article 9: English may be used as an official language besides Chinese",
+      "url": "https://www.basiclaw.gov.hk/en/basiclaw/chapter1.html"
+    },
+    "hk-official-languages": {
+      "title": "Official Languages Ordinance (Cap. 5), section 3: English and Chinese are the official languages of Hong Kong",
+      "url": "https://www.elegislation.gov.hk/hk/cap5"
+    },
+    "mo-basic-law": {
+      "title": "Basic Law of the Macao Special Administrative Region, article 9: Portuguese may be used as an official language besides Chinese",
+      "url": "https://bo.io.gov.mo/bo/i/1999/leibasica/index_uk.asp"
+    },
+    "tw-national-languages": {
+      "title": "Development of National Languages Act (Taiwan, 2019): the natural languages and sign language of Taiwan's ethnic groups are national languages",
+      "url": "https://law.moj.gov.tw/ENG/LawClass/LawAll.aspx?pcode=H0170143"
+    },
+    "in-constitution": {
+      "title": "Constitution of India, Part XVII (articles 343-351) and the Eighth Schedule; Official Languages Act, 1963: Hindi in Devanagari the official language of the Union, English continuing; each state adopts its own",
+      "url": "https://legislative.gov.in/constitution-of-india"
+    },
+    "af-constitution": {
+      "title": "Constitution of Afghanistan (2004), article 16: Pashto and Dari the official languages",
+      "url": "https://www.constituteproject.org/constitution/Afghanistan_2004"
+    },
+    "ua-state-language": {
+      "title": "Law of Ukraine on Ensuring the Functioning of the Ukrainian Language as the State Language (2019), articles 1 and 41 (geographical names in the state language)",
+      "url": "https://zakon.rada.gov.ua/laws/show/2704-19"
+    },
+    "ma-constitution": {
+      "title": "Constitution of the Kingdom of Morocco (2011), article 5: Arabic and Amazigh the official languages",
+      "url": "https://www.constituteproject.org/constitution/Morocco_2011"
+    },
+    "mk-languages-law": {
+      "title": "Law on the Use of Languages (North Macedonia, Official Gazette 7/2019): Albanian an official language besides Macedonian",
+      "url": "https://www.coe.int/en/web/venice-commission/-/cdl-ref-2019-019-e"
+    },
+    "kz-languages-law": {
+      "title": "Law of the Republic of Kazakhstan on Languages (1997), articles 4, 5 and 21: Kazakh the state language, Russian used officially on a par with it; visual information in both",
+      "url": "https://adilet.zan.kz/eng/docs/Z970000151_"
+    },
+    "kz-latin-alphabet": {
+      "title": "Decree of the President of Kazakhstan No. 569 (2017) on moving the Kazakh alphabet to Latin script, amended by Decree No. 637 (2018)",
+      "url": "https://adilet.zan.kz/rus/docs/U1700000569"
+    },
+    "za-constitution": {
+      "title": "Constitution of the Republic of South Africa, 1996, section 6(1) and 6(3)(b): the eleven spoken official languages (South African Sign Language the twelfth since the 18th Amendment, 2023); provinces use at least two",
+      "url": "https://www.gov.za/documents/constitution/chapter-1-founding-provisions"
+    },
+    "ug-constitution": {
+      "title": "Constitution of the Republic of Uganda, article 6 (as amended 2005): English the official language, Swahili the second official language",
+      "url": "https://www.constituteproject.org/constitution/Uganda_2017"
+    },
+    "sn-constitution": {
+      "title": "Constitution of Senegal (2001), article 1: French the official language; Wolof and other codified languages national languages",
+      "url": "https://www.constituteproject.org/constitution/Senegal_2016"
+    },
+    "iq-constitution": {
+      "title": "Constitution of Iraq (2005), article 4: Arabic and Kurdish the official languages; Kurdish official in the Kurdistan Region",
+      "url": "https://www.constituteproject.org/constitution/Iraq_2005"
+    },
+    "az-alphabet": {
+      "title": "Constitution of the Republic of Azerbaijan, article 21: Azerbaijani the state language; the Law on the State Language (30 September 2002) and the decree of 18 June 2001 completing the move to the Latin alphabet (text of the law: secondary copy, CEFAN, Université Laval)",
+      "url": "https://www.constituteproject.org/constitution/Azerbaijan_2016",
+      "notes": "The 2002 law and the 2001 decree: https://axl.cefan.ulaval.ca/asie/azerbaidjan-loi2002.htm"
+    },
+    "ch-constitution": {
+      "title": "Federal Constitution of the Swiss Confederation, articles 4 and 70: German, French, Italian and Romansh the national languages; the cantons designate their official languages",
+      "url": "https://www.fedlex.admin.ch/eli/cc/1999/404/en"
+    },
+    "ru-constitution": {
+      "title": "Constitution of the Russian Federation, article 68: Russian the state language; republics may establish their own state languages",
+      "url": "http://www.constitution.ru/en/10003000-04.htm",
+      "notes": "Unofficial English text from before the 2020 amendments, which reworded article 68(1) (Russian as the language of the state-forming people) without changing the republics' right"
+    },
+    "ng-constitution": {
+      "title": "Constitution of the Federal Republic of Nigeria, 1999, sections 55 and 97: English, with Hausa, Igbo and Yoruba in the National Assembly and other languages in state Houses of Assembly",
+      "url": "https://www.constituteproject.org/constitution/Nigeria_2023"
+    },
+    "ca-ola": {
+      "title": "Official Languages Act (Canada, R.S.C. 1985, c. 31 (4th Supp.)): English and French the official languages",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/o-3.01/"
+    },
+    "decisions": {
+      "title": "placewise-data decision register (decisions/): the entry each contested list names in `decision`",
+      "url": "https://github.com/amolvenkataraman/placewise-data/tree/main/decisions"
+    },
+    "natural-earth-areas": {
+      "title": "Natural Earth 1:10m admin-0 breakaway and disputed areas (the world pack's worldviews layer): each area's administrator in its NOTE_BRK",
+      "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-breakaway-disputed-areas/"
+    }
+  },
+  "tags": {
+    "aa": "Afar",
+    "ab": "Abkhaz",
+    "ady": "Adyghe",
+    "af": "Afrikaans",
+    "alt": "Southern Altai",
+    "am": "Amharic",
+    "ar": "Arabic",
+    "as": "Assamese",
+    "ast": "Asturian",
+    "ay": "Aymara",
+    "az-Latn": "Azerbaijani (Latin)",
+    "ba": "Bashkir",
+    "be": "Belarusian",
+    "bg": "Bulgarian",
+    "bi": "Bislama",
+    "bn": "Bangla",
+    "bo": "Tibetan",
+    "brx": "Bodo",
+    "bs-Latn": "Bosnian (Latin)",
+    "bua": "Buriat",
+    "ca": "Catalan",
+    "ce": "Chechen",
+    "ch": "Chamorro",
+    "chm": "Mari",
+    "ckb": "Central Kurdish",
+    "crh": "Crimean Tatar",
+    "cs": "Czech",
+    "cv": "Chuvash",
+    "cy": "Welsh",
+    "da": "Danish",
+    "de": "German",
+    "doi": "Dogri",
+    "dv": "Dhivehi",
+    "dz": "Dzongkha",
+    "el": "Greek",
+    "en": "English",
+    "es": "Spanish",
+    "et": "Estonian",
+    "eu": "Basque",
+    "fa": "Persian",
+    "fa-AF": "Dari (Persian, Afghanistan)",
+    "fi": "Finnish",
+    "fil": "Filipino",
+    "fj": "Fijian",
+    "fo": "Faroese",
+    "fr": "French",
+    "fur": "Friulian",
+    "fy": "Western Frisian",
+    "ga": "Irish",
+    "gag": "Gagauz",
+    "gd": "Scottish Gaelic",
+    "gil": "Gilbertese",
+    "gl": "Galician",
+    "gn": "Guarani",
+    "gu": "Gujarati",
+    "gv": "Manx",
+    "ha": "Hausa",
+    "haw": "Hawaiian",
+    "he": "Hebrew",
+    "hi": "Hindi",
+    "hif": "Fiji Hindi",
+    "ho": "Hiri Motu",
+    "hr": "Croatian",
+    "ht": "Haitian Creole",
+    "hu": "Hungarian",
+    "hy": "Armenian",
+    "id": "Indonesian",
+    "ig": "Igbo",
+    "ikt": "Inuinnaqtun",
+    "inh": "Ingush",
+    "is": "Icelandic",
+    "it": "Italian",
+    "iu": "Inuktitut",
+    "ja": "Japanese",
+    "ka": "Georgian",
+    "kbd": "Kabardian",
+    "kha": "Khasi",
+    "kjh": "Khakas",
+    "kk-Cyrl": "Kazakh (Cyrillic)",
+    "kk-Latn": "Kazakh (Latin)",
+    "kl": "Kalaallisut",
+    "km": "Khmer",
+    "kn": "Kannada",
+    "ko": "Korean",
+    "kok": "Konkani",
+    "krc": "Karachay-Balkar",
+    "ks": "Kashmiri",
+    "kv": "Komi",
+    "ky": "Kyrgyz",
+    "lb": "Luxembourgish",
+    "lld": "Ladin",
+    "lo": "Lao",
+    "lt": "Lithuanian",
+    "lus": "Mizo",
+    "lv": "Latvian",
+    "mdf": "Moksha",
+    "mg": "Malagasy",
+    "mh": "Marshallese",
+    "mi": "Māori",
+    "mk": "Macedonian",
+    "ml": "Malayalam",
+    "mn-Cyrl": "Mongolian (Cyrillic)",
+    "mn-Mong": "Mongolian (Mongolian script)",
+    "mni-Beng": "Manipuri (Bangla script)",
+    "mni-Mtei": "Manipuri (Meitei Mayek)",
+    "mr": "Marathi",
+    "mrj": "Western Mari",
+    "ms": "Malay",
+    "ms-Arab": "Malay (Jawi)",
+    "ms-Latn": "Malay (Latin)",
+    "mt": "Maltese",
+    "my": "Burmese",
+    "myv": "Erzya",
+    "na": "Nauru",
+    "nd": "North Ndebele",
+    "ne": "Nepali",
+    "niu": "Niuean",
+    "nl": "Dutch",
+    "no": "Norwegian",
+    "nr": "South Ndebele",
+    "nso": "Northern Sotho",
+    "ny": "Nyanja",
+    "oc": "Occitan",
+    "om": "Oromo",
+    "or": "Odia",
+    "os": "Ossetic",
+    "pa-Guru": "Punjabi (Gurmukhi)",
+    "pap": "Papiamento",
+    "pau": "Palauan",
+    "pl": "Polish",
+    "ps": "Pashto",
+    "pt": "Portuguese",
+    "qu": "Quechua",
+    "rm": "Romansh",
+    "rn": "Rundi",
+    "ro": "Romanian",
+    "ro-Cyrl": "Romanian (Cyrillic, Moldovan)",
+    "ru": "Russian",
+    "rw": "Kinyarwanda",
+    "sah": "Yakut",
+    "sd": "Sindhi",
+    "se": "Northern Sami",
+    "sg": "Sango",
+    "si": "Sinhala",
+    "sk": "Slovak",
+    "sl": "Slovenian",
+    "sm": "Samoan",
+    "sn": "Shona",
+    "so": "Somali",
+    "sq": "Albanian",
+    "sr-Cyrl": "Serbian (Cyrillic)",
+    "sr-Latn": "Serbian (Latin)",
+    "ss": "Swati",
+    "st": "Southern Sotho",
+    "sv": "Swedish",
+    "sw": "Swahili",
+    "ta": "Tamil",
+    "te": "Telugu",
+    "tet": "Tetum",
+    "tg": "Tajik",
+    "th": "Thai",
+    "ti": "Tigrinya",
+    "tk": "Turkmen",
+    "tkl": "Tokelauan",
+    "tn": "Tswana",
+    "to": "Tongan",
+    "tpi": "Tok Pisin",
+    "tr": "Turkish",
+    "trp": "Kokborok",
+    "ts": "Tsonga",
+    "tt": "Tatar",
+    "tvl": "Tuvalu",
+    "ty": "Tahitian",
+    "tyv": "Tuvinian",
+    "udm": "Udmurt",
+    "ug": "Uyghur",
+    "uk": "Ukrainian",
+    "ur": "Urdu",
+    "uz-Cyrl": "Uzbek (Cyrillic)",
+    "uz-Latn": "Uzbek (Latin)",
+    "ve": "Venda",
+    "vi": "Vietnamese",
+    "wni": "Anjouan Comorian",
+    "wo": "Wolof",
+    "xal": "Kalmyk",
+    "xh": "Xhosa",
+    "yo": "Yoruba",
+    "za": "Zhuang",
+    "zdj": "Ngazidja Comorian",
+    "zgh": "Standard Moroccan Tamazight",
+    "zh-Hans": "Chinese (Simplified)",
+    "zh-Hant": "Chinese (Traditional)",
+    "zh-Hant-HK": "Chinese (Traditional, Hong Kong)",
+    "zh-Hant-MO": "Chinese (Traditional, Macao)",
+    "zh-Hant-TW": "Chinese (Traditional, Taiwan)",
+    "zu": "Zulu"
+  },
+  "countries": {
+    "AD": {
+      "languages": ["ca"],
+      "sources": ["cldr"]
+    },
+    "AE": {
+      "languages": ["ar"],
+      "sources": ["cldr"]
+    },
+    "AF": {
+      "languages": ["fa-AF", "ps"],
+      "sources": ["cldr", "af-constitution"],
+      "notes": "Dari, Afghanistan's Persian, takes the region subtag: its spelling and vocabulary differ from Iran's (CLDR's locale fa-AF)."
+    },
+    "AG": {
+      "languages": ["en"],
+      "sources": ["cldr"]
+    },
+    "AI": {
+      "languages": ["en"],
+      "sources": ["cldr"]
+    },
+    "AL": {
+      "languages": ["sq"],
+      "sources": ["cldr"]
+    },
+    "AM": {
+      "languages": ["hy"],
+      "sources": ["cldr"]
+    },
+    "AO": {
+      "languages": ["pt"],
+      "sources": ["cldr"]
+    },
+    "AQ": {
+      "languages": ["en"],
+      "sources": ["cldr"],
+      "notes": "No local population and no language in CLDR (und). Place names come from many national gazetteers (SCAR Composite Gazetteer); English is the common language of the Antarctic Treaty's gazetteers and the stored names."
+    },
+    "AR": {
+      "languages": ["es"],
+      "sources": ["cldr"]
+    },
+    "AS": {
+      "languages": ["sm", "en"],
+      "sources": ["cldr"]
+    },
+    "AT": {
+      "languages": ["de"],
+      "sources": ["cldr"],
+      "notes": "Croatian, Slovene and Hungarian are official in some municipalities of Burgenland and Carinthia (bilingual topographic signs); they lie below the first level and are not listed."
+    },
+    "AU": {
+      "languages": ["en"],
+      "sources": ["cldr"]
+    },
+    "AW": {
+      "languages": ["nl", "pap"],
+      "sources": ["cldr"]
+    },
+    "AX": {
+      "languages": ["sv"],
+      "sources": ["cldr"]
+    },
+    "AZ": {
+      "languages": ["az-Latn"],
+      "sources": ["cldr", "az-alphabet"],
+      "notes": "CLDR also lists Azerbaijani in Cyrillic; the state moved to the Latin alphabet in 2001, and place names are written in it."
+    },
+    "BA": {
+      "languages": ["bs-Latn", "hr", "sr-Cyrl", "sr-Latn"],
+      "sources": ["cldr"],
+      "notes": "Bosnian, Croatian and Serbian are all official; CLDR's Bosnian in Cyrillic is rarely used for place names and is left out. The entities differ (bih.json)."
+    },
+    "BB": {
+      "languages": ["en"],
+      "sources": ["cldr"]
+    },
+    "BD": {
+      "languages": ["bn"],
+      "sources": ["cldr"]
+    },
+    "BE": {
+      "languages": ["nl", "fr", "de"],
+      "sources": ["cldr"]
+    },
+    "BF": {
+      "languages": ["fr"],
+      "sources": ["cldr"]
+    },
+    "BG": {
+      "languages": ["bg"],
+      "sources": ["cldr"]
+    },
+    "BH": {
+      "languages": ["ar"],
+      "sources": ["cldr"]
+    },
+    "BI": {
+      "languages": ["rn", "fr", "en"],
+      "sources": ["cldr"]
+    },
+    "BJ": {
+      "languages": ["fr"],
+      "sources": ["cldr"]
+    },
+    "BL": {
+      "languages": ["fr"],
+      "sources": ["cldr"]
+    },
+    "BM": {
+      "languages": ["en"],
+      "sources": ["cldr"]
+    },
+    "BN": {
+      "languages": ["ms-Latn", "ms-Arab"],
+      "sources": ["cldr"]
+    },
+    "BO": {
+      "languages": ["es", "qu", "ay"],
+      "sources": ["cldr"]
+    },
+    "BQ": {
+      "languages": ["nl", "pap", "en"],
+      "sources": ["cldr"],
+      "notes": "Bonaire speaks Papiamento, Saba and Sint Eustatius English; the islands are first-level units of the Netherlands in the world pack (nld.json)."
+    },
+    "BR": {
+      "languages": ["pt"],
+      "sources": ["cldr"]
+    },
+    "BS": {
+      "languages": ["en"],
+      "sources": ["cldr"]
+    },
+    "BT": {
+      "languages": ["dz"],
+      "sources": ["cldr"]
+    },
+    "BV": {
+      "languages": ["no"],
+      "sources": ["cldr"]
+    },
+    "BW": {
+      "languages": ["en", "tn"],
+      "sources": ["cldr"]
+    },
+    "BY": {
+      "languages": ["ru", "be"],
+      "sources": ["cldr"],
+      "notes": "As CLDR: Russian is the more used of the two official languages. Belarusian is the language of the national toponymic standard and road signs; a reviewer may prefer be first."
+    },
+    "BZ": {
+      "languages": ["en"],
+      "sources": ["cldr"]
+    },
+    "CA": {
+      "languages": ["en", "fr"],
+      "sources": ["cldr", "ca-ola"],
+      "notes": "Both official federally; Quebec, New Brunswick and Nunavut differ (can.json)."
+    },
+    "CC": {
+      "languages": ["en", "ms"],
+      "sources": ["cldr"],
+      "notes": "Cocos Malay is the language of Home Island; CLDR gives it no official status but most residents use it."
+    },
+    "CD": {
+      "languages": ["fr"],
+      "sources": ["cldr"]
+    },
+    "CF": {
+      "languages": ["sg", "fr"],
+      "sources": ["cldr"]
+    },
+    "CG": {
+      "languages": ["fr"],
+      "sources": ["cldr"]
+    },
+    "CH": {
+      "languages": ["de", "fr", "it", "rm"],
+      "sources": ["cldr", "ch-constitution"],
+      "notes": "CLDR's de facto official Swiss German (gsw) is spoken; place names are written in Standard German. Romansh is a national language. Each canton's own order is in che.json."
+    },
+    "CI": {
+      "languages": ["fr"],
+      "sources": ["cldr"]
+    },
+    "CK": {
+      "languages": ["en"],
+      "sources": ["cldr"]
+    },
+    "CL": {
+      "languages": ["es"],
+      "sources": ["cldr"]
+    },
+    "CM": {
+      "languages": ["fr", "en"],
+      "sources": ["cldr"]
+    },
+    "CN": {
+      "languages": ["zh-Hans"],
+      "sources": ["cldr", "cn-language-law"],
+      "alternates": {
+        "zh-Hans": ["zh-Hant"]
+      },
+      "decision": "0046",
+      "notes": "Standardised (simplified) characters are the national written standard. The autonomous regions whose own languages are co-official are in chn.json."
+    },
+    "CO": {
+      "languages": ["es"],
+      "sources": ["cldr"]
+    },
+    "CR": {
+      "languages": ["es"],
+      "sources": ["cldr"]
+    },
+    "CU": {
+      "languages": ["es"],
+      "sources": ["cldr"]
+    },
+    "CV": {
+      "languages": ["pt"],
+      "sources": ["cldr"]
+    },
+    "CW": {
+      "languages": ["pap", "nl"],
+      "sources": ["cldr"]
+    },
+    "CX": {
+      "languages": ["en"],
+      "sources": ["cldr"]
+    },
+    "CY": {
+      "languages": ["el", "tr"],
+      "sources": ["cldr"]
+    },
+    "CZ": {
+      "languages": ["cs"],
+      "sources": ["cldr"]
+    },
+    "DE": {
+      "languages": ["de"],
+      "sources": ["cldr"]
+    },
+    "DJ": {
+      "languages": ["fr", "ar"],
+      "sources": ["cldr"]
+    },
+    "DK": {
+      "languages": ["da"],
+      "sources": ["cldr"]
+    },
+    "DM": {
+      "languages": ["en"],
+      "sources": ["cldr"]
+    },
+    "DO": {
+      "languages": ["es"],
+      "sources": ["cldr"]
+    },
+    "DZ": {
+      "languages": ["ar", "fr"],
+      "sources": ["cldr"]
+    },
+    "EC": {
+      "languages": ["es", "qu"],
+      "sources": ["cldr"]
+    },
+    "EE": {
+      "languages": ["et"],
+      "sources": ["cldr"]
+    },
+    "EG": {
+      "languages": ["ar"],
+      "sources": ["cldr"]
+    },
+    "EH": {
+      "languages": ["ar"],
+      "sources": ["cldr"]
+    },
+    "ER": {
+      "languages": ["ti", "en", "ar"],
+      "sources": ["cldr"]
+    },
+    "ES": {
+      "languages": ["es"],
+      "sources": ["cldr"],
+      "notes": "Castilian is official everywhere; Catalan, Basque, Galician, Valencian, Aranese and Asturian are official or protected in their communities (esp.json)."
+    },
+    "ET": {
+      "languages": ["am"],
+      "sources": ["cldr"],
+      "notes": "Amharic is the federal working language; the regions choose their own (eth.json)."
+    },
+    "FI": {
+      "languages": ["fi", "sv"],
+      "sources": ["cldr"]
+    },
+    "FJ": {
+      "languages": ["en", "hif", "fj"],
+      "sources": ["cldr"]
+    },
+    "FK": {
+      "languages": ["en"],
+      "sources": ["cldr"]
+    },
+    "FM": {
+      "languages": ["en"],
+      "sources": ["cldr"]
+    },
+    "FO": {
+      "languages": ["fo"],
+      "sources": ["cldr"]
+    },
+    "FR": {
+      "languages": ["fr"],
+      "sources": ["cldr"]
+    },
+    "GA": {
+      "languages": ["fr"],
+      "sources": ["cldr"]
+    },
+    "GB": {
+      "languages": ["en"],
+      "sources": ["cldr"],
+      "notes": "Welsh is official in Wales and Gaelic in Scotland's Western Isles (gbr.json)."
+    },
+    "GD": {
+      "languages": ["en"],
+      "sources": ["cldr"]
+    },
+    "GE": {
+      "languages": ["ka"],
+      "sources": ["cldr"]
+    },
+    "GF": {
+      "languages": ["fr"],
+      "sources": ["cldr"]
+    },
+    "GG": {
+      "languages": ["en"],
+      "sources": ["cldr"]
+    },
+    "GH": {
+      "languages": ["en"],
+      "sources": ["cldr"]
+    },
+    "GI": {
+      "languages": ["en"],
+      "sources": ["cldr"]
+    },
+    "GL": {
+      "languages": ["kl"],
+      "sources": ["cldr"]
+    },
+    "GM": {
+      "languages": ["en"],
+      "sources": ["cldr"]
+    },
+    "GN": {
+      "languages": ["fr"],
+      "sources": ["cldr"]
+    },
+    "GP": {
+      "languages": ["fr"],
+      "sources": ["cldr"]
+    },
+    "GQ": {
+      "languages": ["es", "fr", "pt"],
+      "sources": ["cldr"]
+    },
+    "GR": {
+      "languages": ["el"],
+      "sources": ["cldr"]
+    },
+    "GS": {
+      "languages": ["en"],
+      "sources": ["cldr"]
+    },
+    "GT": {
+      "languages": ["es"],
+      "sources": ["cldr"]
+    },
+    "GU": {
+      "languages": ["en", "ch"],
+      "sources": ["cldr"]
+    },
+    "GW": {
+      "languages": ["pt"],
+      "sources": ["cldr"]
+    },
+    "GY": {
+      "languages": ["en"],
+      "sources": ["cldr"]
+    },
+    "HK": {
+      "languages": ["zh-Hant-HK", "en"],
+      "sources": ["cldr", "hk-basic-law", "hk-official-languages"],
+      "alternates": {
+        "zh-Hant-HK": ["zh-Hans"]
+      },
+      "decision": "0046",
+      "notes": "Chinese (Traditional characters, Hong Kong usage) and English are both official; government place names are bilingual. A special administrative region: its own entry, never China's."
+    },
+    "HM": {
+      "languages": ["en"],
+      "sources": ["cldr"],
+      "notes": "Heard Island and McDonald Islands: no population and no language in CLDR (und); an Australian external territory, so Australia's list."
+    },
+    "HN": {
+      "languages": ["es"],
+      "sources": ["cldr"]
+    },
+    "HR": {
+      "languages": ["hr"],
+      "sources": ["cldr"]
+    },
+    "HT": {
+      "languages": ["ht", "fr"],
+      "sources": ["cldr"]
+    },
+    "HU": {
+      "languages": ["hu"],
+      "sources": ["cldr"]
+    },
+    "ID": {
+      "languages": ["id"],
+      "sources": ["cldr"]
+    },
+    "IE": {
+      "languages": ["en", "ga"],
+      "sources": ["cldr"]
+    },
+    "IL": {
+      "languages": ["he", "ar"],
+      "sources": ["cldr"]
+    },
+    "IM": {
+      "languages": ["en", "gv"],
+      "sources": ["cldr"]
+    },
+    "IN": {
+      "languages": ["hi", "en"],
+      "sources": ["cldr", "in-constitution"],
+      "decision": "0045",
+      "notes": "Hindi and English are the Union's languages; each state and union territory has its own order (ind.json)."
+    },
+    "IO": {
+      "languages": ["en"],
+      "sources": ["cldr"]
+    },
+    "IQ": {
+      "languages": ["ar", "ckb"],
+      "sources": ["cldr", "iq-constitution"],
+      "notes": "CLDR lists Central Kurdish as official in Iraq without ranking it; the Constitution makes Arabic and Kurdish the official languages. The Kurdistan Region differs (irq.json)."
+    },
+    "IR": {
+      "languages": ["fa"],
+      "sources": ["cldr"]
+    },
+    "IS": {
+      "languages": ["is"],
+      "sources": ["cldr"]
+    },
+    "IT": {
+      "languages": ["it"],
+      "sources": ["cldr"]
+    },
+    "JE": {
+      "languages": ["en"],
+      "sources": ["cldr"]
+    },
+    "JM": {
+      "languages": ["en"],
+      "sources": ["cldr"]
+    },
+    "JO": {
+      "languages": ["ar"],
+      "sources": ["cldr"]
+    },
+    "JP": {
+      "languages": ["ja"],
+      "sources": ["cldr"]
+    },
+    "KE": {
+      "languages": ["sw", "en"],
+      "sources": ["cldr"]
+    },
+    "KG": {
+      "languages": ["ky", "ru"],
+      "sources": ["cldr"]
+    },
+    "KH": {
+      "languages": ["km"],
+      "sources": ["cldr"]
+    },
+    "KI": {
+      "languages": ["en", "gil"],
+      "sources": ["cldr"]
+    },
+    "KM": {
+      "languages": ["ar", "zdj", "wni", "fr"],
+      "sources": ["cldr"]
+    },
+    "KN": {
+      "languages": ["en"],
+      "sources": ["cldr"]
+    },
+    "KP": {
+      "languages": ["ko"],
+      "sources": ["cldr"]
+    },
+    "KR": {
+      "languages": ["ko"],
+      "sources": ["cldr"]
+    },
+    "KW": {
+      "languages": ["ar"],
+      "sources": ["cldr"]
+    },
+    "KY": {
+      "languages": ["en"],
+      "sources": ["cldr"]
+    },
+    "KZ": {
+      "languages": ["kk-Cyrl", "ru"],
+      "sources": ["cldr", "kz-languages-law", "kz-latin-alphabet"],
+      "alternates": {
+        "kk-Cyrl": ["kk-Latn"]
+      },
+      "decision": "0047",
+      "notes": "Kazakh is the state language and goes first on signs; Russian is used officially beside it. Kazakh is moving to the Latin alphabet: kk-Latn is an alternate."
+    },
+    "LA": {
+      "languages": ["lo"],
+      "sources": ["cldr"]
+    },
+    "LB": {
+      "languages": ["ar"],
+      "sources": ["cldr"]
+    },
+    "LC": {
+      "languages": ["en"],
+      "sources": ["cldr"]
+    },
+    "LI": {
+      "languages": ["de"],
+      "sources": ["cldr"],
+      "notes": "CLDR's de facto official Swiss German (gsw) is spoken; place names are written in Standard German."
+    },
+    "LK": {
+      "languages": ["si", "ta"],
+      "sources": ["cldr"]
+    },
+    "LR": {
+      "languages": ["en"],
+      "sources": ["cldr"]
+    },
+    "LS": {
+      "languages": ["st", "en"],
+      "sources": ["cldr"]
+    },
+    "LT": {
+      "languages": ["lt"],
+      "sources": ["cldr"]
+    },
+    "LU": {
+      "languages": ["fr", "lb", "de"],
+      "sources": ["cldr"]
+    },
+    "LV": {
+      "languages": ["lv"],
+      "sources": ["cldr"]
+    },
+    "LY": {
+      "languages": ["ar"],
+      "sources": ["cldr"]
+    },
+    "MA": {
+      "languages": ["ar", "zgh", "fr"],
+      "sources": ["cldr", "ma-constitution"],
+      "decision": "0047",
+      "notes": "Arabic and Amazigh are official (article 5). Morocco's standard Amazigh is Standard Moroccan Tamazight (zgh, Tifinagh), not CLDR's Central Atlas Tamazight (tzm). French is not official but is the language of most romanised place names and signs."
+    },
+    "MC": {
+      "languages": ["fr"],
+      "sources": ["cldr"]
+    },
+    "MD": {
+      "languages": ["ro"],
+      "sources": ["cldr"]
+    },
+    "ME": {
+      "languages": ["sr-Latn"],
+      "sources": ["cldr"],
+      "alternates": {
+        "sr-Latn": ["sr-Cyrl"]
+      },
+      "notes": "CLDR's tag for Montenegro. The Constitution names the language Montenegrin (BCP-47 cnr), in Cyrillic and Latin; the spelling of place names is the same as Serbian's. Cyrillic is an alternate."
+    },
+    "MF": {
+      "languages": ["fr"],
+      "sources": ["cldr"]
+    },
+    "MG": {
+      "languages": ["mg", "fr", "en"],
+      "sources": ["cldr"]
+    },
+    "MH": {
+      "languages": ["en", "mh"],
+      "sources": ["cldr"]
+    },
+    "MK": {
+      "languages": ["mk", "sq"],
+      "sources": ["cldr", "mk-languages-law"],
+      "notes": "Albanian has been an official language since the 2019 Law on the Use of Languages; CLDR gives it no status."
+    },
+    "ML": {
+      "languages": ["fr"],
+      "sources": ["cldr"]
+    },
+    "MM": {
+      "languages": ["my"],
+      "sources": ["cldr"]
+    },
+    "MN": {
+      "languages": ["mn-Cyrl"],
+      "sources": ["cldr"],
+      "alternates": {
+        "mn-Cyrl": ["mn-Mong"]
+      },
+      "notes": "Mongolia writes Cyrillic; the traditional Mongolian script is used officially beside it again and is an alternate."
+    },
+    "MO": {
+      "languages": ["zh-Hant-MO", "pt"],
+      "sources": ["cldr", "mo-basic-law"],
+      "alternates": {
+        "zh-Hant-MO": ["zh-Hans"]
+      },
+      "decision": "0046",
+      "notes": "Chinese (Traditional characters, Macao usage) and Portuguese are both official; CLDR's Cantonese (yue) is spoken, place names are written in Chinese. A special administrative region: its own entry, never China's."
+    },
+    "MP": {
+      "languages": ["en"],
+      "sources": ["cldr"]
+    },
+    "MQ": {
+      "languages": ["fr"],
+      "sources": ["cldr"]
+    },
+    "MR": {
+      "languages": ["ar"],
+      "sources": ["cldr"]
+    },
+    "MS": {
+      "languages": ["en"],
+      "sources": ["cldr"]
+    },
+    "MT": {
+      "languages": ["mt", "en"],
+      "sources": ["cldr"]
+    },
+    "MU": {
+      "languages": ["fr", "en"],
+      "sources": ["cldr"]
+    },
+    "MV": {
+      "languages": ["dv"],
+      "sources": ["cldr"]
+    },
+    "MW": {
+      "languages": ["en", "ny"],
+      "sources": ["cldr"]
+    },
+    "MX": {
+      "languages": ["es"],
+      "sources": ["cldr"]
+    },
+    "MY": {
+      "languages": ["ms"],
+      "sources": ["cldr"]
+    },
+    "MZ": {
+      "languages": ["pt"],
+      "sources": ["cldr"]
+    },
+    "NA": {
+      "languages": ["en"],
+      "sources": ["cldr"]
+    },
+    "NC": {
+      "languages": ["fr"],
+      "sources": ["cldr"]
+    },
+    "NE": {
+      "languages": ["fr"],
+      "sources": ["cldr"]
+    },
+    "NF": {
+      "languages": ["en"],
+      "sources": ["cldr"]
+    },
+    "NG": {
+      "languages": ["en"],
+      "sources": ["cldr", "ng-constitution"],
+      "notes": "English is the official language; Hausa, Yoruba and Igbo are the main languages of the north, south-west and south-east (nga.json). CLDR's Yoruba as official is not borne out by the Constitution."
+    },
+    "NI": {
+      "languages": ["es"],
+      "sources": ["cldr"]
+    },
+    "NL": {
+      "languages": ["nl"],
+      "sources": ["cldr"]
+    },
+    "NO": {
+      "languages": ["no"],
+      "sources": ["cldr"],
+      "notes": "Place names follow local usage within either written standard, so the macrolanguage tag (no) is used rather than Bokmål or Nynorsk. Northern Sami is official in the north (nor.json)."
+    },
+    "NP": {
+      "languages": ["ne"],
+      "sources": ["cldr"]
+    },
+    "NR": {
+      "languages": ["en", "na"],
+      "sources": ["cldr"]
+    },
+    "NU": {
+      "languages": ["en", "niu"],
+      "sources": ["cldr"]
+    },
+    "NZ": {
+      "languages": ["en", "mi"],
+      "sources": ["cldr"]
+    },
+    "OM": {
+      "languages": ["ar"],
+      "sources": ["cldr"]
+    },
+    "PA": {
+      "languages": ["es"],
+      "sources": ["cldr"]
+    },
+    "PE": {
+      "languages": ["es", "qu"],
+      "sources": ["cldr"]
+    },
+    "PF": {
+      "languages": ["fr", "ty"],
+      "sources": ["cldr"]
+    },
+    "PG": {
+      "languages": ["tpi", "en", "ho"],
+      "sources": ["cldr"]
+    },
+    "PH": {
+      "languages": ["en", "fil"],
+      "sources": ["cldr"]
+    },
+    "PK": {
+      "languages": ["ur", "en"],
+      "sources": ["cldr"]
+    },
+    "PL": {
+      "languages": ["pl"],
+      "sources": ["cldr"]
+    },
+    "PM": {
+      "languages": ["fr"],
+      "sources": ["cldr"]
+    },
+    "PN": {
+      "languages": ["en"],
+      "sources": ["cldr"]
+    },
+    "PR": {
+      "languages": ["es", "en"],
+      "sources": ["cldr"]
+    },
+    "PS": {
+      "languages": ["ar"],
+      "sources": ["cldr"]
+    },
+    "PT": {
+      "languages": ["pt"],
+      "sources": ["cldr"]
+    },
+    "PW": {
+      "languages": ["pau", "en"],
+      "sources": ["cldr"]
+    },
+    "PY": {
+      "languages": ["gn", "es"],
+      "sources": ["cldr"]
+    },
+    "QA": {
+      "languages": ["ar"],
+      "sources": ["cldr"]
+    },
+    "RE": {
+      "languages": ["fr"],
+      "sources": ["cldr"]
+    },
+    "RO": {
+      "languages": ["ro"],
+      "sources": ["cldr"]
+    },
+    "RS": {
+      "languages": ["sr-Cyrl", "sr-Latn"],
+      "sources": ["cldr"]
+    },
+    "RU": {
+      "languages": ["ru"],
+      "sources": ["cldr", "ru-constitution"],
+      "notes": "Russian is the state language; the republics' own state languages are in rus.json."
+    },
+    "RW": {
+      "languages": ["rw", "en", "fr"],
+      "sources": ["cldr"]
+    },
+    "SA": {
+      "languages": ["ar"],
+      "sources": ["cldr"]
+    },
+    "SB": {
+      "languages": ["en"],
+      "sources": ["cldr"]
+    },
+    "SC": {
+      "languages": ["fr", "en"],
+      "sources": ["cldr"]
+    },
+    "SD": {
+      "languages": ["ar", "en"],
+      "sources": ["cldr"]
+    },
+    "SE": {
+      "languages": ["sv"],
+      "sources": ["cldr"]
+    },
+    "SG": {
+      "languages": ["en", "zh-Hans", "ms", "ta"],
+      "sources": ["cldr"]
+    },
+    "SH": {
+      "languages": ["en"],
+      "sources": ["cldr"]
+    },
+    "SI": {
+      "languages": ["sl"],
+      "sources": ["cldr"]
+    },
+    "SJ": {
+      "languages": ["no"],
+      "sources": ["cldr"],
+      "notes": "As Norway (no). Russian is used in Barentsburg."
+    },
+    "SK": {
+      "languages": ["sk"],
+      "sources": ["cldr"]
+    },
+    "SL": {
+      "languages": ["en"],
+      "sources": ["cldr"]
+    },
+    "SM": {
+      "languages": ["it"],
+      "sources": ["cldr"]
+    },
+    "SN": {
+      "languages": ["fr", "wo"],
+      "sources": ["cldr", "sn-constitution"],
+      "notes": "French is the only official language and the language of place names; Wolof, CLDR's de facto official language, is the most spoken."
+    },
+    "SO": {
+      "languages": ["so", "ar"],
+      "sources": ["cldr"]
+    },
+    "SR": {
+      "languages": ["nl"],
+      "sources": ["cldr"]
+    },
+    "SS": {
+      "languages": ["en"],
+      "sources": ["cldr"]
+    },
+    "ST": {
+      "languages": ["pt"],
+      "sources": ["cldr"]
+    },
+    "SV": {
+      "languages": ["es"],
+      "sources": ["cldr"]
+    },
+    "SX": {
+      "languages": ["en", "nl"],
+      "sources": ["cldr"]
+    },
+    "SY": {
+      "languages": ["ar"],
+      "sources": ["cldr"]
+    },
+    "SZ": {
+      "languages": ["en", "ss"],
+      "sources": ["cldr"]
+    },
+    "TC": {
+      "languages": ["en"],
+      "sources": ["cldr"]
+    },
+    "TD": {
+      "languages": ["ar", "fr"],
+      "sources": ["cldr"]
+    },
+    "TF": {
+      "languages": ["fr"],
+      "sources": ["cldr"]
+    },
+    "TG": {
+      "languages": ["fr"],
+      "sources": ["cldr"]
+    },
+    "TH": {
+      "languages": ["th"],
+      "sources": ["cldr"]
+    },
+    "TJ": {
+      "languages": ["tg"],
+      "sources": ["cldr"]
+    },
+    "TK": {
+      "languages": ["tkl", "en"],
+      "sources": ["cldr"]
+    },
+    "TL": {
+      "languages": ["pt", "tet"],
+      "sources": ["cldr"]
+    },
+    "TM": {
+      "languages": ["tk"],
+      "sources": ["cldr"]
+    },
+    "TN": {
+      "languages": ["ar", "fr"],
+      "sources": ["cldr"]
+    },
+    "TO": {
+      "languages": ["to", "en"],
+      "sources": ["cldr"]
+    },
+    "TR": {
+      "languages": ["tr"],
+      "sources": ["cldr"]
+    },
+    "TT": {
+      "languages": ["en"],
+      "sources": ["cldr"]
+    },
+    "TV": {
+      "languages": ["tvl", "en"],
+      "sources": ["cldr"]
+    },
+    "TW": {
+      "languages": ["zh-Hant-TW"],
+      "sources": ["cldr", "tw-national-languages"],
+      "alternates": {
+        "zh-Hant-TW": ["zh-Hans"]
+      },
+      "decision": "0046",
+      "notes": "Mandarin in Traditional characters is the written standard for place names. Taiwanese Hokkien, Hakka and the indigenous languages are national languages (2019); some indigenous townships have official names in Latin script, not listed here. Its own entry, never China's."
+    },
+    "TZ": {
+      "languages": ["sw", "en"],
+      "sources": ["cldr"]
+    },
+    "UA": {
+      "languages": ["uk"],
+      "sources": ["cldr", "ua-state-language"],
+      "notes": "Ukrainian is the only state language and the language of geographical names (2019 law); CLDR's de facto official Russian is left out. Crimea and the areas occupied since 2022 have area entries."
+    },
+    "UG": {
+      "languages": ["en", "sw"],
+      "sources": ["cldr", "ug-constitution"],
+      "notes": "English is the official language and the language of place names; Swahili is the second official language."
+    },
+    "UM": {
+      "languages": ["en"],
+      "sources": ["cldr"]
+    },
+    "US": {
+      "languages": ["en"],
+      "sources": ["cldr"],
+      "notes": "CLDR also marks Spanish official (in some states and Puerto Rico, which has its own entry). Hawaiian is official in Hawaii (usa.json)."
+    },
+    "UY": {
+      "languages": ["es"],
+      "sources": ["cldr"]
+    },
+    "UZ": {
+      "languages": ["uz-Latn", "uz-Cyrl"],
+      "sources": ["cldr"]
+    },
+    "VA": {
+      "languages": ["it"],
+      "sources": ["cldr"]
+    },
+    "VC": {
+      "languages": ["en"],
+      "sources": ["cldr"]
+    },
+    "VE": {
+      "languages": ["es"],
+      "sources": ["cldr"]
+    },
+    "VG": {
+      "languages": ["en"],
+      "sources": ["cldr"]
+    },
+    "VI": {
+      "languages": ["en"],
+      "sources": ["cldr"]
+    },
+    "VN": {
+      "languages": ["vi"],
+      "sources": ["cldr"]
+    },
+    "VU": {
+      "languages": ["bi", "en", "fr"],
+      "sources": ["cldr"]
+    },
+    "WF": {
+      "languages": ["fr"],
+      "sources": ["cldr"]
+    },
+    "WS": {
+      "languages": ["sm", "en"],
+      "sources": ["cldr"]
+    },
+    "XK": {
+      "languages": ["sq", "sr-Cyrl", "sr-Latn"],
+      "sources": ["cldr", "decisions"],
+      "decision": "0015",
+      "notes": "Albanian and Serbian are official; Serbian is written in both scripts. Natural Earth's code; not in ISO 3166-1."
+    },
+    "YE": {
+      "languages": ["ar"],
+      "sources": ["cldr"]
+    },
+    "YT": {
+      "languages": ["fr"],
+      "sources": ["cldr"]
+    },
+    "ZA": {
+      "languages": ["en", "af", "zu", "xh", "nso", "tn", "st", "ts", "ss", "ve", "nr"],
+      "sources": ["cldr", "za-constitution"],
+      "notes": "Eleven spoken official languages (and sign language, 2023). CLDR marks only English official nationally, the rest regional; nationally English and Afrikaans are the languages of most written place names, then the others by speakers. The provinces differ (zaf.json)."
+    },
+    "ZM": {
+      "languages": ["en"],
+      "sources": ["cldr"]
+    },
+    "ZW": {
+      "languages": ["sn", "en", "nd"],
+      "sources": ["cldr"]
+    }
+  },
+  "areas": {
+    "area:Abkhazia": {
+      "holder": "GE",
+      "languages": ["ab", "ru"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "De facto Georgia (0023) but self-administered: Abkhaz is the state language, Russian the most used. Georgia's names are Georgian; it has no Natural Earth view. Assignment: decision 0023."
+    },
+    "area:Abu Musa I.": {
+      "holder": "IR",
+      "languages": ["fa"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Administered by Iran, claimed by the United Arab Emirates."
+    },
+    "area:Abyei": {
+      "holder": "SD",
+      "languages": ["ar", "en"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Sudan de facto (0043); Arabic and English, the official languages of both claimants. Assignment: decision 0027."
+    },
+    "area:Aksai Chin": {
+      "holder": "CN",
+      "languages": ["zh-Hans"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "views": {
+        "IN": ["en", "hi"]
+      },
+      "decision": "0048",
+      "notes": "Administered by China (Xinjiang, Tibet); almost uninhabited. India's view names it in English and Hindi. Assignment: decision 0010."
+    },
+    "area:Artsakh": {
+      "holder": "AZ",
+      "languages": ["az-Latn"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Administered by Azerbaijan since 2023, when the Armenian population left."
+    },
+    "area:Arunachal Pradesh": {
+      "holder": "IN",
+      "languages": ["en", "hi"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "views": {
+        "CN": ["zh-Hans"]
+      },
+      "decision": "0048",
+      "notes": "As iso:IN-AR (English the state's official language). China's view names it Zangnan with standardised Chinese names. Assignment: decision 0012."
+    },
+    "area:Azad Kashmir": {
+      "holder": "PK",
+      "languages": ["ur", "en"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "views": {
+        "IN": ["en", "hi", "ur"]
+      },
+      "decision": "0048",
+      "notes": "Pakistani-administered; Urdu and English official. India's view names it in English and Hindi. Assignment: decision 0009."
+    },
+    "area:Bajo Nuevo Bank (Petrel Is.)": {
+      "holder": null,
+      "languages": ["es", "en"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Claimed by Colombia, Jamaica, Nicaragua and the United States; uninhabited."
+    },
+    "area:Bara Hotii Valleys": {
+      "holder": "IN",
+      "languages": ["hi", "en"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "views": {
+        "CN": ["zh-Hans"]
+      },
+      "decision": "0048",
+      "notes": "Indian-administered, claimed by China: the list of the Indian state or territory it lies in. China's view names it in Chinese. Assignment: decision 0012."
+    },
+    "area:Bassas da India": {
+      "holder": "TF",
+      "languages": ["fr"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "French Southern Lands, claimed by Madagascar."
+    },
+    "area:Baykonur": {
+      "holder": "KZ",
+      "languages": ["ru", "kk-Cyrl"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Leased to Russia by Kazakhstan; the city speaks Russian."
+    },
+    "area:Belize": {
+      "holder": "BZ",
+      "languages": ["en"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Belize, claimed by Guatemala; Belize's list."
+    },
+    "area:Bhutan (Chumbi salient)": {
+      "holder": "BT",
+      "languages": ["dz"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "views": {
+        "CN": ["zh-Hans"]
+      },
+      "decision": "0048",
+      "notes": "Administered by Bhutan, claimed by China."
+    },
+    "area:Bhutan (northwest valleys)": {
+      "holder": "BT",
+      "languages": ["dz"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "views": {
+        "CN": ["zh-Hans"]
+      },
+      "decision": "0048",
+      "notes": "Administered by Bhutan, claimed by China."
+    },
+    "area:Bir Tawil": {
+      "holder": null,
+      "languages": ["ar"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "No country claims it (0026); Arabic, the language of both neighbours. Assignment: decision 0026."
+    },
+    "area:Bird Island": {
+      "holder": "VE",
+      "languages": ["es"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Administered by Venezuela."
+    },
+    "area:Br. Indian Ocean Ter.": {
+      "holder": "IO",
+      "languages": ["en"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Administered by the United Kingdom, claimed by Mauritius."
+    },
+    "area:Brazilian Island": {
+      "holder": null,
+      "languages": ["pt", "es"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Claimed by Brazil and Uruguay; no country de facto."
+    },
+    "area:Ceuta": {
+      "holder": "ES",
+      "languages": ["es"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "views": {
+        "MA": ["ar", "zgh", "fr"]
+      },
+      "decision": "0048",
+      "notes": "Spanish city; Darija Arabic is widely spoken. Morocco's view names it in Morocco's languages."
+    },
+    "area:Corner of Artigas": {
+      "holder": "BR",
+      "languages": ["pt"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Administered by Brazil, claimed by Uruguay."
+    },
+    "area:Courantyne Headwaters": {
+      "holder": "GY",
+      "languages": ["en"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Administered by Guyana, claimed by Suriname."
+    },
+    "area:Crimea": {
+      "holder": "RU",
+      "languages": ["ru", "uk", "crh"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "views": {
+        "UA": ["uk", "crh", "ru"]
+      },
+      "decision": "0048",
+      "notes": "Administered by Russia since 2014 (stable, 0043): Russian is the language most used; Russian, Ukrainian and Crimean Tatar are all official under the administration. Ukraine's view names it in Ukrainian first. Assignment: decision 0014."
+    },
+    "area:Cyprus U.N. Buffer Zone": {
+      "holder": null,
+      "languages": ["el", "tr"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "No country (0016); the few villages are Greek Cypriot. Assignment: decision 0016."
+    },
+    "area:Demchok": {
+      "holder": "IN",
+      "languages": ["hi", "en", "ur"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "views": {
+        "CN": ["zh-Hans"]
+      },
+      "decision": "0048",
+      "notes": "Indian-administered, claimed by China: the list of the Indian state or territory it lies in. China's view names it in Chinese. Assignment: decision 0012."
+    },
+    "area:Diego Garcia NSF": {
+      "holder": "IO",
+      "languages": ["en"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "British Indian Ocean Territory."
+    },
+    "area:Dokdo": {
+      "holder": "KR",
+      "languages": ["ko"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "views": {
+        "JP": ["ja"]
+      },
+      "decision": "0048",
+      "notes": "Administered by South Korea. Japan's view names it in Japanese (Takeshima). Assignment: decision 0030."
+    },
+    "area:Donetsk People's Republic": {
+      "holder": "UA",
+      "languages": ["uk", "ru"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "views": {
+        "RU": ["ru", "uk"]
+      },
+      "decision": "0048",
+      "notes": "Occupied since 2022 (fragile, 0043): de facto Ukraine, so Ukraine's state language first; Russian is widely spoken. Russia's view names it in Russian first. Assignment: decision 0014."
+    },
+    "area:Doumera Island": {
+      "holder": "ER",
+      "languages": ["ti", "en", "ar"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Administered by Eritrea, claimed by Djibouti."
+    },
+    "area:Dragonja River": {
+      "holder": "HR",
+      "languages": ["hr"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Administered by Croatia, claimed by Slovenia."
+    },
+    "area:East Jerusalem": {
+      "holder": "IL",
+      "languages": ["ar", "he"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "views": {
+        "PS": ["ar"]
+      },
+      "decision": "0048",
+      "notes": "Administered by Israel (0019); most of the people speak Arabic, and street names are in Hebrew and Arabic. Palestine's view lists Arabic only. Assignment: decision 0019."
+    },
+    "area:Europa Island": {
+      "holder": "TF",
+      "languages": ["fr"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "French Southern Lands, claimed by Madagascar."
+    },
+    "area:Falkland Is.": {
+      "holder": "FK",
+      "languages": ["en"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "views": {
+        "AR": ["es"]
+      },
+      "decision": "0048",
+      "notes": "Administered by the United Kingdom; English. Argentina's view names the islands in Spanish (Islas Malvinas). Assignment: decision 0024."
+    },
+    "area:Gaza": {
+      "holder": "PS",
+      "languages": ["ar"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Palestine. Assignment: decision 0019."
+    },
+    "area:Gibraltar": {
+      "holder": "GI",
+      "languages": ["en"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "views": {
+        "ES": ["es", "en"]
+      },
+      "decision": "0048",
+      "notes": "British overseas territory; Spanish is widely spoken. Spain's view names it in Spanish."
+    },
+    "area:Gilgit-Baltistan": {
+      "holder": "PK",
+      "languages": ["ur", "en"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "views": {
+        "IN": ["en", "hi", "ur"]
+      },
+      "decision": "0048",
+      "notes": "Pakistani-administered; Urdu and English official. India's view names it in English and Hindi. Assignment: decision 0008."
+    },
+    "area:Glorioso Is.": {
+      "holder": "TF",
+      "languages": ["fr"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "French Southern Lands, claimed by Madagascar."
+    },
+    "area:Golan Heights": {
+      "holder": "IL",
+      "languages": ["he", "ar"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Administered by Israel; Hebrew for Israeli localities, Arabic for the Druze villages. Syria claims it but has no Natural Earth view. Assignment: decision 0018."
+    },
+    "area:Guantanamo Bay USNB": {
+      "holder": "US",
+      "languages": ["en"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Leased to the United States by Cuba."
+    },
+    "area:Halayib Triangle": {
+      "holder": "EG",
+      "languages": ["ar"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Administered by Egypt; Arabic either way. Assignment: decision 0026."
+    },
+    "area:Hans Island": {
+      "holder": "GL",
+      "languages": ["kl", "da"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Divided between Greenland and Canada by the 2022 treaty; Natural Earth still draws it as one disputed area."
+    },
+    "area:Ilemi Triangle": {
+      "holder": "KE",
+      "languages": ["en", "sw"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Administered by Kenya (Turkana); Kenya's list. South Sudan has no Natural Earth view. Assignment: decision 0028."
+    },
+    "area:Isla del Perejil": {
+      "holder": "ES",
+      "languages": ["es"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "views": {
+        "MA": ["ar", "zgh", "fr"]
+      },
+      "decision": "0048",
+      "notes": "Uninhabited, administered by Spain. Morocco's view names it in Morocco's languages."
+    },
+    "area:Islas Chafarinas": {
+      "holder": "ES",
+      "languages": ["es"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "views": {
+        "MA": ["ar", "zgh", "fr"]
+      },
+      "decision": "0048",
+      "notes": "Spanish garrison. Morocco's view names them in Morocco's languages."
+    },
+    "area:Israel": {
+      "holder": "IL",
+      "languages": ["he", "ar"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Natural Earth's area for the views that do not recognise Israel; as Israel's entry. Assignment: decision 0019."
+    },
+    "area:Jammu and Kashmir": {
+      "holder": "IN",
+      "languages": ["ur", "en", "hi", "ks", "doi"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Indian-administered; as iso:IN-JK (the Jammu and Kashmir Official Languages Act, 2020). Pakistan's view names it in Urdu and English, already the first two. Assignment: decision 0007."
+    },
+    "area:Juan De Nova I.": {
+      "holder": "TF",
+      "languages": ["fr"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "French Southern Lands, claimed by Madagascar."
+    },
+    "area:Junagadh and Manavadar": {
+      "holder": "IN",
+      "languages": ["gu", "en"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "views": {
+        "PK": ["ur", "en"]
+      },
+      "decision": "0048",
+      "notes": "Part of Gujarat; Pakistan's view names it in Urdu and English. Assignment: decision 0007."
+    },
+    "area:Korean Demilitarized Zone (north)": {
+      "holder": "KP",
+      "languages": ["ko"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "North Korea's side of the DMZ."
+    },
+    "area:Korean Demilitarized Zone (south)": {
+      "holder": "KR",
+      "languages": ["ko"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "South Korea's side of the DMZ."
+    },
+    "area:Korean islands under UN jurisdiction": {
+      "holder": "KR",
+      "languages": ["ko"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Administered by South Korea."
+    },
+    "area:Kosovo": {
+      "holder": "XK",
+      "languages": ["sq", "sr-Cyrl", "sr-Latn"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "As Kosovo's own entry; Serbian names are local already, so no view changes the list. Assignment: decision 0015."
+    },
+    "area:Kuril Is.": {
+      "holder": "RU",
+      "languages": ["ru"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "views": {
+        "JP": ["ja"]
+      },
+      "decision": "0048",
+      "notes": "Administered by Russia. Japan's view names the islands in Japanese. Assignment: decision 0031."
+    },
+    "area:Lawa Headwaters": {
+      "holder": "FR",
+      "languages": ["fr"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Administered by France (French Guiana), claimed by Suriname."
+    },
+    "area:Luhansk People's Republic": {
+      "holder": "UA",
+      "languages": ["uk", "ru"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "views": {
+        "RU": ["ru", "uk"]
+      },
+      "decision": "0048",
+      "notes": "Occupied since 2022 (fragile, 0043): de facto Ukraine, so Ukraine's state language first; Russian is widely spoken. Russia's view names it in Russian first. Assignment: decision 0014."
+    },
+    "area:Matthew and Hunter Is.": {
+      "holder": "NC",
+      "languages": ["fr"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Administered by New Caledonia, claimed by Vanuatu."
+    },
+    "area:Mayotte": {
+      "holder": "YT",
+      "languages": ["fr"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "French department, claimed by Comoros; Shimaore is widely spoken."
+    },
+    "area:Mbane Island": {
+      "holder": "GA",
+      "languages": ["fr"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Administered by Gabon; the ICJ found for Equatorial Guinea in 2025."
+    },
+    "area:Melilla": {
+      "holder": "ES",
+      "languages": ["es"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "views": {
+        "MA": ["ar", "zgh", "fr"]
+      },
+      "decision": "0048",
+      "notes": "Spanish city; Tarifit Berber is widely spoken. Morocco's view names it in Morocco's languages."
+    },
+    "area:Mount Scopus": {
+      "holder": "IL",
+      "languages": ["he", "ar"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Administered by Israel; as Israel's entry. Assignment: decision 0019."
+    },
+    "area:N. Cyprus": {
+      "holder": "ne:CYN",
+      "languages": ["tr"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Administered by Northern Cyprus since 1974; place names were given Turkish forms. The Republic of Cyprus names them in Greek; it has no Natural Earth view. Assignment: decision 0016."
+    },
+    "area:Navassa I.": {
+      "holder": "UM",
+      "languages": ["en"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Administered by the United States, claimed by Haiti."
+    },
+    "area:Near Om Parvat": {
+      "holder": "IN",
+      "languages": ["hi", "en"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "views": {
+        "NP": ["ne", "en"]
+      },
+      "decision": "0048",
+      "notes": "Kalapani, Indian-administered (Uttarakhand). Nepal's view names it in Nepali. Assignment: decision 0013."
+    },
+    "area:No Man's Land (Fort Latrun)": {
+      "holder": "IL",
+      "languages": ["he", "ar"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Administered by Israel; as Israel's entry. Assignment: decision 0019."
+    },
+    "area:No Man's Land (Jerusalem)": {
+      "holder": "IL",
+      "languages": ["he", "ar"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Administered by Israel; as Israel's entry. Assignment: decision 0019."
+    },
+    "area:North Borneo": {
+      "holder": "MY",
+      "languages": ["ms"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Sabah; Malaysia's list."
+    },
+    "area:Olivenza": {
+      "holder": "ES",
+      "languages": ["es"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "views": {
+        "PT": ["pt", "es"]
+      },
+      "decision": "0048",
+      "notes": "Administered by Spain, claimed by Portugal. Portugal's view names it in Portuguese (Olivença)."
+    },
+    "area:Paracel Is.": {
+      "holder": "CN",
+      "languages": ["zh-Hans"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "views": {
+        "VN": ["vi"],
+        "TW": ["zh-Hant-TW"]
+      },
+      "decision": "0048",
+      "notes": "Administered by China. Vietnam's and Taiwan's views name them in their languages. Assignment: decision 0032."
+    },
+    "area:Penon de Alhucemas": {
+      "holder": "ES",
+      "languages": ["es"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "views": {
+        "MA": ["ar", "zgh", "fr"]
+      },
+      "decision": "0048",
+      "notes": "Spanish garrison. Morocco's view names it in Morocco's languages."
+    },
+    "area:Peñón de Vélez de la Gomera": {
+      "holder": "ES",
+      "languages": ["es"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "views": {
+        "MA": ["ar", "zgh", "fr"]
+      },
+      "decision": "0048",
+      "notes": "Spanish garrison. Morocco's view names it in Morocco's languages."
+    },
+    "area:Pinnacle Is.": {
+      "holder": "JP",
+      "languages": ["ja"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "views": {
+        "CN": ["zh-Hans"],
+        "TW": ["zh-Hant-TW"]
+      },
+      "decision": "0048",
+      "notes": "Senkaku Islands, administered by Japan; uninhabited. China's and Taiwan's views name them in Chinese. Assignment: decision 0029."
+    },
+    "area:Rockall I.": {
+      "holder": "GB",
+      "languages": ["en"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Administered by the United Kingdom; uninhabited."
+    },
+    "area:S. Georgia": {
+      "holder": "GS",
+      "languages": ["en"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "views": {
+        "AR": ["es"]
+      },
+      "decision": "0048",
+      "notes": "Administered by the United Kingdom; no permanent population. Argentina's view names it in Spanish. Assignment: decision 0024."
+    },
+    "area:S. Sandwich Is.": {
+      "holder": "GS",
+      "languages": ["en"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "views": {
+        "AR": ["es"]
+      },
+      "decision": "0048",
+      "notes": "Administered by the United Kingdom; no permanent population. Argentina's view names it in Spanish. Assignment: decision 0024."
+    },
+    "area:Samdu Valleys": {
+      "holder": "IN",
+      "languages": ["hi", "en"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "views": {
+        "CN": ["zh-Hans"]
+      },
+      "decision": "0048",
+      "notes": "Indian-administered, claimed by China: the list of the Indian state or territory it lies in. China's view names it in Chinese. Assignment: decision 0012."
+    },
+    "area:Sapodilla Cayes": {
+      "holder": "BZ",
+      "languages": ["en"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Administered by Belize."
+    },
+    "area:Scarborough Reef": {
+      "holder": "CN",
+      "languages": ["zh-Hans"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "views": {
+        "TW": ["zh-Hant-TW"]
+      },
+      "decision": "0048",
+      "notes": "Controlled by China since 2012 (0043). The Philippines has no Natural Earth view; Taiwan's names it in Chinese too. Assignment: decision 0032."
+    },
+    "area:Serranilla Bank": {
+      "holder": null,
+      "languages": ["es", "en"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Claimed by Colombia, Honduras, Nicaragua and the United States."
+    },
+    "area:Shaksgam Valley": {
+      "holder": "CN",
+      "languages": ["zh-Hans"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "views": {
+        "IN": ["en", "hi"]
+      },
+      "decision": "0048",
+      "notes": "Administered by China (Xinjiang); uninhabited. India's view names it in English and Hindi. Assignment: decision 0010."
+    },
+    "area:Shebaa Farms": {
+      "holder": "IL",
+      "languages": ["he", "ar"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Administered by Israel, claimed by Lebanon; uninhabited. Assignment: decision 0018."
+    },
+    "area:Siachen Glacier": {
+      "holder": "IN",
+      "languages": ["hi", "en", "ur"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "views": {
+        "PK": ["ur", "en"]
+      },
+      "decision": "0048",
+      "notes": "Held by India as part of Ladakh (iso:IN-LA's list); no civilian population. Pakistan's view names it in Urdu and English. Assignment: decision 0011."
+    },
+    "area:Somaliland": {
+      "holder": "ne:SOL",
+      "languages": ["so", "ar", "en"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Self-administered: Somali official, Arabic and English in use (Somaliland's constitution, article 6). Assignment: decision 0021."
+    },
+    "area:South Ossetia": {
+      "holder": "GE",
+      "languages": ["os", "ru"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "De facto Georgia (0023) but self-administered: Ossetian and Russian. Assignment: decision 0023."
+    },
+    "area:Southern Patagonian Ice Field": {
+      "holder": null,
+      "languages": ["es"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Claimed by Chile and Argentina; Spanish either way."
+    },
+    "area:Spratly Is.": {
+      "holder": null,
+      "languages": ["vi", "fil", "zh-Hans", "ms", "zh-Hant-TW"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "views": {
+        "CN": ["zh-Hans"],
+        "VN": ["vi"],
+        "TW": ["zh-Hant-TW"]
+      },
+      "decision": "0048",
+      "notes": "No country (0032): the features are held by Vietnam, the Philippines, China, Malaysia and Taiwan, roughly in that order of numbers. Each claimant's view puts its own language first. Assignment: decision 0032."
+    },
+    "area:Swains Island": {
+      "holder": "AS",
+      "languages": ["sm", "en"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "American Samoa's list; claimed by Tokelau."
+    },
+    "area:Taiwan": {
+      "holder": "TW",
+      "languages": ["zh-Hant-TW"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "As Taiwan's entry, under every view: the people's usage does not change with the view. Mainland readers' Simplified Chinese is an alternate of Taiwan's entry. Assignment: decision 0004."
+    },
+    "area:Tiran and Sanafir Is.": {
+      "holder": "EG",
+      "languages": ["ar"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Uninhabited; Arabic either way."
+    },
+    "area:Tirpani Valleys": {
+      "holder": "IN",
+      "languages": ["hi", "en"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "views": {
+        "CN": ["zh-Hans"]
+      },
+      "decision": "0048",
+      "notes": "Indian-administered, claimed by China: the list of the Indian state or territory it lies in. China's view names it in Chinese. Assignment: decision 0012."
+    },
+    "area:Transnistria": {
+      "holder": "MD",
+      "languages": ["ru", "uk", "ro-Cyrl"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "De facto Moldova (0022) but self-administered: its own official languages are Russian, Ukrainian and Moldovan in Cyrillic; Russian is the most used. Assignment: decision 0022."
+    },
+    "area:Tromelin I.": {
+      "holder": "TF",
+      "languages": ["fr"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "French Southern Lands, claimed by Mauritius and Seychelles."
+    },
+    "area:UNDOF Zone": {
+      "holder": "SY",
+      "languages": ["ar"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "UN-patrolled zone on the Syrian side. Assignment: decision 0018."
+    },
+    "area:Vukovar Island": {
+      "holder": "RS",
+      "languages": ["sr-Cyrl", "sr-Latn"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Administered by Serbia, claimed by Croatia."
+    },
+    "area:W. Sahara": {
+      "holder": "MA",
+      "languages": ["ar", "zgh", "fr"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Natural Earth draws two areas of this name: west of the berm, administered by Morocco (Morocco's list), and east of it, administered by the Sahrawi Republic (Arabic, Spanish widely used). They share the id until placewise-data#8 gives stable ids; Morocco's list is the de facto default for the larger part. Assignment: decision 0017."
+    },
+    "area:Wake Atoll": {
+      "holder": "UM",
+      "languages": ["en"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Administered by the United States, claimed by the Marshall Islands."
+    },
+    "area:West Bank": {
+      "holder": "PS",
+      "languages": ["ar"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "views": {
+        "IL": ["he", "ar"]
+      },
+      "decision": "0048",
+      "notes": "Palestine de facto (0019); Israeli settlements have Hebrew names. Israel's view names them in Hebrew first. Assignment: decision 0019."
+    },
+    "area:West of Essequibo River": {
+      "holder": "GY",
+      "languages": ["en"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Administered by Guyana; Venezuela claims it but has no Natural Earth view. Assignment: decision 0025."
+    },
+    "area:Šarengrad Island": {
+      "holder": "RS",
+      "languages": ["sr-Cyrl", "sr-Latn"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Administered by Serbia, claimed by Croatia."
+    },
+    "ne:ATC": {
+      "holder": "AU",
+      "languages": ["en"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Ashmore and Cartier Islands, Australian."
+    },
+    "ne:BJN": {
+      "holder": null,
+      "languages": ["es", "en"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Bajo Nuevo Bank, claimed by four states."
+    },
+    "ne:BRI": {
+      "holder": null,
+      "languages": ["pt", "es"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Brazilian Island, claimed by Brazil and Uruguay."
+    },
+    "ne:BRT": {
+      "holder": null,
+      "languages": ["ar"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Natural Earth's Bir Tawil unit; as area:Bir Tawil. Assignment: decision 0026."
+    },
+    "ne:CLP": {
+      "holder": "FR",
+      "languages": ["fr"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Clipperton Island, French."
+    },
+    "ne:CNM": {
+      "holder": null,
+      "languages": ["el", "tr"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Natural Earth's buffer-zone unit; as area:Cyprus U.N. Buffer Zone. Assignment: decision 0016."
+    },
+    "ne:CSI": {
+      "holder": "AU",
+      "languages": ["en"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Coral Sea Islands, Australian."
+    },
+    "ne:CYN": {
+      "holder": "ne:CYN",
+      "languages": ["tr"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Natural Earth's Northern Cyprus unit; as area:N. Cyprus. Assignment: decision 0016."
+    },
+    "ne:ESB": {
+      "holder": "GB",
+      "languages": ["en", "el"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Dhekelia, a British Sovereign Base Area; its villages are Greek Cypriot."
+    },
+    "ne:IOA": {
+      "holder": "AU",
+      "languages": ["en"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Australia's Indian Ocean Territories (Christmas and Cocos Islands have entries of their own)."
+    },
+    "ne:KAB": {
+      "holder": "KZ",
+      "languages": ["ru", "kk-Cyrl"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Baikonur, leased to Russia."
+    },
+    "ne:KAS": {
+      "holder": "IN",
+      "languages": ["hi", "en", "ur"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "views": {
+        "PK": ["ur", "en"]
+      },
+      "decision": "0048",
+      "notes": "Natural Earth's Siachen Glacier unit; as area:Siachen Glacier. Assignment: decision 0011."
+    },
+    "ne:PGA": {
+      "holder": null,
+      "languages": ["vi", "fil", "zh-Hans", "ms", "zh-Hant-TW"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "views": {
+        "CN": ["zh-Hans"],
+        "VN": ["vi"],
+        "TW": ["zh-Hant-TW"]
+      },
+      "decision": "0048",
+      "notes": "Natural Earth's Spratly Islands unit; as area:Spratly Is. Assignment: decision 0032."
+    },
+    "ne:SCR": {
+      "holder": "CN",
+      "languages": ["zh-Hans"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "views": {
+        "TW": ["zh-Hant-TW"]
+      },
+      "decision": "0048",
+      "notes": "Natural Earth's Scarborough Shoal unit; as area:Scarborough Reef. Assignment: decision 0032."
+    },
+    "ne:SER": {
+      "holder": null,
+      "languages": ["es", "en"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Serranilla Bank, claimed by four states."
+    },
+    "ne:SOL": {
+      "holder": "ne:SOL",
+      "languages": ["so", "ar", "en"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Natural Earth's Somaliland unit; as area:Somaliland. Assignment: decision 0021."
+    },
+    "ne:SPI": {
+      "holder": null,
+      "languages": ["es"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Southern Patagonian Ice Field, claimed by Chile and Argentina."
+    },
+    "ne:USG": {
+      "holder": "US",
+      "languages": ["en"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Guantanamo Bay Naval Base, leased by Cuba."
+    },
+    "ne:WSB": {
+      "holder": "GB",
+      "languages": ["en", "el"],
+      "sources": ["natural-earth-areas", "cldr", "decisions"],
+      "decision": "0048",
+      "notes": "Akrotiri, a British Sovereign Base Area; its villages are Greek Cypriot."
+    }
+  }
+}

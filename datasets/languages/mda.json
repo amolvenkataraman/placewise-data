@@ -1,0 +1,18 @@
+{
+  "_comment": "Moldova's autonomous Gagauzia. Part of the language policy (CC BY 4.0); see world.json and research/languages.md.",
+  "schema": 1,
+  "country": "MD",
+  "sources": {
+    "md-gagauzia": {
+      "title": "Law 344-XIII of 23 December 1994 on the Special Legal Status of Gagauzia (Gagauz-Yeri), article 3(1): Gagauz, Romanian (Moldovan) and Russian official",
+      "url": "https://www.bri.gov.md/sites/default/files/document/attachments/lege344-1994_statut_Gagauziei.pdf"
+    }
+  },
+  "subdivisions": {
+    "iso:MD-GA": {
+      "languages": ["ru", "gag", "ro"],
+      "sources": ["cldr", "md-gagauzia"],
+      "notes": "Gagauzia (Comrat): Russian is the most used of its three official languages."
+    }
+  }
+}

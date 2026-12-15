@@ -1,0 +1,127 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/amolvenkataraman/placewise-data/blob/main/datasets/languages/schema.json",
+  "title": "placewise language policy",
+  "description": "world.json (countries, areas, tags, sources) or a per-country <alpha-3>.json (subdivisions). Structure only: placewise's packbuild.languages also checks that every ISO 3166-1 country has an entry, that every tag used is declared in world.json's tags, that sources resolve, that subdivision ids are admin-1 ids of the world pack, and (with --cldr) that CLDR knows every tag's language and script. See research/languages.md.",
+  "oneOf": [{"$ref": "#/$defs/world"}, {"$ref": "#/$defs/country"}],
+  "$defs": {
+    "tag": {
+      "description": "A canonical BCP-47 tag: language, optional Script, optional REGION or UN M.49 area, optional variants. `local` is the resolver's token, never a tag.",
+      "type": "string",
+      "pattern": "^[a-z]{2,3}(-[A-Z][a-z]{3})?(-([A-Z]{2}|[0-9]{3}))?(-([a-z0-9]{5,8}|[0-9][a-z0-9]{3}))*$"
+    },
+    "languages": {
+      "description": "The order of local use for place names, the most used first.",
+      "type": "array",
+      "items": {"$ref": "#/$defs/tag"},
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "source": {
+      "type": "object",
+      "properties": {
+        "title": {"type": "string", "minLength": 1},
+        "url": {"type": "string", "minLength": 1},
+        "retrieved": {"type": "string", "format": "date"},
+        "archived": {"type": "string", "description": "path in the raw archive: <source-id>/<retrieved>/<download>/<file>"},
+        "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "licence": {"type": "string"},
+        "notes": {"type": "string"}
+      },
+      "required": ["title"],
+      "anyOf": [{"required": ["url"]}, {"required": ["archived"]}],
+      "additionalProperties": false
+    },
+    "sources": {"type": "object", "additionalProperties": {"$ref": "#/$defs/source"}},
+    "entryProperties": {
+      "languages": {"$ref": "#/$defs/languages"},
+      "sources": {"type": "array", "items": {"type": "string"}, "minItems": 1, "uniqueItems": true},
+      "notes": {"type": "string", "minLength": 1},
+      "decision": {"type": "string", "pattern": "^[0-9]{4}$", "description": "the decision register entry (decisions/NNNN-*.md) that records this contested list"},
+      "alternates": {
+        "description": "A tag of `languages` -> other forms of the same language (another script or variant) that some readers prefer; the resolver may substitute one when asked, the default order stays as written.",
+        "type": "object",
+        "additionalProperties": {"type": "array", "items": {"$ref": "#/$defs/tag"}, "minItems": 1, "uniqueItems": true}
+      }
+    },
+    "entry": {
+      "type": "object",
+      "properties": {
+        "languages": {"$ref": "#/$defs/entryProperties/languages"},
+        "sources": {"$ref": "#/$defs/entryProperties/sources"},
+        "notes": {"$ref": "#/$defs/entryProperties/notes"},
+        "decision": {"$ref": "#/$defs/entryProperties/decision"},
+        "alternates": {"$ref": "#/$defs/entryProperties/alternates"}
+      },
+      "required": ["languages", "sources"],
+      "additionalProperties": false
+    },
+    "area": {
+      "type": "object",
+      "properties": {
+        "holder": {
+          "description": "The country the de facto view gives the area (ISO 3166-1 alpha-2, or an ne: unit with an entry here), null for none.",
+          "type": ["string", "null"],
+          "pattern": "^([A-Z]{2}|ne:[A-Z]{3})$"
+        },
+        "languages": {"$ref": "#/$defs/entryProperties/languages"},
+        "sources": {"$ref": "#/$defs/entryProperties/sources"},
+        "notes": {"$ref": "#/$defs/entryProperties/notes"},
+        "decision": {"$ref": "#/$defs/entryProperties/decision"},
+        "alternates": {"$ref": "#/$defs/entryProperties/alternates"},
+        "views": {
+          "description": "A claimant's own Natural Earth view code -> the list that view gives, where its government names the place in a language the people there do not use.",
+          "type": "object",
+          "propertyNames": {"pattern": "^[A-Z]{2,3}$"},
+          "additionalProperties": {"$ref": "#/$defs/languages"}
+        }
+      },
+      "required": ["holder", "languages", "sources"],
+      "additionalProperties": false
+    },
+    "world": {
+      "type": "object",
+      "properties": {
+        "_comment": {"type": "string"},
+        "schema": {"const": 1},
+        "cldr": {"type": "string", "description": "the CLDR release the seed came from"},
+        "sources": {"$ref": "#/$defs/sources"},
+        "tags": {
+          "description": "Every tag the dataset uses, with its English name.",
+          "type": "object",
+          "propertyNames": {"$ref": "#/$defs/tag"},
+          "additionalProperties": {"type": "string", "minLength": 1}
+        },
+        "countries": {
+          "type": "object",
+          "propertyNames": {"pattern": "^[A-Z]{2}$"},
+          "additionalProperties": {"$ref": "#/$defs/entry"}
+        },
+        "areas": {
+          "type": "object",
+          "propertyNames": {"pattern": "^(area:.+|ne:[A-Z]{3})$"},
+          "additionalProperties": {"$ref": "#/$defs/area"}
+        }
+      },
+      "required": ["schema", "sources", "tags", "countries", "areas"],
+      "additionalProperties": false
+    },
+    "country": {
+      "type": "object",
+      "properties": {
+        "_comment": {"type": "string"},
+        "schema": {"const": 1},
+        "country": {"type": "string", "pattern": "^[A-Z]{2}$"},
+        "sources": {"$ref": "#/$defs/sources"},
+        "subdivisions": {
+          "type": "object",
+          "propertyNames": {"pattern": "^(iso:[A-Z]{2}-[A-Z0-9]{1,3}|ne:.+)$"},
+          "additionalProperties": {"$ref": "#/$defs/entry"},
+          "minProperties": 1
+        }
+      },
+      "required": ["schema", "country", "sources", "subdivisions"],
+      "additionalProperties": false
+    }
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "_comment": "The United Kingdom's Welsh principal areas and the Gaelic-speaking Scottish council areas. Part of the language policy (CC BY 4.0); see world.json and research/languages.md.",
+  "schema": 1,
+  "country": "GB",
+  "sources": {
+    "gb-welsh-measure": {
+      "title": "Welsh Language (Wales) Measure 2011, section 1: Welsh has official status in Wales",
+      "url": "https://www.legislation.gov.uk/mwa/2011/1/contents"
+    },
+    "gb-welsh-census": {
+      "title": "Office for National Statistics, Welsh language, Wales: Census 2021 (Welsh speakers by local authority)",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/language/bulletins/welshlanguagewales/census2021"
+    },
+    "gb-gaelic-act": {
+      "title": "Gaelic Language (Scotland) Act 2005, and the Gaelic language plans of Comhairle nan Eilean Siar and the Highland Council (bilingual signs)",
+      "url": "https://www.legislation.gov.uk/asp/2005/7/contents"
+    }
+  },
+  "subdivisions": {
+    "iso:GB-GWN": {
+      "languages": ["cy", "en"],
+      "sources": ["cldr", "gb-welsh-measure", "gb-welsh-census"],
+      "decision": "0047",
+      "notes": "Welsh-speaking heartland (about 40-65% speak Welsh); the council puts Welsh first."
+    },
+    "iso:GB-AGY": {
+      "languages": ["cy", "en"],
+      "sources": ["cldr", "gb-welsh-measure", "gb-welsh-census"],
+      "decision": "0047",
+      "notes": "Welsh-speaking heartland (about 40-65% speak Welsh); the council puts Welsh first."
+    },
+    "iso:GB-CGN": {
+      "languages": ["cy", "en"],
+      "sources": ["cldr", "gb-welsh-measure", "gb-welsh-census"],
+      "decision": "0047",
+      "notes": "Welsh-speaking heartland (about 40-65% speak Welsh); the council puts Welsh first."
+    },
+    "iso:GB-CMN": {
+      "languages": ["cy", "en"],
+      "sources": ["cldr", "gb-welsh-measure", "gb-welsh-census"],
+      "decision": "0047",
+      "notes": "Welsh-speaking heartland (about 40-65% speak Welsh); the council puts Welsh first."
+    },
+    "iso:GB-BGE": {
+      "languages": ["en", "cy"],
+      "sources": ["cldr", "gb-welsh-measure", "gb-welsh-census"],
+      "notes": "Wales: Welsh is official and on every public sign; English is the majority language."
+    },
+    "iso:GB-BGW": {
+      "languages": ["en", "cy"],
+      "sources": ["cldr", "gb-welsh-measure", "gb-welsh-census"],
+      "notes": "Wales: Welsh is official and on every public sign; English is the majority language."
+    },
+    "iso:GB-CAY": {
+      "languages": ["en", "cy"],
+      "sources": ["cldr", "gb-welsh-measure", "gb-welsh-census"],
+      "notes": "Wales: Welsh is official and on every public sign; English is the majority language."
+    },
+    "iso:GB-CRF": {
+      "languages": ["en", "cy"],
+      "sources": ["cldr", "gb-welsh-measure", "gb-welsh-census"],
+      "notes": "Wales: Welsh is official and on every public sign; English is the majority language."
+    },
+    "iso:GB-CWY": {
+      "languages": ["en", "cy"],
+      "sources": ["cldr", "gb-welsh-measure", "gb-welsh-census"],
+      "notes": "Wales: Welsh is official and on every public sign; English is the majority language."
+    },
+    "iso:GB-DEN": {
+      "languages": ["en", "cy"],
+      "sources": ["cldr", "gb-welsh-measure", "gb-welsh-census"],
+      "notes": "Wales: Welsh is official and on every public sign; English is the majority language."
+    },
+    "iso:GB-FLN": {
+      "languages": ["en", "cy"],
+      "sources": ["cldr", "gb-welsh-measure", "gb-welsh-census"],
+      "notes": "Wales: Welsh is official and on every public sign; English is the majority language."
+    },
+    "iso:GB-MON": {
+      "languages": ["en", "cy"],
+      "sources": ["cldr", "gb-welsh-measure", "gb-welsh-census"],
+      "notes": "Wales: Welsh is official and on every public sign; English is the majority language."
+    },
+    "iso:GB-MTY": {
+      "languages": ["en", "cy"],
+      "sources": ["cldr", "gb-welsh-measure", "gb-welsh-census"],
+      "notes": "Wales: Welsh is official and on every public sign; English is the majority language."
+    },
+    "iso:GB-NTL": {
+      "languages": ["en", "cy"],
+      "sources": ["cldr", "gb-welsh-measure", "gb-welsh-census"],
+      "notes": "Wales: Welsh is official and on every public sign; English is the majority language."
+    },
+    "iso:GB-NWP": {
+      "languages": ["en", "cy"],
+      "sources": ["cldr", "gb-welsh-measure", "gb-welsh-census"],
+      "notes": "Wales: Welsh is official and on every public sign; English is the majority language."
+    },
+    "iso:GB-PEM": {
+      "languages": ["en", "cy"],
+      "sources": ["cldr", "gb-welsh-measure", "gb-welsh-census"],
+      "notes": "Wales: Welsh is official and on every public sign; English is the majority language."
+    },
+    "iso:GB-POW": {
+      "languages": ["en", "cy"],
+      "sources": ["cldr", "gb-welsh-measure", "gb-welsh-census"],
+      "notes": "Wales: Welsh is official and on every public sign; English is the majority language."
+    },
+    "iso:GB-RCT": {
+      "languages": ["en", "cy"],
+      "sources": ["cldr", "gb-welsh-measure", "gb-welsh-census"],
+      "notes": "Wales: Welsh is official and on every public sign; English is the majority language."
+    },
+    "iso:GB-SWA": {
+      "languages": ["en", "cy"],
+      "sources": ["cldr", "gb-welsh-measure", "gb-welsh-census"],
+      "notes": "Wales: Welsh is official and on every public sign; English is the majority language."
+    },
+    "iso:GB-TOF": {
+      "languages": ["en", "cy"],
+      "sources": ["cldr", "gb-welsh-measure", "gb-welsh-census"],
+      "notes": "Wales: Welsh is official and on every public sign; English is the majority language."
+    },
+    "iso:GB-VGL": {
+      "languages": ["en", "cy"],
+      "sources": ["cldr", "gb-welsh-measure", "gb-welsh-census"],
+      "notes": "Wales: Welsh is official and on every public sign; English is the majority language."
+    },
+    "iso:GB-WRX": {
+      "languages": ["en", "cy"],
+      "sources": ["cldr", "gb-welsh-measure", "gb-welsh-census"],
+      "notes": "Wales: Welsh is official and on every public sign; English is the majority language."
+    },
+    "iso:GB-ELS": {
+      "languages": ["gd", "en"],
+      "sources": ["cldr", "gb-gaelic-act"],
+      "decision": "0047",
+      "notes": "Eilean Siar (the Western Isles): about half speak Gaelic; the council uses Gaelic names first."
+    },
+    "iso:GB-HLD": {
+      "languages": ["en", "gd"],
+      "sources": ["cldr", "gb-gaelic-act"],
+      "notes": "Highland: bilingual road signs under the council's Gaelic plan."
+    }
+  }
+}

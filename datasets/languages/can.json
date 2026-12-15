@@ -1,0 +1,38 @@
+{
+  "_comment": "Canada's provinces and territories whose order differs from the country's (English, French). Part of the language policy (CC BY 4.0); see world.json and research/languages.md.",
+  "schema": 1,
+  "country": "CA",
+  "sources": {
+    "qc-charter": {
+      "title": "Charter of the French language (CQLR c C-11), articles 1 and 122-128: French the official language of Quebec; the Commission de toponymie (chapter of articles 122-128) sets the standards of place names",
+      "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/c-11"
+    },
+    "nb-ola": {
+      "title": "Official Languages Act (New Brunswick, SNB 2002, c. O-0.5): English and French equal",
+      "url": "https://laws.gnb.ca/en/document/cs/O-0.5"
+    },
+    "nu-ola": {
+      "title": "Official Languages Act (Nunavut, S.Nu. 2008, c. 10): the Inuit Language (Inuktitut, Inuinnaqtun), English and French",
+      "url": "https://www.nunavutlegislation.ca/en/consolidated-law/official-languages-act-consolidation"
+    }
+  },
+  "subdivisions": {
+    "iso:CA-QC": {
+      "languages": ["fr"],
+      "sources": ["cldr", "qc-charter"],
+      "notes": "French is the only official language; the Commission de toponymie gives official names in French. English names of Quebec places are translations or historical forms."
+    },
+    "iso:CA-NB": {
+      "languages": ["en", "fr"],
+      "sources": ["cldr", "nb-ola"],
+      "decision": "0047",
+      "notes": "Officially bilingual; English the more spoken. The same order as Canada's, listed so the province never depends on the country's list."
+    },
+    "iso:CA-NU": {
+      "languages": ["iu", "en", "fr", "ikt"],
+      "sources": ["cldr", "nu-ola"],
+      "decision": "0047",
+      "notes": "Inuktitut (syllabics) first, as most place names are Inuktitut; Inuinnaqtun (Latin script) in the Kitikmeot region."
+    }
+  }
+}

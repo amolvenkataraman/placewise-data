@@ -1,0 +1,63 @@
+{
+  "_comment": "Bosnia and Herzegovina's units (Natural Earth admin-1: the Federation's cantons, Republika Srpska's regions) whose main language differs from the country's first: Republika Srpska's regions and the Croat-majority cantons. Part of the language policy (CC BY 4.0); see world.json and research/languages.md.",
+  "schema": 1,
+  "country": "BA",
+  "sources": {
+    "ba-census-2013": {
+      "title": "Agency for Statistics of Bosnia and Herzegovina, Census 2013: population by ethnicity and language, by municipality",
+      "url": "https://popis.gov.ba/popis2013/doc/RezultatiPopisa_SR.pdf"
+    }
+  },
+  "subdivisions": {
+    "ne:BIH-4801": {
+      "languages": ["sr-Cyrl", "sr-Latn"],
+      "sources": ["cldr", "ba-census-2013"],
+      "notes": "Republika Srpska: Serbian, Cyrillic first as its constitution requires."
+    },
+    "ne:BIH-4802": {
+      "languages": ["sr-Cyrl", "sr-Latn"],
+      "sources": ["cldr", "ba-census-2013"],
+      "notes": "Republika Srpska: Serbian, Cyrillic first as its constitution requires."
+    },
+    "ne:BIH-4804": {
+      "languages": ["sr-Cyrl", "sr-Latn"],
+      "sources": ["cldr", "ba-census-2013"],
+      "notes": "Republika Srpska: Serbian, Cyrillic first as its constitution requires."
+    },
+    "ne:BIH-4805": {
+      "languages": ["sr-Cyrl", "sr-Latn"],
+      "sources": ["cldr", "ba-census-2013"],
+      "notes": "Republika Srpska: Serbian, Cyrillic first as its constitution requires."
+    },
+    "ne:BIH-4806": {
+      "languages": ["sr-Cyrl", "sr-Latn"],
+      "sources": ["cldr", "ba-census-2013"],
+      "notes": "Republika Srpska: Serbian, Cyrillic first as its constitution requires."
+    },
+    "ne:BIH-4807": {
+      "languages": ["sr-Cyrl", "sr-Latn"],
+      "sources": ["cldr", "ba-census-2013"],
+      "notes": "Republika Srpska: Serbian, Cyrillic first as its constitution requires."
+    },
+    "ne:BIH-4808": {
+      "languages": ["sr-Cyrl", "sr-Latn"],
+      "sources": ["cldr", "ba-census-2013"],
+      "notes": "Republika Srpska: Serbian, Cyrillic first as its constitution requires."
+    },
+    "ne:BIH-2227": {
+      "languages": ["hr", "bs-Latn"],
+      "sources": ["cldr", "ba-census-2013"],
+      "notes": "A canton of the Federation with a Croat majority."
+    },
+    "ne:BIH-2224": {
+      "languages": ["hr", "bs-Latn"],
+      "sources": ["cldr", "ba-census-2013"],
+      "notes": "A canton of the Federation with a Croat majority."
+    },
+    "iso:BA-SRP": {
+      "languages": ["hr", "bs-Latn"],
+      "sources": ["cldr", "ba-census-2013"],
+      "notes": "A canton of the Federation with a Croat majority."
+    }
+  }
+}

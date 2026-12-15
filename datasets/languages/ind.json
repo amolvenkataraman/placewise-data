@@ -1,0 +1,240 @@
+{
+  "_comment": "India's states and union territories (Natural Earth admin-1 ids): each one's official language or languages, then English, the Union's continuing official language, where the state uses it; Hindi only where it is the state's language or one of them (0045). Part of the language policy (CC BY 4.0); see world.json and research/languages.md.",
+  "schema": 1,
+  "country": "IN",
+  "sources": {
+    "in-ol-states": {
+      "title": "Ministry of Minority Affairs, Commissioner for Linguistic Minorities in India, 52nd Report (2014-15), the official languages of each state and union territory",
+      "url": "https://nclm.nic.in/shared/linkimages/NCLM52ndReport.pdf"
+    },
+    "jk-official-languages": {
+      "title": "Jammu and Kashmir Official Languages Act, 2020 (Act 23 of 2020): Kashmiri, Dogri, Urdu, Hindi and English",
+      "url": "https://www.indiacode.nic.in/handle/123456789/15512"
+    },
+    "mn-meitei-mayek": {
+      "title": "Manipur Official Language (Amendment) Act, 2021, and the state's adoption of Meitei Mayek for Manipuri",
+      "url": "https://manipur.gov.in/"
+    }
+  },
+  "subdivisions": {
+    "iso:IN-AN": {
+      "languages": ["hi", "en"],
+      "sources": ["cldr", "in-constitution", "in-ol-states"],
+      "decision": "0045",
+      "notes": "Hindi and English."
+    },
+    "iso:IN-AP": {
+      "languages": ["te", "en", "ur"],
+      "sources": ["cldr", "in-constitution", "in-ol-states"],
+      "decision": "0045",
+      "notes": "Telugu; Urdu is the second official language in some districts."
+    },
+    "iso:IN-AR": {
+      "languages": ["en"],
+      "sources": ["cldr", "in-constitution", "in-ol-states"],
+      "decision": "0045",
+      "notes": "English is the state's official language; its tribal languages have no common written standard."
+    },
+    "iso:IN-AS": {
+      "languages": ["as", "en", "bn", "brx"],
+      "sources": ["cldr", "in-constitution", "in-ol-states"],
+      "decision": "0045",
+      "notes": "Assamese; Bengali is official in the Barak Valley and Bodo in the Bodoland Territorial Region."
+    },
+    "iso:IN-BR": {
+      "languages": ["hi", "en", "ur"],
+      "sources": ["cldr", "in-constitution", "in-ol-states"],
+      "decision": "0045",
+      "notes": "Hindi; Urdu is the second official language."
+    },
+    "iso:IN-CT": {
+      "languages": ["hi", "en"],
+      "sources": ["cldr", "in-constitution", "in-ol-states"],
+      "decision": "0045",
+      "notes": "Hindi; Chhattisgarhi is official too and written in Devanagari as Hindi is. Natural Earth's code (ISO 3166-2 now IN-CG)."
+    },
+    "iso:IN-DH": {
+      "languages": ["gu", "hi", "en"],
+      "sources": ["cldr", "in-constitution", "in-ol-states"],
+      "decision": "0045",
+      "notes": "Gujarati is the language of Daman, Diu and most of Dadra and Nagar Haveli; Hindi and English official."
+    },
+    "iso:IN-DL": {
+      "languages": ["hi", "en", "pa-Guru", "ur"],
+      "sources": ["cldr", "in-constitution", "in-ol-states"],
+      "decision": "0045",
+      "notes": "Hindi; Punjabi and Urdu are the second official languages (Delhi Official Languages Act, 2000)."
+    },
+    "iso:IN-GA": {
+      "languages": ["kok", "en", "mr"],
+      "sources": ["cldr", "in-constitution", "in-ol-states"],
+      "decision": "0045",
+      "notes": "Konkani in Devanagari is the official language, Marathi used for official purposes too; place names are mostly written in Roman script."
+    },
+    "iso:IN-GJ": {
+      "languages": ["gu", "en"],
+      "sources": ["cldr", "in-constitution", "in-ol-states"],
+      "decision": "0045",
+      "notes": "Gujarati."
+    },
+    "iso:IN-HP": {
+      "languages": ["hi", "en"],
+      "sources": ["cldr", "in-constitution", "in-ol-states"],
+      "decision": "0045",
+      "notes": "Hindi; Sanskrit is the second official language but not used for place names."
+    },
+    "iso:IN-HR": {
+      "languages": ["hi", "en", "pa-Guru"],
+      "sources": ["cldr", "in-constitution", "in-ol-states"],
+      "decision": "0045",
+      "notes": "Hindi; Punjabi is the second official language."
+    },
+    "iso:IN-JH": {
+      "languages": ["hi", "en"],
+      "sources": ["cldr", "in-constitution", "in-ol-states"],
+      "decision": "0045",
+      "notes": "Hindi; Urdu, Bengali, Odia, Santali and others are second official languages in parts of the state."
+    },
+    "iso:IN-JK": {
+      "languages": ["ur", "en", "hi", "ks", "doi"],
+      "sources": ["cldr", "in-constitution", "in-ol-states", "jk-official-languages"],
+      "decision": "0045",
+      "notes": "Urdu was the sole official language until 2020 and remains the main written one; the 2020 Act adds Kashmiri, Dogri, Hindi and English."
+    },
+    "iso:IN-KA": {
+      "languages": ["kn", "en"],
+      "sources": ["cldr", "in-constitution", "in-ol-states"],
+      "decision": "0045",
+      "notes": "Kannada."
+    },
+    "iso:IN-KL": {
+      "languages": ["ml", "en"],
+      "sources": ["cldr", "in-constitution", "in-ol-states"],
+      "decision": "0045",
+      "notes": "Malayalam."
+    },
+    "iso:IN-LA": {
+      "languages": ["hi", "en", "ur"],
+      "sources": ["cldr", "in-constitution", "in-ol-states"],
+      "decision": "0045",
+      "notes": "A union territory since 2019: Hindi and English, with Urdu from the former state of Jammu and Kashmir; Ladakhi (Bhoti) has no official status."
+    },
+    "iso:IN-LD": {
+      "languages": ["ml", "en"],
+      "sources": ["cldr", "in-constitution", "in-ol-states"],
+      "decision": "0045",
+      "notes": "Malayalam."
+    },
+    "iso:IN-MH": {
+      "languages": ["mr", "en"],
+      "sources": ["cldr", "in-constitution", "in-ol-states"],
+      "decision": "0045",
+      "notes": "Marathi."
+    },
+    "iso:IN-ML": {
+      "languages": ["en", "kha"],
+      "sources": ["cldr", "in-constitution", "in-ol-states"],
+      "decision": "0045",
+      "notes": "English is the official language; Khasi (and Garo) are associate official languages in their districts."
+    },
+    "iso:IN-MN": {
+      "languages": ["mni-Mtei", "en"],
+      "sources": ["cldr", "in-constitution", "in-ol-states", "mn-meitei-mayek"],
+      "alternates": {
+        "mni-Mtei": ["mni-Beng"]
+      },
+      "decision": "0045",
+      "notes": "Manipuri, written in Meitei Mayek for official purposes (signboards since 2021); the older Bangla-script spelling is an alternate."
+    },
+    "iso:IN-MP": {
+      "languages": ["hi", "en"],
+      "sources": ["cldr", "in-constitution", "in-ol-states"],
+      "decision": "0045",
+      "notes": "Hindi."
+    },
+    "iso:IN-MZ": {
+      "languages": ["lus", "en"],
+      "sources": ["cldr", "in-constitution", "in-ol-states"],
+      "decision": "0045",
+      "notes": "Mizo and English. Mizo is written in Latin script: a Mizo name is not an English name."
+    },
+    "iso:IN-NL": {
+      "languages": ["en"],
+      "sources": ["cldr", "in-constitution", "in-ol-states"],
+      "decision": "0045",
+      "notes": "English is Nagaland's official language."
+    },
+    "iso:IN-OR": {
+      "languages": ["or", "en"],
+      "sources": ["cldr", "in-constitution", "in-ol-states"],
+      "decision": "0045",
+      "notes": "Odia. Natural Earth's code (ISO 3166-2 now IN-OD)."
+    },
+    "iso:IN-PB": {
+      "languages": ["pa-Guru", "en"],
+      "sources": ["cldr", "in-constitution", "in-ol-states"],
+      "decision": "0045",
+      "notes": "Punjabi in Gurmukhi."
+    },
+    "iso:IN-PY": {
+      "languages": ["ta", "en", "fr"],
+      "sources": ["cldr", "in-constitution", "in-ol-states"],
+      "decision": "0045",
+      "notes": "Tamil (Puducherry and Karaikal); French keeps a historical official status. Malayalam (Mahe) and Telugu (Yanam) are official in their enclaves, below the first level."
+    },
+    "iso:IN-RJ": {
+      "languages": ["hi", "en"],
+      "sources": ["cldr", "in-constitution", "in-ol-states"],
+      "decision": "0045",
+      "notes": "Hindi."
+    },
+    "iso:IN-SK": {
+      "languages": ["en", "ne"],
+      "sources": ["cldr", "in-constitution", "in-ol-states"],
+      "decision": "0045",
+      "notes": "English is the official language; Nepali is the most spoken of Sikkim's eleven official languages."
+    },
+    "iso:IN-TG": {
+      "languages": ["te", "en", "ur"],
+      "sources": ["cldr", "in-constitution", "in-ol-states"],
+      "decision": "0045",
+      "notes": "Telugu; Urdu is the second official language. Natural Earth's code (ISO 3166-2 now IN-TS)."
+    },
+    "iso:IN-TN": {
+      "languages": ["ta", "en"],
+      "sources": ["cldr", "in-constitution", "in-ol-states"],
+      "decision": "0045",
+      "notes": "Tamil. The state's two-language policy (Tamil and English) leaves Hindi out."
+    },
+    "iso:IN-TR": {
+      "languages": ["bn", "en", "trp"],
+      "sources": ["cldr", "in-constitution", "in-ol-states"],
+      "decision": "0045",
+      "notes": "Bengali and Kokborok are official; Kokborok has no settled script for place names."
+    },
+    "iso:IN-UP": {
+      "languages": ["hi", "en", "ur"],
+      "sources": ["cldr", "in-constitution", "in-ol-states"],
+      "decision": "0045",
+      "notes": "Hindi; Urdu is the second official language."
+    },
+    "iso:IN-UT": {
+      "languages": ["hi", "en"],
+      "sources": ["cldr", "in-constitution", "in-ol-states"],
+      "decision": "0045",
+      "notes": "Hindi; Sanskrit is the second official language but not used for place names. Natural Earth's code (ISO 3166-2 now IN-UK)."
+    },
+    "iso:IN-WB": {
+      "languages": ["bn", "en"],
+      "sources": ["cldr", "in-constitution", "in-ol-states"],
+      "decision": "0045",
+      "notes": "Bengali; Nepali is official in the Darjeeling hills and several languages in blocks where they pass 10%, below the first level."
+    },
+    "iso:IN-CH": {
+      "languages": ["en", "hi", "pa-Guru"],
+      "sources": ["cldr", "in-constitution", "in-ol-states"],
+      "decision": "0045",
+      "notes": "Chandigarh's administration works in English; Hindi and Punjabi are the people's languages."
+    }
+  }
+}

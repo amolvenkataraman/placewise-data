@@ -1,0 +1,38 @@
+{
+  "_comment": "Ethiopia's regions whose working language is not Amharic. Part of the language policy (CC BY 4.0); see world.json and research/languages.md.",
+  "schema": 1,
+  "country": "ET",
+  "sources": {
+    "et-constitution": {
+      "title": "Constitution of Ethiopia (1995), article 5: Amharic the federal working language; member states choose their own",
+      "url": "https://www.constituteproject.org/constitution/Ethiopia_1994"
+    }
+  },
+  "subdivisions": {
+    "iso:ET-OR": {
+      "languages": ["om", "am"],
+      "sources": ["cldr", "et-constitution"],
+      "notes": "Oromia: Afaan Oromo, written in Latin script (Qubee)."
+    },
+    "iso:ET-TI": {
+      "languages": ["ti", "am"],
+      "sources": ["cldr", "et-constitution"],
+      "notes": "Tigray: Tigrinya."
+    },
+    "iso:ET-SO": {
+      "languages": ["so", "am"],
+      "sources": ["cldr", "et-constitution"],
+      "notes": "Somali region: Somali."
+    },
+    "iso:ET-AF": {
+      "languages": ["aa", "am"],
+      "sources": ["cldr", "et-constitution"],
+      "notes": "Afar: Afar."
+    },
+    "iso:ET-DD": {
+      "languages": ["am", "om", "so"],
+      "sources": ["cldr", "et-constitution"],
+      "notes": "Dire Dawa: Amharic, with Afaan Oromo and Somali widely spoken."
+    }
+  }
+}

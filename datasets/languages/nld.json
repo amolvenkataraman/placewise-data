@@ -1,0 +1,37 @@
+{
+  "_comment": "The Netherlands' provinces and Caribbean public bodies whose languages differ from Dutch alone. Part of the language policy (CC BY 4.0); see world.json and research/languages.md.",
+  "schema": 1,
+  "country": "NL",
+  "sources": {
+    "nl-frisian-act": {
+      "title": "Act on the use of the Frisian language (Wet gebruik Friese taal, 2014)",
+      "url": "https://wetten.overheid.nl/BWBR0034047/"
+    },
+    "nl-bes-languages": {
+      "title": "Invoeringswet openbare lichamen Bonaire, Sint Eustatius en Saba, chapter 2b (articles 4a-4h): English and Papiamento in administrative use in the public bodies",
+      "url": "https://wetten.overheid.nl/BWBR0028063/"
+    }
+  },
+  "subdivisions": {
+    "iso:NL-FR": {
+      "languages": ["nl", "fy"],
+      "sources": ["cldr", "nl-frisian-act"],
+      "notes": "Friesland (officially Fryslân): Frisian is co-official; several municipalities have Frisian official names."
+    },
+    "iso:NL-BQ1": {
+      "languages": ["pap", "nl"],
+      "sources": ["cldr", "nl-bes-languages"],
+      "notes": "Bonaire: Papiamento is the majority language and in official use."
+    },
+    "iso:NL-BQ2": {
+      "languages": ["en", "nl"],
+      "sources": ["cldr", "nl-bes-languages"],
+      "notes": "Saba: English."
+    },
+    "iso:NL-BQ3": {
+      "languages": ["en", "nl"],
+      "sources": ["cldr", "nl-bes-languages"],
+      "notes": "Sint Eustatius: English."
+    }
+  }
+}
