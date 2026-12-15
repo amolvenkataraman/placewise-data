@@ -122,9 +122,9 @@ Generated from `sources.lock.json` by `python -m packbuild.sources lock`; do not
 
 | File | Retrieved | Size (bytes) | SHA-256 | Archived |
 |---|---|---|---|---|
-| `cd/lcd_000b21a_e.zip` | - | - | - | no |
+| `cd/lcd_000b21a_e.zip` | 2026-12-15 | 139,871,865 | `1b638cea73fbf8349ba908d86be678272b2abcc74240fb0dfd9daf7a28457ad0` | yes |
 | `cma/lcma000b21a_e.zip` | 2026-12-15 | 13,397,176 | `a12dd39b3262edb48f9490b435d2f43b0327cc4af7d829f32aebae4d4b9f8fa0` | yes |
-| `csd/lcsd000b21a_e.zip` | - | - | - | no |
+| `csd/lcsd000b21a_e.zip` | 2026-12-15 | 155,981,521 | `f98d955bff9a8151d002bb07c5fc50775b624d4f2f4052dbe05fe54d58f3bbe8` | yes |
 | `provinces/lpr_000b21a_e.zip` | 2026-12-15 | 133,730,024 | `d28bbb15d7b49e3d1828755a5f1b4ebcee699ad70efe8b0f1b902d29ebffd20b` | yes |
 | `service/lcd_000b21s_e` | 2026-12-15 | 351,235,556 | `b48397214824955f2fcc85287fef6d253d5071586cdb12495f04730ec357806c` | yes |
 | `service/lcma000b21s_e` | 2026-12-15 | 56,531,287 | `05588b4ef929638f9fe357684b4185904b8e2c903e56cb6844dab6a9c844b596` | yes |

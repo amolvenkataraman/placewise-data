@@ -116,6 +116,6 @@ Generated from `sources.lock.json` by `python -m packbuild.sources lock`; do not
 
 | File | Retrieved | Size (bytes) | SHA-256 | Archived |
 |---|---|---|---|---|
-| `fsa/lfsa000b21a_e.zip` | - | - | - | no |
+| `fsa/lfsa000b21a_e.zip` | 2026-12-15 | 162,038,215 | `9fd2b6adf66e5716d06f91ebdcdb5d8a4e8b9eeb520f8b4285030d34319959db` | yes |
 | `service/lfsa000b21s_e` | 2026-12-15 | 384,845,208 | `eafe87491b832b859477ef3f02c35e90543930f742398b27af5c250dac65025c` | yes |
 <!-- lock:end -->

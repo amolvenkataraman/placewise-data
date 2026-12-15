@@ -3517,17 +3517,18 @@
       "file": "county/直轄市、縣(市)界線1140318.zip",
       "kind": "file",
       "url": "https://www.tgos.tw/tgos/VirtualDir/Product/1cd4f4c9-6b01-4cf9-bf6c-23a73aa17d24/直轄市、縣(市)界線1140318.zip",
-      "sha256": null,
-      "size": null,
-      "retrieved": null,
+      "sha256": "9ff4d337e03a711d7e17caaf4d0c46a0fe2c6bd3660b321a2e35123030d8491c",
+      "size": 3762381,
+      "retrieved": "2026-12-15",
       "licence": "OGDL-Taiwan-1.0",
-      "archived": false,
+      "archived": true,
       "fetch": {
         "method": "browser",
         "recipe": "tgos",
         "page": "https://data.gov.tw/dataset/7442"
       },
-      "note": "Manual download needed: www.tgos.tw answers HTTP 403 to the build machine's network, its home page included, and so does the headless browser following data.gov.tw's link (packbuild.browser, recipe tgos; 2026-12-15): the host refuses the network, not scripts. Download the file in a browser on a network TGOS serves, from data.gov.tw (datasets 7442, 7441, 7438), then python -m packbuild.sources add nlsc-taiwan-boundaries county <file>; or rerun python -m packbuild.sources fetch nlsc-taiwan-boundaries from there."
+      "manual": true,
+      "note": "Downloaded by hand in a browser by the maintainer on 2026-12-15 from data.gov.tw's link over a network in Taiwan (www.tgos.tw answers HTTP 403 to the build machine's network), then archived with python -m packbuild.sources add."
     },
     {
       "source": "nlsc-taiwan-boundaries",
@@ -3535,17 +3536,18 @@
       "file": "town/鄉(鎮、市、區)界線1140318.zip",
       "kind": "file",
       "url": "https://www.tgos.tw/tgos/VirtualDir/Product/3fe61d4a-ca23-4f45-8aca-4a536f40f290/鄉(鎮、市、區)界線1140318.zip",
-      "sha256": null,
-      "size": null,
-      "retrieved": null,
+      "sha256": "c5dc6c0f9a8cc1aad6758a0a6fb81b203718b37f42c5aa8e684262ca24a7d9dd",
+      "size": 12801023,
+      "retrieved": "2026-12-15",
       "licence": "OGDL-Taiwan-1.0",
-      "archived": false,
+      "archived": true,
       "fetch": {
         "method": "browser",
         "recipe": "tgos",
         "page": "https://data.gov.tw/dataset/7441"
       },
-      "note": "Manual download needed: www.tgos.tw answers HTTP 403 to the build machine's network, its home page included, and so does the headless browser following data.gov.tw's link (packbuild.browser, recipe tgos; 2026-12-15): the host refuses the network, not scripts. Download the file in a browser on a network TGOS serves, from data.gov.tw (datasets 7442, 7441, 7438), then python -m packbuild.sources add nlsc-taiwan-boundaries town <file>; or rerun python -m packbuild.sources fetch nlsc-taiwan-boundaries from there."
+      "manual": true,
+      "note": "Downloaded by hand in a browser by the maintainer on 2026-12-15 from data.gov.tw's link over a network in Taiwan (www.tgos.tw answers HTTP 403 to the build machine's network), then archived with python -m packbuild.sources add."
     },
     {
       "source": "nlsc-taiwan-boundaries",
@@ -3553,17 +3555,32 @@
       "file": "village/村里界_TWD97經緯度.zip",
       "kind": "file",
       "url": "https://www.tgos.tw/tgos/VirtualDir/Product/a04697c8-64db-450a-a105-3eb471c45abd/村里界_TWD97經緯度.zip",
-      "sha256": null,
-      "size": null,
-      "retrieved": null,
+      "sha256": "7bc55401f57c4e942639b97bfcae4dbfa356de43437c71b30454f773d4ae98cb",
+      "size": 22899957,
+      "retrieved": "2026-12-15",
       "licence": "OGDL-Taiwan-1.0",
-      "archived": false,
+      "archived": true,
       "fetch": {
         "method": "browser",
         "recipe": "tgos",
         "page": "https://data.gov.tw/dataset/7438"
       },
-      "note": "Manual download needed: www.tgos.tw answers HTTP 403 to the build machine's network, its home page included, and so does the headless browser following data.gov.tw's link (packbuild.browser, recipe tgos; 2026-12-15): the host refuses the network, not scripts. Download the file in a browser on a network TGOS serves, from data.gov.tw (datasets 7442, 7441, 7438), then python -m packbuild.sources add nlsc-taiwan-boundaries village <file>; or rerun python -m packbuild.sources fetch nlsc-taiwan-boundaries from there."
+      "manual": true,
+      "note": "Downloaded by hand in a browser by the maintainer on 2026-12-15 from data.gov.tw's link over a network in Taiwan (www.tgos.tw answers HTTP 403 to the build machine's network), then archived with python -m packbuild.sources add."
+    },
+    {
+      "source": "nlsc-taiwan-boundaries",
+      "download": "county-gml",
+      "file": "county-gml/COUNTY_MOI_1140318_.zip",
+      "kind": "file",
+      "url": "https://www.tgos.tw/tgos/VirtualDir/Product/85bc9c19-a076-4d83-8955-eeecf2ebdae8/COUNTY_MOI_1140318_.zip",
+      "sha256": "f4589a7c65bbb905e40b1eaee332df71f4000a366f2a6f2221a64f64ef314d61",
+      "size": 4014969,
+      "retrieved": "2026-12-15",
+      "licence": "OGDL-Taiwan-1.0",
+      "archived": true,
+      "manual": true,
+      "note": "Downloaded by hand in a browser by the maintainer on 2026-12-15 from data.gov.tw's link over a network in Taiwan (www.tgos.tw answers HTTP 403 to the build machine's network), then archived with python -m packbuild.sources add. Reference copy in GML of the same county edition; not read by the build."
     },
     {
       "source": "nps-boundaries",
@@ -3824,16 +3841,17 @@
       "file": "cd/lcd_000b21a_e.zip",
       "kind": "file",
       "url": "https://www12.statcan.gc.ca/census-recensement/2021/geo/sip-pis/boundary-limites/files-fichiers/lcd_000b21a_e.zip",
-      "sha256": null,
-      "size": null,
-      "retrieved": null,
+      "sha256": "1b638cea73fbf8349ba908d86be678272b2abcc74240fb0dfd9daf7a28457ad0",
+      "size": 139871865,
+      "retrieved": "2026-12-15",
       "licence": "LicenseRef-StatCan-Open-Licence",
-      "archived": false,
+      "archived": true,
       "fetch": {
         "method": "browser",
         "recipe": "statcan"
       },
-      "note": "Manual download needed: www12.statcan.gc.ca answers scripts with a browser check (HTTP 403), the headless browser (packbuild.browser, recipe statcan) meets Cloudflare Turnstile's 'Verify you are human' box (2026-12-15), which it does not solve, and the Internet Archive has no snapshot. Download it in a browser, then: python -m packbuild.sources add statcan-boundaries-2021 cd <file>. Not read by the current build (--via service reads the map service)."
+      "manual": true,
+      "note": "Downloaded by hand in a browser by the maintainer on 2026-12-15 from Canada (www12.statcan.gc.ca shows scripts and the headless browser Cloudflare Turnstile's 'Verify you are human' box), then archived with python -m packbuild.sources add. Not read by the current build (--via service reads the map service)."
     },
     {
       "source": "statcan-boundaries-2021",
@@ -3859,16 +3877,17 @@
       "file": "csd/lcsd000b21a_e.zip",
       "kind": "file",
       "url": "https://www12.statcan.gc.ca/census-recensement/2021/geo/sip-pis/boundary-limites/files-fichiers/lcsd000b21a_e.zip",
-      "sha256": null,
-      "size": null,
-      "retrieved": null,
+      "sha256": "f98d955bff9a8151d002bb07c5fc50775b624d4f2f4052dbe05fe54d58f3bbe8",
+      "size": 155981521,
+      "retrieved": "2026-12-15",
       "licence": "LicenseRef-StatCan-Open-Licence",
-      "archived": false,
+      "archived": true,
       "fetch": {
         "method": "browser",
         "recipe": "statcan"
       },
-      "note": "Manual download needed: www12.statcan.gc.ca answers scripts with a browser check (HTTP 403), the headless browser (packbuild.browser, recipe statcan) meets Cloudflare Turnstile's 'Verify you are human' box (2026-12-15), which it does not solve, and the Internet Archive has no snapshot. Download it in a browser, then: python -m packbuild.sources add statcan-boundaries-2021 csd <file>. Not read by the current build (--via service reads the map service)."
+      "manual": true,
+      "note": "Downloaded by hand in a browser by the maintainer on 2026-12-15 from Canada (www12.statcan.gc.ca shows scripts and the headless browser Cloudflare Turnstile's 'Verify you are human' box), then archived with python -m packbuild.sources add. Not read by the current build (--via service reads the map service)."
     },
     {
       "source": "statcan-boundaries-2021",
@@ -3986,16 +4005,17 @@
       "file": "fsa/lfsa000b21a_e.zip",
       "kind": "file",
       "url": "https://www12.statcan.gc.ca/census-recensement/2021/geo/sip-pis/boundary-limites/files-fichiers/lfsa000b21a_e.zip",
-      "sha256": null,
-      "size": null,
-      "retrieved": null,
+      "sha256": "9fd2b6adf66e5716d06f91ebdcdb5d8a4e8b9eeb520f8b4285030d34319959db",
+      "size": 162038215,
+      "retrieved": "2026-12-15",
       "licence": "LicenseRef-StatCan-Open-Licence",
-      "archived": false,
+      "archived": true,
       "fetch": {
         "method": "browser",
         "recipe": "statcan"
       },
-      "note": "Manual download needed: www12.statcan.gc.ca answers scripts with a browser check (HTTP 403), the headless browser (packbuild.browser, recipe statcan) meets Cloudflare Turnstile's 'Verify you are human' box (2026-12-15), which it does not solve, and the Internet Archive has no snapshot. Download it in a browser, then: python -m packbuild.sources add statcan-fsa-2021 fsa <file>. Not read by the current build (--via service reads the map service)."
+      "manual": true,
+      "note": "Downloaded by hand in a browser by the maintainer on 2026-12-15 from Canada (www12.statcan.gc.ca shows scripts and the headless browser Cloudflare Turnstile's 'Verify you are human' box), then archived with python -m packbuild.sources add. Not read by the current build (--via service reads the map service)."
     },
     {
       "source": "statcan-fsa-2021",
