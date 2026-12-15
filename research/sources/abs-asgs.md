@@ -24,6 +24,11 @@ Registry licence id: `CC-BY-4.0`. The download page, for each file:
 
 (retrieved 2026-12-15)
 
+CC BY 4.0 section 3(a)(1)(A)(ii) asks to keep "a copyright notice" the licensor supplies, so the
+registry credit carries it (since 2026-12-15): "Australian Bureau of Statistics, ASGS Edition 3
+digital boundary files (Local Government Areas 2025, States and Territories 2021), © Commonwealth
+of Australia, CC BY 4.0".
+
 ## Coverage
 
 Australia including Other Territories (Jervis Bay, Christmas Island, Cocos (Keeling) Islands,

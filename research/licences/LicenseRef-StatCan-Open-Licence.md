@@ -167,7 +167,7 @@ and the licence link:
 Adapted from Statistics Canada, 2021 Census Boundary Files (cartographic), reference date January 1, 2021. This does not constitute an endorsement by Statistics Canada of this product.
 Licence: Statistics Canada Open Licence, https://www.statcan.gc.ca/en/terms-conditions/open-licence
 
-Adapted from Statistics Canada, Census of Population 2021, Population and dwelling counts (tables 98-10-0002-01, 98-10-0005-01 and 98-10-0019-01), reference date May 11, 2021. This does not constitute an endorsement by Statistics Canada of this product.
+Adapted from Statistics Canada, Census of Population 2021, Population and dwelling counts (tables 98-10-0002-01, 98-10-0005-01 and 98-10-0019-01), reference date May 11, 2021. This does not constitute an endorsement by Statistics Canada of this product. This data includes information copied with permission from Canada Post Corporation. Postal code is an official mark of Canada Post Corporation.
 Licence: Statistics Canada Open Licence, https://www.statcan.gc.ca/en/terms-conditions/open-licence
 
 Adapted from Statistics Canada, 2021 Census Forward Sortation Area Boundary File, reference date January 1, 2021. This does not constitute an endorsement by Statistics Canada of this product. This data includes information copied with permission from Canada Post Corporation. Postal code is an official mark of Canada Post.
@@ -180,10 +180,12 @@ Reproduced and distributed on an "as is" basis with the permission of Statistics
 
 The licence says the notice goes "on such Value-added Product". ATTRIBUTION.md is shipped inside
 every pack, which meets this. Apps that display the data should show the same line or link to
-ATTRIBUTION.md. The licence does not require a link to itself. Adding one is good practice, and
-today's `attribution.render_markdown` prints only `Licence: LicenseRef-StatCan-Open-Licence`.
+ATTRIBUTION.md. The licence does not require a link to itself; `attribution.render_markdown`
+prints one for every source.
 
-The registry credit lines match the mandated form for all three sources.
+The registry credit lines match the mandated form for all three sources (placewise's tests check
+the form), and the two that carry Canada Post data (the FSA boundary file and table
+98-10-0019-01) add Canada Post's notice, as the products themselves do.
 
 ## Compatibility
 

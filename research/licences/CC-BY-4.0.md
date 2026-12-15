@@ -139,14 +139,14 @@ For placewise's own curated datasets, placewise is the licensor, so these condit
 downstream users and not placewise. The same block applies, with the source link pointing at
 placewise-data's `datasets/` and the "Changes" line omitted when the data is shipped as it is.
 
-**Gaps in today's output.** `attribution.render_markdown` prints the credit line, `Licence:
-CC-BY-4.0` (the bare id, with no URL) and the website. It does not print the licence URL, and it
-says nowhere that the data was modified. Both are required by section 3(a)(1)(B) and (C). The
-credit lines for `geonames` and `placewise-*` ("..., CC BY 4.0") name the licence but do not link
-it. GHSL, HydroLAKES, GDW and EEA credits carry the publishers' requested citations and DOIs,
-which meets item (i) and the copyright notice. Fix: have the renderer print the licence URL for
-each licence id and add a one-line "modified" statement for each source, or one for the whole
-file.
+**Status (2026-12-15).** `attribution.render_markdown` prints, for each source, its credit line,
+the licence's name linked to its URL, and the website; its Licences section prints the "Changes"
+statement (placewise selected, reprojected, simplified and combined the data; provided without
+warranty, see DISCLAIMER.md) once for every CC BY 4.0 source, which meets 3(a)(1)(B) and (C).
+Credits keep the publishers' copyright notices (GHSL's "© European Union, 1995-2026", ABS's
+"© Commonwealth of Australia", GDW's statement) and GeoNames' credit carries the postal readme's
+Royal Mail line. placewise's tests check that every CC BY 4.0 credit names the licence and that
+these source-specific notices are present.
 
 ## Compatibility
 
