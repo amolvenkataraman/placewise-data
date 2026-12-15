@@ -152,7 +152,7 @@ Columns: population (millions, NE), the chosen source, its licence and family, t
 | HUN | Hungary | 9.8 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 20, adm2 197 | 2022-03-09 | cod-ab-hun, 2.1 MB; upstream: OSM |
 | IDN | Indonesia | 270.6 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 34, adm2 522, adm3 7069, adm4 81912 | 2020-04-08 | cod-ab-idn, 465.9 MB; upstream: Badan Pusat Statistik (BPS - Statistics Indonesia) |
 | IMN | Isle of Man | 0.1 | *none* | - | - | - | - | COD-AB: no admin2; geoBoundaries: no ADM2 |
-| IND | India | 1366.4 | `lgd-directory` | LicenseRef-GODL-India | attribution | states, districts - already shipped | 2024 | already in ind pack (LGD); COD-AB IND (SoI) archived for the official view |
+| IND | India | 1366.4 | `lgd-directory` | LicenseRef-GODL-India | attribution | states, districts - already shipped | 2024 | already in ind pack (LGD); COD-AB IND archived for GAUL's disputed-unit geometries (not India's view: `maritime-and-official-views.md`) |
 | IOT | Br. Indian Ocean Ter. | 0.0 | *none* | - | - | - | - | COD-AB: none; geoBoundaries: no ADM2 |
 | IRL | Ireland | 4.9 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 31, adm2 166, adm3 3455 | 2025-06-01 | cod-ab-irl, 17.0 MB; upstream: Lands Ireland |
 | IRN | Iran | 82.9 | *share-alike only* | - | - | - | - | COD-AB: OpenStreetMap upstream (ODbL); geoBoundaries: ODbL-1.0 (share-alike) |
