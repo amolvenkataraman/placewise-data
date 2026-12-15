@@ -17,6 +17,7 @@ GitHub release published 2026-10-22; cldr.unicode.org lists CLDR 49 dated 2026-1
   - `available_locales`: .../cldr-core/availableLocales.json
   - `currencies_en`: .../cldr-numbers-full/main/en/currencies.json
   - `currency_data`: .../cldr-core/supplemental/currencyData.json
+  - `territory_info`: .../cldr-core/supplemental/territoryInfo.json
   - `dates`: .../cldr-dates-full/main/ (a prefix: `<locale>/ca-gregorian.json` per territory's
     likely locale)
 
@@ -79,9 +80,9 @@ Points to note:
 ## Coverage
 
 Supplemental data for every territory (currency, measurement system, first day of the week,
-likely subtags) and resolved locale data for the locales used (English currency names and
-symbols; the Gregorian short date pattern of each territory's likely locale). Vintage: CLDR 49
-(October 2026).
+likely subtags, the languages spoken with their population share and official status) and
+resolved locale data for the locales used (English currency names and symbols; the Gregorian short
+date pattern of each territory's likely locale). Vintage: CLDR 49 (October 2026).
 
 ## Quirks and how packbuild uses it
 
@@ -96,6 +97,12 @@ From the registry (`sources/countries.json`):
   `<dates><locale>/ca-gregorian.json`; cldr-json locale files are resolved, so a regional locale
   already carries what it inherits.
 - CLDR has no driving side (that comes from `wikidata`).
+- `territoryInfo` seeds the curated language policy dataset (`datasets/languages/`, see
+  `research/languages.md`): per territory, each language's `_populationPercent` and
+  `_officialStatus` (`official`, `de_facto_official`, `official_regional`, `official_minority`).
+  Its tags are CLDR's (`zh_Hant`, with underscores) and its regional languages are listed per
+  country, not per subdivision. `packbuild.languages seed` writes the candidate order; the dataset
+  is curated from it by hand, and placewise reads only the dataset.
 
 ## Archived inputs
 
@@ -342,5 +349,6 @@ Generated from `sources.lock.json` by `python -m packbuild.sources lock`; do not
 | `dates/zh-Hant/ca-gregorian.json` | 2026-12-15 | 19,424 | `c387c7751521d62e12d2e395dd1a79b051bdfd47627bb2bfaf7de7594edd1119` | yes |
 | `likely_subtags/likelySubtags.json` | 2026-12-15 | 222,356 | `95447c75a7e54f7f9900f696ca96881aa2f6fab26d3c1f897f5f3c2a21e876fb` | yes |
 | `measurement_data/measurementData.json` | 2026-12-15 | 920 | `63bb5907d0561f3026872a29f12098fb16021b6367ca70dbb5e3081e34cf879f` | yes |
+| `territory_info/territoryInfo.json` | 2026-12-15 | 187,760 | `c8aa7654c87de234118f14ada0e1466eb09467bed4048da7eab3e7e63ffe335d` | yes |
 | `week_data/weekData.json` | 2026-12-15 | 11,204 | `41f6cf7ae9b1123375f08a074e4a869406ea6b33a51ac51bd3d4b9f9581e1701` | yes |
 <!-- lock:end -->

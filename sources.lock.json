@@ -2895,6 +2895,19 @@
     },
     {
       "source": "cldr",
+      "download": "territory_info",
+      "file": "territory_info/territoryInfo.json",
+      "kind": "file",
+      "url": "https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-core/supplemental/territoryInfo.json",
+      "sha256": "c8aa7654c87de234118f14ada0e1466eb09467bed4048da7eab3e7e63ffe335d",
+      "size": 187760,
+      "retrieved": "2026-12-15",
+      "licence": "Unicode-3.0",
+      "archived": true,
+      "manual": true
+    },
+    {
+      "source": "cldr",
       "download": "week_data",
       "file": "week_data/weekData.json",
       "kind": "file",
