@@ -2939,7 +2939,7 @@
       "retrieved": null,
       "licence": "CC-BY-4.0",
       "archived": false,
-      "note": "Not archived yet: sdi.eea.europa.eu answered HTTP 503 all of 2026-12-15. Retry with python -m packbuild.sources fetch eea-natda, or download it in a browser and add it."
+      "note": "Not archived yet: sdi.eea.europa.eu answered HTTP 503 all of 2026-12-15 with its 'Temporary disruption to European Environment Agency online services' page, catalogue and share page included: an outage, not a browser check, so a plain HTTP fetch is all it needs. Retry with python -m packbuild.sources fetch eea-natda."
     },
     {
       "source": "gdw",
@@ -3480,7 +3480,12 @@
       "retrieved": null,
       "licence": "OGDL-Taiwan-1.0",
       "archived": false,
-      "note": "Manual download needed: www.tgos.tw answers scripted requests with HTTP 403 and maps.nlsc.gov.tw did not answer (2026-12-15). Download the file in a browser from data.gov.tw (datasets 7442, 7441, 7438), then python -m packbuild.sources add nlsc-taiwan-boundaries county <file>."
+      "fetch": {
+        "method": "browser",
+        "recipe": "tgos",
+        "page": "https://data.gov.tw/dataset/7442"
+      },
+      "note": "Manual download needed: www.tgos.tw answers HTTP 403 to the build machine's network, its home page included, and so does the headless browser following data.gov.tw's link (packbuild.browser, recipe tgos; 2026-12-15): the host refuses the network, not scripts. Download the file in a browser on a network TGOS serves, from data.gov.tw (datasets 7442, 7441, 7438), then python -m packbuild.sources add nlsc-taiwan-boundaries county <file>; or rerun python -m packbuild.sources fetch nlsc-taiwan-boundaries from there."
     },
     {
       "source": "nlsc-taiwan-boundaries",
@@ -3493,7 +3498,12 @@
       "retrieved": null,
       "licence": "OGDL-Taiwan-1.0",
       "archived": false,
-      "note": "Manual download needed: www.tgos.tw answers scripted requests with HTTP 403 and maps.nlsc.gov.tw did not answer (2026-12-15). Download the file in a browser from data.gov.tw (datasets 7442, 7441, 7438), then python -m packbuild.sources add nlsc-taiwan-boundaries town <file>."
+      "fetch": {
+        "method": "browser",
+        "recipe": "tgos",
+        "page": "https://data.gov.tw/dataset/7441"
+      },
+      "note": "Manual download needed: www.tgos.tw answers HTTP 403 to the build machine's network, its home page included, and so does the headless browser following data.gov.tw's link (packbuild.browser, recipe tgos; 2026-12-15): the host refuses the network, not scripts. Download the file in a browser on a network TGOS serves, from data.gov.tw (datasets 7442, 7441, 7438), then python -m packbuild.sources add nlsc-taiwan-boundaries town <file>; or rerun python -m packbuild.sources fetch nlsc-taiwan-boundaries from there."
     },
     {
       "source": "nlsc-taiwan-boundaries",
@@ -3506,7 +3516,12 @@
       "retrieved": null,
       "licence": "OGDL-Taiwan-1.0",
       "archived": false,
-      "note": "Manual download needed: www.tgos.tw answers scripted requests with HTTP 403 and maps.nlsc.gov.tw did not answer (2026-12-15). Download the file in a browser from data.gov.tw (datasets 7442, 7441, 7438), then python -m packbuild.sources add nlsc-taiwan-boundaries village <file>."
+      "fetch": {
+        "method": "browser",
+        "recipe": "tgos",
+        "page": "https://data.gov.tw/dataset/7438"
+      },
+      "note": "Manual download needed: www.tgos.tw answers HTTP 403 to the build machine's network, its home page included, and so does the headless browser following data.gov.tw's link (packbuild.browser, recipe tgos; 2026-12-15): the host refuses the network, not scripts. Download the file in a browser on a network TGOS serves, from data.gov.tw (datasets 7442, 7441, 7438), then python -m packbuild.sources add nlsc-taiwan-boundaries village <file>; or rerun python -m packbuild.sources fetch nlsc-taiwan-boundaries from there."
     },
     {
       "source": "nps-boundaries",
@@ -3756,7 +3771,11 @@
       "retrieved": null,
       "licence": "LicenseRef-StatCan-Open-Licence",
       "archived": false,
-      "note": "Manual download needed: www12.statcan.gc.ca answers scripts with a browser check (HTTP 403) and the Internet Archive has no snapshot. Download it in a browser, then: python -m packbuild.sources add statcan-boundaries-2021 cd <file>. Not read by the current build (--via service reads the map service)."
+      "fetch": {
+        "method": "browser",
+        "recipe": "statcan"
+      },
+      "note": "Manual download needed: www12.statcan.gc.ca answers scripts with a browser check (HTTP 403), the headless browser (packbuild.browser, recipe statcan) meets Cloudflare Turnstile's 'Verify you are human' box (2026-12-15), which it does not solve, and the Internet Archive has no snapshot. Download it in a browser, then: python -m packbuild.sources add statcan-boundaries-2021 cd <file>. Not read by the current build (--via service reads the map service)."
     },
     {
       "source": "statcan-boundaries-2021",
@@ -3769,8 +3788,12 @@
       "retrieved": "2026-12-15",
       "licence": "LicenseRef-StatCan-Open-Licence",
       "archived": true,
+      "fetch": {
+        "method": "browser",
+        "recipe": "statcan"
+      },
       "manual": true,
-      "note": "www12.statcan.gc.ca answers scripts with a browser check (HTTP 403), so this copy came from the Internet Archive's snapshot of the same URL (web.archive.org/web/20240705000312id_/https://www12.statcan.gc.ca/census-recensement/2021/geo/sip-pis/boundary-limites/files-fichiers/lcma000b21a_e.zip). Not yet compared with a browser download from StatCan. The build reads the service pages instead (--via service)."
+      "note": "www12.statcan.gc.ca answers scripts with a browser check (HTTP 403), so this copy came from the Internet Archive's snapshot of the same URL (web.archive.org/web/20240705000312id_/https://www12.statcan.gc.ca/census-recensement/2021/geo/sip-pis/boundary-limites/files-fichiers/lcma000b21a_e.zip). Not yet compared with StatCan's own copy: the headless browser (packbuild.browser, recipe statcan) met Cloudflare Turnstile's 'Verify you are human' box on 2026-12-15 and stops there by design. The build reads the service pages instead (--via service)."
     },
     {
       "source": "statcan-boundaries-2021",
@@ -3783,7 +3806,11 @@
       "retrieved": null,
       "licence": "LicenseRef-StatCan-Open-Licence",
       "archived": false,
-      "note": "Manual download needed: www12.statcan.gc.ca answers scripts with a browser check (HTTP 403) and the Internet Archive has no snapshot. Download it in a browser, then: python -m packbuild.sources add statcan-boundaries-2021 csd <file>. Not read by the current build (--via service reads the map service)."
+      "fetch": {
+        "method": "browser",
+        "recipe": "statcan"
+      },
+      "note": "Manual download needed: www12.statcan.gc.ca answers scripts with a browser check (HTTP 403), the headless browser (packbuild.browser, recipe statcan) meets Cloudflare Turnstile's 'Verify you are human' box (2026-12-15), which it does not solve, and the Internet Archive has no snapshot. Download it in a browser, then: python -m packbuild.sources add statcan-boundaries-2021 csd <file>. Not read by the current build (--via service reads the map service)."
     },
     {
       "source": "statcan-boundaries-2021",
@@ -3796,8 +3823,12 @@
       "retrieved": "2026-12-15",
       "licence": "LicenseRef-StatCan-Open-Licence",
       "archived": true,
+      "fetch": {
+        "method": "browser",
+        "recipe": "statcan"
+      },
       "manual": true,
-      "note": "www12.statcan.gc.ca answers scripts with a browser check (HTTP 403), so this copy came from the Internet Archive's snapshot of the same URL (web.archive.org/web/20251103224008id_/https://www12.statcan.gc.ca/census-recensement/2021/geo/sip-pis/boundary-limites/files-fichiers/lpr_000b21a_e.zip). Not yet compared with a browser download from StatCan. The build reads the service pages instead (--via service)."
+      "note": "www12.statcan.gc.ca answers scripts with a browser check (HTTP 403), so this copy came from the Internet Archive's snapshot of the same URL (web.archive.org/web/20251103224008id_/https://www12.statcan.gc.ca/census-recensement/2021/geo/sip-pis/boundary-limites/files-fichiers/lpr_000b21a_e.zip). Not yet compared with StatCan's own copy: the headless browser (packbuild.browser, recipe statcan) met Cloudflare Turnstile's 'Verify you are human' box on 2026-12-15 and stops there by design. The build reads the service pages instead (--via service)."
     },
     {
       "source": "statcan-boundaries-2021",
@@ -3902,7 +3933,11 @@
       "retrieved": null,
       "licence": "LicenseRef-StatCan-Open-Licence",
       "archived": false,
-      "note": "Manual download needed: www12.statcan.gc.ca answers scripts with a browser check (HTTP 403) and the Internet Archive has no snapshot. Download it in a browser, then: python -m packbuild.sources add statcan-fsa-2021 fsa <file>. Not read by the current build (--via service reads the map service)."
+      "fetch": {
+        "method": "browser",
+        "recipe": "statcan"
+      },
+      "note": "Manual download needed: www12.statcan.gc.ca answers scripts with a browser check (HTTP 403), the headless browser (packbuild.browser, recipe statcan) meets Cloudflare Turnstile's 'Verify you are human' box (2026-12-15), which it does not solve, and the Internet Archive has no snapshot. Download it in a browser, then: python -m packbuild.sources add statcan-fsa-2021 fsa <file>. Not read by the current build (--via service reads the map service)."
     },
     {
       "source": "statcan-fsa-2021",

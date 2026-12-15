@@ -22,6 +22,13 @@ Download URLs packbuild uses:
 Both www12 and www150.statcan.gc.ca answered scripts with HTTP 403 (browser check) on
 2026-12-15, so the catalogue page and reference guide were read from Internet Archive copies.
 
+The zips are fetched by packbuild's headless browser (`packbuild.browser`, recipe `statcan`, named
+by each lockfile entry), which opens the boundary files' download page before following a file's
+link. On 2026-12-15 www12 showed that browser Cloudflare Turnstile's "Verify you are human" box,
+on a challenge page saying "We are validating your web browser". That is a human check, and the
+recipe stops there by design, so the zips still need a person: download them in a browser and run
+`uv run python -m packbuild.sources add`.
+
 ## Terms
 
 Registry licence id: `LicenseRef-StatCan-Open-Licence`. Registry credit: "Adapted from
