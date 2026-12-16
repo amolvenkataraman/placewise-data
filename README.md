@@ -26,6 +26,22 @@ A country's colour is what a lookup answers there (de facto) for at least 90% of
 | Approximate | a city, but with known limits: the nearest point, Natural Earth state lines | 190 | 78.1% |
 | Region only | country and state or province; no city for most people | 38 | 9.3% |
 | No data | not measured, or nothing below the country | 20 | 0.0% |
+
+### Compared with a nearest-point library
+
+[![The same map for reverse_geocoder, modelled: every country at most yellow, no extras](coverage/map-library.svg)](coverage/map-library.svg)
+
+What `reverse_geocoder` and libraries like it (the nearest GeoNames point in a k-d tree) answer, modelled from the same report rather than measured: placewise's level capped at approximate, since the nearest point names the city, state and country, and no extras.
+
+| Level | placewise | Nearest-point library (modelled) |
+|---|---|---|
+| Most extras | 2 · 4.8% | none |
+| Some extras | none | none |
+| Accurate | none | none |
+| Mostly accurate | 7 · 7.9% | none |
+| Approximate | 190 · 78.1% | 199 · 90.7% |
+| Region only | 38 · 9.3% | 38 · 9.3% |
+| No data | 20 · 0.0% | 20 · 0.0% |
 <!-- map:end -->
 
 Release hosting for the data packs of [placewise](https://github.com/amolvenkataraman/placewise),
@@ -218,6 +234,7 @@ and `lock`. A new source also needs its `research/sources/<id>.md`, and a new li
 | `coverage/manual.csv` | The by-hand matrix: one row per ISO 3166-1 country x layer x admin level x language x worldview, with a status, the pack layers that cover it and notes |
 | `coverage/computed/osm-sa-study.json` and `.md` | The OpenStreetMap study (data#10): the same shares per country for the attribution-only sources, the publish-blocked ones and OpenStreetMap, apart and together, boundary agreement with national references, and candidate `-sa` rules. Written by placewise's `python -m packbuild.osm`; read with [`research/osm-sa-study.md`](research/osm-sa-study.md) |
 | `coverage/map.svg` | The map at the top of this README: each country coloured by what placewise answers there (no data, region only, approximate, mostly accurate from municipal boundaries, accurate, accurate with some extras, accurate with most extras; green stripes for the extras of a country below the greens) from the newest computed report. Written by placewise's `python -m packbuild.coverage map`, with the README's banner and map blocks |
+| `coverage/map-library.svg` | The same map for a nearest-point library (reverse_geocoder and the like), modelled from the same report: placewise's level capped at approximate, no extras. Shown under the main map with a table of both. Written with the map |
 | `coverage/map.md` | What the map leaves out: how each level is decided, the municipal list, the extras and what is available worldwide, admin depth, names in a local language, and a row per country with its extras. Written with the map |
 | `coverage/computed/ind-new-districts.json` | Per-district totals for India's 56 districts India Post's directory lacks: people and land (GHS-POP, inside OpenStreetMap's outlines, measured only), parents, PIN areas inside, cut and outside, the majority-rule error, gazette and Wikidata status. Written by `scripts/ind_new_districts/`; read with [`research/ind-new-districts-profile.md`](research/ind-new-districts-profile.md) |
 
@@ -287,11 +304,11 @@ the newest `coverage/computed/<data version>.json` (CalVer order) by placewise's
 placewise checkout beside this one:
 
 ```
-uv run python -m packbuild.coverage map            # rewrites coverage/map.svg, coverage/map.md and the README blocks
+uv run python -m packbuild.coverage map            # rewrites coverage/map.svg, coverage/map-library.svg, coverage/map.md and the README blocks
 uv run python -m packbuild.coverage map --check    # writes nothing; exit 1 if any is stale
 ```
 
-and commit `coverage/map.svg`, `coverage/map.md` and `README.md` together. The command needs no raw data and no
+and commit `coverage/map.svg`, `coverage/map-library.svg`, `coverage/map.md` and `README.md` together. The command needs no raw data and no
 dependency (plain `python3 -m packbuild.coverage map` works): it reads the country outline back
 from the current map. `--redraw` redraws the outline from Natural Earth's admin-0 countries (the
 locked bytes in `$PACKBUILD_ARCHIVE`), for a new Natural Earth version. The same inputs give the
