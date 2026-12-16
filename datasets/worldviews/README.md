@@ -19,7 +19,7 @@ contested ships until its record is approved.
 | `areas.json` | `ne:<NE_ID>` | Natural Earth's 99 disputed areas (the world pack's `worldviews` layer): holder, de facto admin-1, claimants, per-view country, admin-1, admin-2 |
 | `units.json` | `iso:XX`, `ne:XXX` | Admin-0 units of the world pack's `countries` layer that are not simply themselves in every view: pseudo-units (Siachen, Spratlys, Bir Tawil ...), units a view merges (Hong Kong and Macao under CN), whole-country view claims |
 | `subdivisions.json` | admin-1 ids | Admin-1 units a view moves on their own (Kinmen; the four oblasts of 0014; Crimea's admin-1 inside Russia's polygon), and `view_only`: the admin-1 units that exist only under a view (`iso:CN-HK`, `iso:RS-KM`, `iso:NP-P7` ...) |
-| `names.json` | pack ids | Names that differ by view, with the default label and search aliases |
+| `names.json` | pack ids | Names that differ by view, with the default label and search aliases; per view, names in other languages (`languages`: China under TW, 0051) |
 | `maritime.json` | slug | Disputed islands and sea areas: holder, claimants, per-view answer, and the Marine Regions EEZ v12 polygons (MRGID) of their waters |
 | `../names/overrides.json` | list | The default English label overrides over CLDR `en` (decision 0001), and the aliases never shown or searched (0054) |
 | `schema.json` | | The JSON Schema of all six files |
@@ -58,6 +58,9 @@ listed answer as de facto.
   Natural Earth's indeterminate codes (`B16`, `UUU`, `-99`, ...) and a row's own code fall back to
   de facto (0049).
 - A subdivision entry wins over its area's for the admin-1; the two must agree on the country.
+- `names.json` `views` holds each view's English name; `languages` the same view's names in other
+  languages, by canonical BCP-47 tag (`{"TW": {"zh-Hant": "中華人民共和國", ...}}`), each cited in the
+  entry's `sources`. A view in `languages` has its English name in `views`.
 
 ## Validation
 
