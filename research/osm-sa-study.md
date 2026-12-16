@@ -1,11 +1,88 @@
 # OpenStreetMap `-sa` packs: what OpenStreetMap adds, and a rule for shipping it (data#10)
 
-**For the maintainer to decide.** This study measures what OpenStreetMap (ODbL) would add over
+**Decided by the maintainer on 2026-12-16** (see [Decision](#decision), which records it; the
+study below is what it rests on). This study measures what OpenStreetMap (ODbL) would add over
 placewise's attribution-only sources in 28 countries, checks its boundaries against six national
 references, sets out how a share-alike pack meets the ODbL without touching the attribution-only
-packs, and proposes a threshold rule with three candidate settings. No `-sa` pack is built or
-released; `openstreetmap` is registered with `used_in: []`. The decision entry itself
-(`decisions/`) is the maintainer's to write.
+packs, and proposes a threshold rule with three candidate settings.
+
+## Decision
+
+The maintainer's decision of 2026-12-16 on this study's questions. It is recorded here rather than
+in the decision register (`../decisions/`), whose records are calls about contested places (names,
+a view's assignment of an area) pinned to the inputs they decide strings of; this is a sourcing and
+licensing policy for whole levels of 13 countries, as COD-AB's provenance sign-off of the same day
+was recorded in `sources/ocha-cod-ab.md`. Where a `-sa` pack meets a contested place, the register's
+records already govern the answer (below, "Worldviews").
+
+1. **Ship separate `-sa` packs, by the moderate rule** (question 1): OpenStreetMap at admin level L
+   in country C when no attribution-only source has or is planned to have L for C; OSM adds at least
+   50% of C's people and at least 250,000 people at L; and OSM agrees with a national reference for
+   at least 90% of people, or, with none, covers at least 90% of C's people at L itself.
+2. **Stand-in levels accepted** (question 2): where a country skips the mapped level, OSM's units of
+   the level that stands in count (Russia's federal cities' okrugs; China's municipalities, moot
+   while COD-AB's prefectures are China's admin 2).
+3. **Opt-in**, by one setting (`data.share_alike = true` in Python, the CLI, the Rust store and npm;
+   default off). Nothing is ODbL by default; a policy choice, not a legal requirement
+   (`licences/ODbL-1.0.md`, "Is opt-in legally required?").
+4. **India** (`ind-new-districts-profile.md`): the attribution-only `ind` pack keeps India Post's
+   districts, the 56 newer districts answering their parent (a documented gap); `ind-sa` carries
+   OpenStreetMap's whole current set of districts (never only the 56) and its tehsils.
+5. **Licence handling** per `licences/ODbL-1.0.md`, "How ODbL applies to placewise": OSM data never
+   shares a file with non-OSM data; each `-sa` pack carries the ODbL and "© OpenStreetMap
+   contributors" in its manifest, its index entry, `ATTRIBUTION.md` and the release notes; an answer
+   from a `-sa` pack names that source and licence in `Result.sources`; placewise's
+   docs/share-alike.md tells users their duties.
+6. **Worldviews**: answers from `-sa` packs go through the worldview tables like any other.
+
+**Applied** with COD-AB's CHN, CUB, MAR and TJK signed off the same day (the study's `attr+blocked`
+baseline), less Taiwan (NLSC's townships and villages, attribution-only, in `twn`; the study did not
+measure that pack), plus India's districts (point 4). `python -m packbuild.osm --rules-only`
+recomputes it into the JSON's `decision`; placewise's `packbuild/osm/sa.py` builds it. **13
+countries** (Cuba drops out: COD-AB answers its admin 2):
+
+| Country | Levels | Units | Pack |
+|---|---|---:|---|
+| China | admin 3: counties (OSM 6) | 2,820 | `chn-sa`, 10.6 MB |
+| India | admin 2: districts (5), admin 3: tehsils (6) | 782 + 6,434 | `ind-sa`, 13.1 MB |
+| Russia | admin 2: municipal districts and urban okrugs (6), the federal cities' okrugs (5) standing in | 2,326 | `rus-sa`, 8.3 MB |
+| Algeria | admin 2 + 3 | 550 + 1,537 | `dza-sa`, 2.4 MB |
+| Iran, Israel, Jordan, Albania | admin 2 + 3 | 478 + 1,131; 15 + 232; 51 + 89; 61 + 371 | `world-country-sa`, 3.4 MB |
+| Morocco | admin 3: communes (8) | 1,496 | `world-country-sa` |
+| Hong Kong, Macao, Kosovo, Nicaragua | admin 2 | 18, 8, 38, 153 | `world-country-sa` |
+
+37.9 MB in **5 release assets** (zstd schema 3 at 25 m, against the study's 69.5 MB of zlib at 10 m):
+the planner pools share-alike units only with each other, so the four large countries stand alone
+and the nine small ones share `world-country-sa`. With the 142 names packs and every other planned
+pack the release is **202 assets of 800** (197 without them).
+
+**Claims.** A unit OpenStreetMap tags `claimed_by` another country than the one placewise answers
+de facto there is left out: Russia's extract holds Crimea's Russian municipal units
+(`claimed_by=RU`) and Ukraine's ten raions (`claimed_by=UA`); only the former ship, and decision
+0014's tables keep them out of every view that reports Crimea in Ukraine. No other shipped country
+has such a unit.
+
+**Coverage** (`packbuild.coverage`, the 2026.12 packs as planned: world, usa, can, ind, the 22
+COD-AB and admin 2 packs; then the same with the five `-sa` packs). Of the world's people, an admin 2
+unit answers for **94.5% without and 98.5% with** them (land 79.7% and 95.0%); an admin 3 unit
+for 0.8% and **37.9%** (land 7.2% and 19.5%). OpenStreetMap's `name` counts as `und`.
+
+**Golden corpus** (1,326,979 queries over the COD-AB golden pack set, placewise's
+`tools.golden`). With the `-sa` packs in the folder and the setting off, the corpus is
+byte-identical to placewise master's (0 differences). Opted in, 129,141 queries differ, each in
+one of these ways and no other:
+
+- `sources.licence = "ODbL-1.0"`: 128,694 (every answer that used a `-sa` pack).
+- A new admin 2 where there was none: 58,488. Russia has 82% of them, then Algeria, Iran,
+  Nicaragua, Jordan, Israel, Albania, Kosovo, Hong Kong and Macao.
+- India's admin 2 from `ind-sa` replacing `ind`'s: 38,352, about 37% of them with another name
+  (the newer districts, and OpenStreetMap's own outlines). `ind-sa` units carry no LGD code or
+  state code.
+- A new admin 3: 79,369 (India 41%, China 26%, Algeria, Iran, Morocco, Jordan, Israel, Albania).
+- Search (`find`, `suggest`): -sa units enter about 1,100 queries' results.
+
+No country, admin 1, label or disputed answer changes.
+
 
 ## Summary
 
@@ -46,7 +123,7 @@ numbers are in [`coverage/computed/osm-sa-study.json`](../coverage/computed/osm-
 
 **Data, proportionately.** No planet file and no history: 30 country extracts (OpenStreetMap
 France's daily cuts, Geofabrik's where OpenStreetMap France has none; the US as its four census
-regions), 48.5 GB in the archive, registered as source `openstreetmap` (ODbL 1.0, measured only,
+regions), 48.5 GB in the archive, registered as source `openstreetmap` (ODbL 1.0, measured only at the time,
 `used_in: []`), locked in `sources.lock.json` and described in
 [`sources/openstreetmap.md`](sources/openstreetmap.md). Each extract is cut to its administrative
 relations (admin_level 4-9) and `place=*` nodes with what they reference (China: 1.8 GB to 74 MB).
