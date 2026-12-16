@@ -1,0 +1,197 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0051"
+title = "Whole countries a view gives to another (mainland China under TW, Barbados under AR)"
+heading = "Whole countries a view gives to another country"
+status = "proposed"
+proposed = "2026-12-15"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn { "0002" "0003" }
+inputs {
+  new {
+    source = "naturalearth"
+    download = "countries"
+    file = "countries/ne_10m_admin_0_countries.zip"
+    sha256 = "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6"
+  }
+}
+datasets {
+}
+
+// ----- index -----
+
+group = "Rules"
+summary {
+  title = "Whole-country view claims"
+  defaultAnswer = "Each country is itself; a view's claim on a whole country is not flagged"
+  differences = "TW: mainland China answers Taiwan (Natural Earth, kept); AR: Barbados corrected from Uruguay to Barbados"
+  questions = "Keep mainland China as Taiwan under TW (proposed), or China?"
+}
+closerLook {
+  order = 10
+  title = "Mainland China under TW"
+  why = "Natural Earth's TW column puts all of mainland China in Taiwan; kept, unflagged. Is that the TW view the maintainer wants?"
+}
+
+// ----- where the Sandbox looks -----
+
+focus { lat = 39.9042; lon = 116.4074; zoom = 3 }
+points {
+  new { name = "Beijing"; lat = 39.9042; lon = 116.4074 }
+  new { name = "Bridgetown, Barbados"; lat = 13.0975; lon = -59.6167 }
+}
+
+// ----- the question -----
+
+question = #"""
+  Natural Earth's countries layer gives two whole countries, outside any disputed area, to
+  another country under one view: mainland China to Taiwan under TW, and Barbados to Uruguay under
+  AR. What do they answer?
+  """#
+
+places {
+  new Places.Country { code = "CN"; name = "China" }
+  new Places.Country { code = "BB"; name = "Barbados" }
+}
+
+placesNote = "- `iso:CN` (mainland China) and `iso:BB` (Barbados). No quick-link of their own."
+
+currentBehaviour = #"""
+  Under TW, a point in Beijing answers "Taiwan", `disputed` not set (a claim on a whole country is no
+  disputed area: `docs/worldviews.md`). Under AR, a point in Bridgetown answers "Uruguay".
+  """#
+
+options {
+  new {
+    heading = "Mainland China under TW"
+    number = "1"
+    title = "Keep Natural Earth: Taiwan, not flagged"
+    colon = false
+    text = #"""
+      (proposed): the ROC's constitution still names the mainland as part of the state, and the TW
+      view is only applied when a caller asks for it.
+      """#
+  }
+  new {
+    number = "2"
+    title = "China"
+    text = #"""
+      the ROC government has governed only the "free area" since the 1991 Additional Articles and
+      does not contest the PRC's control on the ground; a view would then change nothing for the
+      mainland.
+      """#
+  }
+  new {
+    heading = "Barbados under AR"
+    number = "3"
+    title = "Correct to Barbados"
+    colon = false
+    text = "(proposed): no government claims Barbados; `URY` in the AR column is a data error."
+  }
+}
+
+sources {
+  new {
+    text = #"""
+      Natural Earth 1:10m countries, archived (SHA-256 in the inputs): `CHN` has `ADM0_A3_TW` "TWN";
+      `BRB` has `ADM0_A3_AR` "URY"; no other country differs under a view outside the disputed
+      areas, Taiwan's, Israel's ([0019](0019-west-bank-east-jerusalem-gaza.pkl)) and the units of
+      `datasets/worldviews/units.json`.
+      """#
+    urls {}
+    quotes { "TWN" "URY" }
+  }
+  new {
+    text = #"""
+      Office of the President of the Republic of China (Taiwan), *Additional Articles of the
+      Constitution of the Republic of China*, https://english.president.gov.tw/Page/93 (retrieved
+      2026-12-15): the articles apply to the "free area" of the Republic of China and provide for
+      relations between its people and those of the mainland area.
+      """#
+    urls { "https://english.president.gov.tw/Page/93" }
+    retrieved = "2026-12-15"
+    quotes { "free area" }
+  }
+}
+
+rule = #"""
+  A view's claim on a whole country answers as Natural Earth's column gives it, and is not flagged
+  (no Natural Earth disputed area covers it; [0003](0003-disputed-flag.pkl) flags areas). A column
+  value no government's position explains (no claim exists) is a data error and is corrected to
+  the country itself, recorded with Natural Earth's code (`ne`).
+  """#
+
+rationale = #"""
+  Natural Earth's TW column is a reading of the ROC's formal constitutional claim; whether a TW view
+  should show it is a political question this register leaves to the maintainer, and option 1
+  changes nothing from today. No state claims Barbados, and Argentina's view has no reason to place
+  it in Uruguay: the code is an error, like `PGA`'s "Wake Island" ([0032](0032-south-china-sea-islands.pkl)).
+  """#
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = "China; Barbados"
+    country = "China / Barbados"
+    disputed = "not set"
+  }
+  ["TW"] {
+    label = "Mainland China: Taiwan (not flagged)"
+    country = "Taiwan"
+    admin1 = "none"
+    disputed = "not set"
+  }
+  ["AR"] {
+    label = "Barbados: Barbados (corrected)"
+    country = "Barbados"
+    disputed = "not set"
+  }
+}
+
+perView {
+  new {
+    rows {
+      new {
+        view = "`de_facto`"
+        views { "de_facto" }
+        country = "China / Barbados"
+        admin1 = "as the polygon"
+        name = "China / Barbados"
+        disputed = "not set"
+      }
+      new {
+        view = "`TW`, mainland China"
+        views { "TW" }
+        country = "Taiwan"
+        admin1 = "none"
+        name = "as `de_facto`"
+        disputed = "not set"
+      }
+      new {
+        view = "`AR`, Barbados"
+        views { "AR" }
+        country = "Barbados (corrected from Uruguay)"
+        admin1 = "as the polygon"
+        name = "as `de_facto`"
+        disputed = "not set"
+      }
+    }
+  }
+}
+perViewNote = "Views not listed answer as `de_facto`."
+
+openQuestions {
+  #"""
+    Mainland China under TW: Taiwan, unflagged (proposed, as today), or China? The answer only
+    matters to callers who ask for the TW view.
+    """#
+  "Barbados under AR: approve the correction?"
+}

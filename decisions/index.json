@@ -8884,6 +8884,1105 @@
         }
       ],
       "markdown": "# 0048: Local languages of disputed areas, and the views that change them\n\n## Question\n\nWhich local-use list does each Natural Earth disputed area get (`world.json` `areas`), and when\ndoes a worldview change it?\n\n## Places affected\n\nEvery `area:<name>` of the world pack's `worldviews` layer and every Natural Earth admin-0 unit\nwithout an ISO code (`ne:SOL`, `ne:CYN`, `ne:KAS`, `ne:PGA`, `ne:SCR`, `ne:BRT` ...): 116 entries,\neach naming its `holder` (the de facto answer of [0043](0043-default-assignment-of-disputed-areas.pkl)\nand the place's own entry) and, where one covers it, its `decision`. Quick-links: every group.\n\n## Current behaviour\n\nEnglish only; no area has a language of its own, so an area would inherit its country's list by\naccident (Crimea would get Russia's, Arunachal Pradesh India's, Northern Cyprus none).\n\n## Options considered\n\n1. **The holder's country list**: inherits by accident, the thing the locked decisions forbid, and\n   is wrong where the people use another language than the holder's state (Transnistria,\n   Abkhazia, Northern Cyprus, East Jerusalem).\n2. **The claimant's language under every view that gives the claimant the area**: turns the\n   language of a place into a statement on sovereignty, and changes names for readers of views\n   (GB, US ...) whose governments name nothing.\n3. **The people's own list, with the de facto holder recorded; a view changes it only where the claimant's own government names the place in a language the people there do not use** (proposed). Views keyed by the claimant's own Natural Earth view: China's names for Arunachal\n   Pradesh (`CN`), India's for Aksai Chin and the Shaksgam Valley (`IN`), Japan's for the Kurils and\n   Dokdo (`JP`), Argentina's for the Falklands (`AR`), Ukraine's for Crimea (`UA`), Russia's for the\n   areas occupied since 2022 (`RU`), Nepal's for Kalapani (`NP`), Pakistan's for Junagadh and\n   Siachen (`PK`), Morocco's for Ceuta, Melilla and the plazas (`MA`), Spain's for Gibraltar\n   (`ES`), Portugal's for Olivenza (`PT`), the claimants' for the South China Sea islands (`CN`,\n   `VN`, `TW`).\n\n## Sources\n\n- Natural Earth 1:10m breakaway and disputed areas (source `natural-earth-areas`): each area's\n  administrator and claimants (`NOTE_BRK`).\n- The decision register's entries per area ([0004](0004-taiwan.pkl), [0007](0007-jammu-and-kashmir.pkl)-[0032](0032-south-china-sea-islands.pkl), [0043](0043-default-assignment-of-disputed-areas.pkl)).\n- CLDR 49 territoryInfo for the holders' and claimants' languages; the `notes` of each entry.\n\n## Rule chosen\n\n[0044](0044-local-languages-rule.pkl) rules 2 and 6, with option 3.\n\n## Rationale\n\nA reader of the de facto view in Simferopol sees the names the people there use; a reader who\nchose Ukraine's view sees Ukraine's official names first, which is what choosing a government's\nview asks for. Views of governments that name nothing keep the people's list. Recording the holder\nbeside the list ties each entry to the assignment the register already approved.\n\n## Per-view answers\n\n| View | Country | Admin-1 | Name shown | `disputed` |\n|---|---|---|---|---|\n| `de_facto` | as [0043](0043-default-assignment-of-disputed-areas.pkl) | as today | the first name in the area's list | set |\n| `CN` | as each entry | as each entry | Arunachal Pradesh, Senkaku, Paracel, Spratly: the zh-Hans name first | set |\n| `IN` | as each entry | as each entry | Aksai Chin, Shaksgam: en, hi; Azad Kashmir, Gilgit-Baltistan: en, hi, ur | set |\n| `JP` | as each entry | as each entry | Kurils, Dokdo: the Japanese name first | set |\n| `UA` | Ukraine | Crimea | Crimea: uk, crh, ru | set |\n| `RU` | Russia | as [0014](0014-crimea.pkl) | occupied Donetsk and Luhansk: ru, uk | set |\n| `AR` | Argentina | Tierra del Fuego | Falklands, South Georgia, South Sandwich: the Spanish name first | set |\n| `VN` | as [0032](0032-south-china-sea-islands.pkl) | as 0032 | Paracel, Spratly: vi | set |\n| `TW` | as each entry | as each entry | Senkaku, Paracel, Spratly, Scarborough: zh-Hant-TW | set |\n\n## Open questions\n\n- The areas of Donetsk and Luhansk occupied since 2022: Ukrainian first de facto (proposed, as the\n  holder under 0043's fragile-dispute rule) even though Russian is the language most residents\n  speak?\n- Natural Earth draws two areas named \"W. Sahara\" (west and east of the berm) under one id; the\n  entry gives Morocco's list to both until placewise-data#8 gives stable ids. The east of the berm\n  uses Arabic and Spanish.\n- Northern Cyprus: Turkish only (proposed), or Turkish and Greek (the pre-1974 names)?\n"
+    },
+    {
+      "id": "0049",
+      "title": "The other Natural Earth disputed areas (no entry of their own)",
+      "heading": "The Natural Earth disputed areas no other entry covers, and Natural Earth's indeterminate codes",
+      "status": "proposed",
+      "recorded_status": "proposed",
+      "file": "decisions/0049-other-disputed-areas.pkl",
+      "sandbox": "http://127.0.0.1:8771/#decision=0049",
+      "group": "Rules",
+      "summary": {
+        "title": "The other disputed areas",
+        "differences": "MA: Ceuta, Melilla and the plazas Morocco; PT: Olivenza Portugal; SA: Tiran and Sanafir Saudi Arabia; 16 views: Abu Musa UAE; CN, RU: Guantánamo Cuba; US: Bajo Nuevo, Serranilla United States; AR: Southern Patagonian Ice Field Argentina",
+        "questions": "Natural Earth is out of date on Hans Island (split 2022), Artsakh (dissolved 2023-24), the Chagos (2025 treaty) and Tiran and Sanafir; flag leases and overlays?",
+        "default": "Natural Earth's answers, flagged (0003); indeterminate codes fall back to de facto; pseudo-units answered by who holds the ground (Guantánamo: United States; Bajo Nuevo, Serranilla: Colombia; Brazilian Island: Brazil; Baikonur: Kazakhstan; Southern Patagonian Ice Field: no country)"
+      },
+      "closer_look": {
+        "order": 9,
+        "title": "The other disputed areas",
+        "why": "46 areas no entry covered: Natural Earth's data is stale on Hans Island, Artsakh, the Chagos and Tiran and Sanafir; Southern Patagonian Ice Field answers **no country** on land"
+      },
+      "focus": {
+        "lat": 19.9,
+        "lon": -75.15,
+        "zoom": 3
+      },
+      "points": [
+        {
+          "name": "Guantánamo Bay Naval Base",
+          "lat": 19.9,
+          "lon": -75.15
+        },
+        {
+          "name": "Brazilian Island",
+          "lat": -30.187,
+          "lon": -57.613
+        },
+        {
+          "name": "Southern Patagonian Ice Field",
+          "lat": -49.3,
+          "lon": -73.2
+        },
+        {
+          "name": "Bajo Nuevo Bank",
+          "lat": 15.87,
+          "lon": -78.64
+        },
+        {
+          "name": "Serranilla Bank",
+          "lat": 15.83,
+          "lon": -79.85
+        },
+        {
+          "name": "Baikonur",
+          "lat": 45.62,
+          "lon": 63.31
+        },
+        {
+          "name": "Nagorno-Karabakh (Stepanakert)",
+          "lat": 39.82,
+          "lon": 46.75
+        },
+        {
+          "name": "Hans Island",
+          "lat": 80.827,
+          "lon": -66.459
+        },
+        {
+          "name": "Diego Garcia",
+          "lat": -7.31,
+          "lon": 72.41
+        },
+        {
+          "name": "Tiran Island",
+          "lat": 27.94,
+          "lon": 34.56
+        },
+        {
+          "name": "Ceuta",
+          "lat": 35.889,
+          "lon": -5.32
+        },
+        {
+          "name": "Abu Musa",
+          "lat": 25.87,
+          "lon": 55.03
+        }
+      ],
+      "views": [
+        "de_facto",
+        "MA",
+        "CN",
+        "US",
+        "AR"
+      ],
+      "label": "Natural Earth's holder, flagged; Guantánamo: United States; Bajo Nuevo, Serranilla: Colombia; Southern Patagonian Ice Field: no country",
+      "view_labels": {
+        "MA": "Ceuta, Melilla, the plazas: Morocco (no admin-1)",
+        "CN": "Guantánamo: Cuba (no admin-1)",
+        "US": "Bajo Nuevo Bank, Serranilla Bank: United States",
+        "AR": "Southern Patagonian Ice Field: Argentina (no admin-1)"
+      },
+      "answers": {
+        "de_facto": {
+          "label": "Natural Earth's holder, flagged; Guantánamo: United States; Bajo Nuevo, Serranilla: Colombia; Southern Patagonian Ice Field: no country",
+          "country": null,
+          "admin1": null,
+          "name": null,
+          "disputed": null
+        },
+        "MA": {
+          "label": "Ceuta, Melilla, the plazas: Morocco (no admin-1)",
+          "country": "Morocco",
+          "admin1": "none",
+          "name": null,
+          "disputed": "set"
+        },
+        "CN": {
+          "label": "Guantánamo: Cuba (no admin-1)",
+          "country": "Cuba",
+          "admin1": "none",
+          "name": null,
+          "disputed": "set"
+        },
+        "US": {
+          "label": "Bajo Nuevo Bank, Serranilla Bank: United States",
+          "country": "United States",
+          "admin1": "none",
+          "name": null,
+          "disputed": "set"
+        },
+        "AR": {
+          "label": "Southern Patagonian Ice Field: Argentina (no admin-1)",
+          "country": "Argentina",
+          "admin1": "none",
+          "name": null,
+          "disputed": "set"
+        }
+      },
+      "places": [
+        {
+          "id": "*",
+          "kind": "everywhere",
+          "name": "Every place the rule covers"
+        },
+        {
+          "id": "ne:USG",
+          "kind": "ne_unit",
+          "name": "Guantanamo Bay Naval Base"
+        },
+        {
+          "id": "ne:BRI",
+          "kind": "ne_unit",
+          "name": "Brazilian Island"
+        },
+        {
+          "id": "ne:KAB",
+          "kind": "ne_unit",
+          "name": "Baikonur"
+        },
+        {
+          "id": "ne:SPI",
+          "kind": "ne_unit",
+          "name": "Southern Patagonian Ice Field"
+        },
+        {
+          "id": "ne:BJN",
+          "kind": "ne_unit",
+          "name": "Bajo Nuevo Bank"
+        },
+        {
+          "id": "ne:SER",
+          "kind": "ne_unit",
+          "name": "Serranilla Bank"
+        },
+        {
+          "id": "area:Artsakh",
+          "kind": "disputed_area",
+          "name": "Artsakh"
+        },
+        {
+          "id": "area:Hans Island",
+          "kind": "disputed_area",
+          "name": "Hans Island"
+        },
+        {
+          "id": "area:Br. Indian Ocean Ter.",
+          "kind": "disputed_area",
+          "name": "Br. Indian Ocean Ter."
+        },
+        {
+          "id": "area:Diego Garcia NSF",
+          "kind": "disputed_area",
+          "name": "Diego Garcia NSF"
+        },
+        {
+          "id": "area:Tiran and Sanafir Is.",
+          "kind": "disputed_area",
+          "name": "Tiran and Sanafir Is."
+        },
+        {
+          "id": "area:Ceuta",
+          "kind": "disputed_area",
+          "name": "Ceuta"
+        },
+        {
+          "id": "area:Melilla",
+          "kind": "disputed_area",
+          "name": "Melilla"
+        },
+        {
+          "id": "area:Olivenza",
+          "kind": "disputed_area",
+          "name": "Olivenza"
+        },
+        {
+          "id": "area:Abu Musa I.",
+          "kind": "disputed_area",
+          "name": "Abu Musa I."
+        }
+      ],
+      "proposed": "2026-12-15",
+      "approval": null,
+      "expiry": {
+        "expired": false,
+        "reasons": []
+      },
+      "depends_on": [
+        "0001",
+        "0002",
+        "0003",
+        "0043"
+      ],
+      "supersedes": [],
+      "superseded_by": null,
+      "dependencies": [
+        {
+          "kind": "input",
+          "key": "input naturalearth/disputed_areas/ne_10m_admin_0_disputed_areas.zip",
+          "ref": "naturalearth/disputed_areas/ne_10m_admin_0_disputed_areas.zip",
+          "pinned": "a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438",
+          "current": "a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438",
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        },
+        {
+          "kind": "input",
+          "key": "input naturalearth/countries/ne_10m_admin_0_countries.zip",
+          "ref": "naturalearth/countries/ne_10m_admin_0_countries.zip",
+          "pinned": "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6",
+          "current": "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6",
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        },
+        {
+          "kind": "decision",
+          "key": "decision 0001",
+          "ref": "0001",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        },
+        {
+          "kind": "decision",
+          "key": "decision 0002",
+          "ref": "0002",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        },
+        {
+          "kind": "decision",
+          "key": "decision 0003",
+          "ref": "0003",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        },
+        {
+          "kind": "decision",
+          "key": "decision 0043",
+          "ref": "0043",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        }
+      ],
+      "sources": [
+        {
+          "urls": [],
+          "retrieved": null,
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://www.icj-cij.org/case/124"
+          ],
+          "retrieved": "2026-12-15",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://www.canada.ca/en/global-affairs/news/2022/06/canada-and-the-kingdom-of-denmark-together-with-greenland-reach-historic-agreement-on-long-standing-boundary-disputes.html"
+          ],
+          "retrieved": "2026-12-15",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://www.gov.uk/government/publications/ukmauritius-agreement-concerning-the-chagos-archipelago-including-diego-garcia-cs-mauritius-no12025"
+          ],
+          "retrieved": "2026-12-15",
+          "sha256": null,
+          "archived": null
+        }
+      ],
+      "markdown": "# 0049: The Natural Earth disputed areas no other entry covers, and Natural Earth's indeterminate codes\n\n## Question\n\nNatural Earth draws 99 disputed areas; the other entries cover 53 of them. What do the remaining\n46 answer by default and per view, what does a Natural Earth view code that names no country\n(`B16`, `UUU`, `-99` ...) answer, and how are the six disputed pseudo-units without an entry\nanswered?\n\n## Places affected\n\n- `*`: every area of `datasets/worldviews/areas.json` whose `decision` is 0049, 46 in all: the\n  Spanish towns and islands Morocco claims (Ceuta, Melilla, the Peñón de Vélez de la Gomera, the\n  Peñón de Alhucemas, the Chafarinas, Perejil), Olivenza, Gibraltar, Guantánamo, Brazilian Island,\n  the Corner of Artigas, Baikonur, the Southern Patagonian Ice Field, Bajo Nuevo and Serranilla,\n  Artsakh, Hans Island, the British Indian Ocean Territory and Diego Garcia, the French Scattered\n  Islands, Mayotte, Tiran and Sanafir, Abu Musa, the Korean DMZ and Northern Limit Line islands,\n  and the small border and island disputes Natural Earth draws (Dragonja, Vukovar and Šarengrad\n  islands, Lawa and Courantyne headwaters, Belize, Sapodilla Cayes, Rockall, Swains, Navassa,\n  Wake, Bird Island, Mbane, Matthew and Hunter, Doumeira, North Borneo).\n- The six pseudo-units of the countries layer with a disputed area and no entry: `ne:USG`,\n  `ne:BRI`, `ne:KAB`, `ne:SPI`, `ne:BJN`, `ne:SER` (`datasets/worldviews/units.json`).\n- Quick-links: none of their own (Americas and oddities for Guantánamo and the banks).\n\n## Current behaviour\n\n- Each area answers Natural Earth's `ADM0_A3_XX` for the view, and `disputed` is set (except where\n  India holds the area, `UNFLAGGED_HOLDERS`, retired by 0003).\n- A view code Natural Earth uses for \"indeterminate\" (`B13`, `B16`, `B17`, `B21`, `B38`, `B45`,\n  `B74`, `B88`, `B92`, `UUU`, `KOD`, `PFA`, `C02`, `C03`, `DEN`, `-99`) is no unit of the countries\n  layer, so the engine skips the view and answers de facto (`docs/worldviews.md`).\n- Pseudo-units answer as themselves: country \"Guantanamo Bay Naval Base\", \"Brazilian Island\",\n  \"Baikonur\", \"Southern Patagonian Ice Field\", \"Bajo Nuevo Bank\", \"Serranilla Bank\".\n\n## Options considered\n\n1. **Natural Earth's answers, indeterminate codes falling back to de facto, pseudo-units answered by who holds the ground** (proposed): what the engine does today for the views, with 0043's rule for the units.\n2. **As option 1, but no country for every pseudo-unit**: honest where the claims cannot be ordered, but wrong where one state plainly holds the ground (Guantánamo, Baikonur).\n3. **Correct Natural Earth where it is out of date**: split Hans Island, drop Artsakh, move the Chagos and Tiran and Sanafir. Needs geometry\n   and sources not in the lockfile; proposed as open questions instead.\n\n## Sources\n\n- Natural Earth 1:10m disputed areas and countries, archived (SHA-256 in the inputs): per area\n  `TYPE`, `NOTE_BRK` and the 31 `ADM0_A3_XX` columns, as `datasets/worldviews/areas.json` records\n  them (`ne_type`, `ne_note`); e.g. Guantanamo \"Leased to U.S.A. by Cuba; Claimed by Cuba\", `CUB`\n  under CN and RU; Bajo Nuevo \"Claimed by Colombia, Jamaica, Nicaragua and the United States\",\n  `COL` in 30 views, `USA` under US; Southern Patagonian Ice Field \"Claimed by Chile and\n  Argentina; under survey\", `ARG` under AR and `-99` elsewhere.\n- International Court of Justice, *Territorial and Maritime Dispute (Nicaragua v. Colombia)*,\n  judgment of 19 November 2012, case page https://www.icj-cij.org/case/124 (retrieved\n  2026-12-15): \"The Court concluded that Colombia, and not Nicaragua, had sovereignty over the\n  islands at Alburquerque, Bajo Nuevo\", East-Southeast Cays, Quitasueño, Roncador, Serrana and\n  Serranilla.\n- Global Affairs Canada, *Canada and the Kingdom of Denmark, together with Greenland, reach\n  historic agreement on long-standing boundary disputes* (14 June 2022),\n  https://www.canada.ca/en/global-affairs/news/2022/06/canada-and-the-kingdom-of-denmark-together-with-greenland-reach-historic-agreement-on-long-standing-boundary-disputes.html\n  (retrieved 2026-12-15): the agreement divides Tartupaluk / Hans Island by a land boundary.\n- UK Government, *UK/Mauritius: Agreement concerning the Chagos Archipelago including Diego\n  Garcia* (CS Mauritius No.1/2025, signed 22 May 2025),\n  https://www.gov.uk/government/publications/ukmauritius-agreement-concerning-the-chagos-archipelago-including-diego-garcia-cs-mauritius-no12025\n  (retrieved 2026-12-15). No source found shows it in force; reports of April 2026 say the\n  ratification bill had run out of time in the House of Lords.\n\n## Rule chosen\n\n1. An area no other entry covers answers Natural Earth: de facto its `ADM0_A3`, and under each\n   view its `ADM0_A3_XX`, flagged as [0003](0003-disputed-flag.pkl) says, with no admin-1 under a\n   view that gives another country ([0002](0002-views-and-admin1-under-a-view.pkl)).\n2. A Natural Earth view code that is no unit of the countries layer (its \"indeterminate\" codes)\n   or that is the row's own code answers as de facto: Natural Earth gives no answer for the view.\n3. A pseudo-unit of the countries layer (a Natural Earth unit for a disputed place, not a state)\n   answers the state that holds the ground under\n   [0043](0043-default-assignment-of-disputed-areas.pkl); no country where nobody holds it or the\n   claims cannot be ordered; its views as Natural Earth gives them.\n4. Where Natural Earth is out of date, the area keeps its answer until a licensed source draws the\n   change; the entry says so in `notes`, and the open questions below list them.\n5. Areas take English names by [0001](0001-default-english-labels.pkl) rule 4: Natural Earth's\n   abbreviations written out, and a self-proclaimed state's name replaced by the geographic one\n   (\"Artsakh\" → \"Nagorno-Karabakh\").\n\n## Rationale\n\nNatural Earth's per-view columns are the only licensed, systematic record of the 31 governments'\npositions; where a column says nothing usable the honest answer is the de facto one, which is\nwhat the engine already does. The pseudo-units are drawn as countries only because Natural Earth\nneeds a code for the polygon; answering \"Bajo Nuevo Bank\" as a country is wrong under every view.\n0043's rule decides them: the United States has held Guantánamo since 1903 under a lease whose\nvalidity Cuba contests (stable control); Kazakhstan's sovereignty over Baikonur is not in dispute\nat all, only leased to Russia; Brazil administers Brazilian Island; the ICJ found Bajo Nuevo and\nSerranilla Colombian in 2012, which every Natural Earth view but the US one follows. The\nSouthern Patagonian Ice Field's boundary section is undemarcated under the 1998 agreement, so no\nstate holds a line there and no country is answered, as for the Spratlys.\n\n## Per-view answers\n\n| View | Country | Admin-1 | Name shown | `disputed` |\n|---|---|---|---|---|\n| `de_facto` | Natural Earth's `ADM0_A3`; the pseudo-units as rule 3 | as the polygon | 0001 rule 4 | set |\n| `MA` | Morocco: Ceuta, Melilla, Vélez, Alhucemas, Chafarinas, Perejil | none | as `de_facto` | set |\n| `PT` | Portugal: Olivenza | none | as `de_facto` | set |\n| `SA` | Saudi Arabia: Tiran and Sanafir | none | as `de_facto` | set |\n| `CN`, `RU` | Cuba: Guantánamo | none | as `de_facto` | set |\n| `US` | United States: Bajo Nuevo, Serranilla; United Arab Emirates: Abu Musa | none | as `de_facto` | set |\n| `AR` | Argentina: Southern Patagonian Ice Field | none | as `de_facto` | set |\n\nAbu Musa answers the United Arab Emirates under 16 views (BD GR ID IL IT JP KO MA NL PL PS PT SE\nTR US VN). Every view of every area is in `datasets/worldviews/areas.json`.\n\n## Open questions\n\n- Hans Island: divided between Canada and Greenland since the 2022 agreement, Natural Earth draws\n  all of it as Greenland's, disputed. Keep it (flagged) until a source draws the line, or stop\n  flagging it now?\n- Artsakh / Nagorno-Karabakh: the self-proclaimed republic dissolved after Azerbaijan took\n  control in 2023. Keep the area flagged (Natural Earth still draws it), or stop flagging it?\n- The Chagos (British Indian Ocean Territory, Diego Garcia): the UK-Mauritius treaty of 22 May\n  2025 is not in force. Keep the British Indian Ocean Territory as holder until it is (proposed)?\n- Tiran and Sanafir: Egypt approved their transfer to Saudi Arabia in 2017; Natural Earth still\n  draws them as Egyptian. Keep Egypt until the handover is documented (proposed)?\n- Leases and overlays (Baikonur, Guantánamo, Diego Garcia, the Korean DMZ and Northern Limit Line\n  islands, the UNDOF zone) are flagged because 0003 flags every Natural Earth area. Should rows\n  with no sovereignty claim (Baikonur, the DMZ) be exempt?\n- The Southern Patagonian Ice Field answers no country on land (as the Spratlys and Bir Tawil).\n  Acceptable, or answer the side of the 1998 line each point lies on (needs a source)?\n"
+    },
+    {
+      "id": "0050",
+      "title": "Doklam and Bhutan's other areas China claims",
+      "heading": "Doklam (the Chumbi salient) and Bhutan's northwest valleys",
+      "status": "proposed",
+      "recorded_status": "proposed",
+      "file": "decisions/0050-bhutan-doklam.pkl",
+      "sandbox": "http://127.0.0.1:8771/#decision=0050",
+      "group": "South Asia",
+      "summary": {
+        "title": "Doklam and Bhutan's northwest valleys",
+        "differences": "CN: China / Tibet; TW: Taiwan, no admin-1",
+        "questions": "CN-view admin-1 Tibet (proposed) or none?",
+        "default": "Bhutan, admin-1 as the polygon (Haa, Paro ...); flag (0003)"
+      },
+      "closer_look": null,
+      "focus": {
+        "lat": 27.3,
+        "lon": 89.0,
+        "zoom": 8
+      },
+      "points": [
+        {
+          "name": "Doklam plateau (Chumbi salient)",
+          "lat": 27.3,
+          "lon": 88.93
+        },
+        {
+          "name": "Bhutan's northwest valleys",
+          "lat": 27.75,
+          "lon": 89.25
+        }
+      ],
+      "views": [
+        "de_facto",
+        "CN",
+        "TW"
+      ],
+      "label": "Bhutan / the polygon's district",
+      "view_labels": {
+        "CN": "China / Tibet",
+        "TW": "Taiwan"
+      },
+      "answers": {
+        "de_facto": {
+          "label": "Bhutan / the polygon's district",
+          "country": "Bhutan",
+          "admin1": "as the polygon",
+          "name": "Bhutan (Chumbi salient) / Bhutan (northwest valleys)",
+          "disputed": "set"
+        },
+        "CN": {
+          "label": "China / Tibet",
+          "country": "China",
+          "admin1": "Tibet (`iso:CN-XZ`)",
+          "name": null,
+          "disputed": "set"
+        },
+        "TW": {
+          "label": "Taiwan",
+          "country": "Taiwan",
+          "admin1": "none",
+          "name": null,
+          "disputed": "set"
+        }
+      },
+      "places": [
+        {
+          "id": "area:Bhutan (Chumbi salient)",
+          "kind": "disputed_area",
+          "name": "Bhutan (Chumbi salient)"
+        },
+        {
+          "id": "area:Bhutan (northwest valleys)",
+          "kind": "disputed_area",
+          "name": "Bhutan (northwest valleys)"
+        },
+        {
+          "id": "iso:BT",
+          "kind": "country",
+          "name": "Bhutan"
+        },
+        {
+          "id": "iso:CN-XZ",
+          "kind": "admin1",
+          "name": "Tibet"
+        }
+      ],
+      "proposed": "2026-12-15",
+      "approval": null,
+      "expiry": {
+        "expired": false,
+        "reasons": []
+      },
+      "depends_on": [
+        "0001",
+        "0002",
+        "0003",
+        "0043"
+      ],
+      "supersedes": [],
+      "superseded_by": null,
+      "dependencies": [
+        {
+          "kind": "input",
+          "key": "input naturalearth/disputed_areas/ne_10m_admin_0_disputed_areas.zip",
+          "ref": "naturalearth/disputed_areas/ne_10m_admin_0_disputed_areas.zip",
+          "pinned": "a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438",
+          "current": "a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438",
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        },
+        {
+          "kind": "input",
+          "key": "input naturalearth/admin1/ne_10m_admin_1_states_provinces.zip",
+          "ref": "naturalearth/admin1/ne_10m_admin_1_states_provinces.zip",
+          "pinned": "efc59726337323058f9446210adc96673179cd344e053666ee3d28cb58ba2b05",
+          "current": "efc59726337323058f9446210adc96673179cd344e053666ee3d28cb58ba2b05",
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        },
+        {
+          "kind": "input",
+          "key": "input cldr/common/cldr-common-49.zip",
+          "ref": "cldr/common/cldr-common-49.zip",
+          "pinned": "78403d8d6fb1fed6e208bf9001bf5be00bb5abfd9f8110dae062bf49309d6a89",
+          "current": "78403d8d6fb1fed6e208bf9001bf5be00bb5abfd9f8110dae062bf49309d6a89",
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        },
+        {
+          "kind": "decision",
+          "key": "decision 0001",
+          "ref": "0001",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        },
+        {
+          "kind": "decision",
+          "key": "decision 0002",
+          "ref": "0002",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        },
+        {
+          "kind": "decision",
+          "key": "decision 0003",
+          "ref": "0003",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        },
+        {
+          "kind": "decision",
+          "key": "decision 0043",
+          "ref": "0043",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        }
+      ],
+      "sources": [
+        {
+          "urls": [],
+          "retrieved": null,
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://www.mfa.gov.bt/press-release-272/"
+          ],
+          "retrieved": "2026-12-15",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [],
+          "retrieved": null,
+          "sha256": null,
+          "archived": null
+        }
+      ],
+      "markdown": "# 0050: Doklam (the Chumbi salient) and Bhutan's northwest valleys\n\n## Question\n\nWhat do the two Bhutanese areas Natural Earth draws as claimed by China (the Doklam plateau\nbeside the Chumbi valley, and the northwest valleys) answer by default and under the CN and TW\nviews? Doklam is a Sandbox quick-link (South Asia and China's borders).\n\n## Places affected\n\n- `area:Bhutan (Chumbi salient)` (`ne:1159320457`, Doklam) and `area:Bhutan (northwest valleys)`\n  (`ne:1159320455`), both `ADM0_A3` BTN, \"Admin. by Bhutan; Claimed by China\"; admin-1 `iso:CN-XZ`\n  Tibet. Quick-link: South Asia and China's borders (Doklam).\n\n## Current behaviour\n\nBhutan by default with the polygon's admin-1, `disputed` set; China under CN and Taiwan under TW\n(Natural Earth's columns), with Bhutan's admin-1 kept under them (the mismatch\n[0002](0002-views-and-admin1-under-a-view.pkl) fixes).\n\n## Options considered\n\n1. **Bhutan de facto; CN: China / Tibet; TW: Taiwan, no admin-1** (proposed): Natural Earth's views, with the claimant's admin-1 where it is clear.\n2. **As option 1 with no admin-1 under CN**: 0002's fallback; China administers its side of the Chumbi valley from Yadong county, Tibet, so the admin-1 is clear.\n\n## Sources\n\n- Natural Earth 1:10m disputed areas, archived (SHA-256 in the inputs): \"Bhutan (Chumbi\n  salient)\" and \"Bhutan (northwest valleys)\", `TYPE` \"Disputed\", `NOTE_BRK` \"Admin. by Bhutan;\n  Claimed by China\", `CHN` under CN and `TWN` under TW.\n- Ministry of Foreign Affairs of Bhutan, press release of 29 June 2017,\n  https://www.mfa.gov.bt/press-release-272/ (retrieved 2026-12-15; the page's text could not be\n  read in full, reported by secondary sources): Bhutan told China that the road its army began\n  building on 16 June 2017 from Dokola in the Doklam area, \"inside Bhutanese territory\", was \"a\n  direct violation of the agreements\" of 1988 and 1998.\n- Unicode CLDR 49 `en` subdivisions: `cnxz` \"Tibet\".\n\n## Rule chosen\n\n[0043](0043-default-assignment-of-disputed-areas.pkl): Bhutan holds the ground (stable control),\nso de facto answers Bhutan; the CN and TW views as Natural Earth gives them; under CN the admin-1\nChina places the area in (Tibet), under TW none ([0002](0002-views-and-admin1-under-a-view.pkl)).\nNames unchanged: no government names the areas differently in English\n([0001](0001-default-english-labels.pkl)).\n\n## Rationale\n\nBhutan administers both areas; China's claim is the subject of boundary talks since 1984 and of\nthe 2017 standoff, but no change of control. The CN view answers China / Tibet as for Arunachal\nPradesh ([0012](0012-arunachal-pradesh.pkl)); the TW view follows Natural Earth's column without\nan admin-1, as for Aksai Chin ([0010](0010-aksai-chin-and-shaksgam.pkl)).\n\n## Per-view answers\n\n| View | Country | Admin-1 | Name shown | `disputed` |\n|---|---|---|---|---|\n| `de_facto` | Bhutan | as the polygon | as Natural Earth | set |\n| `CN` | China | Tibet (`iso:CN-XZ`) | as `de_facto` | set |\n| `TW` | Taiwan | none | as `de_facto` | set |\n\nViews not listed answer as `de_facto`.\n\n## Open questions\n\n- CN-view admin-1 Tibet (proposed), or none as 0002's fallback?\n- Natural Earth's area names are descriptors (\"Bhutan (Chumbi salient)\"); \"Doklam\" for the first\n  (0001 rule 4)? Not proposed: Doklam is only part of the area.\n"
+    },
+    {
+      "id": "0051",
+      "title": "Whole countries a view gives to another (mainland China under TW, Barbados under AR)",
+      "heading": "Whole countries a view gives to another country",
+      "status": "proposed",
+      "recorded_status": "proposed",
+      "file": "decisions/0051-whole-country-view-claims.pkl",
+      "sandbox": "http://127.0.0.1:8771/#decision=0051",
+      "group": "Rules",
+      "summary": {
+        "title": "Whole-country view claims",
+        "differences": "TW: mainland China answers Taiwan (Natural Earth, kept); AR: Barbados corrected from Uruguay to Barbados",
+        "questions": "Keep mainland China as Taiwan under TW (proposed), or China?",
+        "default": "Each country is itself; a view's claim on a whole country is not flagged"
+      },
+      "closer_look": {
+        "order": 10,
+        "title": "Mainland China under TW",
+        "why": "Natural Earth's TW column puts all of mainland China in Taiwan; kept, unflagged. Is that the TW view the maintainer wants?"
+      },
+      "focus": {
+        "lat": 39.9042,
+        "lon": 116.4074,
+        "zoom": 3
+      },
+      "points": [
+        {
+          "name": "Beijing",
+          "lat": 39.9042,
+          "lon": 116.4074
+        },
+        {
+          "name": "Bridgetown, Barbados",
+          "lat": 13.0975,
+          "lon": -59.6167
+        }
+      ],
+      "views": [
+        "de_facto",
+        "TW",
+        "AR"
+      ],
+      "label": "China; Barbados",
+      "view_labels": {
+        "TW": "Mainland China: Taiwan (not flagged)",
+        "AR": "Barbados: Barbados (corrected)"
+      },
+      "answers": {
+        "de_facto": {
+          "label": "China; Barbados",
+          "country": "China / Barbados",
+          "admin1": null,
+          "name": null,
+          "disputed": "not set"
+        },
+        "TW": {
+          "label": "Mainland China: Taiwan (not flagged)",
+          "country": "Taiwan",
+          "admin1": "none",
+          "name": null,
+          "disputed": "not set"
+        },
+        "AR": {
+          "label": "Barbados: Barbados (corrected)",
+          "country": "Barbados",
+          "admin1": null,
+          "name": null,
+          "disputed": "not set"
+        }
+      },
+      "places": [
+        {
+          "id": "iso:CN",
+          "kind": "country",
+          "name": "China"
+        },
+        {
+          "id": "iso:BB",
+          "kind": "country",
+          "name": "Barbados"
+        }
+      ],
+      "proposed": "2026-12-15",
+      "approval": null,
+      "expiry": {
+        "expired": false,
+        "reasons": []
+      },
+      "depends_on": [
+        "0002",
+        "0003"
+      ],
+      "supersedes": [],
+      "superseded_by": null,
+      "dependencies": [
+        {
+          "kind": "input",
+          "key": "input naturalearth/countries/ne_10m_admin_0_countries.zip",
+          "ref": "naturalearth/countries/ne_10m_admin_0_countries.zip",
+          "pinned": "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6",
+          "current": "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6",
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        },
+        {
+          "kind": "decision",
+          "key": "decision 0002",
+          "ref": "0002",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        },
+        {
+          "kind": "decision",
+          "key": "decision 0003",
+          "ref": "0003",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        }
+      ],
+      "sources": [
+        {
+          "urls": [],
+          "retrieved": null,
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://english.president.gov.tw/Page/93"
+          ],
+          "retrieved": "2026-12-15",
+          "sha256": null,
+          "archived": null
+        }
+      ],
+      "markdown": "# 0051: Whole countries a view gives to another country\n\n## Question\n\nNatural Earth's countries layer gives two whole countries, outside any disputed area, to\nanother country under one view: mainland China to Taiwan under TW, and Barbados to Uruguay under\nAR. What do they answer?\n\n## Places affected\n\n- `iso:CN` (mainland China) and `iso:BB` (Barbados). No quick-link of their own.\n\n## Current behaviour\n\nUnder TW, a point in Beijing answers \"Taiwan\", `disputed` not set (a claim on a whole country is no\ndisputed area: `docs/worldviews.md`). Under AR, a point in Bridgetown answers \"Uruguay\".\n\n## Options considered\n\nMainland China under TW:\n1. **Keep Natural Earth: Taiwan, not flagged** (proposed): the ROC's constitution still names the mainland as part of the state, and the TW\n   view is only applied when a caller asks for it.\n2. **China**: the ROC government has governed only the \"free area\" since the 1991 Additional Articles and\n   does not contest the PRC's control on the ground; a view would then change nothing for the\n   mainland.\n\nBarbados under AR:\n3. **Correct to Barbados** (proposed): no government claims Barbados; `URY` in the AR column is a data error.\n\n## Sources\n\n- Natural Earth 1:10m countries, archived (SHA-256 in the inputs): `CHN` has `ADM0_A3_TW` \"TWN\";\n  `BRB` has `ADM0_A3_AR` \"URY\"; no other country differs under a view outside the disputed\n  areas, Taiwan's, Israel's ([0019](0019-west-bank-east-jerusalem-gaza.pkl)) and the units of\n  `datasets/worldviews/units.json`.\n- Office of the President of the Republic of China (Taiwan), *Additional Articles of the\n  Constitution of the Republic of China*, https://english.president.gov.tw/Page/93 (retrieved\n  2026-12-15): the articles apply to the \"free area\" of the Republic of China and provide for\n  relations between its people and those of the mainland area.\n\n## Rule chosen\n\nA view's claim on a whole country answers as Natural Earth's column gives it, and is not flagged\n(no Natural Earth disputed area covers it; [0003](0003-disputed-flag.pkl) flags areas). A column\nvalue no government's position explains (no claim exists) is a data error and is corrected to\nthe country itself, recorded with Natural Earth's code (`ne`).\n\n## Rationale\n\nNatural Earth's TW column is a reading of the ROC's formal constitutional claim; whether a TW view\nshould show it is a political question this register leaves to the maintainer, and option 1\nchanges nothing from today. No state claims Barbados, and Argentina's view has no reason to place\nit in Uruguay: the code is an error, like `PGA`'s \"Wake Island\" ([0032](0032-south-china-sea-islands.pkl)).\n\n## Per-view answers\n\n| View | Country | Admin-1 | Name shown | `disputed` |\n|---|---|---|---|---|\n| `de_facto` | China / Barbados | as the polygon | China / Barbados | not set |\n| `TW`, mainland China | Taiwan | none | as `de_facto` | not set |\n| `AR`, Barbados | Barbados (corrected from Uruguay) | as the polygon | as `de_facto` | not set |\n\nViews not listed answer as `de_facto`.\n\n## Open questions\n\n- Mainland China under TW: Taiwan, unflagged (proposed, as today), or China? The answer only\n  matters to callers who ask for the TW view.\n- Barbados under AR: approve the correction?\n"
+    },
+    {
+      "id": "0052",
+      "title": "Disputed sea areas: which waters answer which country per view (Marine Regions EEZ)",
+      "heading": "Disputed sea areas and the waters of disputed islands",
+      "status": "proposed",
+      "recorded_status": "proposed",
+      "file": "decisions/0052-maritime-claims.pkl",
+      "sandbox": "http://127.0.0.1:8771/#decision=0052",
+      "group": "Rules",
+      "summary": {
+        "title": "Disputed sea areas",
+        "differences": "As the islands: CN, TW, VN (South China Sea); JP (Senkaku, Dokdo, Kurils); AR (Falklands, South Georgia); MA (Ceuta, Melilla); RU/UA (Crimea's waters) ...",
+        "questions": "Scarborough's waters Philippine in Marine Regions, the shoal China's (0032); Aegean and Essequibo's waters: record only; a VN \"East Sea\" for the South China Sea?",
+        "default": "A Marine Regions overlapping-claim zone answers what its islands or coast answer (the holder de facto, each view's country under it); a zone shared by several island groups (South China Sea) answers no single country"
+      },
+      "closer_look": {
+        "order": 11,
+        "title": "Disputed sea areas",
+        "why": "Marine Regions draws Scarborough Shoal inside the Philippines' 200 NM zone while 0032 gives the shoal to China; the South China Sea zone answers no country"
+      },
+      "focus": {
+        "lat": 12.0,
+        "lon": 115.0,
+        "zoom": 4
+      },
+      "points": [
+        {
+          "name": "South China Sea overlapping claim (west of the Spratlys)",
+          "lat": 9.5,
+          "lon": 113.0
+        },
+        {
+          "name": "Waters off the Senkaku Islands",
+          "lat": 25.9,
+          "lon": 123.9
+        },
+        {
+          "name": "Waters off the Kurils",
+          "lat": 44.0,
+          "lon": 147.0
+        },
+        {
+          "name": "Waters off Crimea",
+          "lat": 44.4,
+          "lon": 33.0
+        },
+        {
+          "name": "Waters off Stanley, Falklands",
+          "lat": -51.69,
+          "lon": -57.5
+        },
+        {
+          "name": "Aegean Sea",
+          "lat": 38.5,
+          "lon": 25.5
+        }
+      ],
+      "views": [
+        "de_facto",
+        "CN",
+        "JP",
+        "VN",
+        "AR"
+      ],
+      "label": "Each zone: its islands' holder; South China Sea zone: no country",
+      "view_labels": {
+        "CN": "South China Sea zone, Senkaku and Taiwan waters: China",
+        "JP": "Senkaku, Liancourt Rocks and Kuril waters: Japan",
+        "VN": "Spratly and Paracel waters: Vietnam (the islands' answer); the South China Sea zone: no country",
+        "AR": "Falklands, South Georgia and South Sandwich waters: Argentina"
+      },
+      "answers": {
+        "de_facto": {
+          "label": "Each zone: its islands' holder; South China Sea zone: no country",
+          "country": null,
+          "admin1": null,
+          "name": null,
+          "disputed": null
+        },
+        "CN": {
+          "label": "South China Sea zone, Senkaku and Taiwan waters: China",
+          "country": "China",
+          "admin1": null,
+          "name": null,
+          "disputed": null
+        },
+        "JP": {
+          "label": "Senkaku, Liancourt Rocks and Kuril waters: Japan",
+          "country": "Japan",
+          "admin1": null,
+          "name": null,
+          "disputed": null
+        },
+        "VN": {
+          "label": "Spratly and Paracel waters: Vietnam (the islands' answer); the South China Sea zone: no country",
+          "country": "Vietnam",
+          "admin1": null,
+          "name": null,
+          "disputed": null
+        },
+        "AR": {
+          "label": "Falklands, South Georgia and South Sandwich waters: Argentina",
+          "country": "Argentina",
+          "admin1": null,
+          "name": null,
+          "disputed": null
+        }
+      },
+      "places": [
+        {
+          "id": "*",
+          "kind": "everywhere",
+          "name": "Every place the rule covers"
+        },
+        {
+          "id": "water:South China Sea",
+          "kind": "water",
+          "name": "South China Sea"
+        },
+        {
+          "id": "water:Aegean Sea",
+          "kind": "water",
+          "name": "Aegean Sea"
+        },
+        {
+          "id": "area:Scarborough Reef",
+          "kind": "disputed_area",
+          "name": "Scarborough Reef"
+        }
+      ],
+      "proposed": "2026-12-15",
+      "approval": null,
+      "expiry": {
+        "expired": false,
+        "reasons": []
+      },
+      "depends_on": [
+        "0002",
+        "0043"
+      ],
+      "supersedes": [],
+      "superseded_by": null,
+      "dependencies": [
+        {
+          "kind": "input",
+          "key": "input marineregions-eez/eez/wfs",
+          "ref": "marineregions-eez/eez/wfs",
+          "pinned": "4f9ed28d05b6b7b137f84170c57d145659858a09904b3455f5f8a89b71883266",
+          "current": "4f9ed28d05b6b7b137f84170c57d145659858a09904b3455f5f8a89b71883266",
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        },
+        {
+          "kind": "input",
+          "key": "input naturalearth/disputed_areas/ne_10m_admin_0_disputed_areas.zip",
+          "ref": "naturalearth/disputed_areas/ne_10m_admin_0_disputed_areas.zip",
+          "pinned": "a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438",
+          "current": "a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438",
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        },
+        {
+          "kind": "decision",
+          "key": "decision 0002",
+          "ref": "0002",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        },
+        {
+          "kind": "decision",
+          "key": "decision 0043",
+          "ref": "0043",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        }
+      ],
+      "sources": [
+        {
+          "urls": [
+            "https://www.marineregions.org/eez.php"
+          ],
+          "retrieved": "2026-12-15",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://www.marineregions.org/disclaimer.php"
+          ],
+          "retrieved": "2026-12-15",
+          "sha256": null,
+          "archived": null
+        }
+      ],
+      "markdown": "# 0052: Disputed sea areas and the waters of disputed islands\n\n## Question\n\nplacewise#20 answers per view for sea areas too: what does a point at sea in a disputed zone\nanswer by default and per view, from which geometry, and what does it do where no licensed\ngeometry draws a claimant's area (South China Sea, the Aegean, the waters off Essequibo)?\n\n## Places affected\n\n- `*`: every dispute of `datasets/worldviews/maritime.json` (29), each with its islands' Natural\n  Earth areas and the Marine Regions EEZ v12 polygons (MRGID) of its waters; the zones themselves:\n  49003 (South China Sea), 48954 (Senkaku), 48955 (Liancourt Rocks), 48950 (Kurils), 8321\n  (Taiwan), 5695 (Ukraine / Crimea), 8389 (Falklands), 8383 (South Georgia and South Sandwich),\n  8368 (Western Sahara), 48947 (Abu Musa and the Tunbs), 26582 (Hala'ib) and the smaller island\n  claims; 33185 (Guyana / Trinidad and Tobago / Venezuela); 5679 and 5697 (the Greek and Turkish\n  zones of the Aegean, no overlapping claim).\n- Quick-links: Spratly / Paracel / Scarborough, Senkaku, Dokdo, Kurils, Sea of Japan, Crimea,\n  Falklands, Essequibo.\n\n## Current behaviour\n\nNone: placewise has no maritime layer (the world-water pack names seas, not zones). A point at sea\nanswers no country under any view.\n\n## Options considered\n\n1. **Marine Regions zones, answering as their islands or coast** (proposed): the overlapping-claim polygons are the only licensed geometry of the disputes\n   (CC BY 4.0, research/sources/marineregions-eez.md); the islands' entries already decide\n   who each view gives them to, so the waters follow.\n2. **Each claimant's own claim line per view**: needs each state's deposited coordinates (UN DOALOS) turned into geometry: no licensed\n   dataset exists (research/maritime-and-official-views.md).\n3. **No maritime answers**: keeps placewise on land; placewise#20's scope includes the sea.\n\n## Sources\n\n- Flanders Marine Institute, Maritime Boundaries Geodatabase, Exclusive Economic Zones v12,\n  archived (SHA-256 in the inputs; research/sources/marineregions-eez.md): 285 polygons, 35 of\n  them `Overlapping claim`; each overlapping claim names its sovereigns (`ISO_SOV1..3`). The\n  South China Sea is one polygon, 49003, naming China only. A point on Woody Island's waters\n  falls in China's 200 NM zone (8486) and one beside Scarborough Shoal in the Philippines'\n  (8322), as measured on the archived layer (2026-12-15).\n- Marine Regions, disclaimer, https://www.marineregions.org/disclaimer.php (retrieved\n  2026-12-15): \"Marine Regions' products have been licensed under CC-BY since Maritime\n  Boundaries version 11 (2019).\"\n\n## Rule chosen\n\n1. The waters of a dispute are the Marine Regions EEZ v12 polygons `maritime.json` lists for it:\n   its overlapping-claim polygon where Marine Regions draws one, else the 200 NM zone Marine\n   Regions draws around the islands (recorded, so the conflict is visible). A 200 NM zone answers\n   its sovereign as Marine Regions draws it, in every view.\n2. An overlapping-claim zone answers what its islands or coast answer: the holder de facto\n   ([0043](0043-default-assignment-of-disputed-areas.pkl)), and under each view the country that\n   view gives the islands; `maritime.json`'s views must agree with `areas.json`'s.\n3. A zone several island groups share, or with no islands, answers no single country de facto; a\n   view whose government claims the whole zone answers that government (South China Sea: CN, TW).\n   A claim no licensed geometry draws (Vietnam's, the Philippines', Malaysia's and Brunei's parts\n   of the South China Sea; the Aegean; Venezuela's Essequibo waters) is recorded in `claimants`\n   and changes no answer.\n4. Seas keep their names (0001); this record decides only who the waters answer.\n\n## Rationale\n\nMarine Regions is licensable and names the states of each overlap; it does not draw each\nclaimant's line, so it can say where a dispute is and who disputes it, not where each claim ends.\nTying the waters to the islands keeps one decision per dispute: a view that gives Dokdo to Japan\ngives its waters to Japan too. Where Marine Regions and an island's entry disagree (Scarborough\nShoal sits in the Philippines' 200 NM zone, while 0032 gives the shoal to China) both are kept and\nthe conflict is put to the maintainer rather than resolved silently.\n\n## Per-view answers\n\n| View | Country | Admin-1 | Name shown | `disputed` |\n|---|---|---|---|---|\n| `de_facto` | the islands' holder; none for the South China Sea zone, the Aegean, Essequibo's waters | n/a | n/a | set in an overlapping-claim zone |\n| a view that moves the islands | the country it gives the islands | n/a | n/a | set |\n\nEvery dispute's views are in `datasets/worldviews/maritime.json`.\n\n## Open questions\n\n- Scarborough Shoal: Marine Regions draws its waters inside the Philippines' 200 NM zone, 0032\n  gives the shoal to China de facto. Keep both (proposed: the waters answer as Marine Regions\n  draws them, the shoal as 0032), or make the waters follow the shoal?\n- The Paracels' waters are inside China's 200 NM zone in Marine Regions, with no overlapping claim:\n  under VN and TW the islands move but the waters do not. Acceptable?\n- A VN view name \"East Sea\" for the South China Sea (Vietnam's official English usage) under\n  0001 rule 7? Not proposed here: it would need its own record.\n"
+    },
+    {
+      "id": "0053",
+      "title": "Palestine's name in Hebrew",
+      "heading": "Palestine's name in Hebrew (the first non-English label override)",
+      "status": "proposed",
+      "recorded_status": "proposed",
+      "file": "decisions/0053-palestine-in-hebrew.pkl",
+      "sandbox": "http://127.0.0.1:8771/#decision=0053",
+      "group": "Europe, Middle East, Africa",
+      "summary": {
+        "title": "Palestine (Hebrew label)",
+        "differences": "None",
+        "questions": "Apply 0001's override rule to other languages this way?",
+        "default": "פלסטין (CLDR he `PS-alt-short`; not \"השטחים הפלסטיניים\", and never \"ארץ ישראל\")"
+      },
+      "closer_look": null,
+      "focus": {
+        "lat": 31.9,
+        "lon": 35.2,
+        "zoom": 7
+      },
+      "points": [],
+      "views": [
+        "de_facto"
+      ],
+      "label": "פלסטין",
+      "view_labels": {},
+      "answers": {
+        "de_facto": {
+          "label": "פלסטין",
+          "country": null,
+          "admin1": null,
+          "name": "פלסטין",
+          "disputed": null
+        }
+      },
+      "places": [
+        {
+          "id": "iso:PS",
+          "kind": "country",
+          "name": "Palestine"
+        }
+      ],
+      "proposed": "2026-12-15",
+      "approval": null,
+      "expiry": {
+        "expired": false,
+        "reasons": []
+      },
+      "depends_on": [
+        "0001",
+        "0020"
+      ],
+      "supersedes": [],
+      "superseded_by": null,
+      "dependencies": [
+        {
+          "kind": "input",
+          "key": "input cldr/common/cldr-common-49.zip",
+          "ref": "cldr/common/cldr-common-49.zip",
+          "pinned": "78403d8d6fb1fed6e208bf9001bf5be00bb5abfd9f8110dae062bf49309d6a89",
+          "current": "78403d8d6fb1fed6e208bf9001bf5be00bb5abfd9f8110dae062bf49309d6a89",
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        },
+        {
+          "kind": "decision",
+          "key": "decision 0001",
+          "ref": "0001",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        },
+        {
+          "kind": "decision",
+          "key": "decision 0020",
+          "ref": "0020",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        }
+      ],
+      "sources": [
+        {
+          "urls": [],
+          "retrieved": null,
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://github.com/amolvenkataraman/placewise-data/blob/main/research/names-coverage.md"
+          ],
+          "retrieved": null,
+          "sha256": null,
+          "archived": null
+        }
+      ],
+      "markdown": "# 0053: Palestine's name in Hebrew (the first non-English label override)\n\n## Question\n\nWhen placewise names places in Hebrew (placewise#14), what is Palestine called? The names\nprototype found the sources disagree, and one of them gives a name of another feature.\n\n## Places affected\n\n- `iso:PS`. Quick-link: Golan / West Bank / East Jerusalem / Gaza.\n\n## Current behaviour\n\nplacewise names places in English only. The names prototype (research/names-coverage.md, \"Contested\nnames\") read CLDR he \"השטחים הפלסטיניים\" (the Palestinian territories), and Wikidata's and Natural\nEarth's he name \"ארץ ישראל\" (the Land of Israel).\n\n## Options considered\n\n1. **CLDR he `PS-alt-short`, \"פלסטין\"** (proposed): the same rule as English ([0020](0020-palestine-name.pkl)): CLDR's short form where its default is a status description.\n2. **CLDR he default, \"השטחים הפלסטיניים\"**: a status description, which 0001 rule 2a replaces in English.\n3. **Wikidata / Natural Earth, \"ארץ ישראל\"**: the name of the historical Land of Israel, a different and larger feature: wrong for the place and characterising.\n\n## Sources\n\n- Unicode CLDR 49, `common/main/he.xml`, archived (SHA-256 in the inputs): `<territory\n  type=\"PS\">השטחים הפלסטיניים</territory>` and `<territory type=\"PS\"\n  alt=\"short\">פלסטין</territory>`.\n- research/names-coverage.md, \"Contested names\" (placewise-data#7 names prototype): \"Wikidata's\n  and Natural Earth's he name is \"ארץ ישראל\" (the Land of Israel), which is wrong for the feature\n  and characterising. It needs an override.\"\n\n## Rule chosen\n\n[0001](0001-default-english-labels.pkl) rule 2a applies to every language placewise labels in:\nwhere CLDR's default for the language is a status description, CLDR's own short form is the\nlabel; a source's name of another feature is never a label or an alias. Each such override is a\nrow of `datasets/names/overrides.json` with its `lang`.\n\n## Rationale\n\nThe Hebrew label should say what the English one says. CLDR's he data, like its en data, gives a\nstatus description by default and the name as its short form; taking the short form keeps one\nrule for all languages. \"ארץ ישראל\" names the historical region, not the state or the territories.\n\n## Per-view answers\n\n| View | Country | Admin-1 | Name shown | `disputed` |\n|---|---|---|---|---|\n| every view | n/a | n/a | פלסטין | n/a |\n\nNo view changes the Hebrew label (0020: no view-specific label for Palestine).\n\n## Open questions\n\n- None beyond 0020's. (\"ארץ ישראל\" is dropped as an alias too, being another feature's name.)\n"
+    },
+    {
+      "id": "0054",
+      "title": "Characterising terms in aliases (search names)",
+      "heading": "Characterising terms in aliases: dropped from search too",
+      "status": "proposed",
+      "recorded_status": "proposed",
+      "file": "decisions/0054-characterising-aliases.pkl",
+      "sandbox": "http://127.0.0.1:8771/#decision=0054",
+      "group": "Rules",
+      "summary": {
+        "title": "Characterising aliases",
+        "differences": "None",
+        "questions": "Drop (proposed) or keep searchable but never shown?",
+        "default": "An alias carrying a characterising term is dropped (6 found); a historical qualifier is stripped (1)"
+      },
+      "closer_look": null,
+      "focus": {
+        "lat": 30.0,
+        "lon": 60.0,
+        "zoom": 2
+      },
+      "points": [],
+      "views": [
+        "de_facto"
+      ],
+      "label": "Six aliases dropped; \"Maida Island\" kept without its qualifier",
+      "view_labels": {},
+      "answers": {
+        "de_facto": {
+          "label": "Six aliases dropped; \"Maida Island\" kept without its qualifier",
+          "country": null,
+          "admin1": null,
+          "name": null,
+          "disputed": null
+        }
+      },
+      "places": [
+        {
+          "id": "iso:CN",
+          "kind": "country",
+          "name": "China"
+        },
+        {
+          "id": "iso:PS",
+          "kind": "country",
+          "name": "Palestine"
+        },
+        {
+          "id": "iso:PS-WBK",
+          "kind": "admin1",
+          "name": "West Bank"
+        },
+        {
+          "id": "iso:ES-ML",
+          "kind": "admin1",
+          "name": "Melilla"
+        },
+        {
+          "id": "iso:PK-JK",
+          "kind": "admin1",
+          "name": "Azad Kashmir"
+        },
+        {
+          "id": "iso:MY-15",
+          "kind": "admin1",
+          "name": "Labuan"
+        }
+      ],
+      "proposed": "2026-12-15",
+      "approval": null,
+      "expiry": {
+        "expired": false,
+        "reasons": []
+      },
+      "depends_on": [
+        "0001"
+      ],
+      "supersedes": [],
+      "superseded_by": null,
+      "dependencies": [
+        {
+          "kind": "decision",
+          "key": "decision 0001",
+          "ref": "0001",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        }
+      ],
+      "sources": [
+        {
+          "urls": [
+            "https://github.com/amolvenkataraman/placewise-data/blob/main/research/names-coverage.md"
+          ],
+          "retrieved": null,
+          "sha256": null,
+          "archived": null
+        }
+      ],
+      "markdown": "# 0054: Characterising terms in aliases: dropped from search too\n\n## Question\n\n0001 rule 7 keeps characterising terms (\"occupied\", \"illegally occupied\") out of labels. Aliases\nare only search keys, never shown: may an alias carry one? The names prototype found seven\ncandidates in Wikidata and GeoNames.\n\n## Places affected\n\n- The features carrying the seven aliases (research/names-coverage.md, \"Characterising terms\";\n  coverage/names/2026.11.1.json, `characterising.characterising.examples`). No quick-link.\n\n## Current behaviour\n\nplacewise's names are English and its aliases curated (`datasets/names/aliases.json`); none of the seven is in a pack. The names packs of placewise#14 would take them from Wikidata and GeoNames.\n\n## Options considered\n\n1. **Drop them** (proposed): `datasets/names/overrides.json` `excluded_aliases`, `action` \"exclude\"; a name with only an explanatory qualifier is kept without it (`action` \"replace\").\n2. **Keep them searchable, never shown**: someone typing \"Red China\" finds China; but the search box's suggestions show the alias they matched.\n\n## Sources\n\n- research/names-coverage.md, \"Characterising terms\": \"Seven aliases match the regex, and none is\n  a label or an official name\", listing Wikidata en \"Red China\" and \"Communist China\", GeoNames\n  \"occupied Palestinian Territory\", Wikidata fr \"Cisjordanie occupée\", Wikidata ar \"مليلية\n  المغربية المحتلة\", GeoNames \"Pakistan Occupied Kashmir\" and \"Maida Island (during Japanese WW2\n  occupation)\"; \"Aliases go into search only, but they still need this filter.\"\n\n## Rule chosen\n\n[0001](0001-default-english-labels.pkl) rule 7 applies to aliases: a name that qualifies a side's\npresence or legitimacy (\"occupied\", a political epithet) is no name of the place and is dropped\nfrom every names pack and search index; the place's own name inside it (\"Cisjordanie\",\n\"مليلية\") is kept from its other sources. A name whose only addition is an explanatory\nqualifier keeps the name without the qualifier. Each case is a row of `excluded_aliases`.\n\n## Rationale\n\nSearch suggestions show the alias they matched, so a search key is displayed after all. The\nterms carry no information a searcher needs: every place keeps its real names. \"Maida Island\" is\na former Japanese name of an island off Labuan; its qualifier is history, not a judgement, so only\nthe qualifier goes.\n\n## Per-view answers\n\nNot applicable: aliases are the same in every view.\n\n## Open questions\n\n- Drop (proposed), or keep searchable but never suggested?\n"
     }
   ]
 }
