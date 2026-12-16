@@ -13,7 +13,7 @@ supersededBy = null
 
 // ----- dependencies -----
 
-dependsOn { "0002" "0015" "0043" }
+dependsOn { "0002" "0015" "0043" "0051" }
 inputs {
   new {
     source = "naturalearth"
@@ -42,9 +42,9 @@ inputs {
 }
 datasets {
   new { path = "datasets/names/overrides.json"; sha256 = "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02" }
-  new { path = "datasets/worldviews/areas.json"; sha256 = "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf" }
-  new { path = "datasets/worldviews/maritime.json"; sha256 = "77f66200d9bbf49a2d71a3069f91a05227fd9b415edfcbad944719ee848067c3" }
-  new { path = "datasets/worldviews/units.json"; sha256 = "d6ff8a84082fbc77490ab815cd0be1a884a20ff37eb431d71031d882bafc5733" }
+  new { path = "datasets/worldviews/areas.json"; sha256 = "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc" }
+  new { path = "datasets/worldviews/maritime.json"; sha256 = "5966afb9dd2fe10f1119a066f90b21fb8b99e546da55ec7af25c79b540f5aa73" }
+  new { path = "datasets/worldviews/units.json"; sha256 = "e4a53d32b64bd2a6a56990f4e64759bc73f766246e9a13c5bb580eecf75fa311" }
 }
 
 // ----- index -----
@@ -95,7 +95,8 @@ currentBehaviour = #"""
   - West of the berm (2026.11 packs, Laayoune 27.15, -13.2), de facto: **Morocco** / Laâyoune -
     Boujdour - Sakia El Hamra, `disputed` "W. Sahara". Under the views that give `SAH` (US RU ES CN
     TW NP PK DE GB BR IL EG PT AR JP KO VN GR IT SE BD UA): **Western Sahara** / the same Moroccan
-    admin-1.
+    admin-1. Since its revision (2026-12-16) TW answers de facto instead (Morocco west of the berm,
+    Western Sahara east of it; [0051](0051-whole-country-view-claims.pkl)).
   - East of the berm (26.0, -10.5), de facto: Western Sahara; under FR IN PS SA MA TR ID PL NL:
     Morocco.
   - Under `US`: **Western Sahara**, although the United States recognised Moroccan sovereignty over
@@ -281,6 +282,14 @@ perView {
         disputed = "set"
       }
       new {
+        view = "`TW` ([0051](0051-whole-country-view-claims.pkl))"
+        views { "TW" }
+        country = "as `de_facto`"
+        admin1 = "as `de_facto`"
+        name = "Western Sahara"
+        disputed = "set"
+      }
+      new {
         view = "the other views"
         views {}
         country = "Western Sahara (whole territory)"
@@ -303,4 +312,24 @@ openQuestions {
     Natural Earth's Moroccan admin-1 are the pre-2015 regions; the 2015 regions (Laâyoune-Sakia El
     Hamra, Dakhla-Oued Ed-Dahab) need an admin-1 source (amolvenkataraman/placewise-data#9).
     """#
+}
+
+history {
+  new {
+    date = "2026-12-16"
+    kind = "revision"
+    change = #"""
+      The TW view was revised at the maintainer's direction ([0051](0051-whole-country-view-claims.pkl)):
+      under TW, the area west of the berm now answers de facto, Morocco (was Western Sahara, Natural
+      Earth's `SAH`, now recorded in the dataset as `ne`), and the waters likewise; east of the berm TW
+      already answered de facto. Status unchanged (proposed).
+      """#
+    sources {
+      new {
+        text = "The maintainer's direction, 2026-12-16, as [0051](0051-whole-country-view-claims.pkl) quotes it."
+        urls {}
+        quotes { "TW view = de facto outside Taiwan" }
+      }
+    }
+  }
 }

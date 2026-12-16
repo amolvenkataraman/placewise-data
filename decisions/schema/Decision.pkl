@@ -260,8 +260,9 @@ class Approval {
 class HistoryEntry {
   date: Date
   /// `correction`: a fact in the record was wrong and is fixed; `audit`: checked against the
-  /// sources and found right (or added to).
-  kind: "correction" | "audit"
+  /// sources and found right (or added to); `revision`: the maintainer directed another answer
+  /// while the record is proposed (the record is rewritten; its status does not change).
+  kind: "correction" | "audit" | "revision"
   /// What was found and what changed in the record and its datasets.
   change: Prose
   /// The sources that show it, as the record's own [sources] cite them.

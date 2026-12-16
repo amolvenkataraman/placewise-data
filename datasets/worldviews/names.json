@@ -22,9 +22,48 @@
       "archived": "wikidata/2026-12-15/water_lakes/sparql",
       "sha256": "28969eff87c8a1e5d9e360e03aa5685daa855e422e41fbd6b3db21c52b89ce55",
       "licence": "CC0-1.0"
+    },
+    "ungegn-china": {
+      "title": "UN Geospatial / UNGEGN, Geographical Names Dashboard, country details: China. The formal name in the six UN languages and the Chinese endonym, sourced \"UN terms\" (UNTERM): ar جمهورية الصين الشعبية, zh 中华人民共和国, en the People's Republic of China, fr la République populaire de Chine, ru Китайская Народная Республика, es la República Popular China",
+      "url": "https://ungegn.un.org/dashboard/countries/details?id=156",
+      "retrieved": "2026-12-16",
+      "notes": "The forms the People's Republic of China registered with the UN; the articles (the, la) are for running text and are left out of a label. Not archived (read in a browser)."
+    },
+    "wikidata-q148": {
+      "title": "Wikidata Q148 (People's Republic of China), official name (P1448) in each language, revision 2583299717 (2026-12-16T03:24:22Z)",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q148.json",
+      "archived": "wikidata/2026-12-16/entity_q148/Q148.json",
+      "sha256": "314e705b3f2ad5b7f2242c4a7dc141df2e94e9a9a3d524ebd5194862228fa8f9",
+      "licence": "CC0-1.0"
     }
   },
   "names": {
+    "iso:CN": {
+      "kind": "country",
+      "default": "China",
+      "views": {"TW": "People's Republic of China"},
+      "languages": {
+        "TW": {
+          "zh-Hant": "中華人民共和國",
+          "zh-Hans": "中华人民共和国",
+          "ar": "جمهورية الصين الشعبية",
+          "es": "República Popular China",
+          "fr": "République populaire de Chine",
+          "ru": "Китайская Народная Республика",
+          "id": "Republik Rakyat Tiongkok",
+          "it": "Repubblica Popolare Cinese",
+          "nan-Latn-tailo": "Tiong-huâ-jîn-bîn-kiōng-hô-kok",
+          "pt": "República Popular da China",
+          "sr": "Народна Република Кина",
+          "sr-Cyrl": "Народна Република Кина",
+          "uk": "Китайська Народна Республіка",
+          "vi": "Cộng hòa Nhân dân Trung Hoa"
+        }
+      },
+      "decision": "0051",
+      "sources": ["ungegn-china", "wikidata-q148"],
+      "notes": "Under TW the country is named by its official long form, in English and in every language a citable official form exists for: the UN-registered forms (ungegn-china: ar, en, es, fr, ru, zh-Hans) and Wikidata's official name P1448 (wikidata-q148: zh-Hant, id, it, nan-Latn-tailo, pt, sr, uk, vi; sr is Cyrillic). Other languages keep their usual name (0051). China's admin-1 names are unchanged."
+    },
     "ne:1159320857": {
       "kind": "area",
       "default": "Arunachal Pradesh",

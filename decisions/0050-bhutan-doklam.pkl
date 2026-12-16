@@ -13,7 +13,7 @@ supersededBy = null
 
 // ----- dependencies -----
 
-dependsOn { "0001" "0002" "0003" "0043" }
+dependsOn { "0001" "0002" "0003" "0043" "0051" }
 inputs {
   new {
     source = "naturalearth"
@@ -35,7 +35,7 @@ inputs {
   }
 }
 datasets {
-  new { path = "datasets/worldviews/areas.json"; sha256 = "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf" }
+  new { path = "datasets/worldviews/areas.json"; sha256 = "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc" }
 }
 
 // ----- index -----
@@ -44,7 +44,7 @@ group = "South Asia"
 summary {
   title = "Doklam and Bhutan's northwest valleys"
   defaultAnswer = "Bhutan, admin-1 as the polygon (Haa, Paro ...); flag (0003)"
-  differences = "CN: China / Tibet; TW: Taiwan, no admin-1"
+  differences = "CN: China / Tibet"
   questions = "CN-view admin-1 Tibet (proposed) or none?"
 }
 closerLook = null
@@ -81,13 +81,14 @@ placesNote = #"""
 currentBehaviour = #"""
   Bhutan by default with the polygon's admin-1, `disputed` set; China under CN and Taiwan under TW
   (Natural Earth's columns), with Bhutan's admin-1 kept under them (the mismatch
-  [0002](0002-views-and-admin1-under-a-view.pkl) fixes).
+  [0002](0002-views-and-admin1-under-a-view.pkl) fixes). Since the TW view's revision (2026-12-16)
+  TW answers de facto, Bhutan ([0051](0051-whole-country-view-claims.pkl)).
   """#
 
 options {
   new {
     number = "1"
-    title = "Bhutan de facto; CN: China / Tibet; TW: Taiwan, no admin-1"
+    title = "Bhutan de facto; CN: China / Tibet; TW: as de facto (0051)"
     colon = false
     text = "(proposed): Natural Earth's views, with the claimant's admin-1 where it is clear."
   }
@@ -129,8 +130,9 @@ sources {
 
 rule = #"""
   [0043](0043-default-assignment-of-disputed-areas.pkl): Bhutan holds the ground (stable control),
-  so de facto answers Bhutan; the CN and TW views as Natural Earth gives them; under CN the admin-1
-  China places the area in (Tibet), under TW none ([0002](0002-views-and-admin1-under-a-view.pkl)).
+  so de facto answers Bhutan; the CN view as Natural Earth gives it, with the admin-1 China places
+  the area in (Tibet, [0002](0002-views-and-admin1-under-a-view.pkl)); TW as de facto
+  ([0051](0051-whole-country-view-claims.pkl)).
   Names unchanged: no government names the areas differently in English
   ([0001](0001-default-english-labels.pkl)).
   """#
@@ -138,8 +140,8 @@ rule = #"""
 rationale = #"""
   Bhutan administers both areas; China's claim is the subject of boundary talks since 1984 and of
   the 2017 standoff, but no change of control. The CN view answers China / Tibet as for Arunachal
-  Pradesh ([0012](0012-arunachal-pradesh.pkl)); the TW view follows Natural Earth's column without
-  an admin-1, as for Aksai Chin ([0010](0010-aksai-chin-and-shaksgam.pkl)).
+  Pradesh ([0012](0012-arunachal-pradesh.pkl)); the TW view answers de facto outside Taiwan
+  ([0051](0051-whole-country-view-claims.pkl)).
   """#
 
 // ----- the answer -----
@@ -156,12 +158,6 @@ answers {
     label = "China / Tibet"
     country = "China"
     admin1 = "Tibet (`iso:CN-XZ`)"
-    disputed = "set"
-  }
-  ["TW"] {
-    label = "Taiwan"
-    country = "Taiwan"
-    admin1 = "none"
     disputed = "set"
   }
 }
@@ -185,14 +181,6 @@ perView {
         name = "as `de_facto`"
         disputed = "set"
       }
-      new {
-        view = "`TW`"
-        views { "TW" }
-        country = "Taiwan"
-        admin1 = "none"
-        name = "as `de_facto`"
-        disputed = "set"
-      }
     }
   }
 }
@@ -204,4 +192,23 @@ openQuestions {
     Natural Earth's area names are descriptors ("Bhutan (Chumbi salient)"); "Doklam" for the first
     (0001 rule 4)? Not proposed: Doklam is only part of the area.
     """#
+}
+
+history {
+  new {
+    date = "2026-12-16"
+    kind = "revision"
+    change = #"""
+      The TW view was revised at the maintainer's direction ([0051](0051-whole-country-view-claims.pkl)):
+      under TW both areas now answer de facto, Bhutan with the polygon's admin-1 (were Taiwan, no
+      admin-1); Natural Earth's `TWN` is recorded in the dataset (`ne`). Status unchanged (proposed).
+      """#
+    sources {
+      new {
+        text = "The maintainer's direction, 2026-12-16, as [0051](0051-whole-country-view-claims.pkl) quotes it."
+        urls {}
+        quotes { "TW view = de facto outside Taiwan" }
+      }
+    }
+  }
 }

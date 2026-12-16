@@ -64,11 +64,11 @@
       "holder": "CN",
       "disputed": false,
       "views": {
-        "TW": {"country": "TW", "admin1": null}
+        "TW": {"country": "CN", "ne": "TWN"}
       },
       "decision": "0051",
       "sources": ["naturalearth-countries"],
-      "notes": "Natural Earth's TW column puts all of mainland China in Taiwan; kept as Natural Earth has it, not flagged (a claim on a whole country is no disputed area), 0051."
+      "notes": "Natural Earth's TW column puts all of mainland China in Taiwan; the TW view is de facto outside Taiwan (0051, revised at the maintainer's direction 2026-12-16), so China answers as China, named People's Republic of China (names.json), not flagged (a claim on a whole country is no disputed area)."
     },
     "iso:IL": {
       "ne_name": "Israel",
@@ -187,7 +187,7 @@
         "RU": {"country": "CY", "admin1": null},
         "ES": {"country": "CY", "admin1": null},
         "CN": {"country": "CY", "admin1": null},
-        "TW": {"country": "CY", "admin1": null},
+        "TW": {"country": "ne:CYN", "ne": "CYP", "decision": "0051"},
         "IN": {"country": "CY", "admin1": null},
         "NP": {"country": "CY", "admin1": null},
         "PK": {"country": "CY", "admin1": null},

@@ -459,6 +459,24 @@
             "minLength": 1
           }
         },
+        "languages": {
+          "description": "per view, the view's name in other languages than English, by BCP-47 tag (canonical case); a view here must have its English name in views",
+          "type": "object",
+          "propertyNames": {
+            "$ref": "#/$defs/view"
+          },
+          "additionalProperties": {
+            "type": "object",
+            "propertyNames": {
+              "pattern": "^[a-z]{2,3}(-[A-Z][a-z]{3})?(-[A-Z]{2})?(-[a-z0-9]{5,8})*$"
+            },
+            "additionalProperties": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minProperties": 1
+          }
+        },
         "aliases": {
           "type": "array",
           "items": {

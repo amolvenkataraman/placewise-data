@@ -13,7 +13,7 @@ supersededBy = null
 
 // ----- dependencies -----
 
-dependsOn { "0001" "0002" "0043" }
+dependsOn { "0001" "0002" "0043" "0051" }
 inputs {
   new {
     source = "naturalearth"
@@ -35,8 +35,8 @@ inputs {
   }
 }
 datasets {
-  new { path = "datasets/worldviews/areas.json"; sha256 = "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf" }
-  new { path = "datasets/worldviews/names.json"; sha256 = "c40a0a9f1a9de0b592a24682707d87932bbe70b6bee3b94e8046741473d3eae4" }
+  new { path = "datasets/worldviews/areas.json"; sha256 = "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc" }
+  new { path = "datasets/worldviews/names.json"; sha256 = "6f9827cb82f6ac3fabc2866b586cc97abc46a6f3cdbaf98f02c80e5b16428a4a" }
 }
 
 // ----- index -----
@@ -45,7 +45,7 @@ group = "South Asia"
 summary {
   title = "Aksai Chin and the Shaksgam Valley"
   defaultAnswer = #"China / Xinjiang; "Shaksgam Valley" (alias "Trans-Karakoram Tract")"#
-  differences = "IN: India / Ladakh (existing); TW: Taiwan, no admin-1"
+  differences = "IN: India / Ladakh (existing)"
   questions = "Accept Natural Earth's Xinjiang/Tibet admin-1 split"
 }
 closerLook = null
@@ -79,10 +79,11 @@ placesNote = #"""
   """#
 
 currentBehaviour = #"""
-  - De facto: China / Xinjiang, `disputed` set ("Aksai Chin"). Same in every view except IN and TW.
+  - De facto: China / Xinjiang, `disputed` set ("Aksai Chin"). Same in every view except IN.
   - `IN`: India / Ladakh (`VIEW_ADMIN1["IN"]`), for both areas.
   - `TW`: Natural Earth gives both areas to Taiwan (`TWN`), reflecting the Republic of China's
-    historical claims; placewise answers Taiwan with the polygon's admin-1 (Xinjiang).
+    historical claims; placewise answered Taiwan, no admin-1, until the TW view was revised
+    (2026-12-16): it now answers de facto, China / Xinjiang ([0051](0051-whole-country-view-claims.pkl)).
   """#
 
 options {
@@ -91,8 +92,8 @@ options {
     title = "Keep"
     colon = false
     text = #"""
-      de facto China / Xinjiang and IN India / Ladakh (proposed), with TW's admin-1 dropped
-      per [0002](0002-views-and-admin1-under-a-view.pkl).
+      de facto China / Xinjiang and IN India / Ladakh (proposed); TW as de facto
+      ([0051](0051-whole-country-view-claims.pkl)).
       """#
   }
   new {
@@ -155,8 +156,8 @@ rationale = #"""
   China administers both areas; India claims both as part of Ladakh, which is exactly what the
   existing table answers under IN. "Aksai Chin" is the only English name in use. For the Shaksgam,
   the valley's geographic name is neutral; "Trans-Karakoram Tract" names a treaty construct and is an
-  alias. Under TW, Natural Earth's assignment is kept but the admin-1 is dropped, since Xinjiang is a
-  PRC subdivision and the ROC's own subdivision for these areas is not documented in any source here.
+  alias. The TW view answers de facto outside Taiwan ([0051](0051-whole-country-view-claims.pkl)): the
+  ROC does not contest China's control of either area in practice.
   """#
 
 // ----- the answer -----
@@ -173,13 +174,6 @@ answers {
     label = "India / Ladakh: Aksai Chin, Shaksgam Valley"
     country = "India"
     admin1 = "Ladakh (`iso:IN-LA`)"
-    name = "Aksai Chin / Shaksgam Valley"
-    disputed = "set"
-  }
-  ["TW"] {
-    label = "Taiwan: Aksai Chin, Shaksgam Valley"
-    country = "Taiwan"
-    admin1 = "none"
     name = "Aksai Chin / Shaksgam Valley"
     disputed = "set"
   }
@@ -204,14 +198,6 @@ perView {
         name = "Aksai Chin / Shaksgam Valley"
         disputed = "set"
       }
-      new {
-        view = "`TW`"
-        views { "TW" }
-        country = "Taiwan"
-        admin1 = "none"
-        name = "Aksai Chin / Shaksgam Valley"
-        disputed = "set"
-      }
     }
   }
 }
@@ -222,4 +208,23 @@ openQuestions {
     Parts of Aksai Chin are administered from Tibet's Ngari prefecture, not Xinjiang; Natural Earth's
     admin-1 polygons decide which. Accept the polygon's answer (proposed)?
     """#
+}
+
+history {
+  new {
+    date = "2026-12-16"
+    kind = "revision"
+    change = #"""
+      The TW view was revised at the maintainer's direction ([0051](0051-whole-country-view-claims.pkl)):
+      under TW both areas now answer de facto, China / Xinjiang (were Taiwan, no admin-1); Natural
+      Earth's `TWN` is recorded in the dataset (`ne`). Status unchanged (proposed).
+      """#
+    sources {
+      new {
+        text = "The maintainer's direction, 2026-12-16, as [0051](0051-whole-country-view-claims.pkl) quotes it."
+        urls {}
+        quotes { "TW view = de facto outside Taiwan" }
+      }
+    }
+  }
 }

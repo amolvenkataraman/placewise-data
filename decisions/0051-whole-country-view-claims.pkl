@@ -3,8 +3,8 @@ amends "schema/Decision.pkl"
 import "schema/Places.pkl"
 
 id = "0051"
-title = "Whole countries a view gives to another (mainland China under TW, Barbados under AR)"
-heading = "Whole countries a view gives to another country"
+title = "The TW view outside Taiwan, and whole countries a view gives to another (Barbados under AR)"
+heading = "The TW view outside Taiwan, and whole countries a view gives to another country"
 status = "proposed"
 proposed = "2026-12-15"
 approval = null
@@ -21,24 +21,40 @@ inputs {
     file = "countries/ne_10m_admin_0_countries.zip"
     sha256 = "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6"
   }
+  new {
+    source = "naturalearth"
+    download = "disputed_areas"
+    file = "disputed_areas/ne_10m_admin_0_disputed_areas.zip"
+    sha256 = "a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438"
+  }
+  new {
+    source = "wikidata"
+    download = "entity_q148"
+    file = "entity_q148/Q148.json"
+    sha256 = "314e705b3f2ad5b7f2242c4a7dc141df2e94e9a9a3d524ebd5194862228fa8f9"
+  }
 }
 datasets {
-  new { path = "datasets/worldviews/units.json"; sha256 = "d6ff8a84082fbc77490ab815cd0be1a884a20ff37eb431d71031d882bafc5733" }
+  new { path = "datasets/worldviews/areas.json"; sha256 = "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc" }
+  new { path = "datasets/worldviews/maritime.json"; sha256 = "5966afb9dd2fe10f1119a066f90b21fb8b99e546da55ec7af25c79b540f5aa73" }
+  new { path = "datasets/worldviews/names.json"; sha256 = "6f9827cb82f6ac3fabc2866b586cc97abc46a6f3cdbaf98f02c80e5b16428a4a" }
+  new { path = "datasets/worldviews/subdivisions.json"; sha256 = "e13ce543f32f59f42fdfde292864dd229e0e02b10355866aaaf19e9a44fd2d83" }
+  new { path = "datasets/worldviews/units.json"; sha256 = "e4a53d32b64bd2a6a56990f4e64759bc73f766246e9a13c5bb580eecf75fa311" }
 }
 
 // ----- index -----
 
 group = "Rules"
 summary {
-  title = "Whole-country view claims"
+  title = "The TW view outside Taiwan; whole-country view claims"
   defaultAnswer = "Each country is itself; a view's claim on a whole country is not flagged"
-  differences = "TW: mainland China answers Taiwan (Natural Earth, kept); AR: Barbados corrected from Uruguay to Barbados"
-  questions = "Keep mainland China as Taiwan under TW (proposed), or China?"
+  differences = #"TW: de facto outside Taiwan, except the Paracels, Spratlys and Diaoyutai; mainland China is China, named "People's Republic of China" (中華人民共和國 ...); AR: Barbados corrected from Uruguay"#
+  questions = "Approve the revised TW view (the maintainer's direction, 2026-12-16), including its third-party disputes answering de facto? Name China in the languages without a cited official form?"
 }
 closerLook {
   order = 10
-  title = "Mainland China under TW"
-  why = "Natural Earth's TW column puts all of mainland China in Taiwan; kept, unflagged. Is that the TW view the maintainer wants?"
+  title = "The TW view outside Taiwan"
+  why = #"Revised at the maintainer's direction (2026-12-16): mainland China answers China, named "People's Republic of China" in every language with a cited official form; the TW view answers de facto everywhere outside Taiwan except where the ROC contests a place in practice."#
 }
 
 // ----- where the Sandbox looks -----
@@ -46,52 +62,107 @@ closerLook {
 focus { lat = 39.9042; lon = 116.4074; zoom = 3 }
 points {
   new { name = "Beijing"; lat = 39.9042; lon = 116.4074 }
+  new { name = "Aksai Chin"; lat = 35.0; lon = 79.0 }
+  new { name = "Arunachal Pradesh (Itanagar)"; lat = 27.0844; lon = 93.6053 }
+  new { name = "Crimea (Simferopol)"; lat = 44.9521; lon = 34.1024 }
   new { name = "Bridgetown, Barbados"; lat = 13.0975; lon = -59.6167 }
 }
 
 // ----- the question -----
 
 question = #"""
-  Natural Earth's countries layer gives two whole countries, outside any disputed area, to
-  another country under one view: mainland China to Taiwan under TW, and Barbados to Uruguay under
-  AR. What do they answer?
+  What does the TW view answer outside Taiwan: mainland China (which Natural Earth's TW column puts
+  in Taiwan), the other places that column gives to Taiwan or to a third country, and what is China
+  called under it? And what does a view answer for a whole country its column gives another country
+  for no claim at all (Barbados under AR)?
   """#
 
 places {
   new Places.Country { code = "CN"; name = "China" }
+  new Places.DisputedArea { name = "Aksai Chin" }
+  new Places.DisputedArea { name = "Shaksgam Valley" }
+  new Places.DisputedArea { name = "Arunachal Pradesh" }
+  new Places.DisputedArea { name = "Crimea" }
   new Places.Country { code = "BB"; name = "Barbados" }
 }
 
-placesNote = "- `iso:CN` (mainland China) and `iso:BB` (Barbados). No quick-link of their own."
+placesNote = #"""
+  - `iso:CN` (mainland China), and Natural Earth's disputed areas whose TW column differs from de
+    facto: the areas it gives to Taiwan (Aksai Chin, Shaksgam, Arunachal Pradesh, Demchok, the
+    Samdu, Tirpani and Bara Hotii valleys, Bhutan's northwest valleys and the Chumbi salient) and the
+    third-party disputes it gives to a claimant (Crimea, Golan Heights, Shebaa Farms, Western Sahara,
+    Northern Cyprus, the Ilemi Triangle, the southern Kuril Islands). Beijing is the Sandbox's
+    point; the areas' own records ([0010](0010-aksai-chin-and-shaksgam.pkl),
+    [0012](0012-arunachal-pradesh.pkl), [0014](0014-crimea.pkl) ...) have theirs.
+  - `iso:BB` (Barbados). No quick-link of its own.
+  """#
 
 currentBehaviour = #"""
-  Under TW, a point in Beijing answers "Taiwan", `disputed` not set (a claim on a whole country is no
-  disputed area: `docs/worldviews.md`). Under AR, a point in Bridgetown answers "Uruguay".
+  Before the revision (2026-12-15): under TW a point in Beijing answered "Taiwan", no admin-1,
+  `disputed` not set; Aksai Chin, Shaksgam, Arunachal Pradesh and the other areas China claims from
+  India and Bhutan answered Taiwan, no admin-1; the third-party disputes answered as Natural Earth's
+  TW column has them (Crimea Ukraine, Golan Heights Syria, Western Sahara the SADR ...). After it,
+  as the rule below. Under AR, a point in Bridgetown answered "Uruguay"; corrected to Barbados.
   """#
 
 options {
   new {
-    heading = "Mainland China under TW"
+    heading = "The TW view outside Taiwan"
     number = "1"
-    title = "Keep Natural Earth: Taiwan, not flagged"
-    colon = false
+    title = "Keep Natural Earth"
     text = #"""
-      (proposed): the ROC's constitution still names the mainland as part of the state, and the TW
-      view is only applied when a caller asks for it.
+      mainland China, Aksai Chin, Shaksgam and the areas China claims from India and Bhutan answer
+      Taiwan; third-party disputes as the column has them. Natural Earth's TW column reads the ROC's
+      constitution, which still names the mainland as part of the state. Proposed on 2026-12-15;
+      set aside by the maintainer on 2026-12-16.
       """#
   }
   new {
     number = "2"
-    title = "China"
+    title = "De facto outside Taiwan, except where the ROC contests a place in practice"
+    colon = false
     text = #"""
-      the ROC government has governed only the "free area" since the 1991 Additional Articles and
-      does not contest the PRC's control on the ground; a view would then change nothing for the
-      mainland.
+      (proposed, the maintainer's direction of 2026-12-16): everything outside Taiwan (Taiwan, the
+      Penghu islands, Kinmen, Matsu, Pratas) answers de facto, mainland China included, so China;
+      kept as exceptions, the places the ROC holds or presses its claim to in practice: the Spratly
+      Islands (it holds Taiping Island) and the Paracel Islands, both Taiwan / Kaohsiung
+      ([0032](0032-south-china-sea-islands.pkl)), the Diaoyutai Islands, Taiwan / Yilan
+      ([0029](0029-senkaku-diaoyu.pkl)), their names (Nansha, Xisha, Diaoyutai Islands) and the
+      waters of [0052](0052-maritime-claims.pkl) (the South China Sea, the Senkaku waters). The
+      ROC's government has governed only the "free area" since the 1991 Additional Articles and does
+      not contest the PRC's control on the ground.
       """#
   }
   new {
-    heading = "Barbados under AR"
     number = "3"
+    title = "De facto for the ROC's own claims only"
+    text = #"""
+      as option 2 for the places Natural Earth gives to Taiwan, but the third-party disputes keep
+      Natural Earth's TW column (Crimea Ukraine, Golan Heights Syria ...). Not taken: the
+      maintainer's direction is de facto outside Taiwan; listed so the maintainer can choose it.
+      """#
+  }
+  new {
+    heading = "China's name under TW"
+    number = "4"
+    title = #"People's Republic of China, in every language with a cited official form"#
+    colon = false
+    text = #"""
+      (proposed, the maintainer's direction): the country is named by its official long form, not
+      "China": in English "People's Republic of China", in Traditional Chinese 中華人民共和國, and in
+      each language placewise names countries in where a citable official form exists (the forms the
+      PRC registered with the UN, and Wikidata's official name P1448; CLDR has no long forms).
+      Other languages keep their usual name. China's admin-1 names do not change.
+      """#
+  }
+  new {
+    number = "5"
+    title = "China"
+    text = "the usual name, as every other view."
+  }
+  new {
+    heading = "Barbados under AR"
+    number = "6"
     title = "Correct to Barbados"
     colon = false
     text = "(proposed): no government claims Barbados; `URY` in the AR column is a data error."
@@ -101,10 +172,11 @@ options {
 sources {
   new {
     text = #"""
-      Natural Earth 1:10m countries, archived (SHA-256 in the inputs): `CHN` has `ADM0_A3_TW` "TWN";
-      `BRB` has `ADM0_A3_AR` "URY"; no other country differs under a view outside the disputed
-      areas, Taiwan's, Israel's ([0019](0019-west-bank-east-jerusalem-gaza.pkl)) and the units of
-      `datasets/worldviews/units.json`.
+      Natural Earth 1:10m countries and disputed areas, archived (SHA-256 in the inputs): `CHN` has
+      `ADM0_A3_TW` "TWN"; Aksai Chin, Shaksgam Valley, Arunachal Pradesh, Demchok, the Samdu,
+      Tirpani and Bara Hotii valleys and Bhutan's two areas have "TWN"; Crimea "UKR", Golan Heights
+      "SYR", Shebaa Farms "LBN", W. Sahara "SAH", N. Cyprus "CYP", the Ilemi Triangle "SDS", Kuril
+      Is. "JPN"; `BRB` has `ADM0_A3_AR` "URY".
       """#
     urls {}
     quotes { "TWN" "URY" }
@@ -120,20 +192,67 @@ sources {
     retrieved = "2026-12-15"
     quotes { "free area" }
   }
+  new {
+    text = #"""
+      UN Geospatial / UNGEGN, *Geographical Names Dashboard*, country details: China,
+      https://ungegn.un.org/dashboard/countries/details?id=156 (retrieved 2026-12-16), source "UN
+      terms": the formal name in the six UN languages, ar جمهورية الصين الشعبية, zh 中华人民共和国, en
+      "the People's Republic of China", fr "la République populaire de Chine", ru Китайская Народная
+      Республика, es "la República Popular China" (the articles are for running text; a label leaves
+      them out).
+      """#
+    urls { "https://ungegn.un.org/dashboard/countries/details?id=156" }
+    retrieved = "2026-12-16"
+    quotes { "the People's Republic of China" "la République populaire de Chine" "la República Popular China" }
+  }
+  new {
+    text = #"""
+      Wikidata, *Q148* (People's Republic of China), revision 2583299717 (2026-12-16), official name
+      (P1448), archived (`wikidata/entity_q148`): zh-hans 中华人民共和国 (preferred), zh-hant
+      中華人民共和國, en "People's Republic of China", it "Repubblica Popolare Cinese", sr Народна
+      Република Кина, ru Китайская Народная Республика, vi "Cộng hòa Nhân dân Trung Hoa", es
+      "República Popular China", fr "République populaire de Chine", nan-latn-tailo
+      "Tiong-huâ-jîn-bîn-kiōng-hô-kok", uk Китайська Народна Республіка, id "Republik Rakyat
+      Tiongkok", pt "República Popular da China".
+      """#
+    urls { "https://www.wikidata.org/wiki/Special:EntityData/Q148.json" }
+    retrieved = "2026-12-16"
+    quotes { "中華人民共和國" "People's Republic of China" "República Popular da China" }
+    sha256 = "314e705b3f2ad5b7f2242c4a7dc141df2e94e9a9a3d524ebd5194862228fa8f9"
+  }
 }
 
 rule = #"""
-  A view's claim on a whole country answers as Natural Earth's column gives it, and is not flagged
-  (no Natural Earth disputed area covers it; [0003](0003-disputed-flag.pkl) flags areas). A column
-  value no government's position explains (no claim exists) is a data error and is corrected to
-  the country itself, recorded with Natural Earth's code (`ne`).
+  - **The TW view** answers de facto everywhere outside Taiwan (Taiwan, Penghu, Kinmen, Matsu,
+    Pratas), mainland China included, except where the ROC holds a place or presses its claim in
+    practice: the Spratly and Paracel Islands ([0032](0032-south-china-sea-islands.pkl)), the
+    Diaoyutai Islands ([0029](0029-senkaku-diaoyu.pkl)) and their waters
+    ([0052](0052-maritime-claims.pkl)). This covers third-party disputes too: under TW they answer
+    as de facto, flagged like everywhere (0003). Each departure from Natural Earth's TW column is
+    recorded with its code (`ne`) and this record.
+  - **China's name under TW** is its official long form, in English "People's Republic of China"
+    and in every language a citable official form exists for: the forms the PRC registered with the
+    UN, else Wikidata's official name (P1448), without the article. Other languages, and China's
+    admin-1 units, keep their usual names. A label, `Place.name`, `name_en` and `names` all carry it.
+  - **Any other view's claim on a whole country** answers as Natural Earth's column gives it, and
+    is not flagged (no Natural Earth disputed area covers it; [0003](0003-disputed-flag.pkl) flags
+    areas). A column value no government's position explains (no claim exists) is a data error and
+    is corrected to the country itself, recorded with Natural Earth's code (`ne`).
   """#
 
 rationale = #"""
-  Natural Earth's TW column is a reading of the ROC's formal constitutional claim; whether a TW view
-  should show it is a political question this register leaves to the maintainer, and option 1
-  changes nothing from today. No state claims Barbados, and Argentina's view has no reason to place
-  it in Uruguay: the code is an error, like `PGA`'s "Wake Island" ([0032](0032-south-china-sea-islands.pkl)).
+  The maintainer directed (2026-12-16): "TW view = de facto outside Taiwan … Taiwan's view should
+  name 'People's Republic of China' instead [of 'China'] and ditto for the other languages (e.g.
+  traditional chinese)." The ROC has not governed the mainland since 1949 and, since the 1991
+  Additional Articles, governs the "free area" only; it does not contest the PRC's or India's
+  control on the ground, so a TW view answering Taiwan for Beijing or Itanagar describes no
+  practice. Where the ROC does act on its claim (Taiping Island and the Pratas it holds, the
+  Diaoyutai Islands it administers on paper as part of Yilan), the view keeps its answer. The
+  ROC's own usage names the other side of the strait the People's Republic of China (中華人民共和國),
+  not China, which is the name of its own claim; the long form is cited from the PRC's UN forms
+  and Wikidata's official names so no form is placewise's own. No state claims Barbados, and
+  Argentina's view has no reason to place it in Uruguay: the code is an error, like `PGA`'s "Wake
+  Island" ([0032](0032-south-china-sea-islands.pkl)).
   """#
 
 // ----- the answer -----
@@ -145,9 +264,9 @@ answers {
     disputed = "not set"
   }
   ["TW"] {
-    label = "Mainland China: Taiwan (not flagged)"
-    country = "Taiwan"
-    admin1 = "none"
+    label = "Mainland China: People's Republic of China (not flagged)"
+    country = "People's Republic of China"
+    admin1 = "as the polygon"
     disputed = "not set"
   }
   ["AR"] {
@@ -171,9 +290,9 @@ perView {
       new {
         view = "`TW`, mainland China"
         views { "TW" }
-        country = "Taiwan"
-        admin1 = "none"
-        name = "as `de_facto`"
+        country = "China (corrected from Taiwan)"
+        admin1 = "as the polygon"
+        name = "People's Republic of China (zh-Hant 中華人民共和國 ...)"
         disputed = "not set"
       }
       new {
@@ -186,13 +305,111 @@ perView {
       }
     }
   }
+  new {
+    caption = #"""
+      Under TW, Natural Earth's disputed areas whose TW column differs from de facto, after the
+      revision (each flagged, as every area):
+      """#
+    rows {
+      new {
+        view = "`TW`: Aksai Chin, Shaksgam Valley"
+        views { "TW" }
+        country = "China (corrected from Taiwan)"
+        admin1 = "as the polygon"
+        name = "as `de_facto`"
+        disputed = "set"
+      }
+      new {
+        view = "`TW`: Arunachal Pradesh, Demchok, Samdu, Tirpani, Bara Hotii"
+        views { "TW" }
+        country = "India (corrected from Taiwan)"
+        admin1 = "as the polygon"
+        name = "as `de_facto`"
+        disputed = "set"
+      }
+      new {
+        view = "`TW`: Bhutan's northwest valleys, Chumbi salient"
+        views { "TW" }
+        country = "Bhutan (corrected from Taiwan)"
+        admin1 = "as the polygon"
+        name = "as `de_facto`"
+        disputed = "set"
+      }
+      new {
+        view = "`TW`: Crimea, Golan Heights, Shebaa Farms, W. Sahara, N. Cyprus, Ilemi, Kuril Is."
+        views { "TW" }
+        country = "as `de_facto` (Russia, Israel, Israel, Morocco, Northern Cyprus, Kenya, Russia; corrected from Ukraine, Syria, Lebanon, the SADR, Cyprus, South Sudan, Japan)"
+        admin1 = "as `de_facto`"
+        name = "as `de_facto`"
+        disputed = "set"
+      }
+      new {
+        view = "`TW`: Paracel, Spratly, Diaoyutai Islands (kept)"
+        views { "TW" }
+        country = "Taiwan"
+        admin1 = "Kaohsiung; Kaohsiung; Yilan"
+        name = "Xisha, Nansha, Diaoyutai Islands"
+        disputed = "set"
+      }
+    }
+  }
 }
 perViewNote = "Views not listed answer as `de_facto`."
 
 openQuestions {
   #"""
-    Mainland China under TW: Taiwan, unflagged (proposed, as today), or China? The answer only
-    matters to callers who ask for the TW view.
+    The revised TW view (the maintainer's direction, 2026-12-16): approve it as written, including
+    the third-party disputes answering de facto under TW (Crimea Russia, Golan Heights and Shebaa
+    Farms Israel, Western Sahara Morocco, Northern Cyprus, the Ilemi Triangle Kenya, the southern
+    Kurils Russia; option 2), or keep Natural Earth's column for those (option 3)?
+    """#
+  #"""
+    China's name under TW has a cited official form in 14 tags (en, zh-Hant, zh-Hans, ar, es, fr,
+    ru, id, it, nan-Latn-tailo, pt, sr, sr-Cyrl, uk, vi). Every other language placewise names China
+    in (440 more, de, ja and ko among them) keeps its usual name (China, 中国, 중국): accept the gap,
+    or cite another source (the EU's Interinstitutional Style Guide gives the long form in the EU's
+    24 languages; ja and ko's Wikidata labels are 中華人民共和国 and 중화인민공화국)?
+    """#
+  #"""
+    Other views' whole-country claims (not changed here): should any follow TW's treatment? Natural
+    Earth gives Israel to Palestine under PK, SA and BD ([0019](0019-west-bank-east-jerusalem-gaza.pkl));
+    Taiwan to China under RU, NP, PK, EG, MA, ID and BD as well as CN ([0004](0004-taiwan.pkl));
+    Kosovo to Serbia under 15 views ([0015](0015-kosovo.pkl)); Western Sahara to Morocco under US,
+    FR, IN and others ([0017](0017-western-sahara.pkl)); Somaliland to Somalia under every view but
+    TW ([0021](0021-somaliland.pkl)); Northern Cyprus to Cyprus ([0016](0016-northern-cyprus.pkl));
+    the Falklands to Argentina under AR ([0024](0024-falklands-malvinas.pkl)); Hong Kong and Macao
+    to China under CN ([0005](0005-hong-kong.pkl), [0006](0006-macao.pkl)).
     """#
   "Barbados under AR: approve the correction?"
+}
+
+history {
+  new {
+    date = "2026-12-16"
+    kind = "revision"
+    change = #"""
+      The maintainer directed the revision on 2026-12-16: "TW view = de facto outside Taiwan …
+      Taiwan's view should name 'People's Republic of China' instead [of 'China'] and ditto for the
+      other languages (e.g. traditional chinese)." The proposed answer for mainland China under TW
+      moves from Natural Earth's (Taiwan) to China, named "People's Republic of China" in English
+      and in the 13 other tags with a cited official form; the TW view now answers de facto outside
+      Taiwan, except the Paracel, Spratly and Diaoyutai Islands, their names and waters, kept as
+      the dataset had them. `datasets/worldviews` changes accordingly (units, areas, subdivisions,
+      maritime, and China's names under TW in names.json, a new `languages` field); the records
+      whose TW answers change ([0010](0010-aksai-chin-and-shaksgam.pkl), [0012](0012-arunachal-pradesh.pkl),
+      [0014](0014-crimea.pkl), [0016](0016-northern-cyprus.pkl), [0017](0017-western-sahara.pkl),
+      [0018](0018-golan-heights.pkl), [0028](0028-ilemi-triangle.pkl), [0031](0031-kuril-islands.pkl),
+      [0050](0050-bhutan-doklam.pkl)) point here for TW. Status unchanged (proposed).
+      """#
+    sources {
+      new {
+        text = #"""
+          The maintainer's direction, 2026-12-16 (Gate G2 review of the decision register), as
+          quoted.
+          """#
+        urls {}
+        quotes { "TW view = de facto outside Taiwan" }
+      }
+    }
+  }
 }

@@ -13,7 +13,7 @@ supersededBy = null
 
 // ----- dependencies -----
 
-dependsOn { "0001" "0043" }
+dependsOn { "0001" "0043" "0051" }
 inputs {
   new {
     source = "naturalearth"
@@ -36,8 +36,8 @@ inputs {
 }
 datasets {
   new { path = "datasets/names/overrides.json"; sha256 = "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02" }
-  new { path = "datasets/worldviews/areas.json"; sha256 = "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf" }
-  new { path = "datasets/worldviews/units.json"; sha256 = "d6ff8a84082fbc77490ab815cd0be1a884a20ff37eb431d71031d882bafc5733" }
+  new { path = "datasets/worldviews/areas.json"; sha256 = "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc" }
+  new { path = "datasets/worldviews/units.json"; sha256 = "e4a53d32b64bd2a6a56990f4e64759bc73f766246e9a13c5bb580eecf75fa311" }
 }
 
 // ----- index -----
@@ -46,7 +46,7 @@ group = "Europe, Middle East, Africa"
 summary {
   title = "Northern Cyprus and the buffer zone"
   defaultAnswer = #"Northern Cyprus (today "Turkish Republic of Northern Cyprus")"#
-  differences = "All views but TR: Cyprus"
+  differences = "All views but TR and TW (0051): Cyprus"
   questions = "Cypriot district under the 30 Cyprus views"
 }
 closerLook = null
@@ -82,7 +82,8 @@ placesNote = #"""
 currentBehaviour = #"""
   - De facto (2026.11 packs, North Nicosia 35.2, 33.36): country **"Turkish Republic of Northern
     Cyprus"** (Natural Earth's `NAME_EN`; no ISO code, so no ISO short name replaces it), admin-1
-    "Northern Cyprus", `disputed` "N. Cyprus". Under `TR` the same.
+    "Northern Cyprus", `disputed` "N. Cyprus". Under `TR` the same, and under `TW` since its
+    revision (2026-12-16, de facto outside Taiwan, [0051](0051-whole-country-view-claims.pkl)).
   - Every other view: Cyprus.
   """#
 
@@ -212,8 +213,8 @@ perView {
         disputed = "set"
       }
       new {
-        view = "`TR`"
-        views { "TR" }
+        view = "`TR`; `TW` ([0051](0051-whole-country-view-claims.pkl))"
+        views { "TR" "TW" }
         country = "Northern Cyprus"
         admin1 = "Northern Cyprus"
         name = "Northern Cyprus"
@@ -234,8 +235,28 @@ perViewNote = null
 
 openQuestions {
   #"""
-    Under the 30 views that give Cyprus, which Cypriot admin-1 (district: Nicosia, Kyrenia,
+    Under the 29 views that give Cyprus, which Cypriot admin-1 (district: Nicosia, Kyrenia,
     Famagusta) should the north answer? Natural Earth's admin-1 has a single "Northern Cyprus"
     polygon; proposed none until a district source is sourced (amolvenkataraman/placewise-data#9).
     """#
+}
+
+history {
+  new {
+    date = "2026-12-16"
+    kind = "revision"
+    change = #"""
+      The TW view was revised at the maintainer's direction ([0051](0051-whole-country-view-claims.pkl)):
+      under TW, Northern Cyprus now answers de facto, Northern Cyprus (was Cyprus, Natural Earth's
+      `CYP`, now recorded in the dataset as `ne`), for the unit and the area. Status unchanged
+      (proposed).
+      """#
+    sources {
+      new {
+        text = "The maintainer's direction, 2026-12-16, as [0051](0051-whole-country-view-claims.pkl) quotes it."
+        urls {}
+        quotes { "TW view = de facto outside Taiwan" }
+      }
+    }
+  }
 }

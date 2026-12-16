@@ -933,8 +933,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
-          "pinned": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
-          "current": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
+          "pinned": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
+          "current": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -943,8 +943,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/maritime.json",
           "ref": "datasets/worldviews/maritime.json",
-          "pinned": "77f66200d9bbf49a2d71a3069f91a05227fd9b415edfcbad944719ee848067c3",
-          "current": "77f66200d9bbf49a2d71a3069f91a05227fd9b415edfcbad944719ee848067c3",
+          "pinned": "5966afb9dd2fe10f1119a066f90b21fb8b99e546da55ec7af25c79b540f5aa73",
+          "current": "5966afb9dd2fe10f1119a066f90b21fb8b99e546da55ec7af25c79b540f5aa73",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -953,8 +953,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/subdivisions.json",
           "ref": "datasets/worldviews/subdivisions.json",
-          "pinned": "1b4739d44a25157f1d15e1fcfb3e242d8b5c0e12b654502f0a76cf2f7aab55b8",
-          "current": "1b4739d44a25157f1d15e1fcfb3e242d8b5c0e12b654502f0a76cf2f7aab55b8",
+          "pinned": "e13ce543f32f59f42fdfde292864dd229e0e02b10355866aaaf19e9a44fd2d83",
+          "current": "e13ce543f32f59f42fdfde292864dd229e0e02b10355866aaaf19e9a44fd2d83",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -963,8 +963,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/units.json",
           "ref": "datasets/worldviews/units.json",
-          "pinned": "d6ff8a84082fbc77490ab815cd0be1a884a20ff37eb431d71031d882bafc5733",
-          "current": "d6ff8a84082fbc77490ab815cd0be1a884a20ff37eb431d71031d882bafc5733",
+          "pinned": "e4a53d32b64bd2a6a56990f4e64759bc73f766246e9a13c5bb580eecf75fa311",
+          "current": "e4a53d32b64bd2a6a56990f4e64759bc73f766246e9a13c5bb580eecf75fa311",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -1147,8 +1147,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/subdivisions.json",
           "ref": "datasets/worldviews/subdivisions.json",
-          "pinned": "1b4739d44a25157f1d15e1fcfb3e242d8b5c0e12b654502f0a76cf2f7aab55b8",
-          "current": "1b4739d44a25157f1d15e1fcfb3e242d8b5c0e12b654502f0a76cf2f7aab55b8",
+          "pinned": "e13ce543f32f59f42fdfde292864dd229e0e02b10355866aaaf19e9a44fd2d83",
+          "current": "e13ce543f32f59f42fdfde292864dd229e0e02b10355866aaaf19e9a44fd2d83",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -1157,8 +1157,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/units.json",
           "ref": "datasets/worldviews/units.json",
-          "pinned": "d6ff8a84082fbc77490ab815cd0be1a884a20ff37eb431d71031d882bafc5733",
-          "current": "d6ff8a84082fbc77490ab815cd0be1a884a20ff37eb431d71031d882bafc5733",
+          "pinned": "e4a53d32b64bd2a6a56990f4e64759bc73f766246e9a13c5bb580eecf75fa311",
+          "current": "e4a53d32b64bd2a6a56990f4e64759bc73f766246e9a13c5bb580eecf75fa311",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -1338,8 +1338,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/subdivisions.json",
           "ref": "datasets/worldviews/subdivisions.json",
-          "pinned": "1b4739d44a25157f1d15e1fcfb3e242d8b5c0e12b654502f0a76cf2f7aab55b8",
-          "current": "1b4739d44a25157f1d15e1fcfb3e242d8b5c0e12b654502f0a76cf2f7aab55b8",
+          "pinned": "e13ce543f32f59f42fdfde292864dd229e0e02b10355866aaaf19e9a44fd2d83",
+          "current": "e13ce543f32f59f42fdfde292864dd229e0e02b10355866aaaf19e9a44fd2d83",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -1348,8 +1348,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/units.json",
           "ref": "datasets/worldviews/units.json",
-          "pinned": "d6ff8a84082fbc77490ab815cd0be1a884a20ff37eb431d71031d882bafc5733",
-          "current": "d6ff8a84082fbc77490ab815cd0be1a884a20ff37eb431d71031d882bafc5733",
+          "pinned": "e4a53d32b64bd2a6a56990f4e64759bc73f766246e9a13c5bb580eecf75fa311",
+          "current": "e4a53d32b64bd2a6a56990f4e64759bc73f766246e9a13c5bb580eecf75fa311",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -1555,8 +1555,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
-          "pinned": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
-          "current": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
+          "pinned": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
+          "current": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -1565,8 +1565,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/names.json",
           "ref": "datasets/worldviews/names.json",
-          "pinned": "c40a0a9f1a9de0b592a24682707d87932bbe70b6bee3b94e8046741473d3eae4",
-          "current": "c40a0a9f1a9de0b592a24682707d87932bbe70b6bee3b94e8046741473d3eae4",
+          "pinned": "6f9827cb82f6ac3fabc2866b586cc97abc46a6f3cdbaf98f02c80e5b16428a4a",
+          "current": "6f9827cb82f6ac3fabc2866b586cc97abc46a6f3cdbaf98f02c80e5b16428a4a",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -1763,8 +1763,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
-          "pinned": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
-          "current": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
+          "pinned": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
+          "current": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -1961,8 +1961,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
-          "pinned": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
-          "current": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
+          "pinned": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
+          "current": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -1971,8 +1971,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/names.json",
           "ref": "datasets/worldviews/names.json",
-          "pinned": "c40a0a9f1a9de0b592a24682707d87932bbe70b6bee3b94e8046741473d3eae4",
-          "current": "c40a0a9f1a9de0b592a24682707d87932bbe70b6bee3b94e8046741473d3eae4",
+          "pinned": "6f9827cb82f6ac3fabc2866b586cc97abc46a6f3cdbaf98f02c80e5b16428a4a",
+          "current": "6f9827cb82f6ac3fabc2866b586cc97abc46a6f3cdbaf98f02c80e5b16428a4a",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -2039,7 +2039,7 @@
       "group": "South Asia",
       "summary": {
         "title": "Aksai Chin and the Shaksgam Valley",
-        "differences": "IN: India / Ladakh (existing); TW: Taiwan, no admin-1",
+        "differences": "IN: India / Ladakh (existing)",
         "questions": "Accept Natural Earth's Xinjiang/Tibet admin-1 split",
         "default": "China / Xinjiang; \"Shaksgam Valley\" (alias \"Trans-Karakoram Tract\")"
       },
@@ -2063,13 +2063,11 @@
       ],
       "views": [
         "de_facto",
-        "IN",
-        "TW"
+        "IN"
       ],
       "label": "China / Xinjiang: Aksai Chin, Shaksgam Valley",
       "view_labels": {
-        "IN": "India / Ladakh: Aksai Chin, Shaksgam Valley",
-        "TW": "Taiwan: Aksai Chin, Shaksgam Valley"
+        "IN": "India / Ladakh: Aksai Chin, Shaksgam Valley"
       },
       "answers": {
         "de_facto": {
@@ -2083,13 +2081,6 @@
           "label": "India / Ladakh: Aksai Chin, Shaksgam Valley",
           "country": "India",
           "admin1": "Ladakh (`iso:IN-LA`)",
-          "name": "Aksai Chin / Shaksgam Valley",
-          "disputed": "set"
-        },
-        "TW": {
-          "label": "Taiwan: Aksai Chin, Shaksgam Valley",
-          "country": "Taiwan",
-          "admin1": "none",
           "name": "Aksai Chin / Shaksgam Valley",
           "disputed": "set"
         }
@@ -2125,7 +2116,8 @@
       "depends_on": [
         "0001",
         "0002",
-        "0043"
+        "0043",
+        "0051"
       ],
       "supersedes": [],
       "superseded_by": null,
@@ -2164,8 +2156,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
-          "pinned": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
-          "current": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
+          "pinned": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
+          "current": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -2174,8 +2166,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/names.json",
           "ref": "datasets/worldviews/names.json",
-          "pinned": "c40a0a9f1a9de0b592a24682707d87932bbe70b6bee3b94e8046741473d3eae4",
-          "current": "c40a0a9f1a9de0b592a24682707d87932bbe70b6bee3b94e8046741473d3eae4",
+          "pinned": "6f9827cb82f6ac3fabc2866b586cc97abc46a6f3cdbaf98f02c80e5b16428a4a",
+          "current": "6f9827cb82f6ac3fabc2866b586cc97abc46a6f3cdbaf98f02c80e5b16428a4a",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -2212,6 +2204,17 @@
           "approved": null,
           "changed": false,
           "changed_since_approval": false
+        },
+        {
+          "kind": "decision",
+          "key": "decision 0051",
+          "ref": "0051",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
         }
       ],
       "sources": [
@@ -2234,7 +2237,7 @@
           "archived": null
         }
       ],
-      "markdown": "# 0010: Aksai Chin and the Shaksgam Valley\n\n## Question\n\nWhich country, admin-1 and name do Aksai Chin and the Shaksgam Valley answer, by default and per\nview? Records the existing `VIEW_ADMIN1[\"IN\"]` rows and `AREA_NAMES` fix.\n\n## Places affected\n\n- `area:Aksai Chin`, `area:Shaksgam Valley` (Natural Earth spells it \"Shaksam Valley\"; corrected at\n  build time by `AREA_NAMES`); admin-1 `iso:CN-XJ` Xinjiang, `iso:IN-LA` Ladakh. Quick-link: South\n  Asia.\n\n## Current behaviour\n\n- De facto: China / Xinjiang, `disputed` set (\"Aksai Chin\"). Same in every view except IN and TW.\n- `IN`: India / Ladakh (`VIEW_ADMIN1[\"IN\"]`), for both areas.\n- `TW`: Natural Earth gives both areas to Taiwan (`TWN`), reflecting the Republic of China's\n  historical claims; placewise answers Taiwan with the polygon's admin-1 (Xinjiang).\n\n## Options considered\n\n1. **Keep** de facto China / Xinjiang and IN India / Ladakh (proposed), with TW's admin-1 dropped\n   per [0002](0002-views-and-admin1-under-a-view.pkl).\n2. **Use Natural Earth's English name \"Trans-Karakoram Tract\"** for the Shaksgam Valley: the name\n   of the 1963 China-Pakistan boundary agreement's tract, used in Pakistani and Chinese English,\n   while \"Shaksgam Valley\" is the geographic name used by India and most English references.\n\n## Sources\n\n- Natural Earth 1:10m disputed areas, archived\n  `naturalearth/2026-12-15/disputed_areas/ne_10m_admin_0_disputed_areas.zip` (SHA-256 in\n  [0001](0001-default-english-labels.pkl#sources)): Aksai Chin `ADM0_A3` CHN, `NOTE_BRK` \"Admin. by\n  China; Claimed by India\", `IND` in IN, `TWN` in TW; Shaksam Valley `NAME_EN` \"Trans-Karakoram\n  Tract\", `NOTE_BRK` \"Admin. by China; Ceded to China by Pakistan; Claimed by India\", `IND` in IN,\n  `TWN` in TW.\n- Unicode CLDR 49 `en` subdivisions (see 0001): `cnxj` \"Xinjiang\", `inla` \"Ladakh\".\n- placewise `src/placewise/constants/worldviews.py` (`VIEW_ADMIN1`, `AREA_NAMES`) at master\n  `5fc97ae`.\n\n## Rule chosen\n\n[0001](0001-default-english-labels.pkl) rule 4 (an area's geographic name where it is not itself a\nclaim) and [0002](0002-views-and-admin1-under-a-view.pkl).\n\n[0043](0043-default-assignment-of-disputed-areas.pkl): stable de facto control (Chinese\nadministration of Aksai Chin since the 1950s, confirmed in 1962; the Shaksgam Valley under the 1963\nChina-Pakistan agreement), so de facto China. Outcome unchanged.\n\n## Rationale\n\nChina administers both areas; India claims both as part of Ladakh, which is exactly what the\nexisting table answers under IN. \"Aksai Chin\" is the only English name in use. For the Shaksgam,\nthe valley's geographic name is neutral; \"Trans-Karakoram Tract\" names a treaty construct and is an\nalias. Under TW, Natural Earth's assignment is kept but the admin-1 is dropped, since Xinjiang is a\nPRC subdivision and the ROC's own subdivision for these areas is not documented in any source here.\n\n## Per-view answers\n\n| View | Country | Admin-1 | Name shown | `disputed` |\n|---|---|---|---|---|\n| `de_facto` | China | Xinjiang (`iso:CN-XJ`) | Aksai Chin / Shaksgam Valley | set |\n| `IN` | India | Ladakh (`iso:IN-LA`) | Aksai Chin / Shaksgam Valley | set |\n| `TW` | Taiwan | none | Aksai Chin / Shaksgam Valley | set |\n\n## Open questions\n\n- Parts of Aksai Chin are administered from Tibet's Ngari prefecture, not Xinjiang; Natural Earth's\n  admin-1 polygons decide which. Accept the polygon's answer (proposed)?\n"
+      "markdown": "# 0010: Aksai Chin and the Shaksgam Valley\n\n## Question\n\nWhich country, admin-1 and name do Aksai Chin and the Shaksgam Valley answer, by default and per\nview? Records the existing `VIEW_ADMIN1[\"IN\"]` rows and `AREA_NAMES` fix.\n\n## Places affected\n\n- `area:Aksai Chin`, `area:Shaksgam Valley` (Natural Earth spells it \"Shaksam Valley\"; corrected at\n  build time by `AREA_NAMES`); admin-1 `iso:CN-XJ` Xinjiang, `iso:IN-LA` Ladakh. Quick-link: South\n  Asia.\n\n## Current behaviour\n\n- De facto: China / Xinjiang, `disputed` set (\"Aksai Chin\"). Same in every view except IN.\n- `IN`: India / Ladakh (`VIEW_ADMIN1[\"IN\"]`), for both areas.\n- `TW`: Natural Earth gives both areas to Taiwan (`TWN`), reflecting the Republic of China's\n  historical claims; placewise answered Taiwan, no admin-1, until the TW view was revised\n  (2026-12-16): it now answers de facto, China / Xinjiang ([0051](0051-whole-country-view-claims.pkl)).\n\n## Options considered\n\n1. **Keep** de facto China / Xinjiang and IN India / Ladakh (proposed); TW as de facto\n   ([0051](0051-whole-country-view-claims.pkl)).\n2. **Use Natural Earth's English name \"Trans-Karakoram Tract\"** for the Shaksgam Valley: the name\n   of the 1963 China-Pakistan boundary agreement's tract, used in Pakistani and Chinese English,\n   while \"Shaksgam Valley\" is the geographic name used by India and most English references.\n\n## Sources\n\n- Natural Earth 1:10m disputed areas, archived\n  `naturalearth/2026-12-15/disputed_areas/ne_10m_admin_0_disputed_areas.zip` (SHA-256 in\n  [0001](0001-default-english-labels.pkl#sources)): Aksai Chin `ADM0_A3` CHN, `NOTE_BRK` \"Admin. by\n  China; Claimed by India\", `IND` in IN, `TWN` in TW; Shaksam Valley `NAME_EN` \"Trans-Karakoram\n  Tract\", `NOTE_BRK` \"Admin. by China; Ceded to China by Pakistan; Claimed by India\", `IND` in IN,\n  `TWN` in TW.\n- Unicode CLDR 49 `en` subdivisions (see 0001): `cnxj` \"Xinjiang\", `inla` \"Ladakh\".\n- placewise `src/placewise/constants/worldviews.py` (`VIEW_ADMIN1`, `AREA_NAMES`) at master\n  `5fc97ae`.\n\n## Rule chosen\n\n[0001](0001-default-english-labels.pkl) rule 4 (an area's geographic name where it is not itself a\nclaim) and [0002](0002-views-and-admin1-under-a-view.pkl).\n\n[0043](0043-default-assignment-of-disputed-areas.pkl): stable de facto control (Chinese\nadministration of Aksai Chin since the 1950s, confirmed in 1962; the Shaksgam Valley under the 1963\nChina-Pakistan agreement), so de facto China. Outcome unchanged.\n\n## Rationale\n\nChina administers both areas; India claims both as part of Ladakh, which is exactly what the\nexisting table answers under IN. \"Aksai Chin\" is the only English name in use. For the Shaksgam,\nthe valley's geographic name is neutral; \"Trans-Karakoram Tract\" names a treaty construct and is an\nalias. The TW view answers de facto outside Taiwan ([0051](0051-whole-country-view-claims.pkl)): the\nROC does not contest China's control of either area in practice.\n\n## Per-view answers\n\n| View | Country | Admin-1 | Name shown | `disputed` |\n|---|---|---|---|---|\n| `de_facto` | China | Xinjiang (`iso:CN-XJ`) | Aksai Chin / Shaksgam Valley | set |\n| `IN` | India | Ladakh (`iso:IN-LA`) | Aksai Chin / Shaksgam Valley | set |\n\n## Open questions\n\n- Parts of Aksai Chin are administered from Tibet's Ngari prefecture, not Xinjiang; Natural Earth's\n  admin-1 polygons decide which. Accept the polygon's answer (proposed)?\n\n## History\n\n- **2026-12-16** (revision): The TW view was revised at the maintainer's direction ([0051](0051-whole-country-view-claims.pkl)):\n  under TW both areas now answer de facto, China / Xinjiang (were Taiwan, no admin-1); Natural\n  Earth's `TWN` is recorded in the dataset (`ne`). Status unchanged (proposed).\n  - The maintainer's direction, 2026-12-16, as [0051](0051-whole-country-view-claims.pkl) quotes it.\n"
     },
     {
       "id": "0011",
@@ -2379,8 +2382,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
-          "pinned": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
-          "current": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
+          "pinned": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
+          "current": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -2389,8 +2392,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/units.json",
           "ref": "datasets/worldviews/units.json",
-          "pinned": "d6ff8a84082fbc77490ab815cd0be1a884a20ff37eb431d71031d882bafc5733",
-          "current": "d6ff8a84082fbc77490ab815cd0be1a884a20ff37eb431d71031d882bafc5733",
+          "pinned": "e4a53d32b64bd2a6a56990f4e64759bc73f766246e9a13c5bb580eecf75fa311",
+          "current": "e4a53d32b64bd2a6a56990f4e64759bc73f766246e9a13c5bb580eecf75fa311",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -2451,7 +2454,7 @@
       "group": "South Asia",
       "summary": {
         "title": "Arunachal Pradesh / Zangnan (+ Demchok, middle-sector valleys)",
-        "differences": "CN: China / Tibet, \"Zangnan\" (G1); TW: Taiwan",
+        "differences": "CN: China / Tibet, \"Zangnan\" (G1)",
         "questions": "Demchok given to China by NE's US, GB, IL columns: keep?",
         "default": "India / Arunachal Pradesh; flag (new)"
       },
@@ -2490,13 +2493,11 @@
       ],
       "views": [
         "de_facto",
-        "CN",
-        "TW"
+        "CN"
       ],
       "label": "India / Arunachal Pradesh: Arunachal Pradesh",
       "view_labels": {
-        "CN": "China / Tibet: Zangnan",
-        "TW": "Taiwan: Arunachal Pradesh"
+        "CN": "China / Tibet: Zangnan"
       },
       "answers": {
         "de_facto": {
@@ -2511,13 +2512,6 @@
           "country": "China",
           "admin1": "Tibet (`iso:CN-XZ`)",
           "name": "Zangnan",
-          "disputed": "set"
-        },
-        "TW": {
-          "label": "Taiwan: Arunachal Pradesh",
-          "country": "Taiwan",
-          "admin1": "none",
-          "name": "Arunachal Pradesh",
           "disputed": "set"
         }
       },
@@ -2567,7 +2561,8 @@
       "depends_on": [
         "0001",
         "0002",
-        "0043"
+        "0043",
+        "0051"
       ],
       "supersedes": [],
       "superseded_by": null,
@@ -2606,8 +2601,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
-          "pinned": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
-          "current": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
+          "pinned": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
+          "current": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -2616,8 +2611,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/names.json",
           "ref": "datasets/worldviews/names.json",
-          "pinned": "c40a0a9f1a9de0b592a24682707d87932bbe70b6bee3b94e8046741473d3eae4",
-          "current": "c40a0a9f1a9de0b592a24682707d87932bbe70b6bee3b94e8046741473d3eae4",
+          "pinned": "6f9827cb82f6ac3fabc2866b586cc97abc46a6f3cdbaf98f02c80e5b16428a4a",
+          "current": "6f9827cb82f6ac3fabc2866b586cc97abc46a6f3cdbaf98f02c80e5b16428a4a",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -2648,6 +2643,17 @@
           "kind": "decision",
           "key": "decision 0043",
           "ref": "0043",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        },
+        {
+          "kind": "decision",
+          "key": "decision 0051",
+          "ref": "0051",
           "status": "proposed",
           "pinned": null,
           "current": null,
@@ -2686,7 +2692,7 @@
           "archived": null
         }
       ],
-      "markdown": "# 0012: Arunachal Pradesh / Zangnan\n\n## Question\n\nWhat do Arunachal Pradesh and the smaller India-held areas China claims (Demchok, and the middle\nsector's Samdu, Tirpani and Bara Hotii valleys) answer by default and per view, and what is\nArunachal called under the CN view?\n\n## Places affected\n\n- `area:Arunachal Pradesh`, `area:Demchok`, `area:Samdu Valleys`, `area:Tirpani Valleys`,\n  `area:Bara Hotii Valleys`; admin-1 `iso:IN-AR` Arunachal Pradesh, `iso:CN-XZ` Tibet. Quick-link:\n  South Asia, Arunachal.\n\n## Current behaviour\n\n- De facto (2026.11 packs, Itanagar 27.08, 93.6): India / Arunachal Pradesh, `disputed` **not set**\n  (`UNFLAGGED_HOLDERS`, [0003](0003-disputed-flag.pkl)).\n- `CN`: **China / Arunachal Pradesh** (an Indian state under China; see\n  [0002](0002-views-and-admin1-under-a-view.pkl)), still not flagged.\n- `TW`: Taiwan (Natural Earth `TWN`).\n- Demchok: Natural Earth gives China under US RU CN GB IL, Taiwan under TW, Pakistan under PK and\n  TR. Samdu, Tirpani and Bara Hotii: China under RU and CN, Taiwan under TW.\n\n## Options considered\n\nCN-view name of Arunachal:\n1. **\"Zangnan\"** (chosen at G1): the name the PRC government uses (藏南, \"South Tibet\").\n2. **\"South Tibet\"**: the English gloss of Zangnan, used in Chinese state media.\n3. **\"Arunachal Pradesh\"** under every view: neutral by default, but ignores a geographic name one\n   view's government officially uses for an area it claims. (\"Zangnan\" names the place; it is not\n   a characterising term like the \"Pakistan-occupied Kashmir\" removed from the IN view in\n   [0009](0009-azad-kashmir.pkl).)\n\n## Sources\n\n- Natural Earth 1:10m disputed areas, archived (SHA-256 in\n  [0001](0001-default-english-labels.pkl#sources)): Arunachal Pradesh `ADM0_A3` IND, `NOTE_BRK`\n  \"Admin. by India; Claimed by China\", `CHN` in CN, `TWN` in TW; Demchok `CHN` in US RU CN GB IL,\n  `TWN` in TW, `PAK` in PK TR; Samdu, Tirpani and Bara Hotii Valleys `CHN` in RU CN, `TWN` in TW.\n- Unicode CLDR 49 `en` subdivisions (see 0001): `inar` \"Arunachal Pradesh\", `cnxz` \"Tibet\".\n- PRC Ministry of Civil Affairs, Announcement No. 566 on the fourth batch of standardised place names\n  in \"Zangnan\" (signed 30 March 2024), as reposted by the Tibet Autonomous Region Civil Affairs\n  Department, https://mzt.xizang.gov.cn/zxzx/tzgg/202404/t20240403_410404.html (retrieved\n  2026-12-15): \"我部会同有关部门对我国藏南地区部分地名进行了标准化处理\" (the Ministry has standardised\n  some place names in China's Zangnan region). The ministry's own page (mca.gov.cn) timed out.\n- Ministry of External Affairs of India, *Official Spokesperson's response to media queries on\n  renaming places in Arunachal Pradesh by China* (2 April 2024),\n  https://www.mea.gov.in/response-to-queries.htm?dtl/37761/Official_Spokespersons_response_to_media_queries_on_renaming_places_in_Arunachal_Pradesh_by_China\n  (retrieved 2026-12-15): \"Assigning invented names will not alter the reality that Arunachal\n  Pradesh is, has been, and will always be an integral and inalienable part of India.\"\n\n## Rule chosen\n\n[0043](0043-default-assignment-of-disputed-areas.pkl) (stable de facto control: India has\nadministered the area since before 1962); Natural Earth's views; [0001](0001-default-english-labels.pkl)\nrule 7 (a view's government's official geographic name under that view, G1 answer 3, which names\n\"Zangnan\" as its example); [0002](0002-views-and-admin1-under-a-view.pkl) for the\nadmin-1.\n\n## Rationale\n\nIndia administers the area; the CN view answers China and the PRC's own name for it, with the PRC\nadmin-1 that claims it (the Tibet Autonomous Region), as the IN view does for Kashmir's\nassignment. The smaller\nareas follow Natural Earth's columns; the US, GB and IL columns giving Demchok to China are\nNatural Earth's, kept as is (no contrary source was checked).\n\n## Per-view answers\n\n| View | Country | Admin-1 | Name shown | `disputed` |\n|---|---|---|---|---|\n| `de_facto` | India | Arunachal Pradesh (`iso:IN-AR`) | Arunachal Pradesh | set ([0003](0003-disputed-flag.pkl)) |\n| `CN` | China | Tibet (`iso:CN-XZ`) | Zangnan | set |\n| `TW` | Taiwan | none | Arunachal Pradesh | set |\n\nDemchok, Samdu, Tirpani, Bara Hotii: the view's country from Natural Earth; admin-1 the Indian\nstate de facto (Ladakh, Uttarakhand, Himachal Pradesh), Tibet under CN, none under other views\nthat move them; names unchanged; `disputed` set.\n\n## Open questions\n\n- CN-view label: settled at G1 (\"Zangnan\").\n- Demchok under US, GB and IL (Natural Earth: China): keep Natural Earth's columns (proposed)?\n"
+      "markdown": "# 0012: Arunachal Pradesh / Zangnan\n\n## Question\n\nWhat do Arunachal Pradesh and the smaller India-held areas China claims (Demchok, and the middle\nsector's Samdu, Tirpani and Bara Hotii valleys) answer by default and per view, and what is\nArunachal called under the CN view?\n\n## Places affected\n\n- `area:Arunachal Pradesh`, `area:Demchok`, `area:Samdu Valleys`, `area:Tirpani Valleys`,\n  `area:Bara Hotii Valleys`; admin-1 `iso:IN-AR` Arunachal Pradesh, `iso:CN-XZ` Tibet. Quick-link:\n  South Asia, Arunachal.\n\n## Current behaviour\n\n- De facto (2026.11 packs, Itanagar 27.08, 93.6): India / Arunachal Pradesh, `disputed` **not set**\n  (`UNFLAGGED_HOLDERS`, [0003](0003-disputed-flag.pkl)).\n- `CN`: **China / Arunachal Pradesh** (an Indian state under China; see\n  [0002](0002-views-and-admin1-under-a-view.pkl)), still not flagged.\n- `TW`: Taiwan (Natural Earth `TWN`), no admin-1, until the TW view was revised (2026-12-16): all\n  four areas now answer de facto under TW ([0051](0051-whole-country-view-claims.pkl)).\n- Demchok: Natural Earth gives China under US RU CN GB IL, Taiwan under TW, Pakistan under PK and\n  TR. Samdu, Tirpani and Bara Hotii: China under RU and CN, Taiwan under TW.\n\n## Options considered\n\nCN-view name of Arunachal:\n1. **\"Zangnan\"** (chosen at G1): the name the PRC government uses (藏南, \"South Tibet\").\n2. **\"South Tibet\"**: the English gloss of Zangnan, used in Chinese state media.\n3. **\"Arunachal Pradesh\"** under every view: neutral by default, but ignores a geographic name one\n   view's government officially uses for an area it claims. (\"Zangnan\" names the place; it is not\n   a characterising term like the \"Pakistan-occupied Kashmir\" removed from the IN view in\n   [0009](0009-azad-kashmir.pkl).)\n\n## Sources\n\n- Natural Earth 1:10m disputed areas, archived (SHA-256 in\n  [0001](0001-default-english-labels.pkl#sources)): Arunachal Pradesh `ADM0_A3` IND, `NOTE_BRK`\n  \"Admin. by India; Claimed by China\", `CHN` in CN, `TWN` in TW; Demchok `CHN` in US RU CN GB IL,\n  `TWN` in TW, `PAK` in PK TR; Samdu, Tirpani and Bara Hotii Valleys `CHN` in RU CN, `TWN` in TW.\n- Unicode CLDR 49 `en` subdivisions (see 0001): `inar` \"Arunachal Pradesh\", `cnxz` \"Tibet\".\n- PRC Ministry of Civil Affairs, Announcement No. 566 on the fourth batch of standardised place names\n  in \"Zangnan\" (signed 30 March 2024), as reposted by the Tibet Autonomous Region Civil Affairs\n  Department, https://mzt.xizang.gov.cn/zxzx/tzgg/202404/t20240403_410404.html (retrieved\n  2026-12-15): \"我部会同有关部门对我国藏南地区部分地名进行了标准化处理\" (the Ministry has standardised\n  some place names in China's Zangnan region). The ministry's own page (mca.gov.cn) timed out.\n- Ministry of External Affairs of India, *Official Spokesperson's response to media queries on\n  renaming places in Arunachal Pradesh by China* (2 April 2024),\n  https://www.mea.gov.in/response-to-queries.htm?dtl/37761/Official_Spokespersons_response_to_media_queries_on_renaming_places_in_Arunachal_Pradesh_by_China\n  (retrieved 2026-12-15): \"Assigning invented names will not alter the reality that Arunachal\n  Pradesh is, has been, and will always be an integral and inalienable part of India.\"\n\n## Rule chosen\n\n[0043](0043-default-assignment-of-disputed-areas.pkl) (stable de facto control: India has\nadministered the area since before 1962); Natural Earth's views; [0001](0001-default-english-labels.pkl)\nrule 7 (a view's government's official geographic name under that view, G1 answer 3, which names\n\"Zangnan\" as its example); [0002](0002-views-and-admin1-under-a-view.pkl) for the\nadmin-1.\n\n## Rationale\n\nIndia administers the area; the CN view answers China and the PRC's own name for it, with the PRC\nadmin-1 that claims it (the Tibet Autonomous Region), as the IN view does for Kashmir's\nassignment. The smaller\nareas follow Natural Earth's columns; the US, GB and IL columns giving Demchok to China are\nNatural Earth's, kept as is (no contrary source was checked).\n\n## Per-view answers\n\n| View | Country | Admin-1 | Name shown | `disputed` |\n|---|---|---|---|---|\n| `de_facto` | India | Arunachal Pradesh (`iso:IN-AR`) | Arunachal Pradesh | set ([0003](0003-disputed-flag.pkl)) |\n| `CN` | China | Tibet (`iso:CN-XZ`) | Zangnan | set |\n\nDemchok, Samdu, Tirpani, Bara Hotii: the view's country from Natural Earth (TW: de facto, India,\n[0051](0051-whole-country-view-claims.pkl)); admin-1 the Indian state de facto (Ladakh,\nUttarakhand, Himachal Pradesh), Tibet under CN, none under other views that move them; names\nunchanged; `disputed` set.\n\n## Open questions\n\n- CN-view label: settled at G1 (\"Zangnan\").\n- Demchok under US, GB and IL (Natural Earth: China): keep Natural Earth's columns (proposed)?\n\n## History\n\n- **2026-12-16** (revision): The TW view was revised at the maintainer's direction ([0051](0051-whole-country-view-claims.pkl)):\n  under TW, Arunachal Pradesh, Demchok and the Samdu, Tirpani and Bara Hotii valleys now answer de\n  facto, India with the polygon's admin-1 (were Taiwan, no admin-1); Natural Earth's `TWN` is\n  recorded in the dataset (`ne`). Status unchanged (proposed).\n  - The maintainer's direction, 2026-12-16, as [0051](0051-whole-country-view-claims.pkl) quotes it.\n"
     },
     {
       "id": "0013",
@@ -2818,8 +2824,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
-          "pinned": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
-          "current": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
+          "pinned": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
+          "current": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -2828,8 +2834,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/subdivisions.json",
           "ref": "datasets/worldviews/subdivisions.json",
-          "pinned": "1b4739d44a25157f1d15e1fcfb3e242d8b5c0e12b654502f0a76cf2f7aab55b8",
-          "current": "1b4739d44a25157f1d15e1fcfb3e242d8b5c0e12b654502f0a76cf2f7aab55b8",
+          "pinned": "e13ce543f32f59f42fdfde292864dd229e0e02b10355866aaaf19e9a44fd2d83",
+          "current": "e13ce543f32f59f42fdfde292864dd229e0e02b10355866aaaf19e9a44fd2d83",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -2900,7 +2906,7 @@
       "group": "Europe, Middle East, Africa",
       "summary": {
         "title": "Crimea and occupied Ukraine",
-        "differences": "RU: Russia for Crimea and the four oblasts; UA and every other view: Ukraine",
+        "differences": "RU: Russia for Crimea and the four oblasts; UA and every other view but TW: Ukraine; TW: de facto (0051)",
         "questions": "RU view for the whole oblasts or only NE's DPR/LPR areas? Oblast names vs CLDR's \"Donechchyna\" ... (see Needs a closer look)",
         "default": "Crimea: Russia / Crimea (stable since 2014); Donetsk, Luhansk, Zaporizhzhia, Kherson: **Ukraine**, flagged (fragile: longer claim, 0043)"
       },
@@ -3034,7 +3040,8 @@
       },
       "depends_on": [
         "0001",
-        "0043"
+        "0043",
+        "0051"
       ],
       "supersedes": [],
       "superseded_by": null,
@@ -3083,8 +3090,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
-          "pinned": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
-          "current": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
+          "pinned": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
+          "current": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -3093,8 +3100,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/maritime.json",
           "ref": "datasets/worldviews/maritime.json",
-          "pinned": "77f66200d9bbf49a2d71a3069f91a05227fd9b415edfcbad944719ee848067c3",
-          "current": "77f66200d9bbf49a2d71a3069f91a05227fd9b415edfcbad944719ee848067c3",
+          "pinned": "5966afb9dd2fe10f1119a066f90b21fb8b99e546da55ec7af25c79b540f5aa73",
+          "current": "5966afb9dd2fe10f1119a066f90b21fb8b99e546da55ec7af25c79b540f5aa73",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -3103,8 +3110,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/subdivisions.json",
           "ref": "datasets/worldviews/subdivisions.json",
-          "pinned": "1b4739d44a25157f1d15e1fcfb3e242d8b5c0e12b654502f0a76cf2f7aab55b8",
-          "current": "1b4739d44a25157f1d15e1fcfb3e242d8b5c0e12b654502f0a76cf2f7aab55b8",
+          "pinned": "e13ce543f32f59f42fdfde292864dd229e0e02b10355866aaaf19e9a44fd2d83",
+          "current": "e13ce543f32f59f42fdfde292864dd229e0e02b10355866aaaf19e9a44fd2d83",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -3124,6 +3131,17 @@
           "kind": "decision",
           "key": "decision 0043",
           "ref": "0043",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        },
+        {
+          "kind": "decision",
+          "key": "decision 0051",
+          "ref": "0051",
           "status": "proposed",
           "pinned": null,
           "current": null,
@@ -3168,7 +3186,7 @@
           "archived": null
         }
       ],
-      "markdown": "# 0014: Crimea, and the other Russian-occupied areas of Ukraine\n\n## Question\n\nWhat do Crimea and Sevastopol answer by default and per view, and what do the areas of Donetsk,\nLuhansk, Zaporizhzhia and Kherson oblasts occupied by Russia since 2022 answer, while placewise's\nboundaries predate 2022? The two are the worked examples of\n[0043](0043-default-assignment-of-disputed-areas.pkl).\n\n## Places affected\n\n- `area:Crimea` (Natural Earth \"Crimea\", `NAME_EN` \"Crimean Peninsula\"), admin-1 `iso:UA-43`\n  (Autonomous Republic of Crimea) and `iso:UA-40` (Sevastopol); Natural Earth's 2014-era areas\n  \"Donetsk People's Republic\" and \"Luhansk People's Republic\"; admin-1 `iso:UA-14` (Donetsk),\n  `iso:UA-09` (Luhansk), `iso:UA-23` (Zaporizhzhia), `iso:UA-65` (Kherson). Quick-link: Crimea and\n  occupied Ukraine.\n\n## Current behaviour\n\n- Crimea, de facto (2026.11 packs, Simferopol 44.95, 34.1): **Russia** / Crimea (`iso:UA-43`),\n  `disputed` \"Crimea\"; `RU` the same. Every other view: Ukraine / Crimea. The `disputed` flag is\n  also set because the admin-1 is coded for Ukraine while the point lies in Russia (the \"Crimea's\n  existing suppression of `iso:UA-43`\" named in amolvenkataraman/placewise#20).\n- Donetsk city (48.0, 37.8): **Ukraine** / Donets'k under every view, `disputed` not set: Natural\n  Earth's \"Donetsk People's Republic\" area has `ADM0_A3` UKR (only `RU` gives its own unit, `C02`),\n  and Natural Earth 5.1.1 (2022) draws no line for the occupation that followed February 2022.\n\n## Options considered\n\n1. **Crimea: de facto Russia, every view but RU Ukraine** (current, kept at G1), admin-1\n   \"Crimea\" / \"Sevastopol\" under both.\n2. **Crimea: de facto Ukraine**: contradicts the de facto rule (Russia has administered it since\n   2014) and every other de facto answer placewise gives.\n3. **Occupied areas beyond Crimea, de facto Russia**: needs a line of control under a licence\n   placewise accepts and that is updated as the front moves; none is in the lockfile. Rejected at\n   G1 on principle too: the dispute is fragile, so de facto leans to the longer claim (0043).\n4. **Occupied areas beyond Crimea, de facto Ukraine, flagged; RU view Russia** (chosen at G1):\n   keep the country, set `disputed` with claimant Russia and administrator \"Russia (in part)\"\n   over the four oblasts Russia claims (whole admin-1 polygons, so no new geometry is needed);\n   the RU view answers Russia there.\n\n## Sources\n\n- Natural Earth 1:10m disputed areas, archived (SHA-256 in\n  [0001](0001-default-english-labels.pkl#sources)): Crimea `ADM0_A3` RUS, `NOTE_BRK` \"Admin. by\n  Russia; Claimed by Ukraine\", `UKR` in all 30 views but RU; \"Donetsk People's Republic\" and\n  \"Luhansk People's Republic\" `ADM0_A3` UKR, `NOTE_BRK` \"Self admin.; Claimed by Ukraine\", `C02` /\n  `C03` under RU.\n- UN General Assembly resolution 68/262, *Territorial integrity of Ukraine* (Distr. 1 April 2014),\n  https://documents.un.org/api/symbol/access?s=A/RES/68/262&l=en&t=pdf (retrieved 2026-12-15): the\n  referendum \"on 16 March 2014, having no validity, cannot form the basis for any alteration of the\n  status of the Autonomous Republic of Crimea\".\n- UN General Assembly resolution ES-11/4 (12 October 2022),\n  https://documents.un.org/api/symbol/access?s=A/RES/ES-11/4&l=en&t=pdf (retrieved 2026-12-15,\n  SHA-256 `5e4b62e23e16664cd3fef53772fdff452ab705aa7c0be6d0203c81250f92f1d6`): the four regions\n  \"in part, are or have been under the temporary military control of the Russian Federation\".\n- Unicode CLDR 49 `en` subdivisions (see 0001): `ua43` \"Crimea\", `ua40` \"Sevastopol\"; `ua14`\n  \"Donechchyna\", `ua09` \"Luhanshchyna\", `ua23` \"Zaporizhzhya\", `ua65` \"Khersonshchyna\".\n- Maintainer's answers to gate G1 (2026-12-15), answer 5.\n\n## Rule chosen\n\n[0043](0043-default-assignment-of-disputed-areas.pkl): stable de facto control (Crimea, Russia\nsince 2014); the longer claim for fragile disputes (the post-2022 areas, Ukraine). Views follow\nNatural Earth, and the RU view answers Russia's claim to the four oblasts, which Natural Earth does\nnot draw. [0001](0001-default-english-labels.pkl) rule 3 for the admin-1 names (\"Crimea\",\n\"Sevastopol\" under every view: Russia's \"Republic of Crimea\" is an alias) and rule 4 for the area\nnames: Natural Earth's \"Donetsk People's Republic\" and \"Luhansk People's Republic\" are a\nclaimant's state names, so the areas are shown as \"Donetsk\" and \"Luhansk\".\n\n## Rationale\n\nCrimea's answers are the existing ones: Russia has administered it without interruption since\n2014 and the front has not reached it, so the dispute is stable and de facto answers the\nadministrator; 30 of Natural Earth's 31 views and the UN General Assembly hold it to be Ukraine,\nand those views say so. The admin-1 keeps the ISO 3166-2:UA ids in every view because ISO\n3166-2:RU has no code for it and ids are keys, not claims.\n\nThe areas occupied since 2022 are the opposite case: the front still moves, so the dispute is\nfragile and de facto leans to the longer claim, Ukraine's (the oblasts were Ukraine's before\n2022). The maintainer set this at G1 (answer 5). It also matches what placewise can draw: no\nlicensed, maintained line of control exists, but the four oblasts are whole admin-1 polygons, so\nflagging them and answering Russia under RU needs no new geometry. Flagging the whole oblasts\n(including the parts Ukraine holds) is right under [0003](0003-disputed-flag.pkl): Russia claims\nall four in full, and the RU view moves all four.\n\n## Per-view answers\n\n| View | Country | Admin-1 | Name shown | `disputed` |\n|---|---|---|---|---|\n| `de_facto` | Russia | Crimea / Sevastopol | Crimea | set |\n| `RU` | Russia | Crimea / Sevastopol | Crimea | set |\n| `UA` and every other view | Ukraine | Crimea / Sevastopol | Crimea | set |\n\nDonetsk, Luhansk, Zaporizhzhia and Kherson oblasts (including Natural Earth's DPR/LPR areas):\n\n| View | Country | Admin-1 | Name shown | `disputed` |\n|---|---|---|---|---|\n| `de_facto` | Ukraine | the oblast | Donetsk / Luhansk / Zaporizhzhia / Kherson | set (claimant Russia; administered in part by Russia) |\n| `RU` | Russia | none ([0002](0002-views-and-admin1-under-a-view.pkl)) | as `de_facto` | set |\n| `UA` and every other view | Ukraine | the oblast | as `de_facto` | set |\n\n## Open questions\n\n- Settled at G1: post-2022 areas Ukraine de facto, flagged; RU view Russia; Crimea Russia de facto.\n- Changed by [0043](0043-default-assignment-of-disputed-areas.pkl)'s rule, so listed under \"Needs a\n  closer look\": the RU view answers Russia for the **whole** of the four oblasts (Russia's claim,\n  and the only form placewise can draw without a line of control), not only the occupied parts.\n  Confirm, or answer Russia under RU only inside Natural Earth's DPR/LPR areas?\n- The flagged areas' names: \"Donetsk\" / \"Luhansk\" / \"Zaporizhzhia\" / \"Kherson\" (proposed), while\n  CLDR's admin-1 forms are \"Donechchyna\", \"Luhanshchyna\", \"Zaporizhzhya\", \"Khersonshchyna\" (a CLDR\n  question for all Ukrainian oblasts under 0001 rule 3, not decided here).\n"
+      "markdown": "# 0014: Crimea, and the other Russian-occupied areas of Ukraine\n\n## Question\n\nWhat do Crimea and Sevastopol answer by default and per view, and what do the areas of Donetsk,\nLuhansk, Zaporizhzhia and Kherson oblasts occupied by Russia since 2022 answer, while placewise's\nboundaries predate 2022? The two are the worked examples of\n[0043](0043-default-assignment-of-disputed-areas.pkl).\n\n## Places affected\n\n- `area:Crimea` (Natural Earth \"Crimea\", `NAME_EN` \"Crimean Peninsula\"), admin-1 `iso:UA-43`\n  (Autonomous Republic of Crimea) and `iso:UA-40` (Sevastopol); Natural Earth's 2014-era areas\n  \"Donetsk People's Republic\" and \"Luhansk People's Republic\"; admin-1 `iso:UA-14` (Donetsk),\n  `iso:UA-09` (Luhansk), `iso:UA-23` (Zaporizhzhia), `iso:UA-65` (Kherson). Quick-link: Crimea and\n  occupied Ukraine.\n\n## Current behaviour\n\n- Crimea, de facto (2026.11 packs, Simferopol 44.95, 34.1): **Russia** / Crimea (`iso:UA-43`),\n  `disputed` \"Crimea\"; `RU` the same, and `TW` since its revision (2026-12-16, de facto outside\n  Taiwan, [0051](0051-whole-country-view-claims.pkl)). Every other view: Ukraine / Crimea. The `disputed` flag is\n  also set because the admin-1 is coded for Ukraine while the point lies in Russia (the \"Crimea's\n  existing suppression of `iso:UA-43`\" named in amolvenkataraman/placewise#20).\n- Donetsk city (48.0, 37.8): **Ukraine** / Donets'k under every view, `disputed` not set: Natural\n  Earth's \"Donetsk People's Republic\" area has `ADM0_A3` UKR (only `RU` gives its own unit, `C02`),\n  and Natural Earth 5.1.1 (2022) draws no line for the occupation that followed February 2022.\n\n## Options considered\n\n1. **Crimea: de facto Russia, every view but RU Ukraine** (current, kept at G1), admin-1\n   \"Crimea\" / \"Sevastopol\" under both.\n2. **Crimea: de facto Ukraine**: contradicts the de facto rule (Russia has administered it since\n   2014) and every other de facto answer placewise gives.\n3. **Occupied areas beyond Crimea, de facto Russia**: needs a line of control under a licence\n   placewise accepts and that is updated as the front moves; none is in the lockfile. Rejected at\n   G1 on principle too: the dispute is fragile, so de facto leans to the longer claim (0043).\n4. **Occupied areas beyond Crimea, de facto Ukraine, flagged; RU view Russia** (chosen at G1):\n   keep the country, set `disputed` with claimant Russia and administrator \"Russia (in part)\"\n   over the four oblasts Russia claims (whole admin-1 polygons, so no new geometry is needed);\n   the RU view answers Russia there.\n\n## Sources\n\n- Natural Earth 1:10m disputed areas, archived (SHA-256 in\n  [0001](0001-default-english-labels.pkl#sources)): Crimea `ADM0_A3` RUS, `NOTE_BRK` \"Admin. by\n  Russia; Claimed by Ukraine\", `UKR` in all 30 views but RU; \"Donetsk People's Republic\" and\n  \"Luhansk People's Republic\" `ADM0_A3` UKR, `NOTE_BRK` \"Self admin.; Claimed by Ukraine\", `C02` /\n  `C03` under RU.\n- UN General Assembly resolution 68/262, *Territorial integrity of Ukraine* (Distr. 1 April 2014),\n  https://documents.un.org/api/symbol/access?s=A/RES/68/262&l=en&t=pdf (retrieved 2026-12-15): the\n  referendum \"on 16 March 2014, having no validity, cannot form the basis for any alteration of the\n  status of the Autonomous Republic of Crimea\".\n- UN General Assembly resolution ES-11/4 (12 October 2022),\n  https://documents.un.org/api/symbol/access?s=A/RES/ES-11/4&l=en&t=pdf (retrieved 2026-12-15,\n  SHA-256 `5e4b62e23e16664cd3fef53772fdff452ab705aa7c0be6d0203c81250f92f1d6`): the four regions\n  \"in part, are or have been under the temporary military control of the Russian Federation\".\n- Unicode CLDR 49 `en` subdivisions (see 0001): `ua43` \"Crimea\", `ua40` \"Sevastopol\"; `ua14`\n  \"Donechchyna\", `ua09` \"Luhanshchyna\", `ua23` \"Zaporizhzhya\", `ua65` \"Khersonshchyna\".\n- Maintainer's answers to gate G1 (2026-12-15), answer 5.\n\n## Rule chosen\n\n[0043](0043-default-assignment-of-disputed-areas.pkl): stable de facto control (Crimea, Russia\nsince 2014); the longer claim for fragile disputes (the post-2022 areas, Ukraine). Views follow\nNatural Earth, and the RU view answers Russia's claim to the four oblasts, which Natural Earth does\nnot draw. [0001](0001-default-english-labels.pkl) rule 3 for the admin-1 names (\"Crimea\",\n\"Sevastopol\" under every view: Russia's \"Republic of Crimea\" is an alias) and rule 4 for the area\nnames: Natural Earth's \"Donetsk People's Republic\" and \"Luhansk People's Republic\" are a\nclaimant's state names, so the areas are shown as \"Donetsk\" and \"Luhansk\".\n\n## Rationale\n\nCrimea's answers are the existing ones: Russia has administered it without interruption since\n2014 and the front has not reached it, so the dispute is stable and de facto answers the\nadministrator; 30 of Natural Earth's 31 views and the UN General Assembly hold it to be Ukraine,\nand those views say so, except TW, which answers de facto outside Taiwan\n([0051](0051-whole-country-view-claims.pkl)). The admin-1 keeps the ISO 3166-2:UA ids in every view because ISO\n3166-2:RU has no code for it and ids are keys, not claims.\n\nThe areas occupied since 2022 are the opposite case: the front still moves, so the dispute is\nfragile and de facto leans to the longer claim, Ukraine's (the oblasts were Ukraine's before\n2022). The maintainer set this at G1 (answer 5). It also matches what placewise can draw: no\nlicensed, maintained line of control exists, but the four oblasts are whole admin-1 polygons, so\nflagging them and answering Russia under RU needs no new geometry. Flagging the whole oblasts\n(including the parts Ukraine holds) is right under [0003](0003-disputed-flag.pkl): Russia claims\nall four in full, and the RU view moves all four.\n\n## Per-view answers\n\n| View | Country | Admin-1 | Name shown | `disputed` |\n|---|---|---|---|---|\n| `de_facto` | Russia | Crimea / Sevastopol | Crimea | set |\n| `RU`; `TW` ([0051](0051-whole-country-view-claims.pkl)) | Russia | Crimea / Sevastopol | Crimea | set |\n| `UA` and every other view | Ukraine | Crimea / Sevastopol | Crimea | set |\n\nDonetsk, Luhansk, Zaporizhzhia and Kherson oblasts (including Natural Earth's DPR/LPR areas):\n\n| View | Country | Admin-1 | Name shown | `disputed` |\n|---|---|---|---|---|\n| `de_facto` | Ukraine | the oblast | Donetsk / Luhansk / Zaporizhzhia / Kherson | set (claimant Russia; administered in part by Russia) |\n| `RU` | Russia | none ([0002](0002-views-and-admin1-under-a-view.pkl)) | as `de_facto` | set |\n| `UA` and every other view | Ukraine | the oblast | as `de_facto` | set |\n\n## Open questions\n\n- Settled at G1: post-2022 areas Ukraine de facto, flagged; RU view Russia; Crimea Russia de facto.\n- Changed by [0043](0043-default-assignment-of-disputed-areas.pkl)'s rule, so listed under \"Needs a\n  closer look\": the RU view answers Russia for the **whole** of the four oblasts (Russia's claim,\n  and the only form placewise can draw without a line of control), not only the occupied parts.\n  Confirm, or answer Russia under RU only inside Natural Earth's DPR/LPR areas?\n- The flagged areas' names: \"Donetsk\" / \"Luhansk\" / \"Zaporizhzhia\" / \"Kherson\" (proposed), while\n  CLDR's admin-1 forms are \"Donechchyna\", \"Luhanshchyna\", \"Zaporizhzhya\", \"Khersonshchyna\" (a CLDR\n  question for all Ukrainian oblasts under 0001 rule 3, not decided here).\n\n## History\n\n- **2026-12-16** (revision): The TW view was revised at the maintainer's direction ([0051](0051-whole-country-view-claims.pkl)):\n  under TW, Crimea and Sevastopol now answer de facto, Russia (were Ukraine, Natural Earth's\n  `UKR`, now recorded in the dataset as `ne`); the four oblasts already answered Ukraine under TW.\n  Status unchanged (proposed).\n  - The maintainer's direction, 2026-12-16, as [0051](0051-whole-country-view-claims.pkl) quotes it.\n"
     },
     {
       "id": "0015",
@@ -3313,8 +3331,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
-          "pinned": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
-          "current": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
+          "pinned": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
+          "current": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -3323,8 +3341,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/subdivisions.json",
           "ref": "datasets/worldviews/subdivisions.json",
-          "pinned": "1b4739d44a25157f1d15e1fcfb3e242d8b5c0e12b654502f0a76cf2f7aab55b8",
-          "current": "1b4739d44a25157f1d15e1fcfb3e242d8b5c0e12b654502f0a76cf2f7aab55b8",
+          "pinned": "e13ce543f32f59f42fdfde292864dd229e0e02b10355866aaaf19e9a44fd2d83",
+          "current": "e13ce543f32f59f42fdfde292864dd229e0e02b10355866aaaf19e9a44fd2d83",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -3333,8 +3351,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/units.json",
           "ref": "datasets/worldviews/units.json",
-          "pinned": "d6ff8a84082fbc77490ab815cd0be1a884a20ff37eb431d71031d882bafc5733",
-          "current": "d6ff8a84082fbc77490ab815cd0be1a884a20ff37eb431d71031d882bafc5733",
+          "pinned": "e4a53d32b64bd2a6a56990f4e64759bc73f766246e9a13c5bb580eecf75fa311",
+          "current": "e4a53d32b64bd2a6a56990f4e64759bc73f766246e9a13c5bb580eecf75fa311",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -3405,7 +3423,7 @@
       "group": "Europe, Middle East, Africa",
       "summary": {
         "title": "Northern Cyprus and the buffer zone",
-        "differences": "All views but TR: Cyprus",
+        "differences": "All views but TR and TW (0051): Cyprus",
         "questions": "Cypriot district under the 30 Cyprus views",
         "default": "Northern Cyprus (today \"Turkish Republic of Northern Cyprus\")"
       },
@@ -3495,7 +3513,8 @@
       },
       "depends_on": [
         "0001",
-        "0043"
+        "0043",
+        "0051"
       ],
       "supersedes": [],
       "superseded_by": null,
@@ -3544,8 +3563,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
-          "pinned": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
-          "current": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
+          "pinned": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
+          "current": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -3554,8 +3573,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/units.json",
           "ref": "datasets/worldviews/units.json",
-          "pinned": "d6ff8a84082fbc77490ab815cd0be1a884a20ff37eb431d71031d882bafc5733",
-          "current": "d6ff8a84082fbc77490ab815cd0be1a884a20ff37eb431d71031d882bafc5733",
+          "pinned": "e4a53d32b64bd2a6a56990f4e64759bc73f766246e9a13c5bb580eecf75fa311",
+          "current": "e4a53d32b64bd2a6a56990f4e64759bc73f766246e9a13c5bb580eecf75fa311",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -3575,6 +3594,17 @@
           "kind": "decision",
           "key": "decision 0043",
           "ref": "0043",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        },
+        {
+          "kind": "decision",
+          "key": "decision 0051",
+          "ref": "0051",
           "status": "proposed",
           "pinned": null,
           "current": null,
@@ -3605,7 +3635,7 @@
           "archived": null
         }
       ],
-      "markdown": "# 0016: Northern Cyprus and the UN buffer zone\n\n## Question\n\nWhat does placewise call the self-administered north of Cyprus, which country does it answer by\ndefault and per view, and what about the UN buffer zone (the Green Line)?\n\n## Places affected\n\n- `ne:CYN` (Natural Earth's unit \"N. Cyprus\", no ISO code), `area:N. Cyprus`,\n  `area:Cyprus U.N. Buffer Zone` (`CNM`), `iso:CY`. Quick-link: Cyprus Green Line.\n\n## Current behaviour\n\n- De facto (2026.11 packs, North Nicosia 35.2, 33.36): country **\"Turkish Republic of Northern\n  Cyprus\"** (Natural Earth's `NAME_EN`; no ISO code, so no ISO short name replaces it), admin-1\n  \"Northern Cyprus\", `disputed` \"N. Cyprus\". Under `TR` the same.\n- Every other view: Cyprus.\n\n## Options considered\n\n1. **\"Northern Cyprus\"** as the unit's name (proposed): Natural Earth's `NAME_LONG`, a geographic\n   descriptor used by most English references.\n2. **\"Turkish Republic of Northern Cyprus\"** (current): the self-proclaimed state's formal name,\n   recognised by Türkiye alone; using it as a default label takes a position that the default view\n   should not take.\n3. **\"Turkish-occupied Cyprus\"** / **\"occupied areas\"**: the Republic of Cyprus's terms; a claim\n   in the other direction.\n\n## Sources\n\n- Natural Earth 1:10m countries and disputed areas, archived (SHA-256 in\n  [0001](0001-default-english-labels.pkl#sources)): unit `CYN`, `NAME` \"N. Cyprus\", `NAME_LONG`\n  \"Northern Cyprus\", `NAME_EN` and `FORMAL_EN` \"Turkish Republic of Northern Cyprus\", `NOTE_ADM0`\n  \"Self admin.\", `NOTE_BRK` \"Self admin.; Claimed by Cyprus\"; `ADM0_A3_XX` = `CYP` in every view but\n  TR. Buffer zone unit `CNM` (\"Cyprus U.N. Buffer Zone\"), `CYP` in every view including TR.\n- UN Security Council resolution 541 (1983), 18 November 1983,\n  https://documents.un.org/api/symbol/access?s=S/RES/541(1983)&l=en&t=pdf (retrieved 2026-12-15):\n  \"Considers the declaration referred to above as legally invalid and calls for its withdrawal\";\n  the attempt to create a \"Turkish Republic of Northern Cyprus\" \"is invalid\".\n- Unicode CLDR 49 `en` (see 0001): `CY` \"Cyprus\"; CLDR has no code for Northern Cyprus.\n\n## Rule chosen\n\n[0001](0001-default-english-labels.pkl) rule 2b (a unit with no CLDR code gets a curated name) and\nrule 4 (a geographic descriptor where the formal name is itself a claim).\n\n[0043](0043-default-assignment-of-disputed-areas.pkl): stable de facto control (the north's\nadministration since 1974), so de facto Northern Cyprus. Outcome unchanged.\n\n## Rationale\n\nDe facto, the north is administered separately from the Republic of Cyprus, which is why Natural\nEarth's default (and placewise's) draws it as its own unit; that is kept. What changes is the\nlabel: the formal name of an entity recognised by one state is a position, while \"Northern\nCyprus\" describes the place and is the common English name.\nThe formal name stays an alias. The buffer zone is Cyprus in every Natural Earth view; placewise\nanswers it as Cyprus with `disputed` set (\"Cyprus U.N. Buffer Zone\").\n\n## Per-view answers\n\n| View | Country | Admin-1 | Name shown | `disputed` |\n|---|---|---|---|---|\n| `de_facto` | Northern Cyprus (`ne:CYN`) | Northern Cyprus (Natural Earth's one admin-1 polygon, as today) | Northern Cyprus | set |\n| `TR` | Northern Cyprus | Northern Cyprus | Northern Cyprus | set |\n| every other view | Cyprus | none ([0002](0002-views-and-admin1-under-a-view.pkl)) | Northern Cyprus | set |\n\n## Open questions\n\n- Under the 30 views that give Cyprus, which Cypriot admin-1 (district: Nicosia, Kyrenia,\n  Famagusta) should the north answer? Natural Earth's admin-1 has a single \"Northern Cyprus\"\n  polygon; proposed none until a district source is sourced (amolvenkataraman/placewise-data#9).\n"
+      "markdown": "# 0016: Northern Cyprus and the UN buffer zone\n\n## Question\n\nWhat does placewise call the self-administered north of Cyprus, which country does it answer by\ndefault and per view, and what about the UN buffer zone (the Green Line)?\n\n## Places affected\n\n- `ne:CYN` (Natural Earth's unit \"N. Cyprus\", no ISO code), `area:N. Cyprus`,\n  `area:Cyprus U.N. Buffer Zone` (`CNM`), `iso:CY`. Quick-link: Cyprus Green Line.\n\n## Current behaviour\n\n- De facto (2026.11 packs, North Nicosia 35.2, 33.36): country **\"Turkish Republic of Northern\n  Cyprus\"** (Natural Earth's `NAME_EN`; no ISO code, so no ISO short name replaces it), admin-1\n  \"Northern Cyprus\", `disputed` \"N. Cyprus\". Under `TR` the same, and under `TW` since its\n  revision (2026-12-16, de facto outside Taiwan, [0051](0051-whole-country-view-claims.pkl)).\n- Every other view: Cyprus.\n\n## Options considered\n\n1. **\"Northern Cyprus\"** as the unit's name (proposed): Natural Earth's `NAME_LONG`, a geographic\n   descriptor used by most English references.\n2. **\"Turkish Republic of Northern Cyprus\"** (current): the self-proclaimed state's formal name,\n   recognised by Türkiye alone; using it as a default label takes a position that the default view\n   should not take.\n3. **\"Turkish-occupied Cyprus\"** / **\"occupied areas\"**: the Republic of Cyprus's terms; a claim\n   in the other direction.\n\n## Sources\n\n- Natural Earth 1:10m countries and disputed areas, archived (SHA-256 in\n  [0001](0001-default-english-labels.pkl#sources)): unit `CYN`, `NAME` \"N. Cyprus\", `NAME_LONG`\n  \"Northern Cyprus\", `NAME_EN` and `FORMAL_EN` \"Turkish Republic of Northern Cyprus\", `NOTE_ADM0`\n  \"Self admin.\", `NOTE_BRK` \"Self admin.; Claimed by Cyprus\"; `ADM0_A3_XX` = `CYP` in every view but\n  TR. Buffer zone unit `CNM` (\"Cyprus U.N. Buffer Zone\"), `CYP` in every view including TR.\n- UN Security Council resolution 541 (1983), 18 November 1983,\n  https://documents.un.org/api/symbol/access?s=S/RES/541(1983)&l=en&t=pdf (retrieved 2026-12-15):\n  \"Considers the declaration referred to above as legally invalid and calls for its withdrawal\";\n  the attempt to create a \"Turkish Republic of Northern Cyprus\" \"is invalid\".\n- Unicode CLDR 49 `en` (see 0001): `CY` \"Cyprus\"; CLDR has no code for Northern Cyprus.\n\n## Rule chosen\n\n[0001](0001-default-english-labels.pkl) rule 2b (a unit with no CLDR code gets a curated name) and\nrule 4 (a geographic descriptor where the formal name is itself a claim).\n\n[0043](0043-default-assignment-of-disputed-areas.pkl): stable de facto control (the north's\nadministration since 1974), so de facto Northern Cyprus. Outcome unchanged.\n\n## Rationale\n\nDe facto, the north is administered separately from the Republic of Cyprus, which is why Natural\nEarth's default (and placewise's) draws it as its own unit; that is kept. What changes is the\nlabel: the formal name of an entity recognised by one state is a position, while \"Northern\nCyprus\" describes the place and is the common English name.\nThe formal name stays an alias. The buffer zone is Cyprus in every Natural Earth view; placewise\nanswers it as Cyprus with `disputed` set (\"Cyprus U.N. Buffer Zone\").\n\n## Per-view answers\n\n| View | Country | Admin-1 | Name shown | `disputed` |\n|---|---|---|---|---|\n| `de_facto` | Northern Cyprus (`ne:CYN`) | Northern Cyprus (Natural Earth's one admin-1 polygon, as today) | Northern Cyprus | set |\n| `TR`; `TW` ([0051](0051-whole-country-view-claims.pkl)) | Northern Cyprus | Northern Cyprus | Northern Cyprus | set |\n| every other view | Cyprus | none ([0002](0002-views-and-admin1-under-a-view.pkl)) | Northern Cyprus | set |\n\n## Open questions\n\n- Under the 29 views that give Cyprus, which Cypriot admin-1 (district: Nicosia, Kyrenia,\n  Famagusta) should the north answer? Natural Earth's admin-1 has a single \"Northern Cyprus\"\n  polygon; proposed none until a district source is sourced (amolvenkataraman/placewise-data#9).\n\n## History\n\n- **2026-12-16** (revision): The TW view was revised at the maintainer's direction ([0051](0051-whole-country-view-claims.pkl)):\n  under TW, Northern Cyprus now answers de facto, Northern Cyprus (was Cyprus, Natural Earth's\n  `CYP`, now recorded in the dataset as `ne`), for the unit and the area. Status unchanged\n  (proposed).\n  - The maintainer's direction, 2026-12-16, as [0051](0051-whole-country-view-claims.pkl) quotes it.\n"
     },
     {
       "id": "0017",
@@ -3722,7 +3752,8 @@
       "depends_on": [
         "0002",
         "0015",
-        "0043"
+        "0043",
+        "0051"
       ],
       "supersedes": [],
       "superseded_by": null,
@@ -3781,8 +3812,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
-          "pinned": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
-          "current": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
+          "pinned": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
+          "current": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -3791,8 +3822,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/maritime.json",
           "ref": "datasets/worldviews/maritime.json",
-          "pinned": "77f66200d9bbf49a2d71a3069f91a05227fd9b415edfcbad944719ee848067c3",
-          "current": "77f66200d9bbf49a2d71a3069f91a05227fd9b415edfcbad944719ee848067c3",
+          "pinned": "5966afb9dd2fe10f1119a066f90b21fb8b99e546da55ec7af25c79b540f5aa73",
+          "current": "5966afb9dd2fe10f1119a066f90b21fb8b99e546da55ec7af25c79b540f5aa73",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -3801,8 +3832,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/units.json",
           "ref": "datasets/worldviews/units.json",
-          "pinned": "d6ff8a84082fbc77490ab815cd0be1a884a20ff37eb431d71031d882bafc5733",
-          "current": "d6ff8a84082fbc77490ab815cd0be1a884a20ff37eb431d71031d882bafc5733",
+          "pinned": "e4a53d32b64bd2a6a56990f4e64759bc73f766246e9a13c5bb580eecf75fa311",
+          "current": "e4a53d32b64bd2a6a56990f4e64759bc73f766246e9a13c5bb580eecf75fa311",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -3833,6 +3864,17 @@
           "kind": "decision",
           "key": "decision 0043",
           "ref": "0043",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        },
+        {
+          "kind": "decision",
+          "key": "decision 0051",
+          "ref": "0051",
           "status": "proposed",
           "pinned": null,
           "current": null,
@@ -3879,7 +3921,7 @@
           "archived": null
         }
       ],
-      "markdown": "# 0017: Western Sahara\n\n## Question\n\nWhat is Western Sahara called and what do its two parts (the Moroccan-administered west of the\nberm, the Polisario-administered east) answer by default and per view?\n\n## Places affected\n\n- `iso:EH` (Natural Earth `SAH`, the eastern part), the two `area:W. Sahara` polygons (`MAR` west\n  and `SAH` east), Moroccan admin-1 `iso:MA-15` and `iso:MA-16` (Natural Earth's pre-2015 regions).\n  Quick-link: Western Sahara.\n\n## Current behaviour\n\n- West of the berm (2026.11 packs, Laayoune 27.15, -13.2), de facto: **Morocco** / Laâyoune -\n  Boujdour - Sakia El Hamra, `disputed` \"W. Sahara\". Under the views that give `SAH` (US RU ES CN\n  TW NP PK DE GB BR IL EG PT AR JP KO VN GR IT SE BD UA): **Western Sahara** / the same Moroccan\n  admin-1.\n- East of the berm (26.0, -10.5), de facto: Western Sahara; under FR IN PS SA MA TR ID PL NL:\n  Morocco.\n- Under `US`: **Western Sahara**, although the United States recognised Moroccan sovereignty over\n  the whole territory in December 2020. Natural Earth 5.1.1 (2022) did not follow.\n\n## Options considered\n\n1. **Name \"Western Sahara\"** everywhere (proposed): CLDR `EH`, UN M49, both parties' English\n   usage of the territory's name (\"Sahrawi Arab Democratic Republic\" and \"Moroccan Sahara\" /\n   \"Southern Provinces\" are each side's terms and become aliases).\n2. **De facto split along the berm** (current, kept).\n3. **US view: Morocco for the whole territory** (proposed correction).\n\n## Sources\n\n- Unicode CLDR 49 `en` territories (see [0001](0001-default-english-labels.pkl#sources)): `EH`\n  \"Western Sahara\". CLDR 49 subdivisions: `ma15` \"Laâyoune-Boujdour-Sakia El Hamra\", `ma16`\n  \"Oued Ed-Dahab-Lagouira\".\n- UN Statistics Division, M49, https://unstats.un.org/unsd/methodology/m49/ (retrieved\n  2026-12-15): 732 \"Western Sahara\".\n- Natural Earth 1:10m countries and disputed areas, archived (SHA-256 in 0001): `SAH` `NAME`\n  \"W. Sahara\", `FORMAL_EN` \"Sahrawi Arab Democratic Republic\", `TYPE` \"Indeterminate\"; area\n  W. Sahara (`MAR`) `NOTE_BRK` \"Admin. by Morocco; Claimed by Western Sahara\", `SAH` in 22 views\n  including US; area W. Sahara (`SAH`) \"Self admin.; Claimed by Morocco\", `MAR` in FR IN PS SA MA\n  TR ID PL NL.\n- Proclamation 10126 of December 4, 2020, *Recognizing the Sovereignty of the Kingdom of Morocco\n  Over the Western Sahara*, 85 FR 81329 (December 15, 2020),\n  https://www.govinfo.gov/content/pkg/DCPD-202000886/html/DCPD-202000886.htm (retrieved\n  2026-12-15): \"the United States recognizes Moroccan sovereignty over the entire Western Sahara\n  territory\".\n- UN Special Committee on Decolonization, report for 2024 (A/79/23),\n  https://documents.un.org/doc/undoc/gen/n24/203/12/pdf/n2420312.pdf (retrieved 2026-12-15):\n  Western Sahara is one of \"the 17 Non-Self-Governing Territories on its agenda\" (chapter VIII,\n  \"Gibraltar and Western Sahara\").\n\n## Rule chosen\n\nDe facto; views from Natural Earth, corrected where a view contradicts the government's own\npublished act ([0015](0015-kosovo.pkl)); [0002](0002-views-and-admin1-under-a-view.pkl) for the\nadmin-1.\n\n[0043](0043-default-assignment-of-disputed-areas.pkl): stable de facto control (the berm has not\nmoved since the 1991 ceasefire, though the Polisario Front declared the ceasefire over in 2020), so\nde facto Morocco west of the berm and Western Sahara east of it. Outcome unchanged; the nearest case\nto the stable/fragile line after Scarborough (see 0043's open question).\n\n## Rationale\n\nThe berm is the de facto line; Natural Earth draws it and placewise keeps it. Under a view that\nanswers \"Western Sahara\" for the Moroccan-held west, a Moroccan admin-1 is a contradiction, so it\nis dropped (0002). The US view is corrected from a primary US act that Natural Earth has not\ncaught up with; the correction is an assignment only (whole Natural Earth polygons), not new\ngeometry.\n\n## Per-view answers\n\n| View | Country | Admin-1 | Name shown | `disputed` |\n|---|---|---|---|---|\n| `de_facto` | west: Morocco; east: Western Sahara | west: the Moroccan region; east: none | Western Sahara | set |\n| FR IN PS SA MA TR ID PL NL | Morocco (whole territory) | the Moroccan region (west); none (east) | Western Sahara | set |\n| `US` (corrected) | Morocco (whole territory) | as above | Western Sahara | set |\n| the other views | Western Sahara (whole territory) | none | Western Sahara | set |\n\n## Open questions\n\n- Approve the US-view correction (Proclamation 10126)? Several other governments have since moved\n  towards Morocco's autonomy plan (France is already `MAR` in Natural Earth); others are not\n  re-checked in this batch.\n- Natural Earth's Moroccan admin-1 are the pre-2015 regions; the 2015 regions (Laâyoune-Sakia El\n  Hamra, Dakhla-Oued Ed-Dahab) need an admin-1 source (amolvenkataraman/placewise-data#9).\n"
+      "markdown": "# 0017: Western Sahara\n\n## Question\n\nWhat is Western Sahara called and what do its two parts (the Moroccan-administered west of the\nberm, the Polisario-administered east) answer by default and per view?\n\n## Places affected\n\n- `iso:EH` (Natural Earth `SAH`, the eastern part), the two `area:W. Sahara` polygons (`MAR` west\n  and `SAH` east), Moroccan admin-1 `iso:MA-15` and `iso:MA-16` (Natural Earth's pre-2015 regions).\n  Quick-link: Western Sahara.\n\n## Current behaviour\n\n- West of the berm (2026.11 packs, Laayoune 27.15, -13.2), de facto: **Morocco** / Laâyoune -\n  Boujdour - Sakia El Hamra, `disputed` \"W. Sahara\". Under the views that give `SAH` (US RU ES CN\n  TW NP PK DE GB BR IL EG PT AR JP KO VN GR IT SE BD UA): **Western Sahara** / the same Moroccan\n  admin-1. Since its revision (2026-12-16) TW answers de facto instead (Morocco west of the berm,\n  Western Sahara east of it; [0051](0051-whole-country-view-claims.pkl)).\n- East of the berm (26.0, -10.5), de facto: Western Sahara; under FR IN PS SA MA TR ID PL NL:\n  Morocco.\n- Under `US`: **Western Sahara**, although the United States recognised Moroccan sovereignty over\n  the whole territory in December 2020. Natural Earth 5.1.1 (2022) did not follow.\n\n## Options considered\n\n1. **Name \"Western Sahara\"** everywhere (proposed): CLDR `EH`, UN M49, both parties' English\n   usage of the territory's name (\"Sahrawi Arab Democratic Republic\" and \"Moroccan Sahara\" /\n   \"Southern Provinces\" are each side's terms and become aliases).\n2. **De facto split along the berm** (current, kept).\n3. **US view: Morocco for the whole territory** (proposed correction).\n\n## Sources\n\n- Unicode CLDR 49 `en` territories (see [0001](0001-default-english-labels.pkl#sources)): `EH`\n  \"Western Sahara\". CLDR 49 subdivisions: `ma15` \"Laâyoune-Boujdour-Sakia El Hamra\", `ma16`\n  \"Oued Ed-Dahab-Lagouira\".\n- UN Statistics Division, M49, https://unstats.un.org/unsd/methodology/m49/ (retrieved\n  2026-12-15): 732 \"Western Sahara\".\n- Natural Earth 1:10m countries and disputed areas, archived (SHA-256 in 0001): `SAH` `NAME`\n  \"W. Sahara\", `FORMAL_EN` \"Sahrawi Arab Democratic Republic\", `TYPE` \"Indeterminate\"; area\n  W. Sahara (`MAR`) `NOTE_BRK` \"Admin. by Morocco; Claimed by Western Sahara\", `SAH` in 22 views\n  including US; area W. Sahara (`SAH`) \"Self admin.; Claimed by Morocco\", `MAR` in FR IN PS SA MA\n  TR ID PL NL.\n- Proclamation 10126 of December 4, 2020, *Recognizing the Sovereignty of the Kingdom of Morocco\n  Over the Western Sahara*, 85 FR 81329 (December 15, 2020),\n  https://www.govinfo.gov/content/pkg/DCPD-202000886/html/DCPD-202000886.htm (retrieved\n  2026-12-15): \"the United States recognizes Moroccan sovereignty over the entire Western Sahara\n  territory\".\n- UN Special Committee on Decolonization, report for 2024 (A/79/23),\n  https://documents.un.org/doc/undoc/gen/n24/203/12/pdf/n2420312.pdf (retrieved 2026-12-15):\n  Western Sahara is one of \"the 17 Non-Self-Governing Territories on its agenda\" (chapter VIII,\n  \"Gibraltar and Western Sahara\").\n\n## Rule chosen\n\nDe facto; views from Natural Earth, corrected where a view contradicts the government's own\npublished act ([0015](0015-kosovo.pkl)); [0002](0002-views-and-admin1-under-a-view.pkl) for the\nadmin-1.\n\n[0043](0043-default-assignment-of-disputed-areas.pkl): stable de facto control (the berm has not\nmoved since the 1991 ceasefire, though the Polisario Front declared the ceasefire over in 2020), so\nde facto Morocco west of the berm and Western Sahara east of it. Outcome unchanged; the nearest case\nto the stable/fragile line after Scarborough (see 0043's open question).\n\n## Rationale\n\nThe berm is the de facto line; Natural Earth draws it and placewise keeps it. Under a view that\nanswers \"Western Sahara\" for the Moroccan-held west, a Moroccan admin-1 is a contradiction, so it\nis dropped (0002). The US view is corrected from a primary US act that Natural Earth has not\ncaught up with; the correction is an assignment only (whole Natural Earth polygons), not new\ngeometry.\n\n## Per-view answers\n\n| View | Country | Admin-1 | Name shown | `disputed` |\n|---|---|---|---|---|\n| `de_facto` | west: Morocco; east: Western Sahara | west: the Moroccan region; east: none | Western Sahara | set |\n| FR IN PS SA MA TR ID PL NL | Morocco (whole territory) | the Moroccan region (west); none (east) | Western Sahara | set |\n| `US` (corrected) | Morocco (whole territory) | as above | Western Sahara | set |\n| `TW` ([0051](0051-whole-country-view-claims.pkl)) | as `de_facto` | as `de_facto` | Western Sahara | set |\n| the other views | Western Sahara (whole territory) | none | Western Sahara | set |\n\n## Open questions\n\n- Approve the US-view correction (Proclamation 10126)? Several other governments have since moved\n  towards Morocco's autonomy plan (France is already `MAR` in Natural Earth); others are not\n  re-checked in this batch.\n- Natural Earth's Moroccan admin-1 are the pre-2015 regions; the 2015 regions (Laâyoune-Sakia El\n  Hamra, Dakhla-Oued Ed-Dahab) need an admin-1 source (amolvenkataraman/placewise-data#9).\n\n## History\n\n- **2026-12-16** (revision): The TW view was revised at the maintainer's direction ([0051](0051-whole-country-view-claims.pkl)):\n  under TW, the area west of the berm now answers de facto, Morocco (was Western Sahara, Natural\n  Earth's `SAH`, now recorded in the dataset as `ne`), and the waters likewise; east of the berm TW\n  already answered de facto. Status unchanged (proposed).\n  - The maintainer's direction, 2026-12-16, as [0051](0051-whole-country-view-claims.pkl) quotes it.\n"
     },
     {
       "id": "0018",
@@ -3997,7 +4039,8 @@
       "depends_on": [
         "0001",
         "0002",
-        "0043"
+        "0043",
+        "0051"
       ],
       "supersedes": [],
       "superseded_by": null,
@@ -4036,8 +4079,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
-          "pinned": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
-          "current": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
+          "pinned": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
+          "current": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -4074,6 +4117,17 @@
           "approved": null,
           "changed": false,
           "changed_since_approval": false
+        },
+        {
+          "kind": "decision",
+          "key": "decision 0051",
+          "ref": "0051",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
         }
       ],
       "sources": [
@@ -4098,7 +4152,7 @@
           "archived": null
         }
       ],
-      "markdown": "# 0018: Golan Heights\n\n## Question\n\nWhat does the Israeli-administered Golan answer by default and per view, and which admin-1?\n\n## Places affected\n\n- `area:Golan Heights`, `area:UNDOF Zone`, `area:Shebaa Farms`; admin-1 `iso:IL-Z` (Israel's\n  Northern District) and `iso:SY-QU` (Quneitra). Quick-link: Golan / West Bank / East Jerusalem /\n  Gaza.\n\n## Current behaviour\n\n- De facto (2026.11 packs, 33.0, 35.75): Israel / HaZafon, `disputed` \"Golan Heights\".\n- Views Natural Earth gives `SYR` (RU CN TW IN NP PK PS SA EG MA AR KO VN TR ID BD): **Syria /\n  HaZafon** (an Israeli district under Syria; see [0002](0002-views-and-admin1-under-a-view.pkl)).\n- Views Natural Earth gives its own unit `B16` (FR ES DE GB BR PT JP PL GR IT NL SE UA): B16 is not\n  a country, so placewise falls back to de facto, Israel.\n- `US`: Israel (Natural Earth follows the 2019 US recognition).\n\n## Options considered\n\n1. **Natural Earth as is, with admin-1 fixed** (proposed): de facto and US Israel / Northern\n   District; SYR views Syria / Quneitra; B16 views as de facto.\n2. **B16 views answer Syria**: those governments regard the Golan as Syrian territory under Israeli\n   occupation; Natural Earth chose an \"indeterminate\" unit rather than Syria for them, which\n   placewise would be overriding for 13 views.\n3. **B16 views answer no country**: Natural Earth's literal intent, but an empty country for an\n   inhabited area.\n\n## Sources\n\n- Natural Earth 1:10m disputed areas, archived (SHA-256 in\n  [0001](0001-default-english-labels.pkl#sources)): Golan Heights `ADM0_A3` ISR, `NOTE_BRK` \"Admin.\n  By Israel; Claimed by Syria\", `SYR` in 16 views, `B16` in 13; UNDOF Zone `ADM0_A3` SYR \"UN\n  Patrolled Zone in Syria\"; Shebaa Farms `ADM0_A3` ISR, \"Admin. By Israel; Claimed by Lebanon\",\n  `LBN` in every view but IL.\n- Proclamation 9852 of March 25, 2019, *Recognizing the Golan Heights as Part of the State of\n  Israel*, 84 FR 11875 (March 28, 2019), FR Doc. 2019-06199,\n  https://www.govinfo.gov/content/pkg/FR-2019-03-28/pdf/2019-06199.pdf (retrieved 2026-12-15):\n  \"the United States recognizes that the Golan Heights are part of the State of Israel.\"\n- Unicode CLDR 49 `en` subdivisions (see 0001): `ilz` \"Northern District\", `syqu` \"Quneitra\".\n\n## Rule chosen\n\nDe facto; Natural Earth's views; [0002](0002-views-and-admin1-under-a-view.pkl) for admin-1, with\nthe claimant's admin-1 where it is clear; [0001](0001-default-english-labels.pkl) rule 3 for its\nname (CLDR's \"Northern District\" replaces Natural Earth's transliteration \"HaZafon\").\n\n[0043](0043-default-assignment-of-disputed-areas.pkl): stable de facto control (Israeli\nadministration since 1967), so de facto Israel. Outcome unchanged. (Israel's positions in Syria\nbeyond the Golan since December 2024 are outside Natural Earth's polygon and not decided here.)\n\n## Rationale\n\nIsrael administers the Golan, and the US view follows the 2019 proclamation, so both answer Israel\nwith the district Israel administers it from. The views that give Syria answer Syria's governorate\n(Quneitra). Natural Earth's B16 is a deliberate \"neither\" answer; placewise keeps Natural Earth's\nreading rather than substituting its own for 13 governments.\n\n## Per-view answers\n\n| View | Country | Admin-1 | Name shown | `disputed` |\n|---|---|---|---|---|\n| `de_facto`, `US`, `IL` | Israel | Northern District (`iso:IL-Z`) | Golan Heights | set |\n| RU CN TW IN NP PK PS SA EG MA AR KO VN TR ID BD | Syria | Quneitra (`iso:SY-QU`) | Golan Heights | set |\n| FR ES DE GB BR PT JP PL GR IT NL SE UA (`B16`) | as `de_facto` | as `de_facto` | Golan Heights | set |\n\nShebaa Farms: Israel de facto (and IL); Lebanon (no admin-1) in every other view; `disputed` set.\n\n## Open questions\n\n- `B16` views: keep the de facto fallback (proposed), or answer Syria (option 2), or no country?\n"
+      "markdown": "# 0018: Golan Heights\n\n## Question\n\nWhat does the Israeli-administered Golan answer by default and per view, and which admin-1?\n\n## Places affected\n\n- `area:Golan Heights`, `area:UNDOF Zone`, `area:Shebaa Farms`; admin-1 `iso:IL-Z` (Israel's\n  Northern District) and `iso:SY-QU` (Quneitra). Quick-link: Golan / West Bank / East Jerusalem /\n  Gaza.\n\n## Current behaviour\n\n- De facto (2026.11 packs, 33.0, 35.75): Israel / HaZafon, `disputed` \"Golan Heights\".\n- Views Natural Earth gives `SYR` (RU CN TW IN NP PK PS SA EG MA AR KO VN TR ID BD): **Syria /\n  HaZafon** (an Israeli district under Syria; see [0002](0002-views-and-admin1-under-a-view.pkl)).\n- Views Natural Earth gives its own unit `B16` (FR ES DE GB BR PT JP PL GR IT NL SE UA): B16 is not\n  a country, so placewise falls back to de facto, Israel.\n- `US`: Israel (Natural Earth follows the 2019 US recognition).\n- `TW`: Syria until its revision (2026-12-16); now de facto, Israel / Northern District, and\n  Shebaa Farms Israel ([0051](0051-whole-country-view-claims.pkl)).\n\n## Options considered\n\n1. **Natural Earth as is, with admin-1 fixed** (proposed): de facto and US Israel / Northern\n   District; SYR views Syria / Quneitra; B16 views as de facto.\n2. **B16 views answer Syria**: those governments regard the Golan as Syrian territory under Israeli\n   occupation; Natural Earth chose an \"indeterminate\" unit rather than Syria for them, which\n   placewise would be overriding for 13 views.\n3. **B16 views answer no country**: Natural Earth's literal intent, but an empty country for an\n   inhabited area.\n\n## Sources\n\n- Natural Earth 1:10m disputed areas, archived (SHA-256 in\n  [0001](0001-default-english-labels.pkl#sources)): Golan Heights `ADM0_A3` ISR, `NOTE_BRK` \"Admin.\n  By Israel; Claimed by Syria\", `SYR` in 16 views, `B16` in 13; UNDOF Zone `ADM0_A3` SYR \"UN\n  Patrolled Zone in Syria\"; Shebaa Farms `ADM0_A3` ISR, \"Admin. By Israel; Claimed by Lebanon\",\n  `LBN` in every view but IL.\n- Proclamation 9852 of March 25, 2019, *Recognizing the Golan Heights as Part of the State of\n  Israel*, 84 FR 11875 (March 28, 2019), FR Doc. 2019-06199,\n  https://www.govinfo.gov/content/pkg/FR-2019-03-28/pdf/2019-06199.pdf (retrieved 2026-12-15):\n  \"the United States recognizes that the Golan Heights are part of the State of Israel.\"\n- Unicode CLDR 49 `en` subdivisions (see 0001): `ilz` \"Northern District\", `syqu` \"Quneitra\".\n\n## Rule chosen\n\nDe facto; Natural Earth's views; [0002](0002-views-and-admin1-under-a-view.pkl) for admin-1, with\nthe claimant's admin-1 where it is clear; [0001](0001-default-english-labels.pkl) rule 3 for its\nname (CLDR's \"Northern District\" replaces Natural Earth's transliteration \"HaZafon\").\n\n[0043](0043-default-assignment-of-disputed-areas.pkl): stable de facto control (Israeli\nadministration since 1967), so de facto Israel. Outcome unchanged. (Israel's positions in Syria\nbeyond the Golan since December 2024 are outside Natural Earth's polygon and not decided here.)\n\n## Rationale\n\nIsrael administers the Golan, and the US view follows the 2019 proclamation, so both answer Israel\nwith the district Israel administers it from. The views that give Syria answer Syria's governorate\n(Quneitra). Natural Earth's B16 is a deliberate \"neither\" answer; placewise keeps Natural Earth's\nreading rather than substituting its own for 13 governments.\n\n## Per-view answers\n\n| View | Country | Admin-1 | Name shown | `disputed` |\n|---|---|---|---|---|\n| `de_facto`, `US`, `IL`; `TW` ([0051](0051-whole-country-view-claims.pkl)) | Israel | Northern District (`iso:IL-Z`) | Golan Heights | set |\n| RU CN IN NP PK PS SA EG MA AR KO VN TR ID BD | Syria | Quneitra (`iso:SY-QU`) | Golan Heights | set |\n| FR ES DE GB BR PT JP PL GR IT NL SE UA (`B16`) | as `de_facto` | as `de_facto` | Golan Heights | set |\n\nShebaa Farms: Israel de facto (and IL, and TW by [0051](0051-whole-country-view-claims.pkl)); Lebanon (no admin-1) in every other view; `disputed` set.\n\n## Open questions\n\n- `B16` views: keep the de facto fallback (proposed), or answer Syria (option 2), or no country?\n\n## History\n\n- **2026-12-16** (revision): The TW view was revised at the maintainer's direction ([0051](0051-whole-country-view-claims.pkl)):\n  under TW, the Golan Heights now answer de facto, Israel / Northern District (were Syria /\n  Quneitra, Natural Earth's `SYR`), and Shebaa Farms Israel (were Lebanon, `LBN`); both codes are\n  recorded in the dataset (`ne`). Status unchanged (proposed).\n  - The maintainer's direction, 2026-12-16, as [0051](0051-whole-country-view-claims.pkl) quotes it.\n"
     },
     {
       "id": "0019",
@@ -4280,8 +4334,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
-          "pinned": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
-          "current": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
+          "pinned": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
+          "current": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -4290,8 +4344,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/units.json",
           "ref": "datasets/worldviews/units.json",
-          "pinned": "d6ff8a84082fbc77490ab815cd0be1a884a20ff37eb431d71031d882bafc5733",
-          "current": "d6ff8a84082fbc77490ab815cd0be1a884a20ff37eb431d71031d882bafc5733",
+          "pinned": "e4a53d32b64bd2a6a56990f4e64759bc73f766246e9a13c5bb580eecf75fa311",
+          "current": "e4a53d32b64bd2a6a56990f4e64759bc73f766246e9a13c5bb580eecf75fa311",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -4600,8 +4654,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
-          "pinned": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
-          "current": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
+          "pinned": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
+          "current": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -4610,8 +4664,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/units.json",
           "ref": "datasets/worldviews/units.json",
-          "pinned": "d6ff8a84082fbc77490ab815cd0be1a884a20ff37eb431d71031d882bafc5733",
-          "current": "d6ff8a84082fbc77490ab815cd0be1a884a20ff37eb431d71031d882bafc5733",
+          "pinned": "e4a53d32b64bd2a6a56990f4e64759bc73f766246e9a13c5bb580eecf75fa311",
+          "current": "e4a53d32b64bd2a6a56990f4e64759bc73f766246e9a13c5bb580eecf75fa311",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -4769,8 +4823,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
-          "pinned": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
-          "current": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
+          "pinned": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
+          "current": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -4959,8 +5013,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
-          "pinned": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
-          "current": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
+          "pinned": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
+          "current": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -5188,8 +5242,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
-          "pinned": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
-          "current": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
+          "pinned": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
+          "current": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -5198,8 +5252,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/maritime.json",
           "ref": "datasets/worldviews/maritime.json",
-          "pinned": "77f66200d9bbf49a2d71a3069f91a05227fd9b415edfcbad944719ee848067c3",
-          "current": "77f66200d9bbf49a2d71a3069f91a05227fd9b415edfcbad944719ee848067c3",
+          "pinned": "5966afb9dd2fe10f1119a066f90b21fb8b99e546da55ec7af25c79b540f5aa73",
+          "current": "5966afb9dd2fe10f1119a066f90b21fb8b99e546da55ec7af25c79b540f5aa73",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -5208,8 +5262,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/names.json",
           "ref": "datasets/worldviews/names.json",
-          "pinned": "c40a0a9f1a9de0b592a24682707d87932bbe70b6bee3b94e8046741473d3eae4",
-          "current": "c40a0a9f1a9de0b592a24682707d87932bbe70b6bee3b94e8046741473d3eae4",
+          "pinned": "6f9827cb82f6ac3fabc2866b586cc97abc46a6f3cdbaf98f02c80e5b16428a4a",
+          "current": "6f9827cb82f6ac3fabc2866b586cc97abc46a6f3cdbaf98f02c80e5b16428a4a",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -5218,8 +5272,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/units.json",
           "ref": "datasets/worldviews/units.json",
-          "pinned": "d6ff8a84082fbc77490ab815cd0be1a884a20ff37eb431d71031d882bafc5733",
-          "current": "d6ff8a84082fbc77490ab815cd0be1a884a20ff37eb431d71031d882bafc5733",
+          "pinned": "e4a53d32b64bd2a6a56990f4e64759bc73f766246e9a13c5bb580eecf75fa311",
+          "current": "e4a53d32b64bd2a6a56990f4e64759bc73f766246e9a13c5bb580eecf75fa311",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -5383,8 +5437,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
-          "pinned": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
-          "current": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
+          "pinned": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
+          "current": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -5585,8 +5639,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
-          "pinned": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
-          "current": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
+          "pinned": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
+          "current": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -5595,8 +5649,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/maritime.json",
           "ref": "datasets/worldviews/maritime.json",
-          "pinned": "77f66200d9bbf49a2d71a3069f91a05227fd9b415edfcbad944719ee848067c3",
-          "current": "77f66200d9bbf49a2d71a3069f91a05227fd9b415edfcbad944719ee848067c3",
+          "pinned": "5966afb9dd2fe10f1119a066f90b21fb8b99e546da55ec7af25c79b540f5aa73",
+          "current": "5966afb9dd2fe10f1119a066f90b21fb8b99e546da55ec7af25c79b540f5aa73",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -5605,8 +5659,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/units.json",
           "ref": "datasets/worldviews/units.json",
-          "pinned": "d6ff8a84082fbc77490ab815cd0be1a884a20ff37eb431d71031d882bafc5733",
-          "current": "d6ff8a84082fbc77490ab815cd0be1a884a20ff37eb431d71031d882bafc5733",
+          "pinned": "e4a53d32b64bd2a6a56990f4e64759bc73f766246e9a13c5bb580eecf75fa311",
+          "current": "e4a53d32b64bd2a6a56990f4e64759bc73f766246e9a13c5bb580eecf75fa311",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -5783,8 +5837,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
-          "pinned": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
-          "current": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
+          "pinned": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
+          "current": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -5866,7 +5920,7 @@
       "group": "Europe, Middle East, Africa",
       "summary": {
         "title": "Ilemi Triangle",
-        "differences": "RU ES CN TW: South Sudan",
+        "differences": "RU ES CN: South Sudan",
         "questions": "NE's two overlapping rows disagree in RU, ES",
         "default": "Kenya / Turkana"
       },
@@ -5892,15 +5946,13 @@
         "de_facto",
         "RU",
         "ES",
-        "CN",
-        "TW"
+        "CN"
       ],
       "label": "Kenya / Turkana: Ilemi Triangle",
       "view_labels": {
         "RU": "South Sudan: Ilemi Triangle",
         "ES": "South Sudan: Ilemi Triangle",
-        "CN": "South Sudan: Ilemi Triangle",
-        "TW": "South Sudan: Ilemi Triangle"
+        "CN": "South Sudan: Ilemi Triangle"
       },
       "answers": {
         "de_facto": {
@@ -5930,13 +5982,6 @@
           "admin1": "none",
           "name": "Ilemi Triangle",
           "disputed": "set"
-        },
-        "TW": {
-          "label": "South Sudan: Ilemi Triangle",
-          "country": "South Sudan",
-          "admin1": "none",
-          "name": "Ilemi Triangle",
-          "disputed": "set"
         }
       },
       "places": [
@@ -5960,7 +6005,8 @@
       "depends_on": [
         "0001",
         "0002",
-        "0043"
+        "0043",
+        "0051"
       ],
       "supersedes": [],
       "superseded_by": null,
@@ -5999,8 +6045,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
-          "pinned": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
-          "current": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
+          "pinned": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
+          "current": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -6037,6 +6083,17 @@
           "approved": null,
           "changed": false,
           "changed_since_approval": false
+        },
+        {
+          "kind": "decision",
+          "key": "decision 0051",
+          "ref": "0051",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
         }
       ],
       "sources": [
@@ -6061,7 +6118,7 @@
           "archived": null
         }
       ],
-      "markdown": "# 0028: Ilemi Triangle\n\n## Question\n\nWhat does the Ilemi Triangle (administered by Kenya, claimed by South Sudan) answer by default and\nper view? Natural Earth has two overlapping polygons for it.\n\n## Places affected\n\n- `area:Ilemi Triangle` (Natural Earth's two rows \"Ilemi Triangle\", `ADM0_A3` KEN, and \"Ilemi\n  Triange\" [sic], `ADM0_A3` SDS; `AREA_NAMES` fixes the spelling), admin-1 `iso:KE-43` Turkana.\n  Quick-link: Ilemi.\n\n## Current behaviour\n\n- De facto (2026.11 packs, 4.9, 35.3): Kenya / Rift Valley (Natural Earth's former province), \n  `disputed` \"Ilemi Triangle\".\n- `RU`, `CN` (Natural Earth `SDS`): South Sudan / Rift Valley (a Kenyan admin-1 under South Sudan).\n\n## Options considered\n\n1. **Kenya de facto, South Sudan under RU ES CN TW** (Natural Earth, proposed), admin-1 fixed.\n2. **Treat the inner (Kenyan) and outer (South Sudanese) polygons separately**: Natural Earth's\n   intent, which the US Office of the Geographer's guidance also reflects (two lines); placewise's\n   worldviews layer already reads both rows.\n\n## Sources\n\n- Natural Earth 1:10m disputed areas, archived (SHA-256 in\n  [0001](0001-default-english-labels.pkl#sources)): \"Ilemi Triangle\" `ADM0_A3` KEN, `NOTE_BRK`\n  \"Admin. by Kenya; Claimed by South Sudan\", `SDS` in RU ES CN TW, `B17` in 17 views; \"Ilemi\n  Triange\" `ADM0_A3` SDS, `KEN` in RU ES, `B74` in 17 views.\n- US Department of State, Office of the Geographer, Guidance Bulletin No. 30, *South Sudan - Sudan\n  Boundaries* (20 July 2011),\n  https://data.geodata.state.gov/guidance/DoS_Bulletin_30-South-Sudan-Sudan-2011.pdf (retrieved\n  2026-12-15): \"Continue to depict the disputed Ilemi 'triangle' between Kenya and South Sudan\".\n- Unicode CLDR 49 `en` subdivisions (see 0001): `ke43` \"Turkana\".\n\n## Rule chosen\n\nDe facto; Natural Earth's views; [0002](0002-views-and-admin1-under-a-view.pkl);\n[0001](0001-default-english-labels.pkl) rule 3 (Kenya's counties since 2013 replace Natural Earth's\nformer provinces where a source exists).\n\n[0043](0043-default-assignment-of-disputed-areas.pkl): stable de facto control (Kenyan\nadministration), so de facto Kenya. Outcome unchanged.\n\n## Rationale\n\nKenya administers the triangle as part of Turkana County. The views Natural Earth gives to South\nSudan answer South Sudan with no admin-1 (South Sudan's states are not sourced here). Natural\nEarth's admin-1 for Kenya is the pre-2013 provinces; that is a general admin-1 source gap, not a\ncontested call, noted for amolvenkataraman/placewise-data#9.\n\n## Per-view answers\n\n| View | Country | Admin-1 | Name shown | `disputed` |\n|---|---|---|---|---|\n| `de_facto` | Kenya | Turkana (`iso:KE-43`) when county data exists; else the polygon's | Ilemi Triangle | set |\n| `RU`, `ES`, `CN`, `TW` | South Sudan | none | Ilemi Triangle | set |\n\n## Open questions\n\n- Natural Earth's two rows disagree in detail: the outer row (\"Ilemi Triange\", de facto South\n  Sudan) gives Kenya under RU and ES, while the inner row gives South Sudan under RU, ES, CN and\n  TW. placewise applies each row to the points inside it; accept Natural Earth's columns as they\n  are (proposed)? The `B17`/`B74` views fall back to de facto, as with the Golan's `B16`.\n"
+      "markdown": "# 0028: Ilemi Triangle\n\n## Question\n\nWhat does the Ilemi Triangle (administered by Kenya, claimed by South Sudan) answer by default and\nper view? Natural Earth has two overlapping polygons for it.\n\n## Places affected\n\n- `area:Ilemi Triangle` (Natural Earth's two rows \"Ilemi Triangle\", `ADM0_A3` KEN, and \"Ilemi\n  Triange\" [sic], `ADM0_A3` SDS; `AREA_NAMES` fixes the spelling), admin-1 `iso:KE-43` Turkana.\n  Quick-link: Ilemi.\n\n## Current behaviour\n\n- De facto (2026.11 packs, 4.9, 35.3): Kenya / Rift Valley (Natural Earth's former province), \n  `disputed` \"Ilemi Triangle\".\n- `RU`, `CN` (Natural Earth `SDS`): South Sudan / Rift Valley (a Kenyan admin-1 under South Sudan).\n- `TW` (Natural Earth `SDS`): South Sudan until the TW view's revision (2026-12-16); now de facto,\n  Kenya ([0051](0051-whole-country-view-claims.pkl)).\n\n## Options considered\n\n1. **Kenya de facto, South Sudan under RU ES CN** (Natural Earth, proposed), admin-1 fixed.\n2. **Treat the inner (Kenyan) and outer (South Sudanese) polygons separately**: Natural Earth's\n   intent, which the US Office of the Geographer's guidance also reflects (two lines); placewise's\n   worldviews layer already reads both rows.\n\n## Sources\n\n- Natural Earth 1:10m disputed areas, archived (SHA-256 in\n  [0001](0001-default-english-labels.pkl#sources)): \"Ilemi Triangle\" `ADM0_A3` KEN, `NOTE_BRK`\n  \"Admin. by Kenya; Claimed by South Sudan\", `SDS` in RU ES CN TW, `B17` in 17 views; \"Ilemi\n  Triange\" `ADM0_A3` SDS, `KEN` in RU ES, `B74` in 17 views.\n- US Department of State, Office of the Geographer, Guidance Bulletin No. 30, *South Sudan - Sudan\n  Boundaries* (20 July 2011),\n  https://data.geodata.state.gov/guidance/DoS_Bulletin_30-South-Sudan-Sudan-2011.pdf (retrieved\n  2026-12-15): \"Continue to depict the disputed Ilemi 'triangle' between Kenya and South Sudan\".\n- Unicode CLDR 49 `en` subdivisions (see 0001): `ke43` \"Turkana\".\n\n## Rule chosen\n\nDe facto; Natural Earth's views; [0002](0002-views-and-admin1-under-a-view.pkl);\n[0001](0001-default-english-labels.pkl) rule 3 (Kenya's counties since 2013 replace Natural Earth's\nformer provinces where a source exists).\n\n[0043](0043-default-assignment-of-disputed-areas.pkl): stable de facto control (Kenyan\nadministration), so de facto Kenya. Outcome unchanged.\n\n## Rationale\n\nKenya administers the triangle as part of Turkana County. The views Natural Earth gives to South\nSudan answer South Sudan with no admin-1 (South Sudan's states are not sourced here). Natural\nEarth's admin-1 for Kenya is the pre-2013 provinces; that is a general admin-1 source gap, not a\ncontested call, noted for amolvenkataraman/placewise-data#9.\n\n## Per-view answers\n\n| View | Country | Admin-1 | Name shown | `disputed` |\n|---|---|---|---|---|\n| `de_facto` | Kenya | Turkana (`iso:KE-43`) when county data exists; else the polygon's | Ilemi Triangle | set |\n| `RU`, `ES`, `CN` | South Sudan | none | Ilemi Triangle | set |\n\n## Open questions\n\n- Natural Earth's two rows disagree in detail: the outer row (\"Ilemi Triange\", de facto South\n  Sudan) gives Kenya under RU and ES, while the inner row gives South Sudan under RU, ES, CN and\n  TW (TW now answers de facto, [0051](0051-whole-country-view-claims.pkl)). placewise applies each row to the points inside it; accept Natural Earth's columns as they\n  are (proposed)? The `B17`/`B74` views fall back to de facto, as with the Golan's `B16`.\n\n## History\n\n- **2026-12-16** (revision): The TW view was revised at the maintainer's direction ([0051](0051-whole-country-view-claims.pkl)):\n  under TW, both Ilemi rows now answer de facto, Kenya (were South Sudan, Natural Earth's `SDS`,\n  now recorded in the dataset as `ne`). Status unchanged (proposed).\n  - The maintainer's direction, 2026-12-16, as [0051](0051-whole-country-view-claims.pkl) quotes it.\n"
     },
     {
       "id": "0029",
@@ -6218,8 +6275,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
-          "pinned": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
-          "current": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
+          "pinned": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
+          "current": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -6228,8 +6285,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/maritime.json",
           "ref": "datasets/worldviews/maritime.json",
-          "pinned": "77f66200d9bbf49a2d71a3069f91a05227fd9b415edfcbad944719ee848067c3",
-          "current": "77f66200d9bbf49a2d71a3069f91a05227fd9b415edfcbad944719ee848067c3",
+          "pinned": "5966afb9dd2fe10f1119a066f90b21fb8b99e546da55ec7af25c79b540f5aa73",
+          "current": "5966afb9dd2fe10f1119a066f90b21fb8b99e546da55ec7af25c79b540f5aa73",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -6238,8 +6295,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/names.json",
           "ref": "datasets/worldviews/names.json",
-          "pinned": "c40a0a9f1a9de0b592a24682707d87932bbe70b6bee3b94e8046741473d3eae4",
-          "current": "c40a0a9f1a9de0b592a24682707d87932bbe70b6bee3b94e8046741473d3eae4",
+          "pinned": "6f9827cb82f6ac3fabc2866b586cc97abc46a6f3cdbaf98f02c80e5b16428a4a",
+          "current": "6f9827cb82f6ac3fabc2866b586cc97abc46a6f3cdbaf98f02c80e5b16428a4a",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -6429,8 +6486,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
-          "pinned": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
-          "current": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
+          "pinned": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
+          "current": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -6439,8 +6496,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/maritime.json",
           "ref": "datasets/worldviews/maritime.json",
-          "pinned": "77f66200d9bbf49a2d71a3069f91a05227fd9b415edfcbad944719ee848067c3",
-          "current": "77f66200d9bbf49a2d71a3069f91a05227fd9b415edfcbad944719ee848067c3",
+          "pinned": "5966afb9dd2fe10f1119a066f90b21fb8b99e546da55ec7af25c79b540f5aa73",
+          "current": "5966afb9dd2fe10f1119a066f90b21fb8b99e546da55ec7af25c79b540f5aa73",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -6449,8 +6506,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/names.json",
           "ref": "datasets/worldviews/names.json",
-          "pinned": "c40a0a9f1a9de0b592a24682707d87932bbe70b6bee3b94e8046741473d3eae4",
-          "current": "c40a0a9f1a9de0b592a24682707d87932bbe70b6bee3b94e8046741473d3eae4",
+          "pinned": "6f9827cb82f6ac3fabc2866b586cc97abc46a6f3cdbaf98f02c80e5b16428a4a",
+          "current": "6f9827cb82f6ac3fabc2866b586cc97abc46a6f3cdbaf98f02c80e5b16428a4a",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -6521,7 +6578,7 @@
       "group": "China, SARs, Taiwan and seas",
       "summary": {
         "title": "Kuril Islands / Northern Territories",
-        "differences": "JP: Japan / Hokkaido, \"Northern Territories\"; CN, TW: Japan / Hokkaido",
+        "differences": "JP: Japan / Hokkaido, \"Northern Territories\"; CN: Japan / Hokkaido",
         "questions": "CLDR's \"Hokkaidō\" macron",
         "default": "Russia / Sakhalin; \"Southern Kuril Islands\" (G1)"
       },
@@ -6612,7 +6669,8 @@
       "depends_on": [
         "0002",
         "0029",
-        "0043"
+        "0043",
+        "0051"
       ],
       "supersedes": [],
       "superseded_by": null,
@@ -6661,8 +6719,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
-          "pinned": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
-          "current": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
+          "pinned": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
+          "current": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -6671,8 +6729,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/maritime.json",
           "ref": "datasets/worldviews/maritime.json",
-          "pinned": "77f66200d9bbf49a2d71a3069f91a05227fd9b415edfcbad944719ee848067c3",
-          "current": "77f66200d9bbf49a2d71a3069f91a05227fd9b415edfcbad944719ee848067c3",
+          "pinned": "5966afb9dd2fe10f1119a066f90b21fb8b99e546da55ec7af25c79b540f5aa73",
+          "current": "5966afb9dd2fe10f1119a066f90b21fb8b99e546da55ec7af25c79b540f5aa73",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -6681,8 +6739,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/names.json",
           "ref": "datasets/worldviews/names.json",
-          "pinned": "c40a0a9f1a9de0b592a24682707d87932bbe70b6bee3b94e8046741473d3eae4",
-          "current": "c40a0a9f1a9de0b592a24682707d87932bbe70b6bee3b94e8046741473d3eae4",
+          "pinned": "6f9827cb82f6ac3fabc2866b586cc97abc46a6f3cdbaf98f02c80e5b16428a4a",
+          "current": "6f9827cb82f6ac3fabc2866b586cc97abc46a6f3cdbaf98f02c80e5b16428a4a",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -6719,6 +6777,17 @@
           "approved": null,
           "changed": false,
           "changed_since_approval": false
+        },
+        {
+          "kind": "decision",
+          "key": "decision 0051",
+          "ref": "0051",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
         }
       ],
       "sources": [
@@ -6744,7 +6813,7 @@
           "archived": null
         }
       ],
-      "markdown": "# 0031: Kuril Islands / Northern Territories\n\n## Question\n\nWhat do the southern Kuril Islands (administered by Russia, claimed by Japan) answer by default and\nper view, and what are they called?\n\n## Places affected\n\n- `area:Kuril Is.` (Natural Earth's area for the islands Japan claims), admin-1 `iso:RU-SAK`\n  Sakhalin and, under JP, `iso:JP-01` Hokkaido. Quick-link: Kurils.\n\n## Current behaviour\n\n- De facto (2026.11 packs, Iturup 45.0, 147.8): Russia / Sakhalin, `disputed` \"Kuril Is.\".\n- `JP`, `CN`, `TW` (Natural Earth `JPN`): **Japan / Sakhalin** (a Russian admin-1 under Japan; see\n  [0002](0002-views-and-admin1-under-a-view.pkl)).\n\n## Options considered\n\n1. **Area name \"Southern Kuril Islands\" by default, \"Northern Territories\" under JP; island names per view** (chosen at G1): Iturup, Kunashir, Shikotan, Habomai by default; Etorofu, Kunashiri,\n   Shikotan, Habomai under JP.\n2. **\"Kuril Islands\"** for the area: the whole chain is the Kurils, but only the southern islands\n   are disputed, and Japan does not count them as Kurils.\n\n## Sources\n\n- Natural Earth 1:10m disputed areas, archived (SHA-256 in\n  [0001](0001-default-english-labels.pkl#sources)): \"Kuril Is.\", `NAME_EN` \"Kuril Islands\",\n  `ADM0_A3` RUS, `NOTE_BRK` \"Admin. by Russia; Claimed by Japan\", `JPN` in CN, TW and JP.\n- Unicode CLDR 49 `en` subdivisions (see 0001): `rusak` \"Sakhalin\", `jp01` \"Hokkaidō\".\n- Cabinet Secretariat of Japan, https://www.cas.go.jp/jp/ryodo_eg/taiou/index.html (retrieved\n  2026-12-15): \"The Northern Territories, which consist of Etorofu Island, Kunashiri Island,\n  Shikotan Island, and the Habomai Islands, ... are inherent territories of Japan.\" The office's\n  pamphlet of 2 March 2026, https://www.cas.go.jp/jp/ryodo_eg/img/data/260302-hoppou-en.pdf, lists\n  the same names (found, not separately quoted).\n\n## Rule chosen\n\nAs [0029](0029-senkaku-diaoyu.pkl): the administrator's names by default, the claimant's under its\nview (G1 answer 4, which names \"Southern Kuril Islands\"); [0002](0002-views-and-admin1-under-a-view.pkl)\nfor the admin-1; [0043](0043-default-assignment-of-disputed-areas.pkl): stable de facto control\n(Soviet, then Russian, administration since 1945), so de facto Russia.\n\n## Rationale\n\nRussia administers the islands as part of Sakhalin Oblast; Japan claims them as part of Hokkaido\n(Nemuro Subprefecture) and calls them the Northern Territories. \"Southern Kuril Islands\" describes\nexactly the disputed part in the administrator's terms. CN and TW follow Natural Earth (Japan) and\nso answer Japan's admin-1 too; their own names for the islands are not researched.\n\n## Per-view answers\n\n| View | Country | Admin-1 | Name shown | `disputed` |\n|---|---|---|---|---|\n| `de_facto` | Russia | Sakhalin (`iso:RU-SAK`) | Southern Kuril Islands | set |\n| `JP` | Japan | Hokkaido (`iso:JP-01`; CLDR \"Hokkaidō\") | Northern Territories | set |\n| `CN`, `TW` | Japan | Hokkaido | Southern Kuril Islands | set |\n\n## Open questions\n\n- Area name: settled at G1 (\"Southern Kuril Islands\").\n- CLDR's \"Hokkaidō\" (macron) vs today's \"Hokkaido\": a CLDR-wide question for Japanese prefectures\n  (rule 3 of 0001 takes CLDR's spelling); confirm.\n"
+      "markdown": "# 0031: Kuril Islands / Northern Territories\n\n## Question\n\nWhat do the southern Kuril Islands (administered by Russia, claimed by Japan) answer by default and\nper view, and what are they called?\n\n## Places affected\n\n- `area:Kuril Is.` (Natural Earth's area for the islands Japan claims), admin-1 `iso:RU-SAK`\n  Sakhalin and, under JP, `iso:JP-01` Hokkaido. Quick-link: Kurils.\n\n## Current behaviour\n\n- De facto (2026.11 packs, Iturup 45.0, 147.8): Russia / Sakhalin, `disputed` \"Kuril Is.\".\n- `JP`, `CN`, `TW` (Natural Earth `JPN`): **Japan / Sakhalin** (a Russian admin-1 under Japan; see\n  [0002](0002-views-and-admin1-under-a-view.pkl)). Since the TW view's revision (2026-12-16), TW\n  answers de facto, Russia / Sakhalin ([0051](0051-whole-country-view-claims.pkl)).\n\n## Options considered\n\n1. **Area name \"Southern Kuril Islands\" by default, \"Northern Territories\" under JP; island names per view** (chosen at G1): Iturup, Kunashir, Shikotan, Habomai by default; Etorofu, Kunashiri,\n   Shikotan, Habomai under JP.\n2. **\"Kuril Islands\"** for the area: the whole chain is the Kurils, but only the southern islands\n   are disputed, and Japan does not count them as Kurils.\n\n## Sources\n\n- Natural Earth 1:10m disputed areas, archived (SHA-256 in\n  [0001](0001-default-english-labels.pkl#sources)): \"Kuril Is.\", `NAME_EN` \"Kuril Islands\",\n  `ADM0_A3` RUS, `NOTE_BRK` \"Admin. by Russia; Claimed by Japan\", `JPN` in CN, TW and JP.\n- Unicode CLDR 49 `en` subdivisions (see 0001): `rusak` \"Sakhalin\", `jp01` \"Hokkaidō\".\n- Cabinet Secretariat of Japan, https://www.cas.go.jp/jp/ryodo_eg/taiou/index.html (retrieved\n  2026-12-15): \"The Northern Territories, which consist of Etorofu Island, Kunashiri Island,\n  Shikotan Island, and the Habomai Islands, ... are inherent territories of Japan.\" The office's\n  pamphlet of 2 March 2026, https://www.cas.go.jp/jp/ryodo_eg/img/data/260302-hoppou-en.pdf, lists\n  the same names (found, not separately quoted).\n\n## Rule chosen\n\nAs [0029](0029-senkaku-diaoyu.pkl): the administrator's names by default, the claimant's under its\nview (G1 answer 4, which names \"Southern Kuril Islands\"); [0002](0002-views-and-admin1-under-a-view.pkl)\nfor the admin-1; [0043](0043-default-assignment-of-disputed-areas.pkl): stable de facto control\n(Soviet, then Russian, administration since 1945), so de facto Russia.\n\n## Rationale\n\nRussia administers the islands as part of Sakhalin Oblast; Japan claims them as part of Hokkaido\n(Nemuro Subprefecture) and calls them the Northern Territories. \"Southern Kuril Islands\" describes\nexactly the disputed part in the administrator's terms. CN follows Natural Earth (Japan) and so\nanswers Japan's admin-1 too; its own name for the islands is not researched. TW answers de facto\noutside Taiwan ([0051](0051-whole-country-view-claims.pkl)).\n\n## Per-view answers\n\n| View | Country | Admin-1 | Name shown | `disputed` |\n|---|---|---|---|---|\n| `de_facto` | Russia | Sakhalin (`iso:RU-SAK`) | Southern Kuril Islands | set |\n| `JP` | Japan | Hokkaido (`iso:JP-01`; CLDR \"Hokkaidō\") | Northern Territories | set |\n| `CN` | Japan | Hokkaido | Southern Kuril Islands | set |\n\n## Open questions\n\n- Area name: settled at G1 (\"Southern Kuril Islands\").\n- CLDR's \"Hokkaidō\" (macron) vs today's \"Hokkaido\": a CLDR-wide question for Japanese prefectures\n  (rule 3 of 0001 takes CLDR's spelling); confirm.\n\n## History\n\n- **2026-12-16** (revision): The TW view was revised at the maintainer's direction ([0051](0051-whole-country-view-claims.pkl)):\n  under TW, the southern Kuril Islands and their waters now answer de facto, Russia / Sakhalin (were\n  Japan / Hokkaido, Natural Earth's `JPN`, now recorded in the dataset as `ne`). Status unchanged\n  (proposed).\n  - The maintainer's direction, 2026-12-16, as [0051](0051-whole-country-view-claims.pkl) quotes it.\n"
     },
     {
       "id": "0032",
@@ -6940,8 +7009,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
-          "pinned": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
-          "current": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
+          "pinned": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
+          "current": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -6950,8 +7019,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/maritime.json",
           "ref": "datasets/worldviews/maritime.json",
-          "pinned": "77f66200d9bbf49a2d71a3069f91a05227fd9b415edfcbad944719ee848067c3",
-          "current": "77f66200d9bbf49a2d71a3069f91a05227fd9b415edfcbad944719ee848067c3",
+          "pinned": "5966afb9dd2fe10f1119a066f90b21fb8b99e546da55ec7af25c79b540f5aa73",
+          "current": "5966afb9dd2fe10f1119a066f90b21fb8b99e546da55ec7af25c79b540f5aa73",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -6960,8 +7029,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/names.json",
           "ref": "datasets/worldviews/names.json",
-          "pinned": "c40a0a9f1a9de0b592a24682707d87932bbe70b6bee3b94e8046741473d3eae4",
-          "current": "c40a0a9f1a9de0b592a24682707d87932bbe70b6bee3b94e8046741473d3eae4",
+          "pinned": "6f9827cb82f6ac3fabc2866b586cc97abc46a6f3cdbaf98f02c80e5b16428a4a",
+          "current": "6f9827cb82f6ac3fabc2866b586cc97abc46a6f3cdbaf98f02c80e5b16428a4a",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -6970,8 +7039,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/units.json",
           "ref": "datasets/worldviews/units.json",
-          "pinned": "d6ff8a84082fbc77490ab815cd0be1a884a20ff37eb431d71031d882bafc5733",
-          "current": "d6ff8a84082fbc77490ab815cd0be1a884a20ff37eb431d71031d882bafc5733",
+          "pinned": "e4a53d32b64bd2a6a56990f4e64759bc73f766246e9a13c5bb580eecf75fa311",
+          "current": "e4a53d32b64bd2a6a56990f4e64759bc73f766246e9a13c5bb580eecf75fa311",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -7133,8 +7202,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/names.json",
           "ref": "datasets/worldviews/names.json",
-          "pinned": "c40a0a9f1a9de0b592a24682707d87932bbe70b6bee3b94e8046741473d3eae4",
-          "current": "c40a0a9f1a9de0b592a24682707d87932bbe70b6bee3b94e8046741473d3eae4",
+          "pinned": "6f9827cb82f6ac3fabc2866b586cc97abc46a6f3cdbaf98f02c80e5b16428a4a",
+          "current": "6f9827cb82f6ac3fabc2866b586cc97abc46a6f3cdbaf98f02c80e5b16428a4a",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -7282,8 +7351,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/names.json",
           "ref": "datasets/worldviews/names.json",
-          "pinned": "c40a0a9f1a9de0b592a24682707d87932bbe70b6bee3b94e8046741473d3eae4",
-          "current": "c40a0a9f1a9de0b592a24682707d87932bbe70b6bee3b94e8046741473d3eae4",
+          "pinned": "6f9827cb82f6ac3fabc2866b586cc97abc46a6f3cdbaf98f02c80e5b16428a4a",
+          "current": "6f9827cb82f6ac3fabc2866b586cc97abc46a6f3cdbaf98f02c80e5b16428a4a",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -7419,8 +7488,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/names.json",
           "ref": "datasets/worldviews/names.json",
-          "pinned": "c40a0a9f1a9de0b592a24682707d87932bbe70b6bee3b94e8046741473d3eae4",
-          "current": "c40a0a9f1a9de0b592a24682707d87932bbe70b6bee3b94e8046741473d3eae4",
+          "pinned": "6f9827cb82f6ac3fabc2866b586cc97abc46a6f3cdbaf98f02c80e5b16428a4a",
+          "current": "6f9827cb82f6ac3fabc2866b586cc97abc46a6f3cdbaf98f02c80e5b16428a4a",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -7600,8 +7669,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/names.json",
           "ref": "datasets/worldviews/names.json",
-          "pinned": "c40a0a9f1a9de0b592a24682707d87932bbe70b6bee3b94e8046741473d3eae4",
-          "current": "c40a0a9f1a9de0b592a24682707d87932bbe70b6bee3b94e8046741473d3eae4",
+          "pinned": "6f9827cb82f6ac3fabc2866b586cc97abc46a6f3cdbaf98f02c80e5b16428a4a",
+          "current": "6f9827cb82f6ac3fabc2866b586cc97abc46a6f3cdbaf98f02c80e5b16428a4a",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -10002,8 +10071,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
-          "pinned": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
-          "current": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
+          "pinned": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
+          "current": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -10012,8 +10081,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/maritime.json",
           "ref": "datasets/worldviews/maritime.json",
-          "pinned": "77f66200d9bbf49a2d71a3069f91a05227fd9b415edfcbad944719ee848067c3",
-          "current": "77f66200d9bbf49a2d71a3069f91a05227fd9b415edfcbad944719ee848067c3",
+          "pinned": "5966afb9dd2fe10f1119a066f90b21fb8b99e546da55ec7af25c79b540f5aa73",
+          "current": "5966afb9dd2fe10f1119a066f90b21fb8b99e546da55ec7af25c79b540f5aa73",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -10022,8 +10091,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/units.json",
           "ref": "datasets/worldviews/units.json",
-          "pinned": "d6ff8a84082fbc77490ab815cd0be1a884a20ff37eb431d71031d882bafc5733",
-          "current": "d6ff8a84082fbc77490ab815cd0be1a884a20ff37eb431d71031d882bafc5733",
+          "pinned": "e4a53d32b64bd2a6a56990f4e64759bc73f766246e9a13c5bb580eecf75fa311",
+          "current": "e4a53d32b64bd2a6a56990f4e64759bc73f766246e9a13c5bb580eecf75fa311",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -10118,7 +10187,7 @@
       "group": "South Asia",
       "summary": {
         "title": "Doklam and Bhutan's northwest valleys",
-        "differences": "CN: China / Tibet; TW: Taiwan, no admin-1",
+        "differences": "CN: China / Tibet",
         "questions": "CN-view admin-1 Tibet (proposed) or none?",
         "default": "Bhutan, admin-1 as the polygon (Haa, Paro ...); flag (0003)"
       },
@@ -10142,13 +10211,11 @@
       ],
       "views": [
         "de_facto",
-        "CN",
-        "TW"
+        "CN"
       ],
       "label": "Bhutan / the polygon's district",
       "view_labels": {
-        "CN": "China / Tibet",
-        "TW": "Taiwan"
+        "CN": "China / Tibet"
       },
       "answers": {
         "de_facto": {
@@ -10162,13 +10229,6 @@
           "label": "China / Tibet",
           "country": "China",
           "admin1": "Tibet (`iso:CN-XZ`)",
-          "name": null,
-          "disputed": "set"
-        },
-        "TW": {
-          "label": "Taiwan",
-          "country": "Taiwan",
-          "admin1": "none",
           "name": null,
           "disputed": "set"
         }
@@ -10205,7 +10265,8 @@
         "0001",
         "0002",
         "0003",
-        "0043"
+        "0043",
+        "0051"
       ],
       "supersedes": [],
       "superseded_by": null,
@@ -10244,8 +10305,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
-          "pinned": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
-          "current": "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf",
+          "pinned": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
+          "current": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -10293,6 +10354,17 @@
           "approved": null,
           "changed": false,
           "changed_since_approval": false
+        },
+        {
+          "kind": "decision",
+          "key": "decision 0051",
+          "ref": "0051",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
         }
       ],
       "sources": [
@@ -10317,27 +10389,27 @@
           "archived": null
         }
       ],
-      "markdown": "# 0050: Doklam (the Chumbi salient) and Bhutan's northwest valleys\n\n## Question\n\nWhat do the two Bhutanese areas Natural Earth draws as claimed by China (the Doklam plateau\nbeside the Chumbi valley, and the northwest valleys) answer by default and under the CN and TW\nviews? Doklam is a Sandbox quick-link (South Asia and China's borders).\n\n## Places affected\n\n- `area:Bhutan (Chumbi salient)` (`ne:1159320457`, Doklam) and `area:Bhutan (northwest valleys)`\n  (`ne:1159320455`), both `ADM0_A3` BTN, \"Admin. by Bhutan; Claimed by China\"; admin-1 `iso:CN-XZ`\n  Tibet. Quick-link: South Asia and China's borders (Doklam).\n\n## Current behaviour\n\nBhutan by default with the polygon's admin-1, `disputed` set; China under CN and Taiwan under TW\n(Natural Earth's columns), with Bhutan's admin-1 kept under them (the mismatch\n[0002](0002-views-and-admin1-under-a-view.pkl) fixes).\n\n## Options considered\n\n1. **Bhutan de facto; CN: China / Tibet; TW: Taiwan, no admin-1** (proposed): Natural Earth's views, with the claimant's admin-1 where it is clear.\n2. **As option 1 with no admin-1 under CN**: 0002's fallback; China administers its side of the Chumbi valley from Yadong county, Tibet, so the admin-1 is clear.\n\n## Sources\n\n- Natural Earth 1:10m disputed areas, archived (SHA-256 in the inputs): \"Bhutan (Chumbi\n  salient)\" and \"Bhutan (northwest valleys)\", `TYPE` \"Disputed\", `NOTE_BRK` \"Admin. by Bhutan;\n  Claimed by China\", `CHN` under CN and `TWN` under TW.\n- Ministry of Foreign Affairs of Bhutan, press release of 29 June 2017,\n  https://www.mfa.gov.bt/press-release-272/ (retrieved 2026-12-15; the page's text could not be\n  read in full, reported by secondary sources): Bhutan told China that the road its army began\n  building on 16 June 2017 from Dokola in the Doklam area, \"inside Bhutanese territory\", was \"a\n  direct violation of the agreements\" of 1988 and 1998.\n- Unicode CLDR 49 `en` subdivisions: `cnxz` \"Tibet\".\n\n## Rule chosen\n\n[0043](0043-default-assignment-of-disputed-areas.pkl): Bhutan holds the ground (stable control),\nso de facto answers Bhutan; the CN and TW views as Natural Earth gives them; under CN the admin-1\nChina places the area in (Tibet), under TW none ([0002](0002-views-and-admin1-under-a-view.pkl)).\nNames unchanged: no government names the areas differently in English\n([0001](0001-default-english-labels.pkl)).\n\n## Rationale\n\nBhutan administers both areas; China's claim is the subject of boundary talks since 1984 and of\nthe 2017 standoff, but no change of control. The CN view answers China / Tibet as for Arunachal\nPradesh ([0012](0012-arunachal-pradesh.pkl)); the TW view follows Natural Earth's column without\nan admin-1, as for Aksai Chin ([0010](0010-aksai-chin-and-shaksgam.pkl)).\n\n## Per-view answers\n\n| View | Country | Admin-1 | Name shown | `disputed` |\n|---|---|---|---|---|\n| `de_facto` | Bhutan | as the polygon | as Natural Earth | set |\n| `CN` | China | Tibet (`iso:CN-XZ`) | as `de_facto` | set |\n| `TW` | Taiwan | none | as `de_facto` | set |\n\nViews not listed answer as `de_facto`.\n\n## Open questions\n\n- CN-view admin-1 Tibet (proposed), or none as 0002's fallback?\n- Natural Earth's area names are descriptors (\"Bhutan (Chumbi salient)\"); \"Doklam\" for the first\n  (0001 rule 4)? Not proposed: Doklam is only part of the area.\n"
+      "markdown": "# 0050: Doklam (the Chumbi salient) and Bhutan's northwest valleys\n\n## Question\n\nWhat do the two Bhutanese areas Natural Earth draws as claimed by China (the Doklam plateau\nbeside the Chumbi valley, and the northwest valleys) answer by default and under the CN and TW\nviews? Doklam is a Sandbox quick-link (South Asia and China's borders).\n\n## Places affected\n\n- `area:Bhutan (Chumbi salient)` (`ne:1159320457`, Doklam) and `area:Bhutan (northwest valleys)`\n  (`ne:1159320455`), both `ADM0_A3` BTN, \"Admin. by Bhutan; Claimed by China\"; admin-1 `iso:CN-XZ`\n  Tibet. Quick-link: South Asia and China's borders (Doklam).\n\n## Current behaviour\n\nBhutan by default with the polygon's admin-1, `disputed` set; China under CN and Taiwan under TW\n(Natural Earth's columns), with Bhutan's admin-1 kept under them (the mismatch\n[0002](0002-views-and-admin1-under-a-view.pkl) fixes). Since the TW view's revision (2026-12-16)\nTW answers de facto, Bhutan ([0051](0051-whole-country-view-claims.pkl)).\n\n## Options considered\n\n1. **Bhutan de facto; CN: China / Tibet; TW: as de facto (0051)** (proposed): Natural Earth's views, with the claimant's admin-1 where it is clear.\n2. **As option 1 with no admin-1 under CN**: 0002's fallback; China administers its side of the Chumbi valley from Yadong county, Tibet, so the admin-1 is clear.\n\n## Sources\n\n- Natural Earth 1:10m disputed areas, archived (SHA-256 in the inputs): \"Bhutan (Chumbi\n  salient)\" and \"Bhutan (northwest valleys)\", `TYPE` \"Disputed\", `NOTE_BRK` \"Admin. by Bhutan;\n  Claimed by China\", `CHN` under CN and `TWN` under TW.\n- Ministry of Foreign Affairs of Bhutan, press release of 29 June 2017,\n  https://www.mfa.gov.bt/press-release-272/ (retrieved 2026-12-15; the page's text could not be\n  read in full, reported by secondary sources): Bhutan told China that the road its army began\n  building on 16 June 2017 from Dokola in the Doklam area, \"inside Bhutanese territory\", was \"a\n  direct violation of the agreements\" of 1988 and 1998.\n- Unicode CLDR 49 `en` subdivisions: `cnxz` \"Tibet\".\n\n## Rule chosen\n\n[0043](0043-default-assignment-of-disputed-areas.pkl): Bhutan holds the ground (stable control),\nso de facto answers Bhutan; the CN view as Natural Earth gives it, with the admin-1 China places\nthe area in (Tibet, [0002](0002-views-and-admin1-under-a-view.pkl)); TW as de facto\n([0051](0051-whole-country-view-claims.pkl)).\nNames unchanged: no government names the areas differently in English\n([0001](0001-default-english-labels.pkl)).\n\n## Rationale\n\nBhutan administers both areas; China's claim is the subject of boundary talks since 1984 and of\nthe 2017 standoff, but no change of control. The CN view answers China / Tibet as for Arunachal\nPradesh ([0012](0012-arunachal-pradesh.pkl)); the TW view answers de facto outside Taiwan\n([0051](0051-whole-country-view-claims.pkl)).\n\n## Per-view answers\n\n| View | Country | Admin-1 | Name shown | `disputed` |\n|---|---|---|---|---|\n| `de_facto` | Bhutan | as the polygon | as Natural Earth | set |\n| `CN` | China | Tibet (`iso:CN-XZ`) | as `de_facto` | set |\n\nViews not listed answer as `de_facto`.\n\n## Open questions\n\n- CN-view admin-1 Tibet (proposed), or none as 0002's fallback?\n- Natural Earth's area names are descriptors (\"Bhutan (Chumbi salient)\"); \"Doklam\" for the first\n  (0001 rule 4)? Not proposed: Doklam is only part of the area.\n\n## History\n\n- **2026-12-16** (revision): The TW view was revised at the maintainer's direction ([0051](0051-whole-country-view-claims.pkl)):\n  under TW both areas now answer de facto, Bhutan with the polygon's admin-1 (were Taiwan, no\n  admin-1); Natural Earth's `TWN` is recorded in the dataset (`ne`). Status unchanged (proposed).\n  - The maintainer's direction, 2026-12-16, as [0051](0051-whole-country-view-claims.pkl) quotes it.\n"
     },
     {
       "id": "0051",
-      "title": "Whole countries a view gives to another (mainland China under TW, Barbados under AR)",
-      "heading": "Whole countries a view gives to another country",
+      "title": "The TW view outside Taiwan, and whole countries a view gives to another (Barbados under AR)",
+      "heading": "The TW view outside Taiwan, and whole countries a view gives to another country",
       "status": "proposed",
       "recorded_status": "proposed",
       "file": "decisions/0051-whole-country-view-claims.pkl",
       "sandbox": "http://127.0.0.1:8771/#decision=0051",
       "group": "Rules",
       "summary": {
-        "title": "Whole-country view claims",
-        "differences": "TW: mainland China answers Taiwan (Natural Earth, kept); AR: Barbados corrected from Uruguay to Barbados",
-        "questions": "Keep mainland China as Taiwan under TW (proposed), or China?",
+        "title": "The TW view outside Taiwan; whole-country view claims",
+        "differences": "TW: de facto outside Taiwan, except the Paracels, Spratlys and Diaoyutai; mainland China is China, named \"People's Republic of China\" (中華人民共和國 ...); AR: Barbados corrected from Uruguay",
+        "questions": "Approve the revised TW view (the maintainer's direction, 2026-12-16), including its third-party disputes answering de facto? Name China in the languages without a cited official form?",
         "default": "Each country is itself; a view's claim on a whole country is not flagged"
       },
       "closer_look": {
         "order": 10,
-        "title": "Mainland China under TW",
-        "why": "Natural Earth's TW column puts all of mainland China in Taiwan; kept, unflagged. Is that the TW view the maintainer wants?"
+        "title": "The TW view outside Taiwan",
+        "why": "Revised at the maintainer's direction (2026-12-16): mainland China answers China, named \"People's Republic of China\" in every language with a cited official form; the TW view answers de facto everywhere outside Taiwan except where the ROC contests a place in practice."
       },
       "focus": {
         "lat": 39.9042,
@@ -10349,6 +10421,21 @@
           "name": "Beijing",
           "lat": 39.9042,
           "lon": 116.4074
+        },
+        {
+          "name": "Aksai Chin",
+          "lat": 35.0,
+          "lon": 79.0
+        },
+        {
+          "name": "Arunachal Pradesh (Itanagar)",
+          "lat": 27.0844,
+          "lon": 93.6053
+        },
+        {
+          "name": "Crimea (Simferopol)",
+          "lat": 44.9521,
+          "lon": 34.1024
         },
         {
           "name": "Bridgetown, Barbados",
@@ -10363,7 +10450,7 @@
       ],
       "label": "China; Barbados",
       "view_labels": {
-        "TW": "Mainland China: Taiwan (not flagged)",
+        "TW": "Mainland China: People's Republic of China (not flagged)",
         "AR": "Barbados: Barbados (corrected)"
       },
       "answers": {
@@ -10375,9 +10462,9 @@
           "disputed": "not set"
         },
         "TW": {
-          "label": "Mainland China: Taiwan (not flagged)",
-          "country": "Taiwan",
-          "admin1": "none",
+          "label": "Mainland China: People's Republic of China (not flagged)",
+          "country": "People's Republic of China",
+          "admin1": "as the polygon",
           "name": null,
           "disputed": "not set"
         },
@@ -10394,6 +10481,26 @@
           "id": "iso:CN",
           "kind": "country",
           "name": "China"
+        },
+        {
+          "id": "area:Aksai Chin",
+          "kind": "disputed_area",
+          "name": "Aksai Chin"
+        },
+        {
+          "id": "area:Shaksgam Valley",
+          "kind": "disputed_area",
+          "name": "Shaksgam Valley"
+        },
+        {
+          "id": "area:Arunachal Pradesh",
+          "kind": "disputed_area",
+          "name": "Arunachal Pradesh"
+        },
+        {
+          "id": "area:Crimea",
+          "kind": "disputed_area",
+          "name": "Crimea"
         },
         {
           "id": "iso:BB",
@@ -10425,11 +10532,71 @@
           "changed_since_approval": false
         },
         {
+          "kind": "input",
+          "key": "input naturalearth/disputed_areas/ne_10m_admin_0_disputed_areas.zip",
+          "ref": "naturalearth/disputed_areas/ne_10m_admin_0_disputed_areas.zip",
+          "pinned": "a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438",
+          "current": "a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438",
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        },
+        {
+          "kind": "input",
+          "key": "input wikidata/entity_q148/Q148.json",
+          "ref": "wikidata/entity_q148/Q148.json",
+          "pinned": "314e705b3f2ad5b7f2242c4a7dc141df2e94e9a9a3d524ebd5194862228fa8f9",
+          "current": "314e705b3f2ad5b7f2242c4a7dc141df2e94e9a9a3d524ebd5194862228fa8f9",
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        },
+        {
+          "kind": "dataset",
+          "key": "dataset datasets/worldviews/areas.json",
+          "ref": "datasets/worldviews/areas.json",
+          "pinned": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
+          "current": "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc",
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        },
+        {
+          "kind": "dataset",
+          "key": "dataset datasets/worldviews/maritime.json",
+          "ref": "datasets/worldviews/maritime.json",
+          "pinned": "5966afb9dd2fe10f1119a066f90b21fb8b99e546da55ec7af25c79b540f5aa73",
+          "current": "5966afb9dd2fe10f1119a066f90b21fb8b99e546da55ec7af25c79b540f5aa73",
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        },
+        {
+          "kind": "dataset",
+          "key": "dataset datasets/worldviews/names.json",
+          "ref": "datasets/worldviews/names.json",
+          "pinned": "6f9827cb82f6ac3fabc2866b586cc97abc46a6f3cdbaf98f02c80e5b16428a4a",
+          "current": "6f9827cb82f6ac3fabc2866b586cc97abc46a6f3cdbaf98f02c80e5b16428a4a",
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        },
+        {
+          "kind": "dataset",
+          "key": "dataset datasets/worldviews/subdivisions.json",
+          "ref": "datasets/worldviews/subdivisions.json",
+          "pinned": "e13ce543f32f59f42fdfde292864dd229e0e02b10355866aaaf19e9a44fd2d83",
+          "current": "e13ce543f32f59f42fdfde292864dd229e0e02b10355866aaaf19e9a44fd2d83",
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        },
+        {
           "kind": "dataset",
           "key": "dataset datasets/worldviews/units.json",
           "ref": "datasets/worldviews/units.json",
-          "pinned": "d6ff8a84082fbc77490ab815cd0be1a884a20ff37eb431d71031d882bafc5733",
-          "current": "d6ff8a84082fbc77490ab815cd0be1a884a20ff37eb431d71031d882bafc5733",
+          "pinned": "e4a53d32b64bd2a6a56990f4e64759bc73f766246e9a13c5bb580eecf75fa311",
+          "current": "e4a53d32b64bd2a6a56990f4e64759bc73f766246e9a13c5bb580eecf75fa311",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -10471,9 +10638,25 @@
           "retrieved": "2026-12-15",
           "sha256": null,
           "archived": null
+        },
+        {
+          "urls": [
+            "https://ungegn.un.org/dashboard/countries/details?id=156"
+          ],
+          "retrieved": "2026-12-16",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://www.wikidata.org/wiki/Special:EntityData/Q148.json"
+          ],
+          "retrieved": "2026-12-16",
+          "sha256": "314e705b3f2ad5b7f2242c4a7dc141df2e94e9a9a3d524ebd5194862228fa8f9",
+          "archived": "wikidata/entity_q148/Q148.json"
         }
       ],
-      "markdown": "# 0051: Whole countries a view gives to another country\n\n## Question\n\nNatural Earth's countries layer gives two whole countries, outside any disputed area, to\nanother country under one view: mainland China to Taiwan under TW, and Barbados to Uruguay under\nAR. What do they answer?\n\n## Places affected\n\n- `iso:CN` (mainland China) and `iso:BB` (Barbados). No quick-link of their own.\n\n## Current behaviour\n\nUnder TW, a point in Beijing answers \"Taiwan\", `disputed` not set (a claim on a whole country is no\ndisputed area: `docs/worldviews.md`). Under AR, a point in Bridgetown answers \"Uruguay\".\n\n## Options considered\n\nMainland China under TW:\n1. **Keep Natural Earth: Taiwan, not flagged** (proposed): the ROC's constitution still names the mainland as part of the state, and the TW\n   view is only applied when a caller asks for it.\n2. **China**: the ROC government has governed only the \"free area\" since the 1991 Additional Articles and\n   does not contest the PRC's control on the ground; a view would then change nothing for the\n   mainland.\n\nBarbados under AR:\n3. **Correct to Barbados** (proposed): no government claims Barbados; `URY` in the AR column is a data error.\n\n## Sources\n\n- Natural Earth 1:10m countries, archived (SHA-256 in the inputs): `CHN` has `ADM0_A3_TW` \"TWN\";\n  `BRB` has `ADM0_A3_AR` \"URY\"; no other country differs under a view outside the disputed\n  areas, Taiwan's, Israel's ([0019](0019-west-bank-east-jerusalem-gaza.pkl)) and the units of\n  `datasets/worldviews/units.json`.\n- Office of the President of the Republic of China (Taiwan), *Additional Articles of the\n  Constitution of the Republic of China*, https://english.president.gov.tw/Page/93 (retrieved\n  2026-12-15): the articles apply to the \"free area\" of the Republic of China and provide for\n  relations between its people and those of the mainland area.\n\n## Rule chosen\n\nA view's claim on a whole country answers as Natural Earth's column gives it, and is not flagged\n(no Natural Earth disputed area covers it; [0003](0003-disputed-flag.pkl) flags areas). A column\nvalue no government's position explains (no claim exists) is a data error and is corrected to\nthe country itself, recorded with Natural Earth's code (`ne`).\n\n## Rationale\n\nNatural Earth's TW column is a reading of the ROC's formal constitutional claim; whether a TW view\nshould show it is a political question this register leaves to the maintainer, and option 1\nchanges nothing from today. No state claims Barbados, and Argentina's view has no reason to place\nit in Uruguay: the code is an error, like `PGA`'s \"Wake Island\" ([0032](0032-south-china-sea-islands.pkl)).\n\n## Per-view answers\n\n| View | Country | Admin-1 | Name shown | `disputed` |\n|---|---|---|---|---|\n| `de_facto` | China / Barbados | as the polygon | China / Barbados | not set |\n| `TW`, mainland China | Taiwan | none | as `de_facto` | not set |\n| `AR`, Barbados | Barbados (corrected from Uruguay) | as the polygon | as `de_facto` | not set |\n\nViews not listed answer as `de_facto`.\n\n## Open questions\n\n- Mainland China under TW: Taiwan, unflagged (proposed, as today), or China? The answer only\n  matters to callers who ask for the TW view.\n- Barbados under AR: approve the correction?\n"
+      "markdown": "# 0051: The TW view outside Taiwan, and whole countries a view gives to another country\n\n## Question\n\nWhat does the TW view answer outside Taiwan: mainland China (which Natural Earth's TW column puts\nin Taiwan), the other places that column gives to Taiwan or to a third country, and what is China\ncalled under it? And what does a view answer for a whole country its column gives another country\nfor no claim at all (Barbados under AR)?\n\n## Places affected\n\n- `iso:CN` (mainland China), and Natural Earth's disputed areas whose TW column differs from de\n  facto: the areas it gives to Taiwan (Aksai Chin, Shaksgam, Arunachal Pradesh, Demchok, the\n  Samdu, Tirpani and Bara Hotii valleys, Bhutan's northwest valleys and the Chumbi salient) and the\n  third-party disputes it gives to a claimant (Crimea, Golan Heights, Shebaa Farms, Western Sahara,\n  Northern Cyprus, the Ilemi Triangle, the southern Kuril Islands). Beijing is the Sandbox's\n  point; the areas' own records ([0010](0010-aksai-chin-and-shaksgam.pkl),\n  [0012](0012-arunachal-pradesh.pkl), [0014](0014-crimea.pkl) ...) have theirs.\n- `iso:BB` (Barbados). No quick-link of its own.\n\n## Current behaviour\n\nBefore the revision (2026-12-15): under TW a point in Beijing answered \"Taiwan\", no admin-1,\n`disputed` not set; Aksai Chin, Shaksgam, Arunachal Pradesh and the other areas China claims from\nIndia and Bhutan answered Taiwan, no admin-1; the third-party disputes answered as Natural Earth's\nTW column has them (Crimea Ukraine, Golan Heights Syria, Western Sahara the SADR ...). After it,\nas the rule below. Under AR, a point in Bridgetown answered \"Uruguay\"; corrected to Barbados.\n\n## Options considered\n\nThe TW view outside Taiwan:\n1. **Keep Natural Earth**: mainland China, Aksai Chin, Shaksgam and the areas China claims from India and Bhutan answer\n   Taiwan; third-party disputes as the column has them. Natural Earth's TW column reads the ROC's\n   constitution, which still names the mainland as part of the state. Proposed on 2026-12-15;\n   set aside by the maintainer on 2026-12-16.\n2. **De facto outside Taiwan, except where the ROC contests a place in practice** (proposed, the maintainer's direction of 2026-12-16): everything outside Taiwan (Taiwan, the\n   Penghu islands, Kinmen, Matsu, Pratas) answers de facto, mainland China included, so China;\n   kept as exceptions, the places the ROC holds or presses its claim to in practice: the Spratly\n   Islands (it holds Taiping Island) and the Paracel Islands, both Taiwan / Kaohsiung\n   ([0032](0032-south-china-sea-islands.pkl)), the Diaoyutai Islands, Taiwan / Yilan\n   ([0029](0029-senkaku-diaoyu.pkl)), their names (Nansha, Xisha, Diaoyutai Islands) and the\n   waters of [0052](0052-maritime-claims.pkl) (the South China Sea, the Senkaku waters). The\n   ROC's government has governed only the \"free area\" since the 1991 Additional Articles and does\n   not contest the PRC's control on the ground.\n3. **De facto for the ROC's own claims only**: as option 2 for the places Natural Earth gives to Taiwan, but the third-party disputes keep\n   Natural Earth's TW column (Crimea Ukraine, Golan Heights Syria ...). Not taken: the\n   maintainer's direction is de facto outside Taiwan; listed so the maintainer can choose it.\n\nChina's name under TW:\n4. **People's Republic of China, in every language with a cited official form** (proposed, the maintainer's direction): the country is named by its official long form, not\n   \"China\": in English \"People's Republic of China\", in Traditional Chinese 中華人民共和國, and in\n   each language placewise names countries in where a citable official form exists (the forms the\n   PRC registered with the UN, and Wikidata's official name P1448; CLDR has no long forms).\n   Other languages keep their usual name. China's admin-1 names do not change.\n5. **China**: the usual name, as every other view.\n\nBarbados under AR:\n6. **Correct to Barbados** (proposed): no government claims Barbados; `URY` in the AR column is a data error.\n\n## Sources\n\n- Natural Earth 1:10m countries and disputed areas, archived (SHA-256 in the inputs): `CHN` has\n  `ADM0_A3_TW` \"TWN\"; Aksai Chin, Shaksgam Valley, Arunachal Pradesh, Demchok, the Samdu,\n  Tirpani and Bara Hotii valleys and Bhutan's two areas have \"TWN\"; Crimea \"UKR\", Golan Heights\n  \"SYR\", Shebaa Farms \"LBN\", W. Sahara \"SAH\", N. Cyprus \"CYP\", the Ilemi Triangle \"SDS\", Kuril\n  Is. \"JPN\"; `BRB` has `ADM0_A3_AR` \"URY\".\n- Office of the President of the Republic of China (Taiwan), *Additional Articles of the\n  Constitution of the Republic of China*, https://english.president.gov.tw/Page/93 (retrieved\n  2026-12-15): the articles apply to the \"free area\" of the Republic of China and provide for\n  relations between its people and those of the mainland area.\n- UN Geospatial / UNGEGN, *Geographical Names Dashboard*, country details: China,\n  https://ungegn.un.org/dashboard/countries/details?id=156 (retrieved 2026-12-16), source \"UN\n  terms\": the formal name in the six UN languages, ar جمهورية الصين الشعبية, zh 中华人民共和国, en\n  \"the People's Republic of China\", fr \"la République populaire de Chine\", ru Китайская Народная\n  Республика, es \"la República Popular China\" (the articles are for running text; a label leaves\n  them out).\n- Wikidata, *Q148* (People's Republic of China), revision 2583299717 (2026-12-16), official name\n  (P1448), archived (`wikidata/entity_q148`): zh-hans 中华人民共和国 (preferred), zh-hant\n  中華人民共和國, en \"People's Republic of China\", it \"Repubblica Popolare Cinese\", sr Народна\n  Република Кина, ru Китайская Народная Республика, vi \"Cộng hòa Nhân dân Trung Hoa\", es\n  \"República Popular China\", fr \"République populaire de Chine\", nan-latn-tailo\n  \"Tiong-huâ-jîn-bîn-kiōng-hô-kok\", uk Китайська Народна Республіка, id \"Republik Rakyat\n  Tiongkok\", pt \"República Popular da China\".\n\n## Rule chosen\n\n- **The TW view** answers de facto everywhere outside Taiwan (Taiwan, Penghu, Kinmen, Matsu,\n  Pratas), mainland China included, except where the ROC holds a place or presses its claim in\n  practice: the Spratly and Paracel Islands ([0032](0032-south-china-sea-islands.pkl)), the\n  Diaoyutai Islands ([0029](0029-senkaku-diaoyu.pkl)) and their waters\n  ([0052](0052-maritime-claims.pkl)). This covers third-party disputes too: under TW they answer\n  as de facto, flagged like everywhere (0003). Each departure from Natural Earth's TW column is\n  recorded with its code (`ne`) and this record.\n- **China's name under TW** is its official long form, in English \"People's Republic of China\"\n  and in every language a citable official form exists for: the forms the PRC registered with the\n  UN, else Wikidata's official name (P1448), without the article. Other languages, and China's\n  admin-1 units, keep their usual names. A label, `Place.name`, `name_en` and `names` all carry it.\n- **Any other view's claim on a whole country** answers as Natural Earth's column gives it, and\n  is not flagged (no Natural Earth disputed area covers it; [0003](0003-disputed-flag.pkl) flags\n  areas). A column value no government's position explains (no claim exists) is a data error and\n  is corrected to the country itself, recorded with Natural Earth's code (`ne`).\n\n## Rationale\n\nThe maintainer directed (2026-12-16): \"TW view = de facto outside Taiwan … Taiwan's view should\nname 'People's Republic of China' instead [of 'China'] and ditto for the other languages (e.g.\ntraditional chinese).\" The ROC has not governed the mainland since 1949 and, since the 1991\nAdditional Articles, governs the \"free area\" only; it does not contest the PRC's or India's\ncontrol on the ground, so a TW view answering Taiwan for Beijing or Itanagar describes no\npractice. Where the ROC does act on its claim (Taiping Island and the Pratas it holds, the\nDiaoyutai Islands it administers on paper as part of Yilan), the view keeps its answer. The\nROC's own usage names the other side of the strait the People's Republic of China (中華人民共和國),\nnot China, which is the name of its own claim; the long form is cited from the PRC's UN forms\nand Wikidata's official names so no form is placewise's own. No state claims Barbados, and\nArgentina's view has no reason to place it in Uruguay: the code is an error, like `PGA`'s \"Wake\nIsland\" ([0032](0032-south-china-sea-islands.pkl)).\n\n## Per-view answers\n\n| View | Country | Admin-1 | Name shown | `disputed` |\n|---|---|---|---|---|\n| `de_facto` | China / Barbados | as the polygon | China / Barbados | not set |\n| `TW`, mainland China | China (corrected from Taiwan) | as the polygon | People's Republic of China (zh-Hant 中華人民共和國 ...) | not set |\n| `AR`, Barbados | Barbados (corrected from Uruguay) | as the polygon | as `de_facto` | not set |\n\nUnder TW, Natural Earth's disputed areas whose TW column differs from de facto, after the\nrevision (each flagged, as every area):\n\n| View | Country | Admin-1 | Name shown | `disputed` |\n|---|---|---|---|---|\n| `TW`: Aksai Chin, Shaksgam Valley | China (corrected from Taiwan) | as the polygon | as `de_facto` | set |\n| `TW`: Arunachal Pradesh, Demchok, Samdu, Tirpani, Bara Hotii | India (corrected from Taiwan) | as the polygon | as `de_facto` | set |\n| `TW`: Bhutan's northwest valleys, Chumbi salient | Bhutan (corrected from Taiwan) | as the polygon | as `de_facto` | set |\n| `TW`: Crimea, Golan Heights, Shebaa Farms, W. Sahara, N. Cyprus, Ilemi, Kuril Is. | as `de_facto` (Russia, Israel, Israel, Morocco, Northern Cyprus, Kenya, Russia; corrected from Ukraine, Syria, Lebanon, the SADR, Cyprus, South Sudan, Japan) | as `de_facto` | as `de_facto` | set |\n| `TW`: Paracel, Spratly, Diaoyutai Islands (kept) | Taiwan | Kaohsiung; Kaohsiung; Yilan | Xisha, Nansha, Diaoyutai Islands | set |\n\nViews not listed answer as `de_facto`.\n\n## Open questions\n\n- The revised TW view (the maintainer's direction, 2026-12-16): approve it as written, including\n  the third-party disputes answering de facto under TW (Crimea Russia, Golan Heights and Shebaa\n  Farms Israel, Western Sahara Morocco, Northern Cyprus, the Ilemi Triangle Kenya, the southern\n  Kurils Russia; option 2), or keep Natural Earth's column for those (option 3)?\n- China's name under TW has a cited official form in 14 tags (en, zh-Hant, zh-Hans, ar, es, fr,\n  ru, id, it, nan-Latn-tailo, pt, sr, sr-Cyrl, uk, vi). Every other language placewise names China\n  in (440 more, de, ja and ko among them) keeps its usual name (China, 中国, 중국): accept the gap,\n  or cite another source (the EU's Interinstitutional Style Guide gives the long form in the EU's\n  24 languages; ja and ko's Wikidata labels are 中華人民共和国 and 중화인민공화국)?\n- Other views' whole-country claims (not changed here): should any follow TW's treatment? Natural\n  Earth gives Israel to Palestine under PK, SA and BD ([0019](0019-west-bank-east-jerusalem-gaza.pkl));\n  Taiwan to China under RU, NP, PK, EG, MA, ID and BD as well as CN ([0004](0004-taiwan.pkl));\n  Kosovo to Serbia under 15 views ([0015](0015-kosovo.pkl)); Western Sahara to Morocco under US,\n  FR, IN and others ([0017](0017-western-sahara.pkl)); Somaliland to Somalia under every view but\n  TW ([0021](0021-somaliland.pkl)); Northern Cyprus to Cyprus ([0016](0016-northern-cyprus.pkl));\n  the Falklands to Argentina under AR ([0024](0024-falklands-malvinas.pkl)); Hong Kong and Macao\n  to China under CN ([0005](0005-hong-kong.pkl), [0006](0006-macao.pkl)).\n- Barbados under AR: approve the correction?\n\n## History\n\n- **2026-12-16** (revision): The maintainer directed the revision on 2026-12-16: \"TW view = de facto outside Taiwan …\n  Taiwan's view should name 'People's Republic of China' instead [of 'China'] and ditto for the\n  other languages (e.g. traditional chinese).\" The proposed answer for mainland China under TW\n  moves from Natural Earth's (Taiwan) to China, named \"People's Republic of China\" in English\n  and in the 13 other tags with a cited official form; the TW view now answers de facto outside\n  Taiwan, except the Paracel, Spratly and Diaoyutai Islands, their names and waters, kept as\n  the dataset had them. `datasets/worldviews` changes accordingly (units, areas, subdivisions,\n  maritime, and China's names under TW in names.json, a new `languages` field); the records\n  whose TW answers change ([0010](0010-aksai-chin-and-shaksgam.pkl), [0012](0012-arunachal-pradesh.pkl),\n  [0014](0014-crimea.pkl), [0016](0016-northern-cyprus.pkl), [0017](0017-western-sahara.pkl),\n  [0018](0018-golan-heights.pkl), [0028](0028-ilemi-triangle.pkl), [0031](0031-kuril-islands.pkl),\n  [0050](0050-bhutan-doklam.pkl)) point here for TW. Status unchanged (proposed).\n  - The maintainer's direction, 2026-12-16 (Gate G2 review of the decision register), as\n    quoted.\n"
     },
     {
       "id": "0052",
@@ -10642,8 +10825,8 @@
           "kind": "dataset",
           "key": "dataset datasets/worldviews/maritime.json",
           "ref": "datasets/worldviews/maritime.json",
-          "pinned": "77f66200d9bbf49a2d71a3069f91a05227fd9b415edfcbad944719ee848067c3",
-          "current": "77f66200d9bbf49a2d71a3069f91a05227fd9b415edfcbad944719ee848067c3",
+          "pinned": "5966afb9dd2fe10f1119a066f90b21fb8b99e546da55ec7af25c79b540f5aa73",
+          "current": "5966afb9dd2fe10f1119a066f90b21fb8b99e546da55ec7af25c79b540f5aa73",
           "approved": null,
           "changed": false,
           "changed_since_approval": false

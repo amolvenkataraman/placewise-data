@@ -141,6 +141,7 @@ Generated from `sources.lock.json` by `python -m packbuild.sources lock`; do not
 | File | Retrieved | Size (bytes) | SHA-256 | Archived |
 |---|---|---|---|---|
 | `driving_side/sparql` | 2026-12-15 | 49,427 | `4624d777655bd375c5c03829e066099662ce49f7cea11a0130264a5dbd405622` | yes |
+| `entity_q148/Q148.json` | 2026-12-16 | 1,076,495 | `314e705b3f2ad5b7f2242c4a7dc141df2e94e9a9a3d524ebd5194862228fa8f9` | yes |
 | `names_labels/codes` | 2026-12-15 | 103,455 | `5a3d0f5580d84f0409b95a1774ae8c76868650d2e37769cdf9fa710e563e6bd3` | yes |
 | `names_labels/geonames` | 2026-12-15 | 1,693,195 | `76d7baab5ba7099b9b544c00e40fcc861bb95da98ced27e9e7a4678dd9bbf6ec` | yes |
 | `names_labels/labels` | 2026-12-15 | 310,560,518 | `f06ecb58a2e28f9f00da9e425684d0147d3e1a4509ddf66c795e34e85f8f9974` | yes |
