@@ -1,0 +1,158 @@
+{
+  "_comment": "Per worldview, the name a place goes by where a view's government names it differently (0001 rule 7), with the default label (datasets/names/overrides.json, else CLDR en or the source's name) and search aliases. Keyed by pack ids: `ne:<NE_ID>` for disputed areas, `wikidata:Q...` for water bodies. CC BY 4.0. Format: README.md and schema.json.",
+  "schema": 1,
+  "sources": {
+    "naturalearth-disputed": {
+      "title": "Natural Earth 1:10m Admin 0 breakaway and disputed areas (ne_10m_admin_0_disputed_areas): NE_ID, BRK_NAME, TYPE, NOTE_BRK, ADM0_A3 and the 31 ADM0_A3_XX point-of-view columns; the world pack's `worldviews` layer",
+      "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-breakaway-disputed-areas/",
+      "archived": "naturalearth/2026-12-15/disputed_areas/ne_10m_admin_0_disputed_areas.zip",
+      "sha256": "a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438",
+      "licence": "LicenseRef-public-domain"
+    },
+    "naturalearth-marine": {
+      "title": "Natural Earth 1:10m marine polygons (ne_10m_geography_marine_polys), with their Wikidata ids; the world-water pack's `marine` layer",
+      "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/",
+      "archived": "naturalearth-physical/2026-12-15/marine/ne_10m_geography_marine_polys.zip",
+      "sha256": "a2d3395904c41e718e02c3ec5bc988712164c524c236fad32d95d282ca303b2a",
+      "licence": "LicenseRef-public-domain"
+    },
+    "wikidata-lakes": {
+      "title": "Wikidata lakes query (the world-water pack's lake names and ids)",
+      "url": "https://query.wikidata.org/",
+      "archived": "wikidata/2026-12-15/water_lakes/sparql",
+      "sha256": "28969eff87c8a1e5d9e360e03aa5685daa855e422e41fbd6b3db21c52b89ce55",
+      "licence": "CC0-1.0"
+    }
+  },
+  "names": {
+    "ne:1159320857": {
+      "kind": "area",
+      "default": "Arunachal Pradesh",
+      "views": {"CN": "Zangnan"},
+      "decision": "0012",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320959": {
+      "kind": "area",
+      "default": "Senkaku Islands",
+      "views": {"CN": "Diaoyu Islands", "TW": "Diaoyutai Islands"},
+      "decision": "0029",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320995": {
+      "kind": "area",
+      "default": "Dokdo",
+      "views": {"JP": "Takeshima"},
+      "decision": "0030",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159321213": {
+      "kind": "area",
+      "default": "Southern Kuril Islands",
+      "views": {"JP": "Northern Territories"},
+      "decision": "0031",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159321165": {
+      "kind": "area",
+      "default": "Spratly Islands",
+      "views": {"CN": "Nansha Islands", "TW": "Nansha Islands", "VN": "Truong Sa Islands"},
+      "decision": "0032",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320477": {
+      "kind": "area",
+      "default": "Paracel Islands",
+      "views": {"CN": "Xisha Islands", "TW": "Xisha Islands", "VN": "Hoang Sa Islands"},
+      "decision": "0032",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159321227": {
+      "kind": "area",
+      "default": "Scarborough Shoal",
+      "views": {"CN": "Huangyan Island"},
+      "decision": "0032",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320711": {
+      "kind": "area",
+      "default": "Falkland Islands",
+      "views": {"AR": "Malvinas Islands"},
+      "aliases": ["Islas Malvinas"],
+      "decision": "0024",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320765": {
+      "kind": "area",
+      "default": "South Georgia",
+      "views": {},
+      "aliases": ["Georgias del Sur"],
+      "decision": "0024",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320767": {
+      "kind": "area",
+      "default": "South Sandwich Islands",
+      "views": {},
+      "aliases": ["Sandwich del Sur"],
+      "decision": "0024",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320485": {
+      "kind": "area",
+      "default": "Shaksgam Valley",
+      "views": {},
+      "aliases": ["Trans-Karakoram Tract"],
+      "decision": "0010",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159321157": {
+      "kind": "area",
+      "default": "Azad Kashmir",
+      "views": {},
+      "decision": "0009",
+      "notes": "No view-specific name: India's \"Pakistan-occupied Kashmir\" is a characterising term (0001 rule 7), so the IN view shows the default.",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320869": {
+      "kind": "area",
+      "default": "Jammu and Kashmir",
+      "views": {},
+      "decision": "0007",
+      "notes": "No view-specific name: Pakistan's \"Indian Illegally Occupied Jammu and Kashmir\" is a characterising term (0001 rule 7).",
+      "sources": ["naturalearth-disputed"]
+    },
+    "wikidata:Q27092": {
+      "kind": "water",
+      "default": "Sea of Japan (East Sea)",
+      "views": {"JP": "Sea of Japan", "KO": "East Sea"},
+      "aliases": ["Sea of Japan", "East Sea"],
+      "decision": "0033",
+      "sources": ["naturalearth-marine"]
+    },
+    "wikidata:Q34675": {
+      "kind": "water",
+      "default": "Persian Gulf (Arabian Gulf)",
+      "views": {"PS": "Arabian Gulf", "SA": "Arabian Gulf", "EG": "Arabian Gulf", "MA": "Arabian Gulf"},
+      "aliases": ["Persian Gulf", "Arabian Gulf"],
+      "decision": "0034",
+      "sources": ["naturalearth-marine"]
+    },
+    "wikidata:Q12630": {
+      "kind": "water",
+      "default": "Gulf of Mexico",
+      "views": {"US": "Gulf of America"},
+      "aliases": ["Gulf of America"],
+      "decision": "0035",
+      "sources": ["naturalearth-marine"]
+    },
+    "wikidata:Q1062": {
+      "kind": "water",
+      "default": "Lake Ontario",
+      "views": {"US": "Lake America"},
+      "aliases": ["Lake America"],
+      "decision": "0036",
+      "sources": ["wikidata-lakes"]
+    }
+  }
+}

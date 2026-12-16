@@ -1,0 +1,208 @@
+{
+  "_comment": "Per worldview, the country, admin-1 and admin-2 a first-level subdivision of the world pack answers where a view moves it on its own (not as part of a disputed area), and the admin-1 units that exist only under a view (`view_only`: ids no pack polygon carries). CC BY 4.0. Format: README.md and schema.json.",
+  "schema": 1,
+  "sources": {
+    "naturalearth-admin1": {
+      "title": "Natural Earth 1:10m Admin 1 states and provinces; the world pack's `admin1` layer",
+      "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/",
+      "archived": "naturalearth/2026-12-15/admin1/ne_10m_admin_1_states_provinces.zip",
+      "sha256": "efc59726337323058f9446210adc96673179cd344e053666ee3d28cb58ba2b05",
+      "licence": "LicenseRef-public-domain"
+    },
+    "cldr": {
+      "title": "Unicode CLDR 49 common data: main/en.xml and main/he.xml territory names (with alt=\"short\" and alt=\"variant\"), subdivisions/en.xml",
+      "url": "https://unicode.org/Public/cldr/49/",
+      "archived": "cldr/2026-12-15/common/cldr-common-49.zip",
+      "sha256": "78403d8d6fb1fed6e208bf9001bf5be00bb5abfd9f8110dae062bf49309d6a89",
+      "licence": "Unicode-3.0"
+    }
+  },
+  "subdivisions": {
+    "iso:UA-43": {
+      "ne_country": "UA",
+      "holder": "RU",
+      "disputed": true,
+      "area": "ne:1159321217",
+      "views": {
+        "US": {"country": "UA"},
+        "FR": {"country": "UA"},
+        "ES": {"country": "UA"},
+        "CN": {"country": "UA"},
+        "TW": {"country": "UA"},
+        "IN": {"country": "UA"},
+        "NP": {"country": "UA"},
+        "PK": {"country": "UA"},
+        "DE": {"country": "UA"},
+        "GB": {"country": "UA"},
+        "BR": {"country": "UA"},
+        "IL": {"country": "UA"},
+        "PS": {"country": "UA"},
+        "SA": {"country": "UA"},
+        "EG": {"country": "UA"},
+        "MA": {"country": "UA"},
+        "PT": {"country": "UA"},
+        "AR": {"country": "UA"},
+        "JP": {"country": "UA"},
+        "KO": {"country": "UA"},
+        "VN": {"country": "UA"},
+        "TR": {"country": "UA"},
+        "ID": {"country": "UA"},
+        "PL": {"country": "UA"},
+        "GR": {"country": "UA"},
+        "IT": {"country": "UA"},
+        "NL": {"country": "UA"},
+        "SE": {"country": "UA"},
+        "BD": {"country": "UA"},
+        "UA": {"country": "UA"}
+      },
+      "decision": "0014",
+      "notes": "Crimea: Natural Earth codes the admin-1 for Ukraine inside Russia's de facto polygon; Russia / Crimea de facto, Ukraine / Crimea under every view but RU.",
+      "sources": ["naturalearth-admin1"]
+    },
+    "iso:UA-40": {
+      "ne_country": "UA",
+      "holder": "RU",
+      "disputed": true,
+      "area": "ne:1159321217",
+      "views": {
+        "US": {"country": "UA"},
+        "FR": {"country": "UA"},
+        "ES": {"country": "UA"},
+        "CN": {"country": "UA"},
+        "TW": {"country": "UA"},
+        "IN": {"country": "UA"},
+        "NP": {"country": "UA"},
+        "PK": {"country": "UA"},
+        "DE": {"country": "UA"},
+        "GB": {"country": "UA"},
+        "BR": {"country": "UA"},
+        "IL": {"country": "UA"},
+        "PS": {"country": "UA"},
+        "SA": {"country": "UA"},
+        "EG": {"country": "UA"},
+        "MA": {"country": "UA"},
+        "PT": {"country": "UA"},
+        "AR": {"country": "UA"},
+        "JP": {"country": "UA"},
+        "KO": {"country": "UA"},
+        "VN": {"country": "UA"},
+        "TR": {"country": "UA"},
+        "ID": {"country": "UA"},
+        "PL": {"country": "UA"},
+        "GR": {"country": "UA"},
+        "IT": {"country": "UA"},
+        "NL": {"country": "UA"},
+        "SE": {"country": "UA"},
+        "BD": {"country": "UA"},
+        "UA": {"country": "UA"}
+      },
+      "decision": "0014",
+      "notes": "Sevastopol, as Crimea.",
+      "sources": ["naturalearth-admin1"]
+    },
+    "iso:UA-14": {
+      "ne_country": "UA",
+      "holder": "UA",
+      "disputed": true,
+      "claimants": ["UA", "RU"],
+      "views": {
+        "RU": {"country": "RU", "admin1": null}
+      },
+      "decision": "0014",
+      "notes": "Donetsk oblast, flagged as a whole (no licensed line of control; 0043's longer-claim rule for a fragile dispute): Ukraine de facto, Russia with no admin-1 under RU.",
+      "sources": ["naturalearth-admin1"]
+    },
+    "iso:UA-09": {
+      "ne_country": "UA",
+      "holder": "UA",
+      "disputed": true,
+      "claimants": ["UA", "RU"],
+      "views": {
+        "RU": {"country": "RU", "admin1": null}
+      },
+      "decision": "0014",
+      "notes": "Luhansk oblast, flagged as a whole (no licensed line of control; 0043's longer-claim rule for a fragile dispute): Ukraine de facto, Russia with no admin-1 under RU.",
+      "sources": ["naturalearth-admin1"]
+    },
+    "iso:UA-23": {
+      "ne_country": "UA",
+      "holder": "UA",
+      "disputed": true,
+      "claimants": ["UA", "RU"],
+      "views": {
+        "RU": {"country": "RU", "admin1": null}
+      },
+      "decision": "0014",
+      "notes": "Zaporizhzhia oblast, flagged as a whole (no licensed line of control; 0043's longer-claim rule for a fragile dispute): Ukraine de facto, Russia with no admin-1 under RU.",
+      "sources": ["naturalearth-admin1"]
+    },
+    "iso:UA-65": {
+      "ne_country": "UA",
+      "holder": "UA",
+      "disputed": true,
+      "claimants": ["UA", "RU"],
+      "views": {
+        "RU": {"country": "RU", "admin1": null}
+      },
+      "decision": "0014",
+      "notes": "Kherson oblast, flagged as a whole (no licensed line of control; 0043's longer-claim rule for a fragile dispute): Ukraine de facto, Russia with no admin-1 under RU.",
+      "sources": ["naturalearth-admin1"]
+    },
+    "iso:TW-KIN": {
+      "ne_country": "TW",
+      "holder": "TW",
+      "disputed": true,
+      "area": "ne:1159321335",
+      "views": {
+        "RU": {"country": "CN", "admin1": "iso:CN-FJ", "demote": true},
+        "CN": {"country": "CN", "admin1": "iso:CN-FJ", "demote": true},
+        "NP": {"country": "CN", "admin1": "iso:CN-FJ", "demote": true},
+        "PK": {"country": "CN", "admin1": "iso:CN-FJ", "demote": true},
+        "EG": {"country": "CN", "admin1": "iso:CN-FJ", "demote": true},
+        "MA": {"country": "CN", "admin1": "iso:CN-FJ", "demote": true},
+        "ID": {"country": "CN", "admin1": "iso:CN-FJ", "demote": true},
+        "BD": {"country": "CN", "admin1": "iso:CN-FJ", "demote": true}
+      },
+      "decision": "0004",
+      "notes": "Kinmen: under the views giving China, Fujian, with Kinmen as its admin-2. Matsu (Lienchiang) has no admin-1 of its own in Natural Earth; it follows Taiwan's area until an admin-1 source draws it.",
+      "sources": ["naturalearth-admin1"]
+    }
+  },
+  "view_only": {
+    "iso:CN-HK": {
+      "name": "Hong Kong",
+      "country": "CN",
+      "decision": "0005",
+      "notes": "ISO 3166-2:CN's code; the admin-1 Hong Kong answers under CN",
+      "sources": ["cldr"]
+    },
+    "iso:CN-MO": {
+      "name": "Macao",
+      "country": "CN",
+      "decision": "0006",
+      "notes": "ISO 3166-2:CN's code (CLDR's provisional `cnmo` \"Macau\")",
+      "sources": ["cldr"]
+    },
+    "iso:CN-TW": {
+      "name": "Taiwan",
+      "country": "CN",
+      "decision": "0004",
+      "notes": "ISO 3166-2:CN's code for Taiwan",
+      "sources": ["cldr"]
+    },
+    "iso:RS-KM": {
+      "name": "Kosovo-Metohija",
+      "country": "RS",
+      "decision": "0015",
+      "notes": "ISO 3166-2:RS's code (CLDR `rskm`)",
+      "sources": ["cldr"]
+    },
+    "iso:NP-P7": {
+      "name": "Sudurpashchim",
+      "country": "NP",
+      "decision": "0013",
+      "notes": "Nepal's province (CLDR `npp7` \"Province 7\"); Natural Earth draws Nepal's pre-2015 zones, so the province has no polygon",
+      "sources": ["cldr"]
+    }
+  }
+}

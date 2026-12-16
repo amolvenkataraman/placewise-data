@@ -1,0 +1,788 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/amolvenkataraman/placewise-data/blob/main/datasets/worldviews/schema.json",
+  "title": "placewise worldviews",
+  "description": "areas.json, units.json, subdivisions.json, names.json, maritime.json (this folder) or datasets/names/overrides.json. Structure only: placewise's packbuild.worldviews also checks that every view code is in the decision register's view codes (decisions/schema/Views.pkl), that every decision id is a record of the register, that sources resolve, that the files agree with each other (maritime views with their areas, names' defaults with the overrides, subdivisions with their area), and, with the built packs, that every id is the packs' and that each view's country agrees with Natural Earth's column unless the entry records Natural Earth's code in `ne`. See README.md.",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/areasFile"
+    },
+    {
+      "$ref": "#/$defs/unitsFile"
+    },
+    {
+      "$ref": "#/$defs/subdivisionsFile"
+    },
+    {
+      "$ref": "#/$defs/namesFile"
+    },
+    {
+      "$ref": "#/$defs/maritimeFile"
+    },
+    {
+      "$ref": "#/$defs/overridesFile"
+    }
+  ],
+  "$defs": {
+    "decision": {
+      "type": "string",
+      "pattern": "^[0-9]{4}$",
+      "description": "the decision register record (decisions/NNNN-*.pkl) that governs the entry"
+    },
+    "view": {
+      "type": "string",
+      "pattern": "^[A-Z]{2}$",
+      "description": "a view code of the register (Natural Earth's: KO is South Korea); `de_facto` is the entry itself, never a key"
+    },
+    "country": {
+      "description": "A country the answer gives: ISO 3166-1 alpha-2 (Natural Earth's XK for Kosovo), or a Natural Earth unit of the world pack without an ISO code (ne:XXX); null for no country.",
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^([A-Z]{2}|ne:[A-Z]{3})$"
+    },
+    "admin1": {
+      "description": "An admin-1 id of the world pack (iso:XX-YY, ne:...) or of subdivisions.json's view_only; null for none. Absent: the admin-1 polygon under the point.",
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^(iso:[A-Z]{2}-[A-Z0-9]{1,3}|ne:.+)$"
+    },
+    "neCode": {
+      "type": "string",
+      "pattern": "^([A-Z0-9]{3}|-99)$",
+      "description": "Natural Earth's ADM0_A3 code where the entry departs from it, so the correction is deliberate"
+    },
+    "sourceIds": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "source": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "url": {
+          "type": "string",
+          "minLength": 1
+        },
+        "retrieved": {
+          "type": "string",
+          "format": "date"
+        },
+        "archived": {
+          "type": "string",
+          "description": "path in the raw archive: <source-id>/<retrieved>/<download>/<file>"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "licence": {
+          "type": "string"
+        },
+        "notes": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "title"
+      ],
+      "anyOf": [
+        {
+          "required": [
+            "url"
+          ]
+        },
+        {
+          "required": [
+            "archived"
+          ]
+        }
+      ],
+      "additionalProperties": false
+    },
+    "sources": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "#/$defs/source"
+      },
+      "minProperties": 1
+    },
+    "viewAnswer": {
+      "description": "What a view answers where it differs from the entry's de facto answer.",
+      "type": "object",
+      "properties": {
+        "country": {
+          "$ref": "#/$defs/country"
+        },
+        "admin1": {
+          "$ref": "#/$defs/admin1"
+        },
+        "demote": {
+          "type": "boolean",
+          "description": "the admin-1 polygon under the point becomes the admin-2 (Hong Kong's districts under CN)"
+        },
+        "ne": {
+          "$ref": "#/$defs/neCode"
+        },
+        "decision": {
+          "$ref": "#/$defs/decision"
+        }
+      },
+      "required": [
+        "country"
+      ],
+      "additionalProperties": false
+    },
+    "views": {
+      "type": "object",
+      "propertyNames": {
+        "$ref": "#/$defs/view"
+      },
+      "additionalProperties": {
+        "$ref": "#/$defs/viewAnswer"
+      }
+    },
+    "area": {
+      "type": "object",
+      "properties": {
+        "ne_name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Natural Earth's BRK_NAME as the world pack spells it (the register's provisional area:<name> id)"
+        },
+        "ne_type": {
+          "type": "string"
+        },
+        "ne_note": {
+          "type": "string"
+        },
+        "holder": {
+          "$ref": "#/$defs/country",
+          "description": "the de facto country"
+        },
+        "ne_holder": {
+          "$ref": "#/$defs/neCode",
+          "description": "Natural Earth's ADM0_A3, where the holder departs from it"
+        },
+        "admin1": {
+          "$ref": "#/$defs/admin1"
+        },
+        "disputed": {
+          "type": "boolean",
+          "description": "Result.disputed; default true for every area (0003)"
+        },
+        "views": {
+          "$ref": "#/$defs/views"
+        },
+        "claimants": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^([A-Z]{2}|ne:[A-Z]{3})$"
+          },
+          "uniqueItems": true
+        },
+        "decision": {
+          "$ref": "#/$defs/decision"
+        },
+        "sources": {
+          "$ref": "#/$defs/sourceIds"
+        },
+        "notes": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "ne_name",
+        "holder",
+        "views",
+        "claimants",
+        "decision",
+        "sources"
+      ],
+      "additionalProperties": false
+    },
+    "areasFile": {
+      "type": "object",
+      "properties": {
+        "_comment": {
+          "type": "string"
+        },
+        "schema": {
+          "const": 1
+        },
+        "sources": {
+          "$ref": "#/$defs/sources"
+        },
+        "areas": {
+          "type": "object",
+          "propertyNames": {
+            "pattern": "^ne:[0-9]+$"
+          },
+          "additionalProperties": {
+            "$ref": "#/$defs/area"
+          }
+        }
+      },
+      "required": [
+        "schema",
+        "sources",
+        "areas"
+      ],
+      "additionalProperties": false
+    },
+    "unit": {
+      "type": "object",
+      "properties": {
+        "ne_name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "holder": {
+          "$ref": "#/$defs/country"
+        },
+        "ne_holder": {
+          "$ref": "#/$defs/neCode"
+        },
+        "admin1": {
+          "$ref": "#/$defs/admin1"
+        },
+        "disputed": {
+          "type": "boolean"
+        },
+        "views": {
+          "$ref": "#/$defs/views"
+        },
+        "decision": {
+          "$ref": "#/$defs/decision"
+        },
+        "sources": {
+          "$ref": "#/$defs/sourceIds"
+        },
+        "notes": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "ne_name",
+        "holder",
+        "views",
+        "decision",
+        "sources"
+      ],
+      "additionalProperties": false
+    },
+    "unitsFile": {
+      "type": "object",
+      "properties": {
+        "_comment": {
+          "type": "string"
+        },
+        "schema": {
+          "const": 1
+        },
+        "sources": {
+          "$ref": "#/$defs/sources"
+        },
+        "units": {
+          "type": "object",
+          "propertyNames": {
+            "pattern": "^(iso:[A-Z]{2}|ne:[A-Z]{3})$"
+          },
+          "additionalProperties": {
+            "$ref": "#/$defs/unit"
+          }
+        }
+      },
+      "required": [
+        "schema",
+        "sources",
+        "units"
+      ],
+      "additionalProperties": false
+    },
+    "subdivision": {
+      "type": "object",
+      "properties": {
+        "ne_country": {
+          "type": "string",
+          "pattern": "^[A-Z]{2}$",
+          "description": "the country the world pack's admin-1 layer gives it"
+        },
+        "holder": {
+          "$ref": "#/$defs/country"
+        },
+        "disputed": {
+          "type": "boolean"
+        },
+        "area": {
+          "type": "string",
+          "pattern": "^ne:[0-9]+$",
+          "description": "the disputed area it lies in, whose views it must agree with"
+        },
+        "claimants": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^([A-Z]{2}|ne:[A-Z]{3})$"
+          },
+          "uniqueItems": true
+        },
+        "views": {
+          "$ref": "#/$defs/views"
+        },
+        "decision": {
+          "$ref": "#/$defs/decision"
+        },
+        "sources": {
+          "$ref": "#/$defs/sourceIds"
+        },
+        "notes": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "ne_country",
+        "holder",
+        "views",
+        "decision",
+        "sources"
+      ],
+      "additionalProperties": false
+    },
+    "viewOnly": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "country": {
+          "type": "string",
+          "pattern": "^[A-Z]{2}$"
+        },
+        "decision": {
+          "$ref": "#/$defs/decision"
+        },
+        "sources": {
+          "$ref": "#/$defs/sourceIds"
+        },
+        "notes": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "name",
+        "country",
+        "decision",
+        "sources"
+      ],
+      "additionalProperties": false
+    },
+    "subdivisionsFile": {
+      "type": "object",
+      "properties": {
+        "_comment": {
+          "type": "string"
+        },
+        "schema": {
+          "const": 1
+        },
+        "sources": {
+          "$ref": "#/$defs/sources"
+        },
+        "subdivisions": {
+          "type": "object",
+          "propertyNames": {
+            "pattern": "^(iso:[A-Z]{2}-[A-Z0-9]{1,3}|ne:.+)$"
+          },
+          "additionalProperties": {
+            "$ref": "#/$defs/subdivision"
+          }
+        },
+        "view_only": {
+          "type": "object",
+          "propertyNames": {
+            "pattern": "^iso:[A-Z]{2}-[A-Z0-9]{1,3}$"
+          },
+          "additionalProperties": {
+            "$ref": "#/$defs/viewOnly"
+          }
+        }
+      },
+      "required": [
+        "schema",
+        "sources",
+        "subdivisions",
+        "view_only"
+      ],
+      "additionalProperties": false
+    },
+    "name": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "enum": [
+            "country",
+            "admin1",
+            "area",
+            "water"
+          ]
+        },
+        "default": {
+          "type": "string",
+          "minLength": 1,
+          "description": "the default English label (an override's name where overrides.json has one)"
+        },
+        "views": {
+          "type": "object",
+          "propertyNames": {
+            "$ref": "#/$defs/view"
+          },
+          "additionalProperties": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "aliases": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "decision": {
+          "$ref": "#/$defs/decision"
+        },
+        "sources": {
+          "$ref": "#/$defs/sourceIds"
+        },
+        "notes": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "kind",
+        "default",
+        "views",
+        "decision",
+        "sources"
+      ],
+      "additionalProperties": false
+    },
+    "namesFile": {
+      "type": "object",
+      "properties": {
+        "_comment": {
+          "type": "string"
+        },
+        "schema": {
+          "const": 1
+        },
+        "sources": {
+          "$ref": "#/$defs/sources"
+        },
+        "names": {
+          "type": "object",
+          "propertyNames": {
+            "pattern": "^(iso:[A-Z]{2}(-[A-Z0-9]{1,3})?|ne:.+|wikidata:Q[0-9]+|hydrolakes:[0-9]+)$"
+          },
+          "additionalProperties": {
+            "$ref": "#/$defs/name"
+          }
+        }
+      },
+      "required": [
+        "schema",
+        "sources",
+        "names"
+      ],
+      "additionalProperties": false
+    },
+    "eez": {
+      "type": "object",
+      "properties": {
+        "mrgid": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "the Marine Regions id of the EEZ v12 polygon"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "its GEONAME"
+        },
+        "pol_type": {
+          "enum": [
+            "200NM",
+            "Overlapping claim",
+            "Joint regime"
+          ]
+        },
+        "sovereigns": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Z]{2}$"
+          },
+          "minItems": 1
+        },
+        "decision": {
+          "$ref": "#/$defs/decision"
+        }
+      },
+      "required": [
+        "mrgid",
+        "name",
+        "pol_type",
+        "sovereigns",
+        "decision"
+      ],
+      "additionalProperties": false
+    },
+    "dispute": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "areas": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^ne:[0-9]+$"
+          },
+          "uniqueItems": true
+        },
+        "holder": {
+          "$ref": "#/$defs/country"
+        },
+        "claimants": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^([A-Z]{2}|ne:[A-Z]{3})$"
+          },
+          "uniqueItems": true
+        },
+        "views": {
+          "type": "object",
+          "propertyNames": {
+            "$ref": "#/$defs/view"
+          },
+          "additionalProperties": {
+            "$ref": "#/$defs/country"
+          }
+        },
+        "eez": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/eez"
+          }
+        },
+        "decision": {
+          "$ref": "#/$defs/decision"
+        },
+        "sources": {
+          "$ref": "#/$defs/sourceIds"
+        },
+        "notes": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "name",
+        "areas",
+        "holder",
+        "claimants",
+        "views",
+        "eez",
+        "decision",
+        "sources"
+      ],
+      "additionalProperties": false
+    },
+    "maritimeFile": {
+      "type": "object",
+      "properties": {
+        "_comment": {
+          "type": "string"
+        },
+        "schema": {
+          "const": 1
+        },
+        "sources": {
+          "$ref": "#/$defs/sources"
+        },
+        "disputes": {
+          "type": "object",
+          "propertyNames": {
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "additionalProperties": {
+            "$ref": "#/$defs/dispute"
+          }
+        }
+      },
+      "required": [
+        "schema",
+        "sources",
+        "disputes"
+      ],
+      "additionalProperties": false
+    },
+    "override": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^(iso:[A-Z]{2}(-[A-Z0-9]{1,3})?|ne:.+|wikidata:Q[0-9]+|hydrolakes:[0-9]+)$"
+        },
+        "lang": {
+          "type": "string",
+          "pattern": "^[a-z]{2,3}(-[A-Z][a-z]{3})?(-[A-Z]{2})?$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "replaces": {
+          "type": "string",
+          "minLength": 1,
+          "description": "the name the source gives, which the override replaces"
+        },
+        "source": {
+          "type": "string",
+          "minLength": 1
+        },
+        "rule": {
+          "type": "string",
+          "pattern": "^[0-9][a-z]?$",
+          "description": "the rule of decision 0001 the override applies (2a status descriptor, 2b no CLDR code, 2c CLDR or source wrong, 4 disputed-area name, 6 dual water name)"
+        },
+        "decision": {
+          "$ref": "#/$defs/decision"
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "id",
+        "lang",
+        "name",
+        "replaces",
+        "source",
+        "rule",
+        "decision",
+        "rationale"
+      ],
+      "additionalProperties": false
+    },
+    "excludedAlias": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "lang": {
+          "type": "string",
+          "minLength": 2
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source": {
+          "type": "string",
+          "minLength": 1
+        },
+        "action": {
+          "enum": [
+            "exclude",
+            "replace"
+          ]
+        },
+        "replacement": {
+          "type": "string",
+          "minLength": 1
+        },
+        "decision": {
+          "$ref": "#/$defs/decision"
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "id",
+        "lang",
+        "name",
+        "source",
+        "action",
+        "decision",
+        "reason"
+      ],
+      "additionalProperties": false
+    },
+    "overridesFile": {
+      "type": "object",
+      "properties": {
+        "_comment": {
+          "type": "string"
+        },
+        "schema": {
+          "const": 1
+        },
+        "cldr": {
+          "type": "string"
+        },
+        "sources": {
+          "$ref": "#/$defs/sources"
+        },
+        "overrides": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/override"
+          }
+        },
+        "excluded_aliases": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/excludedAlias"
+          }
+        }
+      },
+      "required": [
+        "schema",
+        "cldr",
+        "sources",
+        "overrides",
+        "excluded_aliases"
+      ],
+      "additionalProperties": false
+    }
+  }
+}
