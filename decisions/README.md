@@ -124,8 +124,11 @@ The ids are the world pack's, so data and decisions join on them. Each is a type
 | `water:<name>` | `Places.WaterBody` | A sea, gulf or lake, by its de facto English name until amolvenkataraman/placewise-data#8 assigns stable ids | `water:Sea of Japan` |
 | `*` | `Places.Everywhere` | Every place a rule covers | 0001, 0002, 0044 |
 
-`area:` and `water:` ids are provisional: when #8 gives these features stable ids, the records are
-updated in place (an id change is not a change of substance).
+`area:` and `water:` ids are provisional. [`datasets/worldviews/`](../datasets/worldviews/README.md)
+(amolvenkataraman/placewise-data#8) keys the same features by stable ids: a disputed area by
+Natural Earth's `NE_ID` (`ne:1159321217`, with the `area:` name kept as `ne_name`), a water body by
+the world-water pack's id (`wikidata:Q27092`). The records may move to them in place (an id
+change is not a change of substance).
 
 ### View codes
 
