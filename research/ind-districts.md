@@ -190,3 +190,6 @@ digits; parentheses dropped), against the archived copies.
    goes into `decisions/` for approval.
 4. **`ind-sa`**: OpenStreetMap's level 5 gives 54 of the 56 at once, if D10 ships India's admin 2 in
    a share-alike pack. It does not help the attribution-only pack.
+
+Profiled per district (people, PIN areas, gazettes, Wikidata, and each option's measured accuracy)
+in [`ind-new-districts-profile.md`](ind-new-districts-profile.md).
