@@ -6,8 +6,10 @@ The OpenStreetMap database, as country extracts in the OSM PBF format: every nod
 relation inside a country's polygon, as of the extract's replication timestamp. placewise uses its
 administrative boundaries (`boundary=administrative` relations, admin_level 4 to 9) and its places
 (`place=city|town|village|hamlet|suburb|quarter|neighbourhood` nodes), with their `name` and
-`name:<lang>` tags. Registered for the OpenStreetMap study (data#10, `../osm-sa-study.md`): it is
-measured beside the attribution-only sources and is in **no pack**.
+`name:<lang>` tags. Registered for the OpenStreetMap study (data#10, `../osm-sa-study.md`), where it
+is measured beside the attribution-only sources. Since the maintainer's decision of 2026-12-16
+(`../osm-sa-study.md`, "Decision") it also feeds the **opt-in share-alike packs** (`chn-sa`, `ind-sa`,
+`rus-sa`, `dza-sa`, `world-country-sa`; placewise's `packbuild/osm/sa.py`), and no other pack.
 
 ## Where it comes from
 
@@ -83,6 +85,11 @@ measured coverage of every level (`osm_levels`).
   most prominent signposted name or the most common name in the local language(s)",
   https://wiki.openstreetmap.org/wiki/Key:name, retrieved 2026-12-15); the study counts it as a local
   name, and `name:en` as English.
+- `packbuild.osm.sa` leaves out a unit OpenStreetMap tags `claimed_by` a country other than the
+  one the engine answers de facto there. Russia's extract holds Crimea twice: Russia's municipal
+  units (`claimed_by=RU`, `disputed_by=UA`) and Ukraine's raions (`claimed_by=UA`,
+  `disputed_by=RU`, with `katotth` codes); only the Russian ones ship in `rus-sa`, and the worldview
+  tables keep them out of every view that reports Crimea in Ukraine (decision 0014).
 - In archive mode packbuild's cache must be on the archive's file system: archive.link hard-links
   the archived file into the cache and copies it where it cannot (set `$PACKBUILD_CACHE`).
 
