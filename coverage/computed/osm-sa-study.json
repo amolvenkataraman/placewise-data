@@ -5389,5 +5389,99 @@
     }
    ]
   }
+ },
+ "decision": {
+  "rule": "moderate",
+  "baseline": "attr+blocked",
+  "planned": {
+   "TW": [2, 3]
+  },
+  "added": {
+   "IN": [
+    2
+   ]
+  },
+  "decided": "2026-12-16",
+  "ship": {
+   "AL": [2, 3],
+   "CN": [
+    3
+   ],
+   "DZ": [2, 3],
+   "HK": [
+    2
+   ],
+   "IL": [2, 3],
+   "IN": [2, 3],
+   "IR": [2, 3],
+   "JO": [2, 3],
+   "MA": [
+    3
+   ],
+   "MO": [
+    2
+   ],
+   "NI": [
+    2
+   ],
+   "RU": [
+    2
+   ],
+   "XK": [
+    2
+   ]
+  },
+  "countries": 13,
+  "assets": [
+   {
+    "pack": "dza-sa",
+    "countries": [
+     "DZ"
+    ],
+    "deflate": 5053234
+   },
+   {
+    "pack": "chn-sa",
+    "countries": [
+     "CN"
+    ],
+    "deflate": 22516126
+   },
+   {
+    "pack": "ind-sa",
+    "countries": [
+     "IN"
+    ],
+    "deflate": 26227614
+   },
+   {
+    "pack": "irn-sa",
+    "countries": [
+     "IR"
+    ],
+    "deflate": 3197030
+   },
+   {
+    "pack": "rus-sa",
+    "countries": [
+     "RU"
+    ],
+    "deflate": 17888559
+   },
+   {
+    "pack": "world-sa",
+    "countries": [
+     "AL",
+     "HK",
+     "IL",
+     "JO",
+     "MA",
+     "MO",
+     "NI",
+     "XK"
+    ],
+    "deflate": 3435100
+   }
+  ]
  }
 }
