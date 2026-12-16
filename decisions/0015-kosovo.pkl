@@ -43,8 +43,8 @@ inputs {
 datasets {
   new { path = "datasets/languages/world.json"; sha256 = "ea1630269b105f1668ba3d3f170e38583a97572834121d80f64f4451b2dce736" }
   new { path = "datasets/worldviews/areas.json"; sha256 = "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf" }
-  new { path = "datasets/worldviews/subdivisions.json"; sha256 = "b7a6997d8714d412de445a6ebe4136246e1c95e8cbdee0509a34159d2a9acdde" }
-  new { path = "datasets/worldviews/units.json"; sha256 = "8cb5f506aec3287b245dba590add7d896fee24414212e5dbd895d5dd9b04bddf" }
+  new { path = "datasets/worldviews/subdivisions.json"; sha256 = "1b4739d44a25157f1d15e1fcfb3e242d8b5c0e12b654502f0a76cf2f7aab55b8" }
+  new { path = "datasets/worldviews/units.json"; sha256 = "d6ff8a84082fbc77490ab815cd0be1a884a20ff37eb431d71031d882bafc5733" }
 }
 
 // ----- index -----

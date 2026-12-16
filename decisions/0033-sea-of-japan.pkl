@@ -241,3 +241,41 @@ openQuestions {
     writes it.)
     """#
 }
+
+history {
+  new {
+    date = "2026-12-16"
+    kind = "audit"
+    change = #"""
+      Every per-view water name checked against a primary source; both fetched again and found
+      right. KO "East Sea": the Republic of Korea's Ministry of Foreign Affairs calls the sea "East
+      Sea" (its stated position is that both names be used concurrently, which the dual default
+      follows). JP "Sea of Japan": the Government of Japan calls it "the only internationally
+      established name". Nothing changed. Status unchanged (proposed).
+      """#
+    sources {
+      new {
+        text = #"""
+          Ministry of Foreign Affairs of the Republic of Korea, *East Sea*,
+          https://www.mofa.go.kr/eng/wpge/m_5435/contents.do (retrieved 2026-12-16): "Korea is of the
+          view that both "East Sea" and "Sea of Japan" should be used concurrently".
+          """#
+        urls { "https://www.mofa.go.kr/eng/wpge/m_5435/contents.do" }
+        retrieved = "2026-12-16"
+        quotes { "should be used concurrently" }
+        sha256 = "3033f7aa006fdc539f9b7cae8bb51509ee71983b7cc391ff6dc03d1b14343f27"
+      }
+      new {
+        text = #"""
+          Government of Japan, https://japan.go.jp/tomodachi/2019/spring2019/sea_of_japan.html
+          (retrieved 2026-12-16): "The name "Sea of Japan" is the only internationally established name
+          for the sea area concerned."
+          """#
+        urls { "https://japan.go.jp/tomodachi/2019/spring2019/sea_of_japan.html" }
+        retrieved = "2026-12-16"
+        quotes { "is the only internationally established name for the sea area concerned." }
+        sha256 = "20b6f7487f3c0ccb14287f7e9b27188fc30fa9fc046ceb95b679349d4df29d95"
+      }
+    }
+  }
+}

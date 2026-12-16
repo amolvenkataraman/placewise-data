@@ -104,16 +104,17 @@ sources {
     text = #"""
       Executive Order 14422 of August 27, 2026, *Honoring the American History of the Great Lakes and
       Renaming Lake Ontario as Lake America*, Federal Register vol. 91 no. 169 (September 2, 2026),
-      pp. 56543-56544, FR Doc. 2026-18020,
+      pp. 56543-56544, FR Doc. 2026-18020 (91 FR 56543),
       https://www.federalregister.gov/documents/full_text/text/2026/09/02/2026-18020.txt (retrieved
-      2026-12-15). Sec. 2(b): "to rename as "Lake America" the body of water currently named as Lake
-      Ontario, bounded on the south and east by the State of New York, and on the north, west, and
-      southwest by the Canadian province of Ontario."
+      2026-12-15, again 2026-12-16). Sec. 2(b): "to rename as "Lake America" the body of water
+      currently named as Lake Ontario, bounded on the south and east by the State of New York, and on
+      the north, west, and southwest by the Canadian province of Ontario."
       """#
     urls {
       "https://www.federalregister.gov/documents/full_text/text/2026/09/02/2026-18020.txt"
     }
-    retrieved = "2026-12-15"
+    retrieved = "2026-12-16"
+    sha256 = "8f9c6b73617ab54a1a6bdcda68c552ffd6c320083eec2e50d2ae9fab516012f7"
     quotes {
       "to rename as "
       " the body of water currently named as Lake Ontario, bounded on the south and east by the State of New York, and on the north, west, and southwest by the Canadian province of Ontario."
@@ -121,17 +122,40 @@ sources {
   }
   new {
     text = #"""
-      Secretary's Order 3453 (August 27, 2026),
+      US Department of the Interior, Secretary's Order 3453, *Lake America* (signed August 27, 2026),
       https://www.doi.gov/sites/default/files/document_secretarys_orders/so-3453-lake-america-2026-08-27-signed-508.pdf
-      (found by search, not fetched; it cites the order as "EO 14420", a numbering slip: the Federal
-      Register, whitehouse.gov and GovInfo give 14422).
+      (retrieved 2026-12-16): directs the BGN "to immediately rename the body of water known as Lake
+      Ontario to Lake America and to update the Geographic Names Information System", implementing
+      EO 14422; Sec. 5: "This Order renames "Lake Ontario" to "Lake America.""
       """#
     urls {
       "https://www.doi.gov/sites/default/files/document_secretarys_orders/so-3453-lake-america-2026-08-27-signed-508.pdf"
     }
+    retrieved = "2026-12-16"
     quotes {
-      "EO 14420"
+      "to immediately rename the body of water known as Lake Ontario to Lake America and to update the Geographic Names Information System"
+      "This Order renames "
     }
+    sha256 = "e14d8b4de28faf14e4025475422cb9dd349f685aa5a7f75279c83a86791bbaf5"
+  }
+  new {
+    text = #"""
+      National Geospatial-Intelligence Agency, release No. 2026-03 of August 28, 2026, *NGA updates
+      Lake Ontario to Lake America in official Geographic Names Server*,
+      https://www.nga.mil/assets/files/26-03_Lake_America.pdf (retrieved 2026-12-16): NGA "implemented
+      the presidentially-directed name change from Lake Ontario to Lake America in the U.S. Geographic
+      Names Server"; the change "accompanies the Department of Interior's update to the Geographic
+      Names Information System".
+      """#
+    urls {
+      "https://www.nga.mil/assets/files/26-03_Lake_America.pdf"
+    }
+    retrieved = "2026-12-16"
+    quotes {
+      "implemented the presidentially-directed name change from Lake Ontario to Lake America in the U.S. Geographic Names Server"
+      "accompanies the Department of Interior’s update to the Geographic Names Information System"
+    }
+    sha256 = "9901af886be902e68f2440eb053d62761bcbd6745fa5a5370c4e7a3a6d399bae"
   }
   new {
     text = #"""
@@ -206,4 +230,60 @@ perViewNote = "Views not listed answer as `de_facto`. Both names are aliases eve
 
 openQuestions {
   "None. (Settled at G1: the entry is wanted; the maintainer's answers name Lake America.)"
+}
+
+history {
+  new {
+    date = "2026-12-16"
+    kind = "correction"
+    change = #"""
+      Re-verified against the primary sources, because the name was thought not to exist (only the
+      Gulf of Mexico was renamed by the order of January 2025). Found: the order of January 20, 2025
+      (EO 14172, 90 FR 8629) renames the Gulf of Mexico and Mount McKinley and does not mention Lake
+      Ontario; Lake Ontario was renamed by a later order, EO 14422 of August 27, 2026 (91 FR 56543,
+      fetched, text quoted above), implemented by Interior's Secretary's Order 3453 the same day and
+      by NGA's Geographic Names Server on August 28. "Lake America" under the US view stays: the
+      primary sources support it. Corrected: this record said Secretary's Order 3453 cites the order
+      as "EO 14420"; the signed order, now fetched, cites "EO 14422" throughout. GNIS itself could
+      not be queried (its search is a login-gated application); the Interior order directs the GNIS
+      change and NGA's release says it was made. No BGN decision list entry was found separately.
+      Status unchanged (proposed).
+      """#
+    sources {
+      new {
+        text = #"""
+          Executive Order 14172 of January 20, 2025, *Restoring Names That Honor American Greatness*,
+          90 FR 8629, FR Doc. 2025-02096,
+          https://www.federalregister.gov/documents/full_text/text/2025/01/31/2025-02096.txt
+          (retrieved 2026-12-16): Sec. 4 renames the Gulf of Mexico; the text has no "Ontario".
+          """#
+        urls { "https://www.federalregister.gov/documents/full_text/text/2025/01/31/2025-02096.txt" }
+        retrieved = "2026-12-16"
+        quotes {}
+        sha256 = "7d111a6be9aaba9a5c3385ccd348f9769c53394324ad52c85c57b880aa848462"
+      }
+      new {
+        text = #"""
+          Executive Order 14422 (above), Federal Register API,
+          https://www.federalregister.gov/api/v1/documents/2026-18020.json (retrieved 2026-12-16):
+          `"executive_order_number":"14422"`, `"signing_date":"2026-08-27"`, `"citation":"91 FR 56543"`.
+          """#
+        urls { "https://www.federalregister.gov/api/v1/documents/2026-18020.json" }
+        retrieved = "2026-12-16"
+        quotes { "14422" "2026-08-27" "91 FR 56543" }
+      }
+      new {
+        text = #"""
+          Secretary's Order 3453 (above), retrieved 2026-12-16: "This Order implements President
+          Trump's direction in Executive Order (EO) 14422".
+          """#
+        urls {
+          "https://www.doi.gov/sites/default/files/document_secretarys_orders/so-3453-lake-america-2026-08-27-signed-508.pdf"
+        }
+        retrieved = "2026-12-16"
+        quotes { "Executive Order (EO) 14422" }
+        sha256 = "e14d8b4de28faf14e4025475422cb9dd349f685aa5a7f75279c83a86791bbaf5"
+      }
+    }
+  }
 }

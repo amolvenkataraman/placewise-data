@@ -39,12 +39,18 @@ inputs {
     file = "common/cldr-common-49.zip"
     sha256 = "78403d8d6fb1fed6e208bf9001bf5be00bb5abfd9f8110dae062bf49309d6a89"
   }
+  new {
+    source = "nlsc-taiwan-boundaries"
+    download = "county"
+    file = "county/直轄市、縣(市)界線1140318.zip"
+    sha256 = "9ff4d337e03a711d7e17caaf4d0c46a0fe2c6bd3660b321a2e35123030d8491c"
+  }
 }
 datasets {
   new { path = "datasets/worldviews/areas.json"; sha256 = "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf" }
   new { path = "datasets/worldviews/maritime.json"; sha256 = "77f66200d9bbf49a2d71a3069f91a05227fd9b415edfcbad944719ee848067c3" }
-  new { path = "datasets/worldviews/subdivisions.json"; sha256 = "b7a6997d8714d412de445a6ebe4136246e1c95e8cbdee0509a34159d2a9acdde" }
-  new { path = "datasets/worldviews/units.json"; sha256 = "8cb5f506aec3287b245dba590add7d896fee24414212e5dbd895d5dd9b04bddf" }
+  new { path = "datasets/worldviews/subdivisions.json"; sha256 = "1b4739d44a25157f1d15e1fcfb3e242d8b5c0e12b654502f0a76cf2f7aab55b8" }
+  new { path = "datasets/worldviews/units.json"; sha256 = "d6ff8a84082fbc77490ab815cd0be1a884a20ff37eb431d71031d882bafc5733" }
 }
 
 // ----- index -----
@@ -84,13 +90,17 @@ places {
 
 placesNote = #"""
   - `iso:TW` (Natural Earth `TWN`, which is also a disputed area, `area:Taiwan`), admin-1
-    `iso:TW-KIN` Kinmen County and `iso:TW-LIE` Lienchiang County (Matsu), and `iso:CN-FJ` Fujian.
+    `iso:TW-KIN` Kinmen County and `iso:TW-LIE` Lienchiang County (Matsu; drawn from NLSC's county
+    `09007`, Natural Earth has none), and `iso:CN-FJ` Fujian.
     Quick-link: China, SARs, Taiwan and seas (Taiwan, Kinmen and Matsu).
   """#
 
 currentBehaviour = #"""
   - De facto (2026.11 packs): Taipei answers **Taiwan** / Taipei City, Kinmen answers Taiwan /
-    Kinmen; `disputed` set ("Taiwan").
+    Kinmen; `disputed` set ("Taiwan"). Matsu answers **China** / Fujian, unflagged: Natural Earth
+    draws no Matsu land, so the point is at sea off the Fujian coast. From data 2026.12 the world
+    pack draws Matsu as the admin-1 `iso:TW-LIE` Lienchiang (and Wuqiu in Kinmen) from NLSC's county
+    file through the `twn` pack, and Matsu answers as Kinmen does.
   - `CN` (and RU, NP, PK, EG, MA, ID, BD, which Natural Earth gives `CHN`): China, with the Taiwanese
     admin-1 under it (China / Taipei City, China / Kinmen).
   - Country name: Natural Earth `NAME_EN` "Taiwan", unchanged by the ISO short-name step (placewise's
@@ -170,8 +180,11 @@ sources {
     text = #"""
       Natural Earth 1:10m countries and disputed areas, archived (SHA-256 in 0001): `TWN` `NAME_EN`
       "Taiwan", `ISO_A2` "CN-TW", `ISO_A2_EH` "TW", `TYPE` "Sovereign country"; disputed area "Taiwan",
-      `NOTE_BRK` "Self admin.; Claimed by China", `CHN` in RU CN NP PK EG MA ID BD. Kinmen and Matsu
-      are part of the `TWN` polygon; Natural Earth has no separate area for them.
+      `NOTE_BRK` "Self admin.; Claimed by China", `CHN` in RU CN NP PK EG MA ID BD. Kinmen (Greater
+      and Lesser Kinmen; not Wuqiu) is part of the `TWN` polygon and is its admin-1 `TW-KIN`. Natural
+      Earth draws no Matsu (Lienchiang) land at all: no admin-1 `TW-LIE`, and none of NLSC's
+      Lienchiang County falls in its `TWN` or `CHN` polygon (corrected 2026-12-16, see History).
+      Natural Earth has no separate disputed area for either.
       """#
     urls {}
     quotes {
@@ -322,4 +335,44 @@ openQuestions {
     Should the views other than CN that give `CHN` (RU, NP, PK, EG, MA, ID, BD) also answer CN's
     admin-1, or none? Proposed: the same as CN, since they adopt the PRC's position.
     """#
+}
+
+history {
+  new {
+    date = "2026-12-16"
+    kind = "correction"
+    change = #"""
+      The Natural Earth source note said Kinmen and Matsu are part of the `TWN` polygon. Matsu is
+      not: Natural Earth 1:10m draws no Lienchiang land (no admin-1 `TW-LIE`; NLSC's Lienchiang
+      County, 183 parts, overlaps 0% of Natural Earth's `TWN` and `CHN` polygons), so Matsu answered
+      China / Fujian, unflagged. Kinmen is (79% of NLSC's Kinmen County by area; Wuqiu and islets
+      are missing). The note and current behaviour are corrected; the decided answers are not
+      changed. The dataset now lists `iso:TW-LIE` with Kinmen's per-view answers (Fujian, the county
+      demoted to admin-2), and the world pack draws it from NLSC's county file (the `twn` pack), so
+      the record now depends on that input. Status unchanged (proposed).
+      """#
+    sources {
+      new {
+        text = #"""
+          Natural Earth 1:10m admin-0 countries and admin-1 states and provinces (the record's inputs,
+          archived): no admin-1 row with `iso_3166_2` "TW-LIE"; `TW-KIN` Kinmen's box 118.28-118.47 E,
+          24.39-24.53 N.
+          """#
+        urls {}
+        quotes { "TW-KIN" }
+        sha256 = "efc59726337323058f9446210adc96673179cd344e053666ee3d28cb58ba2b05"
+      }
+      new {
+        text = #"""
+          NLSC (MOI), county boundaries 1140318, `COUNTY_MOI_1140318.shp` (the record's input, archived):
+          `COUNTYCODE` "09007", `COUNTYNAME` "連江縣", `COUNTYENG` "Lienchiang County", 119.91-120.51 E,
+          25.94-26.39 N; `09020` "Kinmen County", 118.14-119.48 E, 24.16-25.00 N. Intersected with the
+          Natural Earth polygons above (shapely, 2026-12-16).
+          """#
+        urls {}
+        quotes { "09007" "連江縣" "Lienchiang County" "Kinmen County" }
+        sha256 = "9ff4d337e03a711d7e17caaf4d0c46a0fe2c6bd3660b321a2e35123030d8491c"
+      }
+    }
+  }
 }

@@ -1484,7 +1484,7 @@
     {"iata": "UIO", "airport": "Mariscal Sucre International Airport", "city": "Quito", "country": "EC", "geonames": 3652462, "basis": "geonames"},
     {"iata": "UKB", "airport": "Kobe Airport", "city": "Kobe", "country": "JP", "geonames": 1859171, "basis": "nearby"},
     {"iata": "UKE", "airport": "Utkela Airport", "city": "Bhawānipatna", "country": "IN", "geonames": 1276023, "basis": "nearby"},
-    {"iata": "UKK", "airport": "Oskemen International Airport", "city": "Ust-Kamenogorsk", "country": "KZ", "geonames": 1520316, "basis": "geonames"},
+    {"iata": "UKK", "airport": "Oskemen International Airport", "city": "Öskemen", "country": "KZ", "geonames": 1520316, "basis": "geonames"},
     {"iata": "ULH", "airport": "Al-Ula International Airport", "city": "Al-`Ula", "country": "SA", "geonames": 108841, "basis": "geonames"},
     {"iata": "ULN", "airport": "Buyant-Ukhaa International Airport", "city": "Ulan Bator", "country": "MN", "geonames": 2028462, "basis": "geonames"},
     {"iata": "UME", "airport": "Umeå Airport", "city": "Umeå", "country": "SE", "geonames": 602150, "basis": "geonames"},
