@@ -1,0 +1,356 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0049"
+title = "The other Natural Earth disputed areas (no entry of their own)"
+heading = "The Natural Earth disputed areas no other entry covers, and Natural Earth's indeterminate codes"
+status = "proposed"
+proposed = "2026-12-15"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn { "0001" "0002" "0003" "0043" }
+inputs {
+  new {
+    source = "naturalearth"
+    download = "disputed_areas"
+    file = "disputed_areas/ne_10m_admin_0_disputed_areas.zip"
+    sha256 = "a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438"
+  }
+  new {
+    source = "naturalearth"
+    download = "countries"
+    file = "countries/ne_10m_admin_0_countries.zip"
+    sha256 = "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6"
+  }
+}
+datasets {
+  new { path = "datasets/names/overrides.json"; sha256 = "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02" }
+  new { path = "datasets/worldviews/areas.json"; sha256 = "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf" }
+  new { path = "datasets/worldviews/maritime.json"; sha256 = "77f66200d9bbf49a2d71a3069f91a05227fd9b415edfcbad944719ee848067c3" }
+  new { path = "datasets/worldviews/units.json"; sha256 = "8cb5f506aec3287b245dba590add7d896fee24414212e5dbd895d5dd9b04bddf" }
+}
+
+// ----- index -----
+
+group = "Rules"
+summary {
+  title = "The other disputed areas"
+  defaultAnswer = "Natural Earth's answers, flagged (0003); indeterminate codes fall back to de facto; pseudo-units answered by who holds the ground (Guantánamo: United States; Bajo Nuevo, Serranilla: Colombia; Brazilian Island: Brazil; Baikonur: Kazakhstan; Southern Patagonian Ice Field: no country)"
+  differences = "MA: Ceuta, Melilla and the plazas Morocco; PT: Olivenza Portugal; SA: Tiran and Sanafir Saudi Arabia; 16 views: Abu Musa UAE; CN, RU: Guantánamo Cuba; US: Bajo Nuevo, Serranilla United States; AR: Southern Patagonian Ice Field Argentina"
+  questions = "Natural Earth is out of date on Hans Island (split 2022), Artsakh (dissolved 2023-24), the Chagos (2025 treaty) and Tiran and Sanafir; flag leases and overlays?"
+}
+closerLook {
+  order = 9
+  title = "The other disputed areas"
+  why = "46 areas no entry covered: Natural Earth's data is stale on Hans Island, Artsakh, the Chagos and Tiran and Sanafir; Southern Patagonian Ice Field answers **no country** on land"
+}
+
+// ----- where the Sandbox looks -----
+
+focus { lat = 19.9; lon = -75.15; zoom = 3 }
+points {
+  new { name = "Guantánamo Bay Naval Base"; lat = 19.9; lon = -75.15 }
+  new { name = "Brazilian Island"; lat = -30.187; lon = -57.613 }
+  new { name = "Southern Patagonian Ice Field"; lat = -49.3; lon = -73.2 }
+  new { name = "Bajo Nuevo Bank"; lat = 15.87; lon = -78.64 }
+  new { name = "Serranilla Bank"; lat = 15.83; lon = -79.85 }
+  new { name = "Baikonur"; lat = 45.62; lon = 63.31 }
+  new { name = "Nagorno-Karabakh (Stepanakert)"; lat = 39.82; lon = 46.75 }
+  new { name = "Hans Island"; lat = 80.827; lon = -66.459 }
+  new { name = "Diego Garcia"; lat = -7.31; lon = 72.41 }
+  new { name = "Tiran Island"; lat = 27.94; lon = 34.56 }
+  new { name = "Ceuta"; lat = 35.889; lon = -5.32 }
+  new { name = "Abu Musa"; lat = 25.87; lon = 55.03 }
+}
+
+// ----- the question -----
+
+question = #"""
+  Natural Earth draws 99 disputed areas; the other entries cover 53 of them. What do the remaining
+  46 answer by default and per view, what does a Natural Earth view code that names no country
+  (`B16`, `UUU`, `-99` ...) answer, and how are the six disputed pseudo-units without an entry
+  answered?
+  """#
+
+places {
+  new Places.Everywhere {}
+  new Places.NaturalEarthUnit { adm0a3 = "USG"; name = "Guantanamo Bay Naval Base" }
+  new Places.NaturalEarthUnit { adm0a3 = "BRI"; name = "Brazilian Island" }
+  new Places.NaturalEarthUnit { adm0a3 = "KAB"; name = "Baikonur" }
+  new Places.NaturalEarthUnit { adm0a3 = "SPI"; name = "Southern Patagonian Ice Field" }
+  new Places.NaturalEarthUnit { adm0a3 = "BJN"; name = "Bajo Nuevo Bank" }
+  new Places.NaturalEarthUnit { adm0a3 = "SER"; name = "Serranilla Bank" }
+  new Places.DisputedArea { name = "Artsakh" }
+  new Places.DisputedArea { name = "Hans Island" }
+  new Places.DisputedArea { name = "Br. Indian Ocean Ter." }
+  new Places.DisputedArea { name = "Diego Garcia NSF" }
+  new Places.DisputedArea { name = "Tiran and Sanafir Is." }
+  new Places.DisputedArea { name = "Ceuta" }
+  new Places.DisputedArea { name = "Melilla" }
+  new Places.DisputedArea { name = "Olivenza" }
+  new Places.DisputedArea { name = "Abu Musa I." }
+}
+
+placesNote = #"""
+  - `*`: every area of `datasets/worldviews/areas.json` whose `decision` is 0049, 46 in all: the
+    Spanish towns and islands Morocco claims (Ceuta, Melilla, the Peñón de Vélez de la Gomera, the
+    Peñón de Alhucemas, the Chafarinas, Perejil), Olivenza, Gibraltar, Guantánamo, Brazilian Island,
+    the Corner of Artigas, Baikonur, the Southern Patagonian Ice Field, Bajo Nuevo and Serranilla,
+    Artsakh, Hans Island, the British Indian Ocean Territory and Diego Garcia, the French Scattered
+    Islands, Mayotte, Tiran and Sanafir, Abu Musa, the Korean DMZ and Northern Limit Line islands,
+    and the small border and island disputes Natural Earth draws (Dragonja, Vukovar and Šarengrad
+    islands, Lawa and Courantyne headwaters, Belize, Sapodilla Cayes, Rockall, Swains, Navassa,
+    Wake, Bird Island, Mbane, Matthew and Hunter, Doumeira, North Borneo).
+  - The six pseudo-units of the countries layer with a disputed area and no entry: `ne:USG`,
+    `ne:BRI`, `ne:KAB`, `ne:SPI`, `ne:BJN`, `ne:SER` (`datasets/worldviews/units.json`).
+  - Quick-links: none of their own (Americas and oddities for Guantánamo and the banks).
+  """#
+
+currentBehaviour = #"""
+  - Each area answers Natural Earth's `ADM0_A3_XX` for the view, and `disputed` is set (except where
+    India holds the area, `UNFLAGGED_HOLDERS`, retired by 0003).
+  - A view code Natural Earth uses for "indeterminate" (`B13`, `B16`, `B17`, `B21`, `B38`, `B45`,
+    `B74`, `B88`, `B92`, `UUU`, `KOD`, `PFA`, `C02`, `C03`, `DEN`, `-99`) is no unit of the countries
+    layer, so the engine skips the view and answers de facto (`docs/worldviews.md`).
+  - Pseudo-units answer as themselves: country "Guantanamo Bay Naval Base", "Brazilian Island",
+    "Baikonur", "Southern Patagonian Ice Field", "Bajo Nuevo Bank", "Serranilla Bank".
+  """#
+
+options {
+  new {
+    number = "1"
+    title = "Natural Earth's answers, indeterminate codes falling back to de facto, pseudo-units answered by who holds the ground"
+    colon = false
+    text = "(proposed): what the engine does today for the views, with 0043's rule for the units."
+  }
+  new {
+    number = "2"
+    title = "As option 1, but no country for every pseudo-unit"
+    text = "honest where the claims cannot be ordered, but wrong where one state plainly holds the ground (Guantánamo, Baikonur)."
+  }
+  new {
+    number = "3"
+    title = "Correct Natural Earth where it is out of date"
+    text = #"""
+      split Hans Island, drop Artsakh, move the Chagos and Tiran and Sanafir. Needs geometry
+      and sources not in the lockfile; proposed as open questions instead.
+      """#
+  }
+}
+
+sources {
+  new {
+    text = #"""
+      Natural Earth 1:10m disputed areas and countries, archived (SHA-256 in the inputs): per area
+      `TYPE`, `NOTE_BRK` and the 31 `ADM0_A3_XX` columns, as `datasets/worldviews/areas.json` records
+      them (`ne_type`, `ne_note`); e.g. Guantanamo "Leased to U.S.A. by Cuba; Claimed by Cuba", `CUB`
+      under CN and RU; Bajo Nuevo "Claimed by Colombia, Jamaica, Nicaragua and the United States",
+      `COL` in 30 views, `USA` under US; Southern Patagonian Ice Field "Claimed by Chile and
+      Argentina; under survey", `ARG` under AR and `-99` elsewhere.
+      """#
+    urls {}
+    quotes {
+      "Leased to U.S.A. by Cuba; Claimed by Cuba"
+      "Claimed by Colombia, Jamaica, Nicaragua and the United States"
+      "Claimed by Chile and Argentina; under survey"
+    }
+  }
+  new {
+    text = #"""
+      International Court of Justice, *Territorial and Maritime Dispute (Nicaragua v. Colombia)*,
+      judgment of 19 November 2012, case page https://www.icj-cij.org/case/124 (retrieved
+      2026-12-15): "The Court concluded that Colombia, and not Nicaragua, had sovereignty over the
+      islands at Alburquerque, Bajo Nuevo", East-Southeast Cays, Quitasueño, Roncador, Serrana and
+      Serranilla.
+      """#
+    urls { "https://www.icj-cij.org/case/124" }
+    retrieved = "2026-12-15"
+    quotes { "The Court concluded that Colombia, and not Nicaragua, had sovereignty over the islands at Alburquerque, Bajo Nuevo" }
+  }
+  new {
+    text = #"""
+      Global Affairs Canada, *Canada and the Kingdom of Denmark, together with Greenland, reach
+      historic agreement on long-standing boundary disputes* (14 June 2022),
+      https://www.canada.ca/en/global-affairs/news/2022/06/canada-and-the-kingdom-of-denmark-together-with-greenland-reach-historic-agreement-on-long-standing-boundary-disputes.html
+      (retrieved 2026-12-15): the agreement divides Tartupaluk / Hans Island by a land boundary.
+      """#
+    urls { "https://www.canada.ca/en/global-affairs/news/2022/06/canada-and-the-kingdom-of-denmark-together-with-greenland-reach-historic-agreement-on-long-standing-boundary-disputes.html" }
+    retrieved = "2026-12-15"
+    quotes {}
+  }
+  new {
+    text = #"""
+      UK Government, *UK/Mauritius: Agreement concerning the Chagos Archipelago including Diego
+      Garcia* (CS Mauritius No.1/2025, signed 22 May 2025),
+      https://www.gov.uk/government/publications/ukmauritius-agreement-concerning-the-chagos-archipelago-including-diego-garcia-cs-mauritius-no12025
+      (retrieved 2026-12-15). No source found shows it in force; reports of April 2026 say the
+      ratification bill had run out of time in the House of Lords.
+      """#
+    urls { "https://www.gov.uk/government/publications/ukmauritius-agreement-concerning-the-chagos-archipelago-including-diego-garcia-cs-mauritius-no12025" }
+    retrieved = "2026-12-15"
+    quotes {}
+  }
+}
+
+rule = #"""
+  1. An area no other entry covers answers Natural Earth: de facto its `ADM0_A3`, and under each
+     view its `ADM0_A3_XX`, flagged as [0003](0003-disputed-flag.pkl) says, with no admin-1 under a
+     view that gives another country ([0002](0002-views-and-admin1-under-a-view.pkl)).
+  2. A Natural Earth view code that is no unit of the countries layer (its "indeterminate" codes)
+     or that is the row's own code answers as de facto: Natural Earth gives no answer for the view.
+  3. A pseudo-unit of the countries layer (a Natural Earth unit for a disputed place, not a state)
+     answers the state that holds the ground under
+     [0043](0043-default-assignment-of-disputed-areas.pkl); no country where nobody holds it or the
+     claims cannot be ordered; its views as Natural Earth gives them.
+  4. Where Natural Earth is out of date, the area keeps its answer until a licensed source draws the
+     change; the entry says so in `notes`, and the open questions below list them.
+  5. Areas take English names by [0001](0001-default-english-labels.pkl) rule 4: Natural Earth's
+     abbreviations written out, and a self-proclaimed state's name replaced by the geographic one
+     ("Artsakh" → "Nagorno-Karabakh").
+  """#
+
+rationale = #"""
+  Natural Earth's per-view columns are the only licensed, systematic record of the 31 governments'
+  positions; where a column says nothing usable the honest answer is the de facto one, which is
+  what the engine already does. The pseudo-units are drawn as countries only because Natural Earth
+  needs a code for the polygon; answering "Bajo Nuevo Bank" as a country is wrong under every view.
+  0043's rule decides them: the United States has held Guantánamo since 1903 under a lease whose
+  validity Cuba contests (stable control); Kazakhstan's sovereignty over Baikonur is not in dispute
+  at all, only leased to Russia; Brazil administers Brazilian Island; the ICJ found Bajo Nuevo and
+  Serranilla Colombian in 2012, which every Natural Earth view but the US one follows. The
+  Southern Patagonian Ice Field's boundary section is undemarcated under the 1998 agreement, so no
+  state holds a line there and no country is answered, as for the Spratlys.
+  """#
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = "Natural Earth's holder, flagged; Guantánamo: United States; Bajo Nuevo, Serranilla: Colombia; Southern Patagonian Ice Field: no country"
+  }
+  ["MA"] {
+    label = "Ceuta, Melilla, the plazas: Morocco (no admin-1)"
+    country = "Morocco"
+    admin1 = "none"
+    disputed = "set"
+  }
+  ["CN"] {
+    label = "Guantánamo: Cuba (no admin-1)"
+    country = "Cuba"
+    admin1 = "none"
+    disputed = "set"
+  }
+  ["US"] {
+    label = "Bajo Nuevo Bank, Serranilla Bank: United States"
+    country = "United States"
+    admin1 = "none"
+    disputed = "set"
+  }
+  ["AR"] {
+    label = "Southern Patagonian Ice Field: Argentina (no admin-1)"
+    country = "Argentina"
+    admin1 = "none"
+    disputed = "set"
+  }
+}
+
+perView {
+  new {
+    rows {
+      new {
+        view = "`de_facto`"
+        views { "de_facto" }
+        country = "Natural Earth's `ADM0_A3`; the pseudo-units as rule 3"
+        admin1 = "as the polygon"
+        name = "0001 rule 4"
+        disputed = "set"
+      }
+      new {
+        view = "`MA`"
+        views { "MA" }
+        country = "Morocco: Ceuta, Melilla, Vélez, Alhucemas, Chafarinas, Perejil"
+        admin1 = "none"
+        name = "as `de_facto`"
+        disputed = "set"
+      }
+      new {
+        view = "`PT`"
+        views { "PT" }
+        country = "Portugal: Olivenza"
+        admin1 = "none"
+        name = "as `de_facto`"
+        disputed = "set"
+      }
+      new {
+        view = "`SA`"
+        views { "SA" }
+        country = "Saudi Arabia: Tiran and Sanafir"
+        admin1 = "none"
+        name = "as `de_facto`"
+        disputed = "set"
+      }
+      new {
+        view = "`CN`, `RU`"
+        views { "CN" "RU" }
+        country = "Cuba: Guantánamo"
+        admin1 = "none"
+        name = "as `de_facto`"
+        disputed = "set"
+      }
+      new {
+        view = "`US`"
+        views { "US" }
+        country = "United States: Bajo Nuevo, Serranilla; United Arab Emirates: Abu Musa"
+        admin1 = "none"
+        name = "as `de_facto`"
+        disputed = "set"
+      }
+      new {
+        view = "`AR`"
+        views { "AR" }
+        country = "Argentina: Southern Patagonian Ice Field"
+        admin1 = "none"
+        name = "as `de_facto`"
+        disputed = "set"
+      }
+    }
+  }
+}
+perViewNote = #"""
+  Abu Musa answers the United Arab Emirates under 16 views (BD GR ID IL IT JP KO MA NL PL PS PT SE
+  TR US VN). Every view of every area is in `datasets/worldviews/areas.json`.
+  """#
+
+openQuestions {
+  #"""
+    Hans Island: divided between Canada and Greenland since the 2022 agreement, Natural Earth draws
+    all of it as Greenland's, disputed. Keep it (flagged) until a source draws the line, or stop
+    flagging it now?
+    """#
+  #"""
+    Artsakh / Nagorno-Karabakh: the self-proclaimed republic dissolved after Azerbaijan took
+    control in 2023. Keep the area flagged (Natural Earth still draws it), or stop flagging it?
+    """#
+  #"""
+    The Chagos (British Indian Ocean Territory, Diego Garcia): the UK-Mauritius treaty of 22 May
+    2025 is not in force. Keep the British Indian Ocean Territory as holder until it is (proposed)?
+    """#
+  #"""
+    Tiran and Sanafir: Egypt approved their transfer to Saudi Arabia in 2017; Natural Earth still
+    draws them as Egyptian. Keep Egypt until the handover is documented (proposed)?
+    """#
+  #"""
+    Leases and overlays (Baikonur, Guantánamo, Diego Garcia, the Korean DMZ and Northern Limit Line
+    islands, the UNDOF zone) are flagged because 0003 flags every Natural Earth area. Should rows
+    with no sovereignty claim (Baikonur, the DMZ) be exempt?
+    """#
+  #"""
+    The Southern Patagonian Ice Field answers no country on land (as the Spratlys and Bir Tawil).
+    Acceptable, or answer the side of the 1998 line each point lies on (needs a source)?
+    """#
+}

@@ -1,0 +1,569 @@
+{
+  "_comment": "Default English labels: Unicode CLDR en (with \" & \" -> \" and \" and \"St. \" -> \"Saint \", decision 0001 rule 1), Natural Earth's names for features CLDR has no code for, and these overrides, each with the rule of 0001 it applies, its rationale and its decision. `excluded_aliases` are names never shown or searched (0054). A curated dataset (CC BY 4.0). Format: datasets/worldviews/README.md and schema.json.",
+  "schema": 1,
+  "cldr": "49",
+  "sources": {
+    "cldr": {
+      "title": "Unicode CLDR 49 common data: main/en.xml and main/he.xml territory names (with alt=\"short\" and alt=\"variant\"), subdivisions/en.xml",
+      "url": "https://unicode.org/Public/cldr/49/",
+      "archived": "cldr/2026-12-15/common/cldr-common-49.zip",
+      "sha256": "78403d8d6fb1fed6e208bf9001bf5be00bb5abfd9f8110dae062bf49309d6a89",
+      "licence": "Unicode-3.0"
+    },
+    "naturalearth-countries": {
+      "title": "Natural Earth 1:10m Admin 0 countries (ne_10m_admin_0_countries): ADM0_A3, NAME_EN and the ADM0_A3_XX columns; the world pack's `countries` layer",
+      "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/",
+      "archived": "naturalearth/2026-12-15/countries/ne_10m_admin_0_countries.zip",
+      "sha256": "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6",
+      "licence": "LicenseRef-public-domain"
+    },
+    "naturalearth-admin1": {
+      "title": "Natural Earth 1:10m Admin 1 states and provinces; the world pack's `admin1` layer",
+      "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/",
+      "archived": "naturalearth/2026-12-15/admin1/ne_10m_admin_1_states_provinces.zip",
+      "sha256": "efc59726337323058f9446210adc96673179cd344e053666ee3d28cb58ba2b05",
+      "licence": "LicenseRef-public-domain"
+    },
+    "naturalearth-disputed": {
+      "title": "Natural Earth 1:10m Admin 0 breakaway and disputed areas (ne_10m_admin_0_disputed_areas): NE_ID, BRK_NAME, TYPE, NOTE_BRK, ADM0_A3 and the 31 ADM0_A3_XX point-of-view columns; the world pack's `worldviews` layer",
+      "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-breakaway-disputed-areas/",
+      "archived": "naturalearth/2026-12-15/disputed_areas/ne_10m_admin_0_disputed_areas.zip",
+      "sha256": "a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438",
+      "licence": "LicenseRef-public-domain"
+    },
+    "naturalearth-marine": {
+      "title": "Natural Earth 1:10m marine polygons (ne_10m_geography_marine_polys), with their Wikidata ids; the world-water pack's `marine` layer",
+      "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/",
+      "archived": "naturalearth-physical/2026-12-15/marine/ne_10m_geography_marine_polys.zip",
+      "sha256": "a2d3395904c41e718e02c3ec5bc988712164c524c236fad32d95d282ca303b2a",
+      "licence": "LicenseRef-public-domain"
+    },
+    "wikidata": {
+      "title": "Wikidata labels and aliases, as the names prototype read them (coverage/names/2026.11.1.json, `characterising`)",
+      "url": "https://github.com/amolvenkataraman/placewise-data/blob/main/research/names-coverage.md",
+      "licence": "CC0-1.0"
+    },
+    "geonames": {
+      "title": "GeoNames alternate names, as the names prototype read them (coverage/names/2026.11.1.json, `characterising`)",
+      "url": "https://github.com/amolvenkataraman/placewise-data/blob/main/research/names-coverage.md",
+      "licence": "CC-BY-4.0"
+    }
+  },
+  "overrides": [
+    {
+      "id": "iso:HK",
+      "lang": "en",
+      "name": "Hong Kong",
+      "replaces": "Hong Kong SAR China",
+      "source": "cldr",
+      "rule": "2a",
+      "decision": "0005",
+      "rationale": "CLDR's default carries the status descriptor \"SAR China\"; CLDR's own `HK-alt-short` is the name."
+    },
+    {
+      "id": "iso:MO",
+      "lang": "en",
+      "name": "Macao",
+      "replaces": "Macao SAR China",
+      "source": "cldr",
+      "rule": "2a",
+      "decision": "0006",
+      "rationale": "CLDR's default carries the status descriptor \"SAR China\"; CLDR's own `MO-alt-short` is the name."
+    },
+    {
+      "id": "iso:PS",
+      "lang": "en",
+      "name": "Palestine",
+      "replaces": "Palestinian Territories",
+      "source": "cldr",
+      "rule": "2a",
+      "decision": "0020",
+      "rationale": "CLDR's default is a status description; CLDR's own `PS-alt-short` is the name every other source uses."
+    },
+    {
+      "id": "iso:PS",
+      "lang": "he",
+      "name": "פלסטין",
+      "replaces": "השטחים הפלסטיניים",
+      "source": "cldr",
+      "rule": "2a",
+      "decision": "0053",
+      "rationale": "As in English: CLDR he's default is the status description (\"the Palestinian territories\"), its `PS-alt-short` the name; Wikidata's and Natural Earth's he name \"ארץ ישראל\" (the Land of Israel) names another, larger feature and is never used (research/names-coverage.md)."
+    },
+    {
+      "id": "iso:MM",
+      "lang": "en",
+      "name": "Myanmar",
+      "replaces": "Myanmar (Burma)",
+      "source": "cldr",
+      "rule": "2a",
+      "decision": "0041",
+      "rationale": "CLDR's default carries a disambiguator in parentheses; CLDR's own `MM-alt-short` is the name; \"Burma\" stays an alias."
+    },
+    {
+      "id": "iso:CD",
+      "lang": "en",
+      "name": "Democratic Republic of the Congo",
+      "replaces": "Congo - Kinshasa",
+      "source": "cldr",
+      "rule": "2a",
+      "decision": "0001",
+      "rationale": "CLDR's default names the country by its capital to tell the two Congos apart (a picker's disambiguator, not a name); the short form of the state's own name is kept, as placewise shows it today. CLDR's \"Congo (DRC)\" is the alternative (0001's open question)."
+    },
+    {
+      "id": "iso:CG",
+      "lang": "en",
+      "name": "Republic of the Congo",
+      "replaces": "Congo - Brazzaville",
+      "source": "cldr",
+      "rule": "2a",
+      "decision": "0001",
+      "rationale": "As the Democratic Republic of the Congo: the capital is a disambiguator; CLDR's variant is \"Congo (Republic)\"."
+    },
+    {
+      "id": "iso:MO-M",
+      "lang": "en",
+      "name": "Macao",
+      "replaces": "Macau",
+      "source": "naturalearth-admin1",
+      "rule": "2c",
+      "decision": "0006",
+      "rationale": "Natural Earth's single admin-1 of Macao spells it \"Macau\"; the label follows the country's CLDR name."
+    },
+    {
+      "id": "iso:NP-P7",
+      "lang": "en",
+      "name": "Sudurpashchim",
+      "replaces": "Province 7",
+      "source": "cldr",
+      "rule": "2c",
+      "decision": "0013",
+      "rationale": "CLDR's `npp7` keeps the province's provisional number; the province adopted the name Sudurpashchim (0013 asks for the source to be cited)."
+    },
+    {
+      "id": "ne:CYN",
+      "lang": "en",
+      "name": "Northern Cyprus",
+      "replaces": "Turkish Republic of Northern Cyprus",
+      "source": "naturalearth-countries",
+      "rule": "2b",
+      "decision": "0016",
+      "rationale": "No CLDR code; Natural Earth's NAME_EN is the self-declared state's formal name, a claimant's status term (0001 rule 4): the geographic name instead."
+    },
+    {
+      "id": "ne:PGA",
+      "lang": "en",
+      "name": "Spratly Islands",
+      "replaces": "Wake Island",
+      "source": "naturalearth-countries",
+      "rule": "2c",
+      "decision": "0032",
+      "rationale": "Natural Earth's NAME_EN for PGA is the name of a US atoll in the Pacific, a data error; its NAME_LONG is \"Spratly Islands\"."
+    },
+    {
+      "id": "ne:1159321037",
+      "lang": "en",
+      "name": "Western Sahara",
+      "replaces": "W. Sahara",
+      "source": "naturalearth-disputed",
+      "rule": "4",
+      "decision": "0017",
+      "rationale": "Natural Earth's abbreviated name (\"W. Sahara\") written out (0001 rule 4)."
+    },
+    {
+      "id": "ne:1159321223",
+      "lang": "en",
+      "name": "Western Sahara",
+      "replaces": "W. Sahara",
+      "source": "naturalearth-disputed",
+      "rule": "4",
+      "decision": "0017",
+      "rationale": "Natural Earth's abbreviated name (\"W. Sahara\") written out (0001 rule 4)."
+    },
+    {
+      "id": "ne:1159320531",
+      "lang": "en",
+      "name": "Northern Cyprus",
+      "replaces": "N. Cyprus",
+      "source": "naturalearth-disputed",
+      "rule": "4",
+      "decision": "0016",
+      "rationale": "Natural Earth's abbreviated name (\"N. Cyprus\") written out (0001 rule 4)."
+    },
+    {
+      "id": "ne:1159320959",
+      "lang": "en",
+      "name": "Senkaku Islands",
+      "replaces": "Pinnacle Is.",
+      "source": "naturalearth-disputed",
+      "rule": "4",
+      "decision": "0029",
+      "rationale": "Natural Earth's \"Pinnacle Is.\" is a chart name nobody uses; contested islands take the administrator's name (0001 rule 5)."
+    },
+    {
+      "id": "ne:1159320873",
+      "lang": "en",
+      "name": "Kalapani",
+      "replaces": "Near Om Parvat",
+      "source": "naturalearth-disputed",
+      "rule": "4",
+      "decision": "0013",
+      "rationale": "Natural Earth's cartographic descriptor (\"Near Om Parvat\") is replaced by the area's common English name (0001 rule 4)."
+    },
+    {
+      "id": "ne:1763286545",
+      "lang": "en",
+      "name": "Donetsk",
+      "replaces": "Donetsk People's Republic",
+      "source": "naturalearth-disputed",
+      "rule": "4",
+      "decision": "0014",
+      "rationale": "Natural Earth names the area by the self-proclaimed state (\"Donetsk People's Republic\"), a claimant's state name: the geographic name instead (0001 rule 4)."
+    },
+    {
+      "id": "ne:1763286547",
+      "lang": "en",
+      "name": "Luhansk",
+      "replaces": "Luhansk People's Republic",
+      "source": "naturalearth-disputed",
+      "rule": "4",
+      "decision": "0014",
+      "rationale": "As Donetsk: \"Luhansk People's Republic\" is a claimant's state name (0001 rule 4)."
+    },
+    {
+      "id": "ne:1159321213",
+      "lang": "en",
+      "name": "Southern Kuril Islands",
+      "replaces": "Kuril Is.",
+      "source": "naturalearth-disputed",
+      "rule": "4",
+      "decision": "0031",
+      "rationale": "Contested islands take the administrator's name (0001 rule 5); the area is the southern group only."
+    },
+    {
+      "id": "ne:1159321165",
+      "lang": "en",
+      "name": "Spratly Islands",
+      "replaces": "Spratly Is.",
+      "source": "naturalearth-disputed",
+      "rule": "4",
+      "decision": "0032",
+      "rationale": "Natural Earth's abbreviated name (\"Spratly Is.\") written out (0001 rule 4)."
+    },
+    {
+      "id": "ne:1159320477",
+      "lang": "en",
+      "name": "Paracel Islands",
+      "replaces": "Paracel Is.",
+      "source": "naturalearth-disputed",
+      "rule": "4",
+      "decision": "0032",
+      "rationale": "Natural Earth's abbreviated name (\"Paracel Is.\") written out (0001 rule 4)."
+    },
+    {
+      "id": "ne:1159321227",
+      "lang": "en",
+      "name": "Scarborough Shoal",
+      "replaces": "Scarborough Reef",
+      "source": "naturalearth-disputed",
+      "rule": "4",
+      "decision": "0032",
+      "rationale": "Natural Earth's abbreviated name (\"Scarborough Reef\") written out (0001 rule 4)."
+    },
+    {
+      "id": "ne:1159320711",
+      "lang": "en",
+      "name": "Falkland Islands",
+      "replaces": "Falkland Is.",
+      "source": "naturalearth-disputed",
+      "rule": "4",
+      "decision": "0024",
+      "rationale": "Natural Earth's abbreviated name (\"Falkland Is.\") written out (0001 rule 4)."
+    },
+    {
+      "id": "ne:1159320765",
+      "lang": "en",
+      "name": "South Georgia",
+      "replaces": "S. Georgia",
+      "source": "naturalearth-disputed",
+      "rule": "4",
+      "decision": "0024",
+      "rationale": "Natural Earth's abbreviated name (\"S. Georgia\") written out (0001 rule 4)."
+    },
+    {
+      "id": "ne:1159320767",
+      "lang": "en",
+      "name": "South Sandwich Islands",
+      "replaces": "S. Sandwich Is.",
+      "source": "naturalearth-disputed",
+      "rule": "4",
+      "decision": "0024",
+      "rationale": "Natural Earth's abbreviated name (\"S. Sandwich Is.\") written out (0001 rule 4)."
+    },
+    {
+      "id": "ne:1729635095",
+      "lang": "en",
+      "name": "Hala'ib Triangle",
+      "replaces": "Halayib Triangle",
+      "source": "naturalearth-disputed",
+      "rule": "4",
+      "decision": "0026",
+      "rationale": "The common English spelling (Natural Earth: \"Halayib Triangle\")."
+    },
+    {
+      "id": "ne:1159320821",
+      "lang": "en",
+      "name": "Essequibo",
+      "replaces": "West of Essequibo River",
+      "source": "naturalearth-disputed",
+      "rule": "4",
+      "decision": "0025",
+      "rationale": "The area's common English name (Natural Earth's descriptor \"West of Essequibo River\")."
+    },
+    {
+      "id": "ne:1159320385",
+      "lang": "en",
+      "name": "Nagorno-Karabakh",
+      "replaces": "Artsakh",
+      "source": "naturalearth-disputed",
+      "rule": "4",
+      "decision": "0049",
+      "rationale": "Natural Earth names the area by the self-proclaimed republic (\"Artsakh\"), a claimant's state name: the geographic name instead (0001 rule 4)."
+    },
+    {
+      "id": "ne:1159320723",
+      "lang": "en",
+      "name": "British Indian Ocean Territory",
+      "replaces": "Br. Indian Ocean Ter.",
+      "source": "naturalearth-disputed",
+      "rule": "4",
+      "decision": "0049",
+      "rationale": "Natural Earth's abbreviated name (\"Br. Indian Ocean Ter.\") written out (0001 rule 4)."
+    },
+    {
+      "id": "ne:1159320763",
+      "lang": "en",
+      "name": "Diego Garcia",
+      "replaces": "Diego Garcia NSF",
+      "source": "naturalearth-disputed",
+      "rule": "4",
+      "decision": "0049",
+      "rationale": "Natural Earth's abbreviated name (\"Diego Garcia NSF\") written out (0001 rule 4)."
+    },
+    {
+      "id": "ne:1159320529",
+      "lang": "en",
+      "name": "Guantánamo Bay Naval Base",
+      "replaces": "Guantanamo Bay USNB",
+      "source": "naturalearth-disputed",
+      "rule": "4",
+      "decision": "0049",
+      "rationale": "Natural Earth's abbreviation (\"USNB\") spelled out."
+    },
+    {
+      "id": "ne:1159320677",
+      "lang": "en",
+      "name": "Juan de Nova Island",
+      "replaces": "Juan De Nova I.",
+      "source": "naturalearth-disputed",
+      "rule": "4",
+      "decision": "0049",
+      "rationale": "Natural Earth's abbreviated name (\"Juan De Nova I.\") written out (0001 rule 4)."
+    },
+    {
+      "id": "ne:1159320679",
+      "lang": "en",
+      "name": "Tromelin Island",
+      "replaces": "Tromelin I.",
+      "source": "naturalearth-disputed",
+      "rule": "4",
+      "decision": "0049",
+      "rationale": "Natural Earth's abbreviated name (\"Tromelin I.\") written out (0001 rule 4)."
+    },
+    {
+      "id": "ne:1159320675",
+      "lang": "en",
+      "name": "Glorioso Islands",
+      "replaces": "Glorioso Is.",
+      "source": "naturalearth-disputed",
+      "rule": "4",
+      "decision": "0049",
+      "rationale": "Natural Earth's abbreviated name (\"Glorioso Is.\") written out (0001 rule 4)."
+    },
+    {
+      "id": "ne:1159320687",
+      "lang": "en",
+      "name": "Matthew and Hunter Islands",
+      "replaces": "Matthew and Hunter Is.",
+      "source": "naturalearth-disputed",
+      "rule": "4",
+      "decision": "0049",
+      "rationale": "Natural Earth's abbreviated name (\"Matthew and Hunter Is.\") written out (0001 rule 4)."
+    },
+    {
+      "id": "ne:1159320775",
+      "lang": "en",
+      "name": "Rockall",
+      "replaces": "Rockall I.",
+      "source": "naturalearth-disputed",
+      "rule": "4",
+      "decision": "0049",
+      "rationale": "Natural Earth's abbreviated name (\"Rockall I.\") written out (0001 rule 4)."
+    },
+    {
+      "id": "ne:1159321373",
+      "lang": "en",
+      "name": "Navassa Island",
+      "replaces": "Navassa I.",
+      "source": "naturalearth-disputed",
+      "rule": "4",
+      "decision": "0049",
+      "rationale": "Natural Earth's abbreviated name (\"Navassa I.\") written out (0001 rule 4)."
+    },
+    {
+      "id": "ne:1159320883",
+      "lang": "en",
+      "name": "Abu Musa",
+      "replaces": "Abu Musa I.",
+      "source": "naturalearth-disputed",
+      "rule": "4",
+      "decision": "0049",
+      "rationale": "Natural Earth's abbreviated name (\"Abu Musa I.\") written out (0001 rule 4)."
+    },
+    {
+      "id": "ne:1159320577",
+      "lang": "en",
+      "name": "Tiran and Sanafir Islands",
+      "replaces": "Tiran and Sanafir Is.",
+      "source": "naturalearth-disputed",
+      "rule": "4",
+      "decision": "0049",
+      "rationale": "Natural Earth's abbreviated name (\"Tiran and Sanafir Is.\") written out (0001 rule 4)."
+    },
+    {
+      "id": "ne:1159320965",
+      "lang": "en",
+      "name": "Baikonur",
+      "replaces": "Baykonur",
+      "source": "naturalearth-disputed",
+      "rule": "4",
+      "decision": "0049",
+      "rationale": "The spelling Natural Earth's own countries layer uses for the unit (the areas layer has \"Baykonur\")."
+    },
+    {
+      "id": "ne:1159320605",
+      "lang": "en",
+      "name": "Peñón de Alhucemas",
+      "replaces": "Penon de Alhucemas",
+      "source": "naturalearth-disputed",
+      "rule": "4",
+      "decision": "0049",
+      "rationale": "Natural Earth drops the tilde in this one name (\"Penon\"); its sibling \"Peñón de Vélez de la Gomera\" keeps it."
+    },
+    {
+      "id": "ne:1159320425",
+      "lang": "en",
+      "name": "Bajo Nuevo Bank",
+      "replaces": "Bajo Nuevo Bank (Petrel Is.)",
+      "source": "naturalearth-disputed",
+      "rule": "4",
+      "decision": "0049",
+      "rationale": "Natural Earth's parenthesised alternative (\"Petrel Is.\") is dropped; it stays an alias."
+    },
+    {
+      "id": "wikidata:Q27092",
+      "lang": "en",
+      "name": "Sea of Japan (East Sea)",
+      "replaces": "Sea of Japan",
+      "source": "naturalearth-marine",
+      "rule": "6",
+      "decision": "0033",
+      "rationale": "A water body whose coastal states have long disagreed on its name takes a dual name, the most widely used English name first (G1 answer 4)."
+    },
+    {
+      "id": "wikidata:Q34675",
+      "lang": "en",
+      "name": "Persian Gulf (Arabian Gulf)",
+      "replaces": "Persian Gulf",
+      "source": "naturalearth-marine",
+      "rule": "6",
+      "decision": "0034",
+      "rationale": "As the Sea of Japan (G1 answer 4)."
+    }
+  ],
+  "excluded_aliases": [
+    {
+      "id": "iso:CN",
+      "lang": "en",
+      "name": "Communist China",
+      "source": "wikidata",
+      "action": "exclude",
+      "decision": "0054",
+      "reason": "a Cold War epithet characterising the state, not a name of the place"
+    },
+    {
+      "id": "iso:CN",
+      "lang": "en",
+      "name": "Red China",
+      "source": "wikidata",
+      "action": "exclude",
+      "decision": "0054",
+      "reason": "as \"Communist China\""
+    },
+    {
+      "id": "iso:PS",
+      "lang": "en",
+      "name": "occupied Palestinian Territory",
+      "source": "geonames",
+      "action": "exclude",
+      "decision": "0054",
+      "reason": "a status term (\"occupied\") qualifying another side's presence (0001 rule 7)"
+    },
+    {
+      "id": "iso:PS-WBK",
+      "lang": "fr",
+      "name": "Cisjordanie occupée",
+      "source": "wikidata",
+      "action": "exclude",
+      "decision": "0054",
+      "reason": "\"occupée\": a characterising term (0001 rule 7); \"Cisjordanie\" stays"
+    },
+    {
+      "id": "iso:ES-ML",
+      "lang": "ar",
+      "name": "مليلية المغربية المحتلة",
+      "source": "wikidata",
+      "action": "exclude",
+      "decision": "0054",
+      "reason": "\"occupied Moroccan Melilla\": a characterising term (0001 rule 7); \"مليلية\" stays"
+    },
+    {
+      "id": "iso:PK-JK",
+      "lang": "en",
+      "name": "Pakistan Occupied Kashmir",
+      "source": "geonames",
+      "action": "exclude",
+      "decision": "0054",
+      "reason": "the characterising term G1 removed from the IN view's label (0009); the same term is not kept as a search alias"
+    },
+    {
+      "id": "iso:PS",
+      "lang": "he",
+      "name": "ארץ ישראל",
+      "source": "wikidata",
+      "action": "exclude",
+      "decision": "0053",
+      "reason": "the Land of Israel: the name of another, larger historical region, wrong for the feature and characterising (Natural Earth's he name too)"
+    },
+    {
+      "id": "iso:MY-15",
+      "lang": "en",
+      "name": "Maida Island (during Japanese WW2 occupation)",
+      "source": "wikidata",
+      "action": "replace",
+      "replacement": "Maida Island",
+      "decision": "0054",
+      "reason": "a historical name with an explanatory qualifier, not characterising: the qualifier is stripped (names-coverage's qualifier rule) and the former name kept"
+    }
+  ]
+}

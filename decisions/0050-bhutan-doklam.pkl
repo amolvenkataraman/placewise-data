@@ -1,0 +1,207 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0050"
+title = "Doklam and Bhutan's other areas China claims"
+heading = "Doklam (the Chumbi salient) and Bhutan's northwest valleys"
+status = "proposed"
+proposed = "2026-12-15"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn { "0001" "0002" "0003" "0043" }
+inputs {
+  new {
+    source = "naturalearth"
+    download = "disputed_areas"
+    file = "disputed_areas/ne_10m_admin_0_disputed_areas.zip"
+    sha256 = "a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438"
+  }
+  new {
+    source = "naturalearth"
+    download = "admin1"
+    file = "admin1/ne_10m_admin_1_states_provinces.zip"
+    sha256 = "efc59726337323058f9446210adc96673179cd344e053666ee3d28cb58ba2b05"
+  }
+  new {
+    source = "cldr"
+    download = "common"
+    file = "common/cldr-common-49.zip"
+    sha256 = "78403d8d6fb1fed6e208bf9001bf5be00bb5abfd9f8110dae062bf49309d6a89"
+  }
+}
+datasets {
+  new { path = "datasets/worldviews/areas.json"; sha256 = "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf" }
+}
+
+// ----- index -----
+
+group = "South Asia"
+summary {
+  title = "Doklam and Bhutan's northwest valleys"
+  defaultAnswer = "Bhutan, admin-1 as the polygon (Haa, Paro ...); flag (0003)"
+  differences = "CN: China / Tibet; TW: Taiwan, no admin-1"
+  questions = "CN-view admin-1 Tibet (proposed) or none?"
+}
+closerLook = null
+
+// ----- where the Sandbox looks -----
+
+focus { lat = 27.3; lon = 89.0; zoom = 8 }
+points {
+  new { name = "Doklam plateau (Chumbi salient)"; lat = 27.3; lon = 88.93 }
+  new { name = "Bhutan's northwest valleys"; lat = 27.75; lon = 89.25 }
+}
+
+// ----- the question -----
+
+question = #"""
+  What do the two Bhutanese areas Natural Earth draws as claimed by China (the Doklam plateau
+  beside the Chumbi valley, and the northwest valleys) answer by default and under the CN and TW
+  views? Doklam is a Sandbox quick-link (South Asia and China's borders).
+  """#
+
+places {
+  new Places.DisputedArea { name = "Bhutan (Chumbi salient)" }
+  new Places.DisputedArea { name = "Bhutan (northwest valleys)" }
+  new Places.Country { code = "BT"; name = "Bhutan" }
+  new Places.Subdivision { code = "CN-XZ"; name = "Tibet" }
+}
+
+placesNote = #"""
+  - `area:Bhutan (Chumbi salient)` (`ne:1159320457`, Doklam) and `area:Bhutan (northwest valleys)`
+    (`ne:1159320455`), both `ADM0_A3` BTN, "Admin. by Bhutan; Claimed by China"; admin-1 `iso:CN-XZ`
+    Tibet. Quick-link: South Asia and China's borders (Doklam).
+  """#
+
+currentBehaviour = #"""
+  Bhutan by default with the polygon's admin-1, `disputed` set; China under CN and Taiwan under TW
+  (Natural Earth's columns), with Bhutan's admin-1 kept under them (the mismatch
+  [0002](0002-views-and-admin1-under-a-view.pkl) fixes).
+  """#
+
+options {
+  new {
+    number = "1"
+    title = "Bhutan de facto; CN: China / Tibet; TW: Taiwan, no admin-1"
+    colon = false
+    text = "(proposed): Natural Earth's views, with the claimant's admin-1 where it is clear."
+  }
+  new {
+    number = "2"
+    title = "As option 1 with no admin-1 under CN"
+    text = "0002's fallback; China administers its side of the Chumbi valley from Yadong county, Tibet, so the admin-1 is clear."
+  }
+}
+
+sources {
+  new {
+    text = #"""
+      Natural Earth 1:10m disputed areas, archived (SHA-256 in the inputs): "Bhutan (Chumbi
+      salient)" and "Bhutan (northwest valleys)", `TYPE` "Disputed", `NOTE_BRK` "Admin. by Bhutan;
+      Claimed by China", `CHN` under CN and `TWN` under TW.
+      """#
+    urls {}
+    quotes { "Admin. by Bhutan; Claimed by China" }
+  }
+  new {
+    text = #"""
+      Ministry of Foreign Affairs of Bhutan, press release of 29 June 2017,
+      https://www.mfa.gov.bt/press-release-272/ (retrieved 2026-12-15; the page's text could not be
+      read in full, reported by secondary sources): Bhutan told China that the road its army began
+      building on 16 June 2017 from Dokola in the Doklam area, "inside Bhutanese territory", was "a
+      direct violation of the agreements" of 1988 and 1998.
+      """#
+    urls { "https://www.mfa.gov.bt/press-release-272/" }
+    retrieved = "2026-12-15"
+    quotes {}
+  }
+  new {
+    text = "Unicode CLDR 49 `en` subdivisions: `cnxz` \"Tibet\"."
+    urls {}
+    quotes { "Tibet" }
+  }
+}
+
+rule = #"""
+  [0043](0043-default-assignment-of-disputed-areas.pkl): Bhutan holds the ground (stable control),
+  so de facto answers Bhutan; the CN and TW views as Natural Earth gives them; under CN the admin-1
+  China places the area in (Tibet), under TW none ([0002](0002-views-and-admin1-under-a-view.pkl)).
+  Names unchanged: no government names the areas differently in English
+  ([0001](0001-default-english-labels.pkl)).
+  """#
+
+rationale = #"""
+  Bhutan administers both areas; China's claim is the subject of boundary talks since 1984 and of
+  the 2017 standoff, but no change of control. The CN view answers China / Tibet as for Arunachal
+  Pradesh ([0012](0012-arunachal-pradesh.pkl)); the TW view follows Natural Earth's column without
+  an admin-1, as for Aksai Chin ([0010](0010-aksai-chin-and-shaksgam.pkl)).
+  """#
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = "Bhutan / the polygon's district"
+    country = "Bhutan"
+    admin1 = "as the polygon"
+    name = "Bhutan (Chumbi salient) / Bhutan (northwest valleys)"
+    disputed = "set"
+  }
+  ["CN"] {
+    label = "China / Tibet"
+    country = "China"
+    admin1 = "Tibet (`iso:CN-XZ`)"
+    disputed = "set"
+  }
+  ["TW"] {
+    label = "Taiwan"
+    country = "Taiwan"
+    admin1 = "none"
+    disputed = "set"
+  }
+}
+
+perView {
+  new {
+    rows {
+      new {
+        view = "`de_facto`"
+        views { "de_facto" }
+        country = "Bhutan"
+        admin1 = "as the polygon"
+        name = "as Natural Earth"
+        disputed = "set"
+      }
+      new {
+        view = "`CN`"
+        views { "CN" }
+        country = "China"
+        admin1 = "Tibet (`iso:CN-XZ`)"
+        name = "as `de_facto`"
+        disputed = "set"
+      }
+      new {
+        view = "`TW`"
+        views { "TW" }
+        country = "Taiwan"
+        admin1 = "none"
+        name = "as `de_facto`"
+        disputed = "set"
+      }
+    }
+  }
+}
+perViewNote = "Views not listed answer as `de_facto`."
+
+openQuestions {
+  "CN-view admin-1 Tibet (proposed), or none as 0002's fallback?"
+  #"""
+    Natural Earth's area names are descriptors ("Bhutan (Chumbi salient)"); "Doklam" for the first
+    (0001 rule 4)? Not proposed: Doklam is only part of the area.
+    """#
+}

@@ -36,6 +36,9 @@ inputs {
 }
 datasets {
   new { path = "datasets/names/admin1.json"; sha256 = "2f9993c709c87516b3bcb3a6ac19dc3948fd7b9f5a94a9f612e8c6dde35e19f8" }
+  new { path = "datasets/names/overrides.json"; sha256 = "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02" }
+  new { path = "datasets/worldviews/subdivisions.json"; sha256 = "b7a6997d8714d412de445a6ebe4136246e1c95e8cbdee0509a34159d2a9acdde" }
+  new { path = "datasets/worldviews/units.json"; sha256 = "8cb5f506aec3287b245dba590add7d896fee24414212e5dbd895d5dd9b04bddf" }
 }
 
 // ----- index -----

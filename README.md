@@ -11,9 +11,10 @@ The repository's git does hold the small **curated datasets** placewise maintain
 |---|---|
 | `datasets/country_groups/` | Geographic and legal country groups (continents, UN M49, EU, Schengen, NATO ...) with dated memberships and sources |
 | `datasets/regions/` | Metro and vernacular regions per country (GTA, GTHA, Bay Area, Delhi NCR ...) with official member units and cited definitions |
-| `datasets/names/` | Names people type: city aliases, airport codes, nicknames and former names (YYZ, Philly, Bangalore, Madras ...) in `aliases.json`; India names and renames in `ind.json` |
+| `datasets/names/` | Names people type: city aliases, airport codes, nicknames and former names (YYZ, Philly, Bangalore, Madras ...) in `aliases.json`; India names and renames in `ind.json`; the default English label overrides over CLDR `en` and the excluded aliases in `overrides.json` (decision 0001) |
 | `datasets/airports/` | The city each major airport serves (YYZ → Toronto, not Mississauga) |
 | `datasets/languages/` | The languages people use for place names, in order of local use, per ISO 3166-1 country (`world.json`), first-level region whose order differs (`<alpha-3>.json`) and disputed area; BCP-47 tags, each entry sourced ([`research/languages.md`](research/languages.md)) |
+| `datasets/worldviews/` | Per worldview, what placewise answers for contested places: the country, admin-1 and admin-2 of Natural Earth's disputed areas (by `NE_ID`), units and subdivisions; names that differ by view; disputed islands and sea areas with their Marine Regions EEZ polygons. Every entry cites its decision ([`datasets/worldviews/README.md`](datasets/worldviews/README.md)) |
 
 Beside the datasets, [`research/`](research/) holds the written record of every raw source the
 packs are built from (`research/sources/<id>.md`: what it is, its terms quoted with links,

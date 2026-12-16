@@ -1,0 +1,144 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0053"
+title = "Palestine's name in Hebrew"
+heading = "Palestine's name in Hebrew (the first non-English label override)"
+status = "proposed"
+proposed = "2026-12-15"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn { "0001" "0020" }
+inputs {
+  new {
+    source = "cldr"
+    download = "common"
+    file = "common/cldr-common-49.zip"
+    sha256 = "78403d8d6fb1fed6e208bf9001bf5be00bb5abfd9f8110dae062bf49309d6a89"
+  }
+}
+datasets {
+  new { path = "datasets/names/overrides.json"; sha256 = "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02" }
+}
+
+// ----- index -----
+
+group = "Europe, Middle East, Africa"
+summary {
+  title = "Palestine (Hebrew label)"
+  defaultAnswer = "פלסטין (CLDR he `PS-alt-short`; not \"השטחים הפלסטיניים\", and never \"ארץ ישראל\")"
+  differences = "None"
+  questions = "Apply 0001's override rule to other languages this way?"
+}
+closerLook = null
+
+// ----- where the Sandbox looks -----
+
+focus { lat = 31.9; lon = 35.2; zoom = 7 }
+points {}
+
+// ----- the question -----
+
+question = #"""
+  When placewise names places in Hebrew (placewise#14), what is Palestine called? The names
+  prototype found the sources disagree, and one of them gives a name of another feature.
+  """#
+
+places {
+  new Places.Country { code = "PS"; name = "Palestine" }
+}
+
+placesNote = "- `iso:PS`. Quick-link: Golan / West Bank / East Jerusalem / Gaza."
+
+currentBehaviour = #"""
+  placewise names places in English only. The names prototype (research/names-coverage.md, "Contested
+  names") read CLDR he "השטחים הפלסטיניים" (the Palestinian territories), and Wikidata's and Natural
+  Earth's he name "ארץ ישראל" (the Land of Israel).
+  """#
+
+options {
+  new {
+    number = "1"
+    title = "CLDR he `PS-alt-short`, \"פלסטין\""
+    colon = false
+    text = "(proposed): the same rule as English ([0020](0020-palestine-name.pkl)): CLDR's short form where its default is a status description."
+  }
+  new {
+    number = "2"
+    title = "CLDR he default, \"השטחים הפלסטיניים\""
+    text = "a status description, which 0001 rule 2a replaces in English."
+  }
+  new {
+    number = "3"
+    title = "Wikidata / Natural Earth, \"ארץ ישראל\""
+    text = "the name of the historical Land of Israel, a different and larger feature: wrong for the place and characterising."
+  }
+}
+
+sources {
+  new {
+    text = #"""
+      Unicode CLDR 49, `common/main/he.xml`, archived (SHA-256 in the inputs): `<territory
+      type="PS">השטחים הפלסטיניים</territory>` and `<territory type="PS"
+      alt="short">פלסטין</territory>`.
+      """#
+    urls {}
+    quotes { "השטחים הפלסטיניים" "פלסטין" }
+  }
+  new {
+    text = #"""
+      research/names-coverage.md, "Contested names" (placewise-data#7 names prototype): "Wikidata's
+      and Natural Earth's he name is "ארץ ישראל" (the Land of Israel), which is wrong for the feature
+      and characterising. It needs an override."
+      """#
+    urls { "https://github.com/amolvenkataraman/placewise-data/blob/main/research/names-coverage.md" }
+    quotes { "It needs an override." }
+  }
+}
+
+rule = #"""
+  [0001](0001-default-english-labels.pkl) rule 2a applies to every language placewise labels in:
+  where CLDR's default for the language is a status description, CLDR's own short form is the
+  label; a source's name of another feature is never a label or an alias. Each such override is a
+  row of `datasets/names/overrides.json` with its `lang`.
+  """#
+
+rationale = #"""
+  The Hebrew label should say what the English one says. CLDR's he data, like its en data, gives a
+  status description by default and the name as its short form; taking the short form keeps one
+  rule for all languages. "ארץ ישראל" names the historical region, not the state or the territories.
+  """#
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = "פלסטין"
+    name = "פלסטין"
+  }
+}
+
+perView {
+  new {
+    rows {
+      new {
+        view = "every view"
+        views {}
+        country = "n/a"
+        admin1 = "n/a"
+        name = "פלסטין"
+        disputed = "n/a"
+      }
+    }
+  }
+}
+perViewNote = "No view changes the Hebrew label (0020: no view-specific label for Palestine)."
+
+openQuestions {
+  "None beyond 0020's. (\"ארץ ישראל\" is dropped as an alias too, being another feature's name.)"
+}

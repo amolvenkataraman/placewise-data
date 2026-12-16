@@ -1,0 +1,123 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0054"
+title = "Characterising terms in aliases (search names)"
+heading = "Characterising terms in aliases: dropped from search too"
+status = "proposed"
+proposed = "2026-12-15"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn { "0001" }
+inputs {
+}
+datasets {
+  new { path = "datasets/names/overrides.json"; sha256 = "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02" }
+}
+
+// ----- index -----
+
+group = "Rules"
+summary {
+  title = "Characterising aliases"
+  defaultAnswer = "An alias carrying a characterising term is dropped (6 found); a historical qualifier is stripped (1)"
+  differences = "None"
+  questions = "Drop (proposed) or keep searchable but never shown?"
+}
+closerLook = null
+
+// ----- where the Sandbox looks -----
+
+focus { lat = 30.0; lon = 60.0; zoom = 2 }
+points {}
+
+// ----- the question -----
+
+question = #"""
+  0001 rule 7 keeps characterising terms ("occupied", "illegally occupied") out of labels. Aliases
+  are only search keys, never shown: may an alias carry one? The names prototype found seven
+  candidates in Wikidata and GeoNames.
+  """#
+
+places {
+  new Places.Country { code = "CN"; name = "China" }
+  new Places.Country { code = "PS"; name = "Palestine" }
+  new Places.Subdivision { code = "PS-WBK"; name = "West Bank" }
+  new Places.Subdivision { code = "ES-ML"; name = "Melilla" }
+  new Places.Subdivision { code = "PK-JK"; name = "Azad Kashmir" }
+  new Places.Subdivision { code = "MY-15"; name = "Labuan" }
+}
+
+placesNote = #"""
+  - The features carrying the seven aliases (research/names-coverage.md, "Characterising terms";
+    coverage/names/2026.11.1.json, `characterising.characterising.examples`). No quick-link.
+  """#
+
+currentBehaviour = "placewise's names are English and its aliases curated (`datasets/names/aliases.json`); none of the seven is in a pack. The names packs of placewise#14 would take them from Wikidata and GeoNames."
+
+options {
+  new {
+    number = "1"
+    title = "Drop them"
+    colon = false
+    text = "(proposed): `datasets/names/overrides.json` `excluded_aliases`, `action` \"exclude\"; a name with only an explanatory qualifier is kept without it (`action` \"replace\")."
+  }
+  new {
+    number = "2"
+    title = "Keep them searchable, never shown"
+    text = "someone typing \"Red China\" finds China; but the search box's suggestions show the alias they matched."
+  }
+}
+
+sources {
+  new {
+    text = #"""
+      research/names-coverage.md, "Characterising terms": "Seven aliases match the regex, and none is
+      a label or an official name", listing Wikidata en "Red China" and "Communist China", GeoNames
+      "occupied Palestinian Territory", Wikidata fr "Cisjordanie occupée", Wikidata ar "مليلية
+      المغربية المحتلة", GeoNames "Pakistan Occupied Kashmir" and "Maida Island (during Japanese WW2
+      occupation)"; "Aliases go into search only, but they still need this filter."
+      """#
+    urls { "https://github.com/amolvenkataraman/placewise-data/blob/main/research/names-coverage.md" }
+    quotes {
+      "Seven aliases match the regex, and none is a label or an official name"
+      "Aliases go into search only, but they still need this filter."
+    }
+  }
+}
+
+rule = #"""
+  [0001](0001-default-english-labels.pkl) rule 7 applies to aliases: a name that qualifies a side's
+  presence or legitimacy ("occupied", a political epithet) is no name of the place and is dropped
+  from every names pack and search index; the place's own name inside it ("Cisjordanie",
+  "مليلية") is kept from its other sources. A name whose only addition is an explanatory
+  qualifier keeps the name without the qualifier. Each case is a row of `excluded_aliases`.
+  """#
+
+rationale = #"""
+  Search suggestions show the alias they matched, so a search key is displayed after all. The
+  terms carry no information a searcher needs: every place keeps its real names. "Maida Island" is
+  a former Japanese name of an island off Labuan; its qualifier is history, not a judgement, so only
+  the qualifier goes.
+  """#
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = "Six aliases dropped; \"Maida Island\" kept without its qualifier"
+  }
+}
+
+perView {
+}
+perViewNote = "Not applicable: aliases are the same in every view."
+
+openQuestions {
+  "Drop (proposed), or keep searchable but never suggested?"
+}

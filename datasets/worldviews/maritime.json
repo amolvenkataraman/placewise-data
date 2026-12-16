@@ -1,0 +1,652 @@
+{
+  "_comment": "Disputed islands and sea areas: who holds each and who it answers under each view, with the Marine Regions EEZ v12 polygons (by MRGID) that draw its waters. `areas` are the Natural Earth disputed areas of the islands (areas.json; the views here must agree with them). CC BY 4.0; Marine Regions' EEZ data is CC BY 4.0 (Flanders Marine Institute). Format: README.md and schema.json.",
+  "schema": 1,
+  "sources": {
+    "naturalearth-disputed": {
+      "title": "Natural Earth 1:10m Admin 0 breakaway and disputed areas (ne_10m_admin_0_disputed_areas): NE_ID, BRK_NAME, TYPE, NOTE_BRK, ADM0_A3 and the 31 ADM0_A3_XX point-of-view columns; the world pack's `worldviews` layer",
+      "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-breakaway-disputed-areas/",
+      "archived": "naturalearth/2026-12-15/disputed_areas/ne_10m_admin_0_disputed_areas.zip",
+      "sha256": "a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438",
+      "licence": "LicenseRef-public-domain"
+    },
+    "marineregions-eez": {
+      "title": "Flanders Marine Institute, Maritime Boundaries Geodatabase, Exclusive Economic Zones v12 (MRGID, GEONAME, POL_TYPE, ISO_SOV1-3), research/sources/marineregions-eez.md",
+      "url": "https://www.marineregions.org/eez.php",
+      "archived": "marineregions-eez/2026-12-15/eez/wfs",
+      "sha256": "4f9ed28d05b6b7b137f84170c57d145659858a09904b3455f5f8a89b71883266",
+      "licence": "CC-BY-4.0"
+    }
+  },
+  "disputes": {
+    "spratly-islands": {
+      "name": "Spratly Islands",
+      "areas": ["ne:1159321165"],
+      "holder": null,
+      "claimants": ["CN", "TW", "VN", "MY", "PH", "BN"],
+      "views": {"CN": "CN", "TW": "TW", "VN": "VN"},
+      "eez": [
+        {
+          "mrgid": 49003,
+          "name": "Overlapping claim: South China Sea",
+          "pol_type": "Overlapping claim",
+          "sovereigns": ["CN"],
+          "decision": "0052"
+        }
+      ],
+      "decision": "0032",
+      "sources": ["naturalearth-disputed", "marineregions-eez"],
+      "notes": "Marine Regions draws one overlapping-claim polygon for the South China Sea (49003) naming China only; it does not give each claimant's area, so only the islands' assignment changes by view."
+    },
+    "paracel-islands": {
+      "name": "Paracel Islands",
+      "areas": ["ne:1159320477"],
+      "holder": "CN",
+      "claimants": ["CN", "TW", "VN"],
+      "views": {"TW": "TW", "VN": "VN"},
+      "eez": [
+        {
+          "mrgid": 8486,
+          "name": "Chinese Exclusive Economic Zone",
+          "pol_type": "200NM",
+          "sovereigns": ["CN"],
+          "decision": "0052"
+        }
+      ],
+      "decision": "0032",
+      "sources": ["naturalearth-disputed", "marineregions-eez"],
+      "notes": "Marine Regions draws the Paracels' waters inside China's 200 NM zone (8486), with no overlapping claim for Vietnam or Taiwan."
+    },
+    "scarborough-shoal": {
+      "name": "Scarborough Shoal",
+      "areas": ["ne:1159321227"],
+      "holder": "CN",
+      "claimants": ["CN", "PH", "TW"],
+      "views": {},
+      "eez": [
+        {
+          "mrgid": 8322,
+          "name": "Philippine Exclusive Economic Zone",
+          "pol_type": "200NM",
+          "sovereigns": ["PH"],
+          "decision": "0052"
+        }
+      ],
+      "decision": "0032",
+      "sources": ["naturalearth-disputed", "marineregions-eez"],
+      "notes": "Marine Regions draws the shoal inside the Philippines' 200 NM zone (8322), while 0032 gives the shoal itself to China de facto: the waters and the feature answer differently until 0052 is settled."
+    },
+    "south-china-sea": {
+      "name": "South China Sea overlapping claims",
+      "areas": [],
+      "holder": null,
+      "claimants": ["CN", "TW", "VN", "PH", "MY", "BN"],
+      "views": {"CN": "CN", "TW": "TW"},
+      "eez": [
+        {
+          "mrgid": 49003,
+          "name": "Overlapping claim: South China Sea",
+          "pol_type": "Overlapping claim",
+          "sovereigns": ["CN"],
+          "decision": "0052"
+        }
+      ],
+      "decision": "0052",
+      "sources": ["marineregions-eez"],
+      "notes": "The overlapping-claim zone answers no single country by default; CN and TW, whose claim covers the whole zone, answer themselves. Vietnam's, the Philippines', Malaysia's and Brunei's claims cover parts no licensed geometry draws."
+    },
+    "senkaku-islands": {
+      "name": "Senkaku Islands",
+      "areas": ["ne:1159320959"],
+      "holder": "JP",
+      "claimants": ["JP", "CN", "TW"],
+      "views": {"CN": "CN", "TW": "TW"},
+      "eez": [
+        {
+          "mrgid": 48954,
+          "name": "Overlapping claim Senkaku Islands: Taiwan / Japan / China",
+          "pol_type": "Overlapping claim",
+          "sovereigns": ["TW", "JP", "CN"],
+          "decision": "0052"
+        }
+      ],
+      "decision": "0029",
+      "sources": ["naturalearth-disputed", "marineregions-eez"]
+    },
+    "dokdo": {
+      "name": "Dokdo",
+      "areas": ["ne:1159320995"],
+      "holder": "KR",
+      "claimants": ["KR", "JP"],
+      "views": {"JP": "JP"},
+      "eez": [
+        {
+          "mrgid": 48955,
+          "name": "Overlapping claim Liancourt Rocks: Japan / South Korea",
+          "pol_type": "Overlapping claim",
+          "sovereigns": ["JP", "KR"],
+          "decision": "0052"
+        }
+      ],
+      "decision": "0030",
+      "sources": ["naturalearth-disputed", "marineregions-eez"]
+    },
+    "southern-kuril-islands": {
+      "name": "Southern Kuril Islands",
+      "areas": ["ne:1159321213"],
+      "holder": "RU",
+      "claimants": ["RU", "JP"],
+      "views": {"CN": "JP", "TW": "JP", "JP": "JP"},
+      "eez": [
+        {
+          "mrgid": 48950,
+          "name": "Overlapping claim Kuril Islands: Japan / Russia",
+          "pol_type": "Overlapping claim",
+          "sovereigns": ["JP", "RU"],
+          "decision": "0052"
+        }
+      ],
+      "decision": "0031",
+      "sources": ["naturalearth-disputed", "marineregions-eez"]
+    },
+    "taiwan": {
+      "name": "Taiwan",
+      "areas": ["ne:1159321335"],
+      "holder": "TW",
+      "claimants": ["TW", "CN"],
+      "views": {"RU": "CN", "CN": "CN", "NP": "CN", "PK": "CN", "EG": "CN", "MA": "CN", "ID": "CN", "BD": "CN"},
+      "eez": [
+        {
+          "mrgid": 8321,
+          "name": "Overlapping claim Taiwan: Taiwan / China",
+          "pol_type": "Overlapping claim",
+          "sovereigns": ["TW", "CN"],
+          "decision": "0052"
+        }
+      ],
+      "decision": "0004",
+      "sources": ["naturalearth-disputed", "marineregions-eez"]
+    },
+    "crimea": {
+      "name": "Crimea",
+      "areas": ["ne:1159321217"],
+      "holder": "RU",
+      "claimants": ["RU", "UA"],
+      "views": {
+        "US": "UA",
+        "FR": "UA",
+        "ES": "UA",
+        "CN": "UA",
+        "TW": "UA",
+        "IN": "UA",
+        "NP": "UA",
+        "PK": "UA",
+        "DE": "UA",
+        "GB": "UA",
+        "BR": "UA",
+        "IL": "UA",
+        "PS": "UA",
+        "SA": "UA",
+        "EG": "UA",
+        "MA": "UA",
+        "PT": "UA",
+        "AR": "UA",
+        "JP": "UA",
+        "KO": "UA",
+        "VN": "UA",
+        "TR": "UA",
+        "ID": "UA",
+        "PL": "UA",
+        "GR": "UA",
+        "IT": "UA",
+        "NL": "UA",
+        "SE": "UA",
+        "BD": "UA",
+        "UA": "UA"
+      },
+      "eez": [
+        {
+          "mrgid": 5695,
+          "name": "Overlapping claim Ukraine: Ukraine / Russia",
+          "pol_type": "Overlapping claim",
+          "sovereigns": ["UA", "RU"],
+          "decision": "0052"
+        }
+      ],
+      "decision": "0014",
+      "sources": ["naturalearth-disputed", "marineregions-eez"],
+      "notes": "Marine Regions' overlapping claim (5695) covers the waters off Crimea that Russia and Ukraine both claim; it answers as Crimea."
+    },
+    "falkland-islands": {
+      "name": "Falkland Islands",
+      "areas": ["ne:1159320711"],
+      "holder": "FK",
+      "claimants": ["FK", "AR"],
+      "views": {"AR": "AR"},
+      "eez": [
+        {
+          "mrgid": 8389,
+          "name": "Overlapping claim Falkland / Malvinas Islands: United Kingdom / Argentina",
+          "pol_type": "Overlapping claim",
+          "sovereigns": ["GB", "AR"],
+          "decision": "0052"
+        }
+      ],
+      "decision": "0024",
+      "sources": ["naturalearth-disputed", "marineregions-eez"]
+    },
+    "south-georgia-and-south-sandwich": {
+      "name": "South Georgia and the South Sandwich Islands",
+      "areas": ["ne:1159320765", "ne:1159320767"],
+      "holder": "GS",
+      "claimants": ["GS", "AR"],
+      "views": {"AR": "AR"},
+      "eez": [
+        {
+          "mrgid": 8383,
+          "name": "Overlapping claim South Georgia and the South Sandwich Islands: United Kingdom / Argentina",
+          "pol_type": "Overlapping claim",
+          "sovereigns": ["GB", "AR"],
+          "decision": "0052"
+        }
+      ],
+      "decision": "0024",
+      "sources": ["naturalearth-disputed", "marineregions-eez"]
+    },
+    "western-sahara": {
+      "name": "Western Sahara",
+      "areas": ["ne:1159321037"],
+      "holder": "MA",
+      "claimants": ["MA", "EH"],
+      "views": {
+        "US": "MA",
+        "RU": "EH",
+        "ES": "EH",
+        "CN": "EH",
+        "TW": "EH",
+        "NP": "EH",
+        "PK": "EH",
+        "DE": "EH",
+        "GB": "EH",
+        "BR": "EH",
+        "IL": "EH",
+        "EG": "EH",
+        "PT": "EH",
+        "AR": "EH",
+        "JP": "EH",
+        "KO": "EH",
+        "VN": "EH",
+        "GR": "EH",
+        "IT": "EH",
+        "SE": "EH",
+        "BD": "EH",
+        "UA": "EH"
+      },
+      "eez": [
+        {
+          "mrgid": 8368,
+          "name": "Overlapping claim Western Sahara: Western Sahara / Morocco",
+          "pol_type": "Overlapping claim",
+          "sovereigns": ["EH", "MA"],
+          "decision": "0052"
+        }
+      ],
+      "decision": "0017",
+      "sources": ["naturalearth-disputed", "marineregions-eez"]
+    },
+    "abu-musa-and-the-tunbs": {
+      "name": "Abu Musa and the Tunbs",
+      "areas": ["ne:1159320883"],
+      "holder": "IR",
+      "claimants": ["IR", "AE"],
+      "views": {
+        "US": "AE",
+        "IL": "AE",
+        "PS": "AE",
+        "MA": "AE",
+        "PT": "AE",
+        "JP": "AE",
+        "KO": "AE",
+        "VN": "AE",
+        "TR": "AE",
+        "ID": "AE",
+        "PL": "AE",
+        "GR": "AE",
+        "IT": "AE",
+        "NL": "AE",
+        "SE": "AE",
+        "BD": "AE"
+      },
+      "eez": [
+        {
+          "mrgid": 48947,
+          "name": "Overlapping claim Abu musa, Greater and Lesser Tunb: United Arab Emirates / Iran",
+          "pol_type": "Overlapping claim",
+          "sovereigns": ["AE", "IR"],
+          "decision": "0052"
+        }
+      ],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed", "marineregions-eez"],
+      "notes": "Natural Earth draws Abu Musa only; Marine Regions' overlapping claim covers the Greater and Lesser Tunbs too."
+    },
+    "halaib-triangle": {
+      "name": "Hala'ib Triangle",
+      "areas": ["ne:1729635095"],
+      "holder": "EG",
+      "claimants": ["EG", "SD"],
+      "views": {},
+      "eez": [
+        {
+          "mrgid": 26582,
+          "name": "Overlapping claim Halaib Triangle: Sudan / Egypt",
+          "pol_type": "Overlapping claim",
+          "sovereigns": ["SD", "EG"],
+          "decision": "0052"
+        }
+      ],
+      "decision": "0026",
+      "sources": ["naturalearth-disputed", "marineregions-eez"]
+    },
+    "gibraltar": {
+      "name": "Gibraltar",
+      "areas": ["ne:1159320719"],
+      "holder": "GI",
+      "claimants": ["GI", "ES"],
+      "views": {},
+      "eez": [
+        {
+          "mrgid": 8365,
+          "name": "Overlapping claim Gibraltar: United Kingdom / Spain",
+          "pol_type": "Overlapping claim",
+          "sovereigns": ["GI", "ES"],
+          "decision": "0052"
+        }
+      ],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed", "marineregions-eez"]
+    },
+    "ceuta": {
+      "name": "Ceuta",
+      "areas": ["ne:1159320597"],
+      "holder": "ES",
+      "claimants": ["ES", "MA"],
+      "views": {"MA": "MA"},
+      "eez": [
+        {
+          "mrgid": 49002,
+          "name": "Overlapping claim Ceuta: Spain / Morocco",
+          "pol_type": "Overlapping claim",
+          "sovereigns": ["ES", "MA"],
+          "decision": "0052"
+        }
+      ],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed", "marineregions-eez"]
+    },
+    "melilla": {
+      "name": "Melilla",
+      "areas": ["ne:1159320599"],
+      "holder": "ES",
+      "claimants": ["ES", "MA"],
+      "views": {"MA": "MA"},
+      "eez": [
+        {
+          "mrgid": 49000,
+          "name": "Overlapping claim Melilla: Spain / Morocco",
+          "pol_type": "Overlapping claim",
+          "sovereigns": ["ES", "MA"],
+          "decision": "0052"
+        }
+      ],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed", "marineregions-eez"]
+    },
+    "plazas-de-soberania": {
+      "name": "Peñón de Vélez de la Gomera, Peñón de Alhucemas, Chafarinas and Perejil",
+      "areas": ["ne:1159320603", "ne:1159320605", "ne:1159320607", "ne:1159320601"],
+      "holder": "ES",
+      "claimants": ["ES", "MA"],
+      "views": {"MA": "MA"},
+      "eez": [
+        {
+          "mrgid": 48999,
+          "name": "Overlapping claim Peñón de Vélez de la Gomera: Spain / Morocco",
+          "pol_type": "Overlapping claim",
+          "sovereigns": ["ES", "MA"],
+          "decision": "0052"
+        },
+        {
+          "mrgid": 49001,
+          "name": "Overlapping claim Alhucemas Islands: Spain / Morocco",
+          "pol_type": "Overlapping claim",
+          "sovereigns": ["ES", "MA"],
+          "decision": "0052"
+        },
+        {
+          "mrgid": 48997,
+          "name": "Overlapping claim Chafarinas Islands: Spain / Morocco",
+          "pol_type": "Overlapping claim",
+          "sovereigns": ["ES", "MA"],
+          "decision": "0052"
+        },
+        {
+          "mrgid": 48998,
+          "name": "Overlapping claim Perejil Island: Spain / Morocco",
+          "pol_type": "Overlapping claim",
+          "sovereigns": ["ES", "MA"],
+          "decision": "0052"
+        }
+      ],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed", "marineregions-eez"]
+    },
+    "mayotte": {
+      "name": "Mayotte",
+      "areas": ["ne:1159320659"],
+      "holder": "FR",
+      "claimants": ["FR", "KM"],
+      "views": {},
+      "eez": [
+        {
+          "mrgid": 48944,
+          "name": "Overlapping claim Mayotte: France / Comores",
+          "pol_type": "Overlapping claim",
+          "sovereigns": ["FR", "KM"],
+          "decision": "0052"
+        }
+      ],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed", "marineregions-eez"]
+    },
+    "tromelin": {
+      "name": "Tromelin Island",
+      "areas": ["ne:1159320679"],
+      "holder": "TF",
+      "claimants": ["TF", "MU", "SC"],
+      "views": {},
+      "eez": [
+        {
+          "mrgid": 48946,
+          "name": "Overlapping claim Ile Tromelin: France / Madagascar / Republic of Mauritius",
+          "pol_type": "Overlapping claim",
+          "sovereigns": ["FR", "MG", "MU"],
+          "decision": "0052"
+        }
+      ],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed", "marineregions-eez"]
+    },
+    "glorioso-islands": {
+      "name": "Glorioso Islands",
+      "areas": ["ne:1159320675"],
+      "holder": "TF",
+      "claimants": ["TF", "MG"],
+      "views": {},
+      "eez": [
+        {
+          "mrgid": 48945,
+          "name": "Overlapping claim Glorioso Islands: France / Madagascar",
+          "pol_type": "Overlapping claim",
+          "sovereigns": ["MG", "FR"],
+          "decision": "0052"
+        }
+      ],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed", "marineregions-eez"]
+    },
+    "matthew-and-hunter": {
+      "name": "Matthew and Hunter Islands",
+      "areas": ["ne:1159320687"],
+      "holder": "NC",
+      "claimants": ["NC", "VU"],
+      "views": {},
+      "eez": [
+        {
+          "mrgid": 48948,
+          "name": "Overlapping claim Matthew and Hunter Islands: France / Vanuatu",
+          "pol_type": "Overlapping claim",
+          "sovereigns": ["FR", "VU"],
+          "decision": "0052"
+        }
+      ],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed", "marineregions-eez"]
+    },
+    "navassa-island": {
+      "name": "Navassa Island",
+      "areas": ["ne:1159321373"],
+      "holder": "UM",
+      "claimants": ["UM", "HT"],
+      "views": {},
+      "eez": [
+        {
+          "mrgid": 48951,
+          "name": "Overlapping claim Navassa Island: United States / Haiti / Jamaica",
+          "pol_type": "Overlapping claim",
+          "sovereigns": ["HT", "US"],
+          "decision": "0052"
+        }
+      ],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed", "marineregions-eez"]
+    },
+    "wake-island": {
+      "name": "Wake Island",
+      "areas": ["ne:1159321391"],
+      "holder": "UM",
+      "claimants": ["UM", "MH"],
+      "views": {},
+      "eez": [
+        {
+          "mrgid": 8319,
+          "name": "Overlapping claim Wake Island / Enenkio: United States / Marshall Islands",
+          "pol_type": "Overlapping claim",
+          "sovereigns": ["US", "MH"],
+          "decision": "0052"
+        }
+      ],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed", "marineregions-eez"]
+    },
+    "doumeira-islands": {
+      "name": "Doumeira Islands",
+      "areas": ["ne:1159320583"],
+      "holder": "ER",
+      "claimants": ["ER", "DJ"],
+      "views": {},
+      "eez": [
+        {
+          "mrgid": 48956,
+          "name": "Overlapping claim Doumeira Islands: Eritrea / Djibouti",
+          "pol_type": "Overlapping claim",
+          "sovereigns": ["ER", "DJ"],
+          "decision": "0052"
+        }
+      ],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed", "marineregions-eez"]
+    },
+    "chagos-archipelago": {
+      "name": "Chagos Archipelago",
+      "areas": ["ne:1159320723", "ne:1159320763"],
+      "holder": "IO",
+      "claimants": ["IO", "MU", "SC"],
+      "views": {},
+      "eez": [],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed", "marineregions-eez"],
+      "notes": "Marine Regions draws no overlapping claim for the Chagos; see the British Indian Ocean Territory's area entry for the 2025 treaty."
+    },
+    "bajo-nuevo-and-serranilla": {
+      "name": "Bajo Nuevo Bank and Serranilla Bank",
+      "areas": ["ne:1159320425", "ne:1159321245"],
+      "holder": "CO",
+      "claimants": ["CO", "US", "JM", "NI"],
+      "views": {"US": "US"},
+      "eez": [
+        {
+          "mrgid": 48985,
+          "name": "Colombian Exclusive Economic Zone (Bajo Nuevo Bank)",
+          "pol_type": "200NM",
+          "sovereigns": ["CO"],
+          "decision": "0052"
+        },
+        {
+          "mrgid": 48984,
+          "name": "Colombian Exclusive Economic Zone (Serranilla Bank)",
+          "pol_type": "200NM",
+          "sovereigns": ["CO"],
+          "decision": "0052"
+        }
+      ],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed", "marineregions-eez"],
+      "notes": "Marine Regions draws both banks' waters as Colombian 200 NM zones (48985, 48984), as the ICJ's 2012 judgment left them."
+    },
+    "essequibo-waters": {
+      "name": "Waters off Essequibo",
+      "areas": [],
+      "holder": null,
+      "claimants": ["GY", "TT", "VE"],
+      "views": {},
+      "eez": [
+        {
+          "mrgid": 33185,
+          "name": "Overlapping claim: Guyana / Trinidad and Tobago / Venezuela",
+          "pol_type": "Overlapping claim",
+          "sovereigns": ["GY", "TT", "VE"],
+          "decision": "0052"
+        }
+      ],
+      "decision": "0052",
+      "sources": ["marineregions-eez"],
+      "notes": "Marine Regions' overlapping claim of Guyana, Trinidad and Tobago and Venezuela; Natural Earth has no Venezuelan view, so no view changes it (0025 for the land)."
+    },
+    "aegean-sea": {
+      "name": "Aegean Sea",
+      "areas": [],
+      "holder": null,
+      "claimants": ["GR", "TR"],
+      "views": {},
+      "eez": [
+        {
+          "mrgid": 5679,
+          "name": "Greek Exclusive Economic Zone",
+          "pol_type": "200NM",
+          "sovereigns": ["GR"],
+          "decision": "0052"
+        },
+        {
+          "mrgid": 5697,
+          "name": "Turkish Exclusive Economic Zone",
+          "pol_type": "200NM",
+          "sovereigns": ["TR"],
+          "decision": "0052"
+        }
+      ],
+      "decision": "0052",
+      "sources": ["marineregions-eez"],
+      "notes": "No overlapping claim in Marine Regions: it draws the Greek (5679) and Turkish (5697) 200 NM zones along a median line. The disputes (territorial-sea breadth, continental shelf, Imia/Kardak) have no licensable geometry, so nothing changes by view."
+    }
+  }
+}

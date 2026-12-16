@@ -1,0 +1,317 @@
+{
+  "_comment": "Per worldview, the country and admin-1 a whole Natural Earth admin-0 unit of the world pack's `countries` layer answers, where it is not simply itself in every view (pseudo-units, units a view merges or moves). Keyed by the world pack's country id (`iso:XX`, `ne:XXX`). CC BY 4.0. Format: README.md and schema.json.",
+  "schema": 1,
+  "sources": {
+    "naturalearth-countries": {
+      "title": "Natural Earth 1:10m Admin 0 countries (ne_10m_admin_0_countries): ADM0_A3, NAME_EN and the ADM0_A3_XX columns; the world pack's `countries` layer",
+      "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/",
+      "archived": "naturalearth/2026-12-15/countries/ne_10m_admin_0_countries.zip",
+      "sha256": "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6",
+      "licence": "LicenseRef-public-domain"
+    }
+  },
+  "units": {
+    "ne:KAS": {
+      "ne_name": "Siachen Glacier",
+      "holder": "IN",
+      "ne_holder": "KAS",
+      "admin1": "iso:IN-LA",
+      "views": {
+        "PK": {"country": "PK", "admin1": "iso:PK-GB"},
+        "TR": {"country": "PK", "admin1": "iso:PK-GB"}
+      },
+      "decision": "0011",
+      "sources": ["naturalearth-countries"]
+    },
+    "iso:HK": {
+      "ne_name": "Hong Kong",
+      "holder": "HK",
+      "views": {
+        "CN": {"country": "CN", "admin1": "iso:CN-HK", "demote": true, "ne": "HKG"}
+      },
+      "decision": "0005",
+      "sources": ["naturalearth-countries"],
+      "notes": "Under CN, Hong Kong answers China / Hong Kong and its districts (the world pack's admin-1 polygons) move to admin-2 (`demote`), 0005."
+    },
+    "iso:MO": {
+      "ne_name": "Macau",
+      "holder": "MO",
+      "views": {
+        "CN": {"country": "CN", "admin1": "iso:CN-MO", "ne": "MAC"}
+      },
+      "decision": "0006",
+      "sources": ["naturalearth-countries"]
+    },
+    "iso:TW": {
+      "ne_name": "Taiwan",
+      "holder": "TW",
+      "views": {
+        "RU": {"country": "CN", "admin1": "iso:CN-TW"},
+        "CN": {"country": "CN", "admin1": "iso:CN-TW"},
+        "NP": {"country": "CN", "admin1": "iso:CN-TW"},
+        "PK": {"country": "CN", "admin1": "iso:CN-TW"},
+        "EG": {"country": "CN", "admin1": "iso:CN-TW"},
+        "MA": {"country": "CN", "admin1": "iso:CN-TW"},
+        "ID": {"country": "CN", "admin1": "iso:CN-TW"},
+        "BD": {"country": "CN", "admin1": "iso:CN-TW"}
+      },
+      "decision": "0004",
+      "sources": ["naturalearth-countries"],
+      "notes": "Kinmen's own entry (subdivisions.json) puts it in Fujian under the views giving China (0004)."
+    },
+    "iso:CN": {
+      "ne_name": "People's Republic of China",
+      "holder": "CN",
+      "disputed": false,
+      "views": {
+        "TW": {"country": "TW", "admin1": null}
+      },
+      "decision": "0051",
+      "sources": ["naturalearth-countries"],
+      "notes": "Natural Earth's TW column puts all of mainland China in Taiwan; kept as Natural Earth has it, not flagged (a claim on a whole country is no disputed area), 0051."
+    },
+    "iso:IL": {
+      "ne_name": "Israel",
+      "holder": "IL",
+      "views": {
+        "PK": {"country": "PS", "admin1": null},
+        "SA": {"country": "PS", "admin1": null},
+        "BD": {"country": "PS", "admin1": null}
+      },
+      "decision": "0019",
+      "sources": ["naturalearth-countries"]
+    },
+    "iso:EH": {
+      "ne_name": "Western Sahara",
+      "holder": "EH",
+      "views": {
+        "US": {"country": "MA", "admin1": null, "ne": "SAH"},
+        "FR": {"country": "MA", "admin1": null},
+        "IN": {"country": "MA", "admin1": null},
+        "PS": {"country": "MA", "admin1": null},
+        "SA": {"country": "MA", "admin1": null},
+        "MA": {"country": "MA", "admin1": null},
+        "TR": {"country": "MA", "admin1": null},
+        "ID": {"country": "MA", "admin1": null},
+        "PL": {"country": "MA", "admin1": null},
+        "NL": {"country": "MA", "admin1": null}
+      },
+      "decision": "0017",
+      "sources": ["naturalearth-countries"]
+    },
+    "iso:XK": {
+      "ne_name": "Kosovo",
+      "holder": "XK",
+      "views": {
+        "RU": {"country": "RS", "admin1": "iso:RS-KM"},
+        "ES": {"country": "RS", "admin1": "iso:RS-KM"},
+        "CN": {"country": "RS", "admin1": "iso:RS-KM"},
+        "IN": {"country": "RS", "admin1": "iso:RS-KM"},
+        "NP": {"country": "RS", "admin1": "iso:RS-KM"},
+        "GB": {"country": "XK", "ne": "SRB"},
+        "PS": {"country": "RS", "admin1": "iso:RS-KM"},
+        "MA": {"country": "RS", "admin1": "iso:RS-KM"},
+        "AR": {"country": "RS", "admin1": "iso:RS-KM"},
+        "VN": {"country": "RS", "admin1": "iso:RS-KM"},
+        "ID": {"country": "RS", "admin1": "iso:RS-KM"},
+        "GR": {"country": "RS", "admin1": "iso:RS-KM"},
+        "UA": {"country": "RS", "admin1": "iso:RS-KM"}
+      },
+      "decision": "0015",
+      "sources": ["naturalearth-countries"]
+    },
+    "iso:FK": {
+      "ne_name": "Falkland Islands",
+      "holder": "FK",
+      "views": {
+        "AR": {"country": "AR", "admin1": "iso:AR-V"}
+      },
+      "decision": "0024",
+      "sources": ["naturalearth-countries"]
+    },
+    "iso:BB": {
+      "ne_name": "Barbados",
+      "holder": "BB",
+      "disputed": false,
+      "views": {
+        "AR": {"country": "BB", "ne": "URY"}
+      },
+      "decision": "0051",
+      "sources": ["naturalearth-countries"],
+      "notes": "Natural Earth's AR column gives Barbados to Uruguay (URY), evidently a data error: corrected to Barbados, 0051."
+    },
+    "ne:SOL": {
+      "ne_name": "Somaliland",
+      "holder": "ne:SOL",
+      "views": {
+        "US": {"country": "SO", "admin1": null},
+        "FR": {"country": "SO", "admin1": null},
+        "RU": {"country": "SO", "admin1": null},
+        "ES": {"country": "SO", "admin1": null},
+        "CN": {"country": "SO", "admin1": null},
+        "IN": {"country": "SO", "admin1": null},
+        "NP": {"country": "SO", "admin1": null},
+        "PK": {"country": "SO", "admin1": null},
+        "DE": {"country": "SO", "admin1": null},
+        "GB": {"country": "SO", "admin1": null},
+        "BR": {"country": "SO", "admin1": null},
+        "IL": {"country": "ne:SOL", "ne": "SOM"},
+        "PS": {"country": "SO", "admin1": null},
+        "SA": {"country": "SO", "admin1": null},
+        "EG": {"country": "SO", "admin1": null},
+        "MA": {"country": "SO", "admin1": null},
+        "PT": {"country": "SO", "admin1": null},
+        "AR": {"country": "SO", "admin1": null},
+        "JP": {"country": "SO", "admin1": null},
+        "KO": {"country": "SO", "admin1": null},
+        "VN": {"country": "SO", "admin1": null},
+        "TR": {"country": "SO", "admin1": null},
+        "ID": {"country": "SO", "admin1": null},
+        "PL": {"country": "SO", "admin1": null},
+        "GR": {"country": "SO", "admin1": null},
+        "IT": {"country": "SO", "admin1": null},
+        "NL": {"country": "SO", "admin1": null},
+        "SE": {"country": "SO", "admin1": null},
+        "BD": {"country": "SO", "admin1": null},
+        "UA": {"country": "SO", "admin1": null}
+      },
+      "decision": "0021",
+      "sources": ["naturalearth-countries"]
+    },
+    "ne:CYN": {
+      "ne_name": "Turkish Republic of Northern Cyprus",
+      "holder": "ne:CYN",
+      "views": {
+        "US": {"country": "CY", "admin1": null},
+        "FR": {"country": "CY", "admin1": null},
+        "RU": {"country": "CY", "admin1": null},
+        "ES": {"country": "CY", "admin1": null},
+        "CN": {"country": "CY", "admin1": null},
+        "TW": {"country": "CY", "admin1": null},
+        "IN": {"country": "CY", "admin1": null},
+        "NP": {"country": "CY", "admin1": null},
+        "PK": {"country": "CY", "admin1": null},
+        "DE": {"country": "CY", "admin1": null},
+        "GB": {"country": "CY", "admin1": null},
+        "BR": {"country": "CY", "admin1": null},
+        "IL": {"country": "CY", "admin1": null},
+        "PS": {"country": "CY", "admin1": null},
+        "SA": {"country": "CY", "admin1": null},
+        "EG": {"country": "CY", "admin1": null},
+        "MA": {"country": "CY", "admin1": null},
+        "PT": {"country": "CY", "admin1": null},
+        "AR": {"country": "CY", "admin1": null},
+        "JP": {"country": "CY", "admin1": null},
+        "KO": {"country": "CY", "admin1": null},
+        "VN": {"country": "CY", "admin1": null},
+        "ID": {"country": "CY", "admin1": null},
+        "PL": {"country": "CY", "admin1": null},
+        "GR": {"country": "CY", "admin1": null},
+        "IT": {"country": "CY", "admin1": null},
+        "NL": {"country": "CY", "admin1": null},
+        "SE": {"country": "CY", "admin1": null},
+        "BD": {"country": "CY", "admin1": null},
+        "UA": {"country": "CY", "admin1": null}
+      },
+      "decision": "0016",
+      "sources": ["naturalearth-countries"]
+    },
+    "ne:CNM": {
+      "ne_name": "United Nations Buffer Zone in Cyprus",
+      "holder": "CY",
+      "ne_holder": "CNM",
+      "views": {},
+      "decision": "0016",
+      "sources": ["naturalearth-countries"]
+    },
+    "ne:PGA": {
+      "ne_name": "Wake Island",
+      "holder": null,
+      "ne_holder": "PGA",
+      "admin1": null,
+      "views": {
+        "CN": {"country": "CN", "admin1": "iso:CN-HI"},
+        "TW": {"country": "TW", "admin1": "iso:TW-KHH"},
+        "VN": {"country": "VN", "admin1": "iso:VN-34"}
+      },
+      "decision": "0032",
+      "sources": ["naturalearth-countries"]
+    },
+    "ne:SCR": {
+      "ne_name": "Scarborough Shoal",
+      "holder": "CN",
+      "ne_holder": "SCR",
+      "admin1": "iso:CN-HI",
+      "views": {},
+      "decision": "0032",
+      "sources": ["naturalearth-countries"]
+    },
+    "ne:BRT": {
+      "ne_name": "Bir Tawil",
+      "holder": null,
+      "ne_holder": "BRT",
+      "admin1": null,
+      "views": {},
+      "decision": "0026",
+      "sources": ["naturalearth-countries"]
+    },
+    "ne:USG": {
+      "ne_name": "Guantanamo Bay Naval Base",
+      "holder": "US",
+      "ne_holder": "USG",
+      "views": {
+        "RU": {"country": "CU", "admin1": null},
+        "CN": {"country": "CU", "admin1": null}
+      },
+      "decision": "0049",
+      "sources": ["naturalearth-countries"]
+    },
+    "ne:BRI": {
+      "ne_name": "Brazilian Island",
+      "holder": "BR",
+      "ne_holder": "BRI",
+      "views": {},
+      "decision": "0049",
+      "sources": ["naturalearth-countries"]
+    },
+    "ne:KAB": {
+      "ne_name": "Baikonur",
+      "holder": "KZ",
+      "ne_holder": "KAB",
+      "views": {},
+      "decision": "0049",
+      "sources": ["naturalearth-countries"]
+    },
+    "ne:SPI": {
+      "ne_name": "Southern Patagonian Ice Field",
+      "holder": null,
+      "ne_holder": "SPI",
+      "admin1": null,
+      "views": {
+        "AR": {"country": "AR", "admin1": null}
+      },
+      "decision": "0049",
+      "sources": ["naturalearth-countries"]
+    },
+    "ne:BJN": {
+      "ne_name": "Bajo Nuevo Bank",
+      "holder": "CO",
+      "ne_holder": "BJN",
+      "views": {
+        "US": {"country": "US", "admin1": null}
+      },
+      "decision": "0049",
+      "sources": ["naturalearth-countries"]
+    },
+    "ne:SER": {
+      "ne_name": "Serranilla Bank",
+      "holder": "CO",
+      "ne_holder": "SER",
+      "views": {
+        "US": {"country": "US", "admin1": null}
+      },
+      "decision": "0049",
+      "sources": ["naturalearth-countries"]
+    }
+  }
+}

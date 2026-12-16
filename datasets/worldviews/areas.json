@@ -1,0 +1,1395 @@
+{
+  "_comment": "Per worldview, the country and admin-1 each of Natural Earth's disputed areas answers (the world pack's `worldviews` layer), keyed by Natural Earth's stable NE_ID (`ne:<NE_ID>`). A curated dataset (CC BY 4.0, datasets/LICENSE.md); every entry cites the decision register record that governs it. Format: datasets/worldviews/README.md and schema.json. placewise's packbuild.worldviews validates it.",
+  "schema": 1,
+  "sources": {
+    "naturalearth-disputed": {
+      "title": "Natural Earth 1:10m Admin 0 breakaway and disputed areas (ne_10m_admin_0_disputed_areas): NE_ID, BRK_NAME, TYPE, NOTE_BRK, ADM0_A3 and the 31 ADM0_A3_XX point-of-view columns; the world pack's `worldviews` layer",
+      "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-breakaway-disputed-areas/",
+      "archived": "naturalearth/2026-12-15/disputed_areas/ne_10m_admin_0_disputed_areas.zip",
+      "sha256": "a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438",
+      "licence": "LicenseRef-public-domain"
+    }
+  },
+  "areas": {
+    "ne:1159320869": {
+      "ne_name": "Jammu and Kashmir",
+      "ne_type": "Disputed",
+      "ne_note": "Admin. by India; Claimed by Pakistan",
+      "holder": "IN",
+      "views": {
+        "PK": {"country": "PK", "admin1": null},
+        "TR": {"country": "PK", "admin1": null}
+      },
+      "claimants": ["IN", "PK"],
+      "decision": "0007",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320487": {
+      "ne_name": "Aksai Chin",
+      "ne_type": "Disputed",
+      "ne_note": "Admin. by China; Claimed by India",
+      "holder": "CN",
+      "views": {
+        "TW": {"country": "TW", "admin1": null},
+        "IN": {"country": "IN", "admin1": "iso:IN-LA"}
+      },
+      "claimants": ["CN", "TW", "IN"],
+      "decision": "0010",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320913": {
+      "ne_name": "Israel",
+      "ne_type": "Disputed",
+      "holder": "IL",
+      "views": {
+        "PK": {"country": "PS", "admin1": null},
+        "SA": {"country": "PS", "admin1": null},
+        "ID": {"country": "PS", "admin1": null},
+        "BD": {"country": "PS", "admin1": null}
+      },
+      "claimants": ["IL", "PS"],
+      "decision": "0019",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320901": {
+      "ne_name": "Gaza",
+      "ne_type": "Disputed",
+      "holder": "PS",
+      "views": {},
+      "claimants": ["PS"],
+      "decision": "0019",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320903": {
+      "ne_name": "West Bank",
+      "ne_type": "Disputed",
+      "holder": "PS",
+      "views": {},
+      "claimants": ["PS"],
+      "decision": "0019",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320973": {
+      "ne_name": "Ilemi Triangle",
+      "ne_type": "Disputed",
+      "ne_note": "Admin. by Kenya; Claimed by South Sudan",
+      "holder": "KE",
+      "views": {
+        "RU": {"country": "SS", "admin1": null},
+        "ES": {"country": "SS", "admin1": null},
+        "CN": {"country": "SS", "admin1": null},
+        "TW": {"country": "SS", "admin1": null}
+      },
+      "claimants": ["KE", "SS"],
+      "decision": "0028",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320857": {
+      "ne_name": "Arunachal Pradesh",
+      "ne_type": "Disputed",
+      "ne_note": "Admin. by India; Claimed by China",
+      "holder": "IN",
+      "views": {
+        "CN": {"country": "CN", "admin1": "iso:CN-XZ"},
+        "TW": {"country": "TW", "admin1": null}
+      },
+      "claimants": ["IN", "CN", "TW"],
+      "decision": "0012",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320905": {
+      "ne_name": "Golan Heights",
+      "ne_type": "Indeterminate",
+      "ne_note": "Admin. By Israel; Claimed by Syria",
+      "holder": "IL",
+      "admin1": "iso:IL-Z",
+      "views": {
+        "RU": {"country": "SY", "admin1": "iso:SY-QU"},
+        "CN": {"country": "SY", "admin1": "iso:SY-QU"},
+        "TW": {"country": "SY", "admin1": "iso:SY-QU"},
+        "IN": {"country": "SY", "admin1": "iso:SY-QU"},
+        "NP": {"country": "SY", "admin1": "iso:SY-QU"},
+        "PK": {"country": "SY", "admin1": "iso:SY-QU"},
+        "PS": {"country": "SY", "admin1": "iso:SY-QU"},
+        "SA": {"country": "SY", "admin1": "iso:SY-QU"},
+        "EG": {"country": "SY", "admin1": "iso:SY-QU"},
+        "MA": {"country": "SY", "admin1": "iso:SY-QU"},
+        "AR": {"country": "SY", "admin1": "iso:SY-QU"},
+        "KO": {"country": "SY", "admin1": "iso:SY-QU"},
+        "VN": {"country": "SY", "admin1": "iso:SY-QU"},
+        "TR": {"country": "SY", "admin1": "iso:SY-QU"},
+        "ID": {"country": "SY", "admin1": "iso:SY-QU"},
+        "BD": {"country": "SY", "admin1": "iso:SY-QU"}
+      },
+      "claimants": ["IL", "SY"],
+      "decision": "0018",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159321297": {
+      "ne_name": "UNDOF Zone",
+      "ne_type": "Overlay",
+      "ne_note": "UN Patrolled Zone in Syria",
+      "holder": "SY",
+      "views": {},
+      "claimants": ["SY"],
+      "decision": "0018",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159321259": {
+      "ne_name": "Somaliland",
+      "ne_type": "Disputed",
+      "ne_note": "Self admin.; Claimed by Somalia",
+      "holder": "ne:SOL",
+      "views": {
+        "US": {"country": "SO", "admin1": null},
+        "FR": {"country": "SO", "admin1": null},
+        "RU": {"country": "SO", "admin1": null},
+        "ES": {"country": "SO", "admin1": null},
+        "CN": {"country": "SO", "admin1": null},
+        "IN": {"country": "SO", "admin1": null},
+        "NP": {"country": "SO", "admin1": null},
+        "PK": {"country": "SO", "admin1": null},
+        "DE": {"country": "SO", "admin1": null},
+        "GB": {"country": "SO", "admin1": null},
+        "BR": {"country": "SO", "admin1": null},
+        "IL": {"country": "ne:SOL", "ne": "SOM"},
+        "PS": {"country": "SO", "admin1": null},
+        "SA": {"country": "SO", "admin1": null},
+        "EG": {"country": "SO", "admin1": null},
+        "MA": {"country": "SO", "admin1": null},
+        "PT": {"country": "SO", "admin1": null},
+        "AR": {"country": "SO", "admin1": null},
+        "JP": {"country": "SO", "admin1": null},
+        "KO": {"country": "SO", "admin1": null},
+        "VN": {"country": "SO", "admin1": null},
+        "TR": {"country": "SO", "admin1": null},
+        "ID": {"country": "SO", "admin1": null},
+        "PL": {"country": "SO", "admin1": null},
+        "GR": {"country": "SO", "admin1": null},
+        "IT": {"country": "SO", "admin1": null},
+        "NL": {"country": "SO", "admin1": null},
+        "SE": {"country": "SO", "admin1": null},
+        "BD": {"country": "SO", "admin1": null},
+        "UA": {"country": "SO", "admin1": null}
+      },
+      "claimants": ["ne:SOL", "SO"],
+      "decision": "0021",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320683": {
+      "ne_name": "Lawa Headwaters",
+      "ne_type": "Disputed",
+      "ne_note": "Admin. by France; Claimed by Suriname",
+      "holder": "FR",
+      "views": {},
+      "claimants": ["FR", "SR"],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320819": {
+      "ne_name": "Courantyne Headwaters",
+      "ne_type": "Disputed",
+      "ne_note": "Admin. by Guyana; Claimed by Suriname",
+      "holder": "GY",
+      "views": {},
+      "claimants": ["GY", "SR"],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320991": {
+      "ne_name": "Korean Demilitarized Zone (south)",
+      "ne_type": "Overlay",
+      "ne_note": "Since 1953 a 2 km buffer south of the military demarcation line, patrolled by South Korea",
+      "holder": "KR",
+      "views": {},
+      "claimants": ["KR"],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159321183": {
+      "ne_name": "Korean Demilitarized Zone (north)",
+      "ne_type": "Overlay",
+      "ne_note": "Since 1953 a 2 km buffer north of the military demarcation line, patrolled by North Korea",
+      "holder": "KP",
+      "views": {},
+      "claimants": ["KP"],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159321037": {
+      "ne_name": "W. Sahara",
+      "ne_type": "Disputed",
+      "ne_note": "Admin. by Morocco; Claimed by Western Sahara",
+      "holder": "MA",
+      "views": {
+        "US": {"country": "MA", "ne": "SAH"},
+        "RU": {"country": "EH"},
+        "ES": {"country": "EH"},
+        "CN": {"country": "EH"},
+        "TW": {"country": "EH"},
+        "NP": {"country": "EH"},
+        "PK": {"country": "EH"},
+        "DE": {"country": "EH"},
+        "GB": {"country": "EH"},
+        "BR": {"country": "EH"},
+        "IL": {"country": "EH"},
+        "EG": {"country": "EH"},
+        "PT": {"country": "EH"},
+        "AR": {"country": "EH"},
+        "JP": {"country": "EH"},
+        "KO": {"country": "EH"},
+        "VN": {"country": "EH"},
+        "GR": {"country": "EH"},
+        "IT": {"country": "EH"},
+        "SE": {"country": "EH"},
+        "BD": {"country": "EH"},
+        "UA": {"country": "EH"}
+      },
+      "claimants": ["MA", "EH"],
+      "decision": "0017",
+      "sources": ["naturalearth-disputed"],
+      "notes": "Western Sahara west of the berm (administered by Morocco); views giving Morocco keep the Moroccan region under the point; the US view is corrected to Morocco (0017)."
+    },
+    "ne:1159321223": {
+      "ne_name": "W. Sahara",
+      "ne_type": "Indeterminate",
+      "ne_note": "Self admin.; Claimed by Morocco",
+      "holder": "EH",
+      "admin1": null,
+      "views": {
+        "US": {"country": "MA", "admin1": null, "ne": "SAH"},
+        "FR": {"country": "MA", "admin1": null},
+        "IN": {"country": "MA", "admin1": null},
+        "PS": {"country": "MA", "admin1": null},
+        "SA": {"country": "MA", "admin1": null},
+        "MA": {"country": "MA", "admin1": null},
+        "TR": {"country": "MA", "admin1": null},
+        "ID": {"country": "MA", "admin1": null},
+        "PL": {"country": "MA", "admin1": null},
+        "NL": {"country": "MA", "admin1": null}
+      },
+      "claimants": ["EH", "MA"],
+      "decision": "0017",
+      "sources": ["naturalearth-disputed"],
+      "notes": "Western Sahara east of the berm (Natural Earth SAH); the US view is corrected to Morocco (Proclamation 10126, 0017)."
+    },
+    "ne:1159320785": {
+      "ne_name": "Abkhazia",
+      "ne_type": "Breakaway",
+      "ne_note": "Self admin.; Claimed by Georgia",
+      "holder": "GE",
+      "ne_holder": "B35",
+      "views": {},
+      "claimants": ["GE"],
+      "decision": "0023",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320787": {
+      "ne_name": "South Ossetia",
+      "ne_type": "Breakaway",
+      "ne_note": "Self admin.; Claimed by Georgia",
+      "holder": "GE",
+      "ne_holder": "B37",
+      "views": {},
+      "claimants": ["GE"],
+      "decision": "0023",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159321007": {
+      "ne_name": "Kosovo",
+      "ne_type": "Disputed",
+      "holder": "XK",
+      "views": {
+        "RU": {"country": "RS", "admin1": "iso:RS-KM"},
+        "ES": {"country": "RS", "admin1": "iso:RS-KM"},
+        "CN": {"country": "RS", "admin1": "iso:RS-KM"},
+        "IN": {"country": "RS", "admin1": "iso:RS-KM"},
+        "NP": {"country": "RS", "admin1": "iso:RS-KM"},
+        "GB": {"country": "XK", "ne": "SRB"},
+        "PS": {"country": "RS", "admin1": "iso:RS-KM"},
+        "MA": {"country": "RS", "admin1": "iso:RS-KM"},
+        "AR": {"country": "RS", "admin1": "iso:RS-KM"},
+        "VN": {"country": "RS", "admin1": "iso:RS-KM"},
+        "ID": {"country": "RS", "admin1": "iso:RS-KM"},
+        "GR": {"country": "RS", "admin1": "iso:RS-KM"},
+        "UA": {"country": "RS", "admin1": "iso:RS-KM"}
+      },
+      "claimants": ["XK", "RS"],
+      "decision": "0015",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320597": {
+      "ne_name": "Ceuta",
+      "ne_type": "Geo subunit",
+      "holder": "ES",
+      "views": {
+        "MA": {"country": "MA", "admin1": null}
+      },
+      "claimants": ["ES", "MA"],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320821": {
+      "ne_name": "West of Essequibo River",
+      "ne_type": "Disputed",
+      "ne_note": "Admin. by Guyana; Claimed by Venezuela",
+      "holder": "GY",
+      "views": {},
+      "claimants": ["GY", "VE"],
+      "decision": "0025",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320385": {
+      "ne_name": "Artsakh",
+      "ne_type": "Breakaway",
+      "ne_note": "Self admin.; Claimed by Azer.",
+      "holder": "AZ",
+      "views": {},
+      "claimants": ["AZ"],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed"],
+      "notes": "Natural Earth still draws the self-proclaimed republic, which dissolved itself after Azerbaijan took control in September 2023; flagged as 0003 says, and the name follows 0001 rule 4 (a claimant's state name becomes a geographic descriptor). 0049 asks whether to stop flagging it."
+    },
+    "ne:1159320835": {
+      "ne_name": "Dragonja River",
+      "ne_type": "Disputed",
+      "holder": "HR",
+      "views": {},
+      "claimants": ["HR"],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320485": {
+      "ne_name": "Shaksgam Valley",
+      "ne_type": "Disputed",
+      "ne_note": "Admin. by China; Ceded to China by Pakistan; Claimed by India",
+      "holder": "CN",
+      "views": {
+        "TW": {"country": "TW", "admin1": null},
+        "IN": {"country": "IN", "admin1": "iso:IN-LA"}
+      },
+      "claimants": ["CN", "TW", "IN"],
+      "decision": "0010",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159321155": {
+      "ne_name": "Gilgit-Baltistan",
+      "ne_type": "Disputed",
+      "ne_note": "Admin. by Pakistan; Claimed by India",
+      "holder": "PK",
+      "views": {
+        "RU": {"country": "IN", "admin1": "iso:IN-LA"},
+        "IN": {"country": "IN", "admin1": "iso:IN-LA"},
+        "NP": {"country": "IN", "admin1": "iso:IN-LA"}
+      },
+      "claimants": ["PK", "IN"],
+      "decision": "0008",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320599": {
+      "ne_name": "Melilla",
+      "ne_type": "Geo subunit",
+      "holder": "ES",
+      "views": {
+        "MA": {"country": "MA", "admin1": null}
+      },
+      "claimants": ["ES", "MA"],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320529": {
+      "ne_name": "Guantanamo Bay USNB",
+      "ne_type": "Lease",
+      "ne_note": "Leased to U.S.A. by Cuba; Claimed by Cuba",
+      "holder": "US",
+      "ne_holder": "USG",
+      "views": {
+        "RU": {"country": "CU", "admin1": null},
+        "CN": {"country": "CU", "admin1": null}
+      },
+      "claimants": ["US", "CU"],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed"],
+      "notes": "Natural Earth's pseudo-unit USG; answered as the United States (who administers the ground under the 1903 lease), flagged, Cuba under CN and RU (0049)."
+    },
+    "ne:1159320873": {
+      "ne_name": "Near Om Parvat",
+      "ne_type": "Disputed",
+      "ne_note": "Admin. by India; Claimed by Nepal",
+      "holder": "IN",
+      "views": {
+        "NP": {"country": "NP", "admin1": "iso:NP-P7"}
+      },
+      "claimants": ["IN", "NP"],
+      "decision": "0013",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1729632181": {
+      "ne_name": "Brazilian Island",
+      "ne_type": "Indeterminate",
+      "ne_note": "Claimed by Brazil and Uruguay",
+      "holder": "BR",
+      "ne_holder": "BRI",
+      "views": {},
+      "claimants": ["BR", "UY"],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed"],
+      "notes": "Natural Earth's pseudo-unit BRI; administered by Brazil, claimed by Uruguay (0049)."
+    },
+    "ne:1159320611": {
+      "ne_name": "Olivenza",
+      "ne_type": "Disputed",
+      "ne_note": "Admin. by Spain; Claimed by Portugal",
+      "holder": "ES",
+      "views": {
+        "PT": {"country": "PT", "admin1": null}
+      },
+      "claimants": ["ES", "PT"],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159321047": {
+      "ne_name": "Transnistria",
+      "ne_type": "Breakaway",
+      "ne_note": "Self admin.; Claimed by Moldova",
+      "holder": "MD",
+      "views": {},
+      "claimants": ["MD"],
+      "decision": "0022",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1763286547": {
+      "ne_name": "Luhansk People's Republic",
+      "ne_type": "Breakaway",
+      "ne_note": "Self admin.; Claimed by Ukraine",
+      "holder": "UA",
+      "views": {
+        "RU": {"country": "RU", "admin1": null, "ne": "C03"}
+      },
+      "claimants": ["UA", "RU"],
+      "decision": "0014",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1763286545": {
+      "ne_name": "Donetsk People's Republic",
+      "ne_type": "Breakaway",
+      "ne_note": "Self admin.; Claimed by Ukraine",
+      "holder": "UA",
+      "views": {
+        "RU": {"country": "RU", "admin1": null, "ne": "C02"}
+      },
+      "claimants": ["UA", "RU"],
+      "decision": "0014",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320719": {
+      "ne_name": "Gibraltar",
+      "ne_type": "Disputed",
+      "ne_note": "Admin. By U.K.; Claimed by Spain",
+      "holder": "GI",
+      "views": {},
+      "claimants": ["GI", "ES"],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159321231": {
+      "ne_name": "Abyei",
+      "ne_type": "Disputed",
+      "ne_note": "Admin. by Sudan; Claimed by South Sudan",
+      "holder": "SD",
+      "admin1": null,
+      "views": {},
+      "claimants": ["SD", "SS"],
+      "decision": "0027",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320865": {
+      "ne_name": "Demchok",
+      "ne_type": "Disputed",
+      "ne_note": "Admin. by India; Claimed by China",
+      "holder": "IN",
+      "views": {
+        "US": {"country": "CN", "admin1": null},
+        "RU": {"country": "CN", "admin1": null},
+        "CN": {"country": "CN", "admin1": "iso:CN-XZ"},
+        "TW": {"country": "TW", "admin1": null},
+        "PK": {"country": "PK", "admin1": null},
+        "GB": {"country": "CN", "admin1": null},
+        "IL": {"country": "CN", "admin1": null},
+        "TR": {"country": "PK", "admin1": null}
+      },
+      "claimants": ["IN", "CN", "TW", "PK"],
+      "decision": "0012",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320867": {
+      "ne_name": "Samdu Valleys",
+      "ne_type": "Disputed",
+      "ne_note": "Admin. by India; Claimed by China",
+      "holder": "IN",
+      "views": {
+        "RU": {"country": "CN", "admin1": null},
+        "CN": {"country": "CN", "admin1": "iso:CN-XZ"},
+        "TW": {"country": "TW", "admin1": null}
+      },
+      "claimants": ["IN", "CN", "TW"],
+      "decision": "0012",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320859": {
+      "ne_name": "Tirpani Valleys",
+      "ne_type": "Disputed",
+      "ne_note": "Admin. by India; Claimed by China",
+      "holder": "IN",
+      "views": {
+        "RU": {"country": "CN", "admin1": null},
+        "CN": {"country": "CN", "admin1": "iso:CN-XZ"},
+        "TW": {"country": "TW", "admin1": null}
+      },
+      "claimants": ["IN", "CN", "TW"],
+      "decision": "0012",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320863": {
+      "ne_name": "Bara Hotii Valleys",
+      "ne_type": "Disputed",
+      "ne_note": "Admin. by India; Claimed by China",
+      "holder": "IN",
+      "views": {
+        "RU": {"country": "CN", "admin1": null},
+        "CN": {"country": "CN", "admin1": "iso:CN-XZ"},
+        "TW": {"country": "TW", "admin1": null}
+      },
+      "claimants": ["IN", "CN", "TW"],
+      "decision": "0012",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320531": {
+      "ne_name": "N. Cyprus",
+      "ne_type": "Disputed",
+      "ne_note": "Self admin.; Claimed by Cyprus",
+      "holder": "ne:CYN",
+      "views": {
+        "US": {"country": "CY", "admin1": null},
+        "FR": {"country": "CY", "admin1": null},
+        "RU": {"country": "CY", "admin1": null},
+        "ES": {"country": "CY", "admin1": null},
+        "CN": {"country": "CY", "admin1": null},
+        "TW": {"country": "CY", "admin1": null},
+        "IN": {"country": "CY", "admin1": null},
+        "NP": {"country": "CY", "admin1": null},
+        "PK": {"country": "CY", "admin1": null},
+        "DE": {"country": "CY", "admin1": null},
+        "GB": {"country": "CY", "admin1": null},
+        "BR": {"country": "CY", "admin1": null},
+        "IL": {"country": "CY", "admin1": null},
+        "PS": {"country": "CY", "admin1": null},
+        "SA": {"country": "CY", "admin1": null},
+        "EG": {"country": "CY", "admin1": null},
+        "MA": {"country": "CY", "admin1": null},
+        "PT": {"country": "CY", "admin1": null},
+        "AR": {"country": "CY", "admin1": null},
+        "JP": {"country": "CY", "admin1": null},
+        "KO": {"country": "CY", "admin1": null},
+        "VN": {"country": "CY", "admin1": null},
+        "ID": {"country": "CY", "admin1": null},
+        "PL": {"country": "CY", "admin1": null},
+        "GR": {"country": "CY", "admin1": null},
+        "IT": {"country": "CY", "admin1": null},
+        "NL": {"country": "CY", "admin1": null},
+        "SE": {"country": "CY", "admin1": null},
+        "BD": {"country": "CY", "admin1": null},
+        "UA": {"country": "CY", "admin1": null}
+      },
+      "claimants": ["ne:CYN", "CY"],
+      "decision": "0016",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320511": {
+      "ne_name": "Cyprus U.N. Buffer Zone",
+      "ne_type": "Indeterminate",
+      "holder": "CY",
+      "ne_holder": "CNM",
+      "views": {},
+      "claimants": ["CY"],
+      "decision": "0016",
+      "sources": ["naturalearth-disputed"],
+      "notes": "Natural Earth's pseudo-unit CNM; Cyprus in every view, so Cyprus de facto too (0016)."
+    },
+    "ne:1159320963": {
+      "ne_name": "Siachen Glacier",
+      "ne_type": "Indeterminate",
+      "ne_note": "Claimed by Pakistan and India",
+      "holder": "IN",
+      "ne_holder": "KAS",
+      "admin1": "iso:IN-LA",
+      "views": {
+        "PK": {"country": "PK", "admin1": "iso:PK-GB"},
+        "TR": {"country": "PK", "admin1": "iso:PK-GB"}
+      },
+      "claimants": ["IN", "PK"],
+      "decision": "0011",
+      "sources": ["naturalearth-disputed"],
+      "notes": "Natural Earth's indeterminate unit KAS, answered as India, who holds the ground (0011); the US view's B45 falls back to de facto."
+    },
+    "ne:1159320965": {
+      "ne_name": "Baykonur",
+      "ne_type": "Lease",
+      "ne_note": "Leased to Russia by Kazakhstan",
+      "holder": "KZ",
+      "ne_holder": "KAB",
+      "views": {},
+      "claimants": ["KZ", "RU"],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed"],
+      "notes": "Natural Earth's pseudo-unit KAB; a lease to Russia, not a sovereignty dispute: every view gives Kazakhstan (0049)."
+    },
+    "ne:1159320433": {
+      "ne_name": "Belize",
+      "ne_type": "Disputed",
+      "holder": "BZ",
+      "views": {},
+      "claimants": ["BZ"],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1729635141": {
+      "ne_name": "Southern Patagonian Ice Field",
+      "ne_type": "Indeterminate",
+      "ne_note": "Claimed by Chile and Argentina; under survey",
+      "holder": null,
+      "ne_holder": "SPI",
+      "admin1": null,
+      "views": {
+        "AR": {"country": "AR", "admin1": null}
+      },
+      "claimants": ["AR", "CL"],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed"],
+      "notes": "Natural Earth's pseudo-unit SPI, the undemarcated section of the Argentina-Chile boundary: no country by default (0043: the claims cannot be ordered), Argentina under AR; Natural Earth has no Chilean view (0049)."
+    },
+    "ne:1159320455": {
+      "ne_name": "Bhutan (northwest valleys)",
+      "ne_type": "Disputed",
+      "ne_note": "Admin. by Bhutan; Claimed by China",
+      "holder": "BT",
+      "views": {
+        "CN": {"country": "CN", "admin1": "iso:CN-XZ"},
+        "TW": {"country": "TW", "admin1": null}
+      },
+      "claimants": ["BT", "CN", "TW"],
+      "decision": "0050",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320457": {
+      "ne_name": "Bhutan (Chumbi salient)",
+      "ne_type": "Disputed",
+      "ne_note": "Admin. by Bhutan; Claimed by China",
+      "holder": "BT",
+      "views": {
+        "CN": {"country": "CN", "admin1": "iso:CN-XZ"},
+        "TW": {"country": "TW", "admin1": null}
+      },
+      "claimants": ["BT", "CN", "TW"],
+      "decision": "0050",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159321217": {
+      "ne_name": "Crimea",
+      "ne_type": "Disputed",
+      "ne_note": "Admin. by Russia; Claimed by Ukraine",
+      "holder": "RU",
+      "views": {
+        "US": {"country": "UA"},
+        "FR": {"country": "UA"},
+        "ES": {"country": "UA"},
+        "CN": {"country": "UA"},
+        "TW": {"country": "UA"},
+        "IN": {"country": "UA"},
+        "NP": {"country": "UA"},
+        "PK": {"country": "UA"},
+        "DE": {"country": "UA"},
+        "GB": {"country": "UA"},
+        "BR": {"country": "UA"},
+        "IL": {"country": "UA"},
+        "PS": {"country": "UA"},
+        "SA": {"country": "UA"},
+        "EG": {"country": "UA"},
+        "MA": {"country": "UA"},
+        "PT": {"country": "UA"},
+        "AR": {"country": "UA"},
+        "JP": {"country": "UA"},
+        "KO": {"country": "UA"},
+        "VN": {"country": "UA"},
+        "TR": {"country": "UA"},
+        "ID": {"country": "UA"},
+        "PL": {"country": "UA"},
+        "GR": {"country": "UA"},
+        "IT": {"country": "UA"},
+        "NL": {"country": "UA"},
+        "SE": {"country": "UA"},
+        "BD": {"country": "UA"},
+        "UA": {"country": "UA"}
+      },
+      "claimants": ["RU", "UA"],
+      "decision": "0014",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320907": {
+      "ne_name": "Shebaa Farms",
+      "ne_type": "Disputed",
+      "ne_note": "Admin. By Israel; Claimed by Lebanon",
+      "holder": "IL",
+      "views": {
+        "US": {"country": "LB", "admin1": null},
+        "FR": {"country": "LB", "admin1": null},
+        "RU": {"country": "LB", "admin1": null},
+        "ES": {"country": "LB", "admin1": null},
+        "CN": {"country": "LB", "admin1": null},
+        "TW": {"country": "LB", "admin1": null},
+        "IN": {"country": "LB", "admin1": null},
+        "NP": {"country": "LB", "admin1": null},
+        "PK": {"country": "LB", "admin1": null},
+        "DE": {"country": "LB", "admin1": null},
+        "GB": {"country": "LB", "admin1": null},
+        "BR": {"country": "LB", "admin1": null},
+        "PS": {"country": "LB", "admin1": null},
+        "SA": {"country": "LB", "admin1": null},
+        "EG": {"country": "LB", "admin1": null},
+        "MA": {"country": "LB", "admin1": null},
+        "PT": {"country": "LB", "admin1": null},
+        "AR": {"country": "LB", "admin1": null},
+        "JP": {"country": "LB", "admin1": null},
+        "KO": {"country": "LB", "admin1": null},
+        "VN": {"country": "LB", "admin1": null},
+        "TR": {"country": "LB", "admin1": null},
+        "ID": {"country": "LB", "admin1": null},
+        "PL": {"country": "LB", "admin1": null},
+        "GR": {"country": "LB", "admin1": null},
+        "IT": {"country": "LB", "admin1": null},
+        "NL": {"country": "LB", "admin1": null},
+        "SE": {"country": "LB", "admin1": null},
+        "BD": {"country": "LB", "admin1": null},
+        "UA": {"country": "LB", "admin1": null}
+      },
+      "claimants": ["IL", "LB"],
+      "decision": "0018",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159321237": {
+      "ne_name": "Ilemi Triangle",
+      "ne_type": "Disputed",
+      "holder": "KE",
+      "ne_holder": "SDS",
+      "views": {
+        "RU": {"country": "SS", "admin1": null, "ne": "KEN"},
+        "ES": {"country": "SS", "admin1": null, "ne": "KEN"},
+        "CN": {"country": "SS", "admin1": null, "ne": "SDS"},
+        "TW": {"country": "SS", "admin1": null, "ne": "SDS"}
+      },
+      "claimants": ["KE", "SS"],
+      "decision": "0028",
+      "sources": ["naturalearth-disputed"],
+      "notes": "Natural Earth's second Ilemi row (ADM0_A3 SDS) overlaps the first; both answer as the first (Kenya de facto; South Sudan under RU, ES, CN and TW), 0028."
+    },
+    "ne:1159320443": {
+      "ne_name": "Corner of Artigas",
+      "ne_type": "Disputed",
+      "ne_note": "Admin. by Brazil; Claimed by Uruguay",
+      "holder": "BR",
+      "views": {},
+      "claimants": ["BR", "UY"],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1729635091": {
+      "ne_name": "Bir Tawil",
+      "ne_type": "Indeterminate",
+      "ne_note": "Between Egypt and Sudan",
+      "holder": null,
+      "ne_holder": "BRT",
+      "admin1": null,
+      "views": {},
+      "claimants": [],
+      "decision": "0026",
+      "sources": ["naturalearth-disputed"],
+      "notes": "Natural Earth's pseudo-unit BRT: no state claims it, so no country (0026)."
+    },
+    "ne:1729635095": {
+      "ne_name": "Halayib Triangle",
+      "ne_type": "Disputed",
+      "ne_note": "Admin. by Egypt; Claimed by Sudan",
+      "holder": "EG",
+      "admin1": "iso:EG-BA",
+      "views": {},
+      "claimants": ["EG", "SD"],
+      "decision": "0026",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1729635105": {
+      "ne_name": "Vukovar Island",
+      "ne_type": "Disputed",
+      "holder": "RS",
+      "views": {},
+      "claimants": ["RS"],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1729635103": {
+      "ne_name": "Šarengrad Island",
+      "ne_type": "Disputed",
+      "holder": "RS",
+      "views": {},
+      "claimants": ["RS"],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1746265961": {
+      "ne_name": "East Jerusalem",
+      "ne_type": "Disputed",
+      "ne_note": "Admin. By Israel; Claimed by Palestine",
+      "holder": "IL",
+      "views": {
+        "PK": {"country": "PS", "admin1": null},
+        "PS": {"country": "PS", "admin1": null},
+        "SA": {"country": "PS", "admin1": null},
+        "ID": {"country": "PS", "admin1": null},
+        "BD": {"country": "PS", "admin1": null}
+      },
+      "claimants": ["IL", "PS"],
+      "decision": "0019",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320909": {
+      "ne_name": "No Man's Land (Fort Latrun)",
+      "ne_type": "Disputed",
+      "ne_note": "Admin. By Israel; Claimed by Palestine",
+      "holder": "IL",
+      "views": {
+        "PK": {"country": "PS", "admin1": null},
+        "PS": {"country": "PS", "admin1": null},
+        "SA": {"country": "PS", "admin1": null},
+        "ID": {"country": "PS", "admin1": null},
+        "BD": {"country": "PS", "admin1": null}
+      },
+      "claimants": ["IL", "PS"],
+      "decision": "0019",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159321157": {
+      "ne_name": "Azad Kashmir",
+      "ne_type": "Disputed",
+      "ne_note": "Admin. by Pakistan; Claimed by India",
+      "holder": "PK",
+      "views": {
+        "RU": {"country": "IN", "admin1": "iso:IN-JK"},
+        "IN": {"country": "IN", "admin1": "iso:IN-JK"},
+        "NP": {"country": "IN", "admin1": "iso:IN-JK"}
+      },
+      "claimants": ["PK", "IN"],
+      "decision": "0009",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320911": {
+      "ne_name": "No Man's Land (Jerusalem)",
+      "ne_type": "Disputed",
+      "ne_note": "Admin. By Israel; Claimed by Palestine",
+      "holder": "IL",
+      "views": {
+        "PK": {"country": "PS", "admin1": null},
+        "PS": {"country": "PS", "admin1": null},
+        "SA": {"country": "PS", "admin1": null},
+        "ID": {"country": "PS", "admin1": null},
+        "BD": {"country": "PS", "admin1": null}
+      },
+      "claimants": ["IL", "PS"],
+      "decision": "0019",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1746265963": {
+      "ne_name": "Mount Scopus",
+      "ne_type": "Disputed",
+      "ne_note": "Admin. By Israel; Claimed by Palestine",
+      "holder": "IL",
+      "views": {
+        "PK": {"country": "PS", "admin1": null},
+        "ID": {"country": "PS", "admin1": null},
+        "BD": {"country": "PS", "admin1": null}
+      },
+      "claimants": ["IL", "PS"],
+      "decision": "0019",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1746598035": {
+      "ne_name": "Junagadh and Manavadar",
+      "ne_type": "Disputed",
+      "ne_note": "Admin. by India; Claimed by Pakistan",
+      "holder": "IN",
+      "views": {
+        "PK": {"country": "PK", "admin1": null},
+        "TR": {"country": "PK", "admin1": null}
+      },
+      "claimants": ["IN", "PK"],
+      "decision": "0007",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1763510959": {
+      "ne_name": "North Borneo",
+      "ne_type": "Breakaway",
+      "holder": "MY",
+      "views": {},
+      "claimants": ["MY"],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159321335": {
+      "ne_name": "Taiwan",
+      "ne_type": "Disputed",
+      "ne_note": "Self admin.; Claimed by China",
+      "holder": "TW",
+      "views": {
+        "RU": {"country": "CN", "admin1": "iso:CN-TW"},
+        "CN": {"country": "CN", "admin1": "iso:CN-TW"},
+        "NP": {"country": "CN", "admin1": "iso:CN-TW"},
+        "PK": {"country": "CN", "admin1": "iso:CN-TW"},
+        "EG": {"country": "CN", "admin1": "iso:CN-TW"},
+        "MA": {"country": "CN", "admin1": "iso:CN-TW"},
+        "ID": {"country": "CN", "admin1": "iso:CN-TW"},
+        "BD": {"country": "CN", "admin1": "iso:CN-TW"}
+      },
+      "claimants": ["TW", "CN"],
+      "decision": "0004",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320577": {
+      "ne_name": "Tiran and Sanafir Is.",
+      "ne_type": "Disputed",
+      "ne_note": "Admin. by Egypt; Claimed by Saudi Arabia",
+      "holder": "EG",
+      "views": {
+        "SA": {"country": "SA", "admin1": null}
+      },
+      "claimants": ["EG", "SA"],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed"],
+      "notes": "Egypt's parliament approved the islands' transfer to Saudi Arabia in 2017; Natural Earth still draws them as Egyptian, claimed by Saudi Arabia (0049)."
+    },
+    "ne:1159320677": {
+      "ne_name": "Juan De Nova I.",
+      "ne_type": "Geo subunit",
+      "ne_note": "Admin. by France; Claimed by Madagascar",
+      "holder": "TF",
+      "views": {},
+      "claimants": ["TF", "MG"],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320659": {
+      "ne_name": "Mayotte",
+      "ne_type": "Disputed",
+      "ne_note": "Admin. by France; Claimed by Comoros",
+      "holder": "FR",
+      "views": {},
+      "claimants": ["FR", "KM"],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320763": {
+      "ne_name": "Diego Garcia NSF",
+      "ne_type": "Overlay",
+      "ne_note": "Leased to U.S.A by U.K.; Claimed by Mauritius and Seychelles",
+      "holder": "IO",
+      "views": {},
+      "claimants": ["IO", "MU", "SC"],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed"],
+      "notes": "See the British Indian Ocean Territory: under the 2025 treaty, if it enters into force, Diego Garcia stays a UK-US base under a lease (0049)."
+    },
+    "ne:1159321213": {
+      "ne_name": "Kuril Is.",
+      "ne_type": "Disputed",
+      "ne_note": "Admin. by Russia; Claimed by Japan",
+      "holder": "RU",
+      "admin1": "iso:RU-SAK",
+      "views": {
+        "CN": {"country": "JP", "admin1": "iso:JP-01"},
+        "TW": {"country": "JP", "admin1": "iso:JP-01"},
+        "JP": {"country": "JP", "admin1": "iso:JP-01"}
+      },
+      "claimants": ["RU", "JP"],
+      "decision": "0031",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320723": {
+      "ne_name": "Br. Indian Ocean Ter.",
+      "ne_type": "Disputed",
+      "ne_note": "Admin. by U.K.; Claimed by Mauritius and Seychelles",
+      "holder": "IO",
+      "views": {},
+      "claimants": ["IO", "MU", "SC"],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed"],
+      "notes": "The UK-Mauritius treaty on the Chagos Archipelago (signed 22 May 2025) had not entered into force when this was written; the holder stays the British Indian Ocean Territory (0049)."
+    },
+    "ne:1159320767": {
+      "ne_name": "S. Sandwich Is.",
+      "ne_type": "Geo subunit",
+      "ne_note": "Admin. by U.K.; Claimed by Argentina",
+      "holder": "GS",
+      "views": {
+        "AR": {"country": "AR", "admin1": "iso:AR-V"}
+      },
+      "claimants": ["GS", "AR"],
+      "decision": "0024",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320765": {
+      "ne_name": "S. Georgia",
+      "ne_type": "Geo subunit",
+      "ne_note": "Admin. by U.K.; Claimed by Argentina",
+      "holder": "GS",
+      "views": {
+        "AR": {"country": "AR", "admin1": "iso:AR-V"}
+      },
+      "claimants": ["GS", "AR"],
+      "decision": "0024",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320711": {
+      "ne_name": "Falkland Is.",
+      "ne_type": "Disputed",
+      "ne_note": "Admin. by U.K.; Claimed by Argentina",
+      "holder": "FK",
+      "views": {
+        "AR": {"country": "AR", "admin1": "iso:AR-V"}
+      },
+      "claimants": ["FK", "AR"],
+      "decision": "0024",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320477": {
+      "ne_name": "Paracel Is.",
+      "ne_type": "Geo unit",
+      "ne_note": "Admin. by China; Claimed by Vietnam and Taiwan",
+      "holder": "CN",
+      "admin1": "iso:CN-HI",
+      "views": {
+        "TW": {"country": "TW", "admin1": "iso:TW-KHH"},
+        "VN": {"country": "VN", "admin1": "iso:VN-DN"}
+      },
+      "claimants": ["CN", "TW", "VN"],
+      "decision": "0032",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320667": {
+      "ne_name": "Europa Island",
+      "ne_type": "Geo subunit",
+      "ne_note": "Admin. by France; Claimed by Madagascar",
+      "holder": "TF",
+      "views": {},
+      "claimants": ["TF", "MG"],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159321403": {
+      "ne_name": "Swains Island",
+      "ne_type": "Disputed",
+      "ne_note": "Admin. by American Samoa for U.S.A.; Claimed by Tokelau",
+      "holder": "AS",
+      "views": {},
+      "claimants": ["AS", "TK"],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159321165": {
+      "ne_name": "Spratly Is.",
+      "ne_type": "Indeterminate",
+      "ne_note": "Claimed by China, Taiwan, Malaysia, the Philippines, and Brunei",
+      "holder": null,
+      "ne_holder": "PGA",
+      "admin1": null,
+      "views": {
+        "CN": {"country": "CN", "admin1": "iso:CN-HI"},
+        "TW": {"country": "TW", "admin1": "iso:TW-KHH"},
+        "VN": {"country": "VN", "admin1": "iso:VN-34"}
+      },
+      "claimants": ["CN", "TW", "VN", "MY", "PH", "BN"],
+      "decision": "0032",
+      "sources": ["naturalearth-disputed"],
+      "notes": "Natural Earth's pseudo-unit PGA (NAME_EN \"Wake Island\", an error): no country by default, the features being held by several claimants (0032)."
+    },
+    "ne:1159321413": {
+      "ne_name": "Bird Island",
+      "ne_type": "Disputed",
+      "ne_note": "Admin. by Venezuela; Claimed by multiple",
+      "holder": "VE",
+      "views": {},
+      "claimants": ["VE"],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159321391": {
+      "ne_name": "Wake Atoll",
+      "ne_type": "Geo unit",
+      "ne_note": "Admin. by U.S.A.; Claimed by Marshall Islands",
+      "holder": "UM",
+      "views": {},
+      "claimants": ["UM", "MH"],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320989": {
+      "ne_name": "Korean islands under UN jurisdiction",
+      "ne_type": "Overlay",
+      "ne_note": "Since 1953 islands south of maritime Northern Limit Line, patrolled by South Korea including Yeonpyeong, Baengnyeong, and Daecheong Is.",
+      "holder": "KR",
+      "views": {},
+      "claimants": ["KR"],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320775": {
+      "ne_name": "Rockall I.",
+      "ne_type": "Disputed",
+      "ne_note": "Admin by U.K.; Claimed by Ireland, Denmark, and Iceland",
+      "holder": "GB",
+      "views": {},
+      "claimants": ["GB", "IE", "DK", "IS"],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159321373": {
+      "ne_name": "Navassa I.",
+      "ne_type": "Geo unit",
+      "ne_note": "Admin. by U.S.A.; Claimed by Haiti",
+      "holder": "UM",
+      "views": {},
+      "claimants": ["UM", "HT"],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320665": {
+      "ne_name": "Bassas da India",
+      "ne_type": "Geo subunit",
+      "ne_note": "Admin. by France; Claimed by Madagascar",
+      "holder": "TF",
+      "views": {},
+      "claimants": ["TF", "MG"],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320679": {
+      "ne_name": "Tromelin I.",
+      "ne_type": "Geo subunit",
+      "ne_note": "Admin. by France; Claimed by Mauritius and the Seychelles",
+      "holder": "TF",
+      "views": {},
+      "claimants": ["TF", "MU", "SC"],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320675": {
+      "ne_name": "Glorioso Is.",
+      "ne_type": "Geo subunit",
+      "ne_note": "Admin. by France; Claimed by Madagascar",
+      "holder": "TF",
+      "views": {},
+      "claimants": ["TF", "MG"],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320959": {
+      "ne_name": "Pinnacle Is.",
+      "ne_type": "Disputed",
+      "ne_note": "Admin. by Japan; Claimed by China and Taiwan",
+      "holder": "JP",
+      "admin1": "iso:JP-47",
+      "views": {
+        "CN": {"country": "CN", "admin1": "iso:CN-TW"},
+        "TW": {"country": "TW", "admin1": "iso:TW-ILA"}
+      },
+      "claimants": ["JP", "CN", "TW"],
+      "decision": "0029",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320883": {
+      "ne_name": "Abu Musa I.",
+      "ne_type": "Disputed",
+      "ne_note": "Admin. by Iran; Claimed by UAE",
+      "holder": "IR",
+      "views": {
+        "US": {"country": "AE", "admin1": null},
+        "IL": {"country": "AE", "admin1": null},
+        "PS": {"country": "AE", "admin1": null},
+        "MA": {"country": "AE", "admin1": null},
+        "PT": {"country": "AE", "admin1": null},
+        "JP": {"country": "AE", "admin1": null},
+        "KO": {"country": "AE", "admin1": null},
+        "VN": {"country": "AE", "admin1": null},
+        "TR": {"country": "AE", "admin1": null},
+        "ID": {"country": "AE", "admin1": null},
+        "PL": {"country": "AE", "admin1": null},
+        "GR": {"country": "AE", "admin1": null},
+        "IT": {"country": "AE", "admin1": null},
+        "NL": {"country": "AE", "admin1": null},
+        "SE": {"country": "AE", "admin1": null},
+        "BD": {"country": "AE", "admin1": null}
+      },
+      "claimants": ["IR", "AE"],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320425": {
+      "ne_name": "Bajo Nuevo Bank (Petrel Is.)",
+      "ne_type": "Indeterminate",
+      "ne_note": "Claimed by Colombia, Jamaica, Nicaragua and the United States",
+      "holder": "CO",
+      "ne_holder": "BJN",
+      "views": {
+        "US": {"country": "US", "admin1": null}
+      },
+      "claimants": ["CO", "US", "JM", "NI"],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed"],
+      "notes": "Natural Earth's pseudo-unit BJN; Colombia by default (the ICJ's 2012 judgment in Nicaragua v. Colombia), the United States under US (0049)."
+    },
+    "ne:1159321245": {
+      "ne_name": "Serranilla Bank",
+      "ne_type": "Indeterminate",
+      "ne_note": "Claimed by Colombia, Honduras, Nicaragua, and the United States",
+      "holder": "CO",
+      "ne_holder": "SER",
+      "views": {
+        "US": {"country": "US", "admin1": null}
+      },
+      "claimants": ["CO", "US", "HN", "NI"],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed"],
+      "notes": "Natural Earth's pseudo-unit SER; as Bajo Nuevo Bank (0049)."
+    },
+    "ne:1159320435": {
+      "ne_name": "Sapodilla Cayes",
+      "ne_type": "Disputed",
+      "ne_note": "Admin. by Belize; Claimed by Honduras and Guatemala",
+      "holder": "BZ",
+      "views": {},
+      "claimants": ["BZ", "HN", "GT"],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320559": {
+      "ne_name": "Hans Island",
+      "ne_type": "Disputed",
+      "ne_note": "Admin. by Denmark; Claimed by Canada",
+      "holder": "GL",
+      "views": {},
+      "claimants": ["GL", "CA"],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed"],
+      "notes": "Canada, Denmark and Greenland agreed on 14 June 2022 to divide the island along a land boundary; Natural Earth still draws all of it as a disputed Greenlandic area. 0049 asks whether to split it (no licensed geometry yet) or stop flagging it."
+    },
+    "ne:1159320995": {
+      "ne_name": "Dokdo",
+      "ne_type": "Geo subunit",
+      "ne_note": "Admin. by South Korea; Claimed by Japan",
+      "holder": "KR",
+      "admin1": "iso:KR-47",
+      "views": {
+        "JP": {"country": "JP", "admin1": "iso:JP-32"}
+      },
+      "claimants": ["KR", "JP"],
+      "decision": "0030",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320695": {
+      "ne_name": "Mbane Island",
+      "ne_type": "Disputed",
+      "ne_note": "Admin by Gabon; Claimed by Equatorial Guinea",
+      "holder": "GA",
+      "views": {},
+      "claimants": ["GA", "GQ"],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320603": {
+      "ne_name": "Peñón de Vélez de la Gomera",
+      "ne_type": "Disputed",
+      "ne_note": "Admin. by Spain; Claimed by Morocco",
+      "holder": "ES",
+      "views": {
+        "MA": {"country": "MA", "admin1": null}
+      },
+      "claimants": ["ES", "MA"],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320605": {
+      "ne_name": "Penon de Alhucemas",
+      "ne_type": "Disputed",
+      "ne_note": "Admin. by Spain; Claimed by Morocco",
+      "holder": "ES",
+      "views": {
+        "MA": {"country": "MA", "admin1": null}
+      },
+      "claimants": ["ES", "MA"],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320607": {
+      "ne_name": "Islas Chafarinas",
+      "ne_type": "Disputed",
+      "ne_note": "Admin. by Spain; Claimed by Morocco",
+      "holder": "ES",
+      "views": {
+        "MA": {"country": "MA", "admin1": null}
+      },
+      "claimants": ["ES", "MA"],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320601": {
+      "ne_name": "Isla del Perejil",
+      "ne_type": "Disputed",
+      "ne_note": "Admin. by Spain; Claimed by Morocco",
+      "holder": "ES",
+      "views": {
+        "MA": {"country": "MA", "admin1": null}
+      },
+      "claimants": ["ES", "MA"],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159320687": {
+      "ne_name": "Matthew and Hunter Is.",
+      "ne_type": "Disputed",
+      "ne_note": "Admin. by New Caledonia for France; Claimed by Vanuatu",
+      "holder": "NC",
+      "views": {},
+      "claimants": ["NC", "VU"],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed"]
+    },
+    "ne:1159321227": {
+      "ne_name": "Scarborough Reef",
+      "ne_type": "Indeterminate",
+      "holder": "CN",
+      "ne_holder": "SCR",
+      "admin1": "iso:CN-HI",
+      "views": {},
+      "claimants": ["CN", "PH", "TW"],
+      "decision": "0032",
+      "sources": ["naturalearth-disputed"],
+      "notes": "Natural Earth's pseudo-unit SCR; China / Hainan by 0043's stable-control rule (0032, in INDEX.md's closer look)."
+    },
+    "ne:1159320583": {
+      "ne_name": "Doumera Island",
+      "ne_type": "Disputed",
+      "ne_note": "Admin. By Eritrea; Claimed by Djibouti",
+      "holder": "ER",
+      "views": {},
+      "claimants": ["ER", "DJ"],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed"]
+    }
+  }
+}
