@@ -155,3 +155,38 @@ In all: 733 districts against LGD's 786 (2026.11.1). On 110,228 India points of 
 the district name changed at 11,688: 8,226 in a district the directory lacks, 1,423 another
 spelling or long form, 1,140 capitalisation only (Lahaul and Spiti), and 899 PIN areas the
 directory files under another district than LGD's villages did.
+
+## Filling the 56: sources evaluated (data#9, 2026-12-16)
+
+Each candidate was checked for the 56 districts by name (folded: ASCII, lower case, letters and
+digits; parentheses dropped), against the archived copies.
+
+| Candidate | Licence | Units | Of the 56 | Verdict |
+|---|---|---|---|---|
+| OCHA COD-AB IND (`ocha-cod-ab` `ind`; FAO from the Survey of India, 2023-10-23) | CC BY 3.0 IGO | 712 admin 2 | **0** | no use: its districts predate 2017 (no Vijayanagara, 2021; no Andhra Pradesh 2022 districts) |
+| geoBoundaries IND ADM2 (Pathways Data, "lgdirectory.gov.in", 2021) | ODbL 1.0 | 736 | not fetched | share-alike, and drawn from LGD, whose terms are refused; 2021 vintage misses the 2022-2025 districts |
+| DataMeet `maps` (github.com/datameet/maps, `Districts/Census_2001`, `Districts/Census_2011`) | CC BY 2.5 IN (accepted) | Census 2011: 640 | **0** | no district layer after 2011 (repository listing, 2026-12-16) |
+| OpenStreetMap, admin_level 5 (`openstreetmap` `ind`, 2026-12 extract; the `ind-sa` study pack) | ODbL 1.0 | 782 | **54** (all but Hansi and Changthang) | `-sa` only; agreement with India Post's districts 94.6% of people (`coverage/computed/osm-sa-study.md`) |
+| Wikidata (`wikidata`) | CC0 | items for all 56, with P131, P625 (seat) and often P150 (sub-districts) | 56 as points | names, codes and seats only: no polygons |
+| data.gov.in GODL resources (India Post directory, newer copies; any district boundary resource) | GODL (accepted) | - | unknown | data.gov.in was unreachable from here and over an India VPN (G1); a newer India Post directory may carry the new district names |
+| Survey of India, Bhuvan, state GIS portals | restricted / no open licence found | - | - | not usable (see `maritime-and-official-views.md`, India) |
+
+### Recommendation
+
+1. **Attribution-only packs (`ind`)**: no accepted-licence polygon source draws the 56 today. Keep
+   them as a recorded gap: each answers as its parent district, as now.
+2. **Ask the maintainer for one manual download**: the current All India Pincode Directory from
+   data.gov.in (https://www.data.gov.in/catalog/all-india-pincode-directory, CSV, GODL) into
+   `/var/mnt/scratch/dev/placewise-raw/_inbox/`. If India Post has updated its `District` column
+   since the May 2024 copy, the build picks up whichever of the 56 it now files offices under, with
+   no new source.
+3. **A curated fallback, if (2) does not close the gap**: a placewise-data table (CC BY 4.0) giving,
+   for each new district, the post offices (or PIN areas) it took, derived from the state gazette
+   notifications that created it (government notifications are excluded from copyright under the
+   Copyright Act 1957, s. 52(1)(q)) and cross-checked against Wikidata's P150 (CC0). The build
+   would re-file those offices, so the new districts become unions of PIN areas like the others.
+   Its accuracy is bounded by PIN areas, which do not follow district lines; that is the same
+   trade-off the India Post districts already make. Each such reassignment is a curated call and
+   goes into `decisions/` for approval.
+4. **`ind-sa`**: OpenStreetMap's level 5 gives 54 of the 56 at once, if D10 ships India's admin 2 in
+   a share-alike pack. It does not help the attribution-only pack.
