@@ -44,7 +44,7 @@ datasets {
   new { path = "datasets/languages/world.json"; sha256 = "ea1630269b105f1668ba3d3f170e38583a97572834121d80f64f4451b2dce736" }
   new { path = "datasets/worldviews/areas.json"; sha256 = "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc" }
   new { path = "datasets/worldviews/subdivisions.json"; sha256 = "e13ce543f32f59f42fdfde292864dd229e0e02b10355866aaaf19e9a44fd2d83" }
-  new { path = "datasets/worldviews/units.json"; sha256 = "a74aab88d2d9a017b3c43897347f0d61b2076c21e91b60c2da0815bd98c737e0" }
+  new { path = "datasets/worldviews/units.json"; sha256 = "e4a53d32b64bd2a6a56990f4e64759bc73f766246e9a13c5bb580eecf75fa311" }
 }
 
 // ----- index -----
