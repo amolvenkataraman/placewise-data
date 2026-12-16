@@ -263,3 +263,42 @@ openQuestions {
     release), or only through a new entry? Proposed: a new entry each time.
     """#
 }
+
+history {
+  new {
+    date = "2026-12-16"
+    kind = "audit"
+    change = #"""
+      Every per-view water name checked against a primary source; found right. US "Gulf of
+      America": EO 14172 (90 FR 8629) Sec. 4, fetched again; Secretary's Order 3423, which this
+      record cited without fetching, now fetched: it directs the BGN to rename the feature and
+      update GNIS. (EO 14172 renames only this gulf among the waters; Lake Ontario's renaming is a
+      separate order of 2026, [0036](0036-lake-ontario.pkl).) Nothing changed. Status unchanged
+      (proposed).
+      """#
+    sources {
+      new {
+        text = #"""
+          Executive Order 14172 (above), https://www.federalregister.gov/documents/full_text/text/2025/01/31/2025-02096.txt
+          (retrieved 2026-12-16).
+          """#
+        urls { "https://www.federalregister.gov/documents/full_text/text/2025/01/31/2025-02096.txt" }
+        retrieved = "2026-12-16"
+        quotes {}
+        sha256 = "7d111a6be9aaba9a5c3385ccd348f9769c53394324ad52c85c57b880aa848462"
+      }
+      new {
+        text = #"""
+          US Department of the Interior, Secretary's Order 3423, *The Gulf of America* (February 7,
+          2025), https://doi.gov/sites/default/files/document_secretarys_orders/so-3423-gulf-of-america_final508.pdf
+          (retrieved 2026-12-16): "This Order directs the Board on Geographic Names ("BGN") to
+          immediately rename the Gulf of Mexico to the Gulf of America".
+          """#
+        urls { "https://doi.gov/sites/default/files/document_secretarys_orders/so-3423-gulf-of-america_final508.pdf" }
+        retrieved = "2026-12-16"
+        quotes { "to immediately rename the Gulf of Mexico to the Gulf of America" }
+        sha256 = "a592820f231319c45b1ab9f160462a4bd74b429c895026bb5ef47dddacddbff8"
+      }
+    }
+  }
+}

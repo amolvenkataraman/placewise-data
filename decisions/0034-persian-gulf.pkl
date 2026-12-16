@@ -211,8 +211,80 @@ openQuestions {
   #"Default name: settled at G1 (dual, "Persian Gulf (Arabian Gulf)")."#
   #"""
     Which views count as "Arab views": SA, EG, MA, PS (proposed: Natural Earth's views whose
-    government is a member of the Arab League). The PS view's government (the Palestinian Authority)
-    is assumed to use "Arabian Gulf"; no source was fetched for it or for any Arab government's
-    usage in this batch.
+    government is a member of the Arab League). Each now has a government source using "Arabian
+    Gulf" (History, 2026-12-16).
     """#
+  #"""
+    Egypt's official usage is mixed (SIS writes both "Arabian Gulf" and "Persian Gulf"), and
+    Morocco's source names the Gulf region in Arabic, not the water in English. Keep "Arabian Gulf"
+    for EG and MA, or give them the dual default?
+    """#
+}
+
+history {
+  new {
+    date = "2026-12-16"
+    kind = "audit"
+    change = #"""
+      Every per-view water name checked against a primary source. This record cited none for the
+      four views (only Natural Earth's list of views); a government source using "Arabian Gulf" was
+      found and fetched for each: SA (Saudi Press Agency), EG (State Information Service, with a
+      contrary use on another SIS page), MA (Office of the Head of Government, Arabic, the region),
+      PS (Ministry of Foreign Affairs statement through WAFA, Arabic). The dataset keeps all four;
+      the EG and MA caveats are an open question. Status unchanged (proposed).
+      """#
+    sources {
+      new {
+        text = #"""
+          Saudi Press Agency (the official news agency), *Foreign Minister Participates in GCC-US
+          Ministerial Meeting in Manama* (June 25, 2026), https://www.spa.gov.sa/en/N2620969
+          (retrieved 2026-12-16): "to promote peace and stability in the Arabian Gulf and the Middle
+          East" (the agency's own words; "Persian Gulf" does not appear).
+          """#
+        urls { "https://www.spa.gov.sa/en/N2620969" }
+        retrieved = "2026-12-16"
+        quotes { "to promote peace and stability in the Arabian Gulf and the Middle East" }
+        sha256 = "f549e7ed73542a88841d68f3d7c5a8b30e8b7657d7fbf712906c91c6c02d6982"
+      }
+      new {
+        text = #"""
+          State Information Service of Egypt, *Petroleum Min.: SUMED pipeline remains key route for Gulf
+          crude exports to global markets* (2026-03-08),
+          https://sis.gov.eg/en/media-center/news/petroleum-min-sumed-pipeline-remains-key-route-for-gulf-crude-exports-to-global-markets/
+          (retrieved 2026-12-16): the minister: "transporting crude oil from the Arabian Gulf to the
+          Mediterranean". Mixed usage: SIS's *Egypt and United Arab Emirates* page (modified
+          2025-12-12) has both "the Persian Gulf to the north" and "islands in the Arabian Gulf".
+          """#
+        urls { "https://sis.gov.eg/en/media-center/news/petroleum-min-sumed-pipeline-remains-key-route-for-gulf-crude-exports-to-global-markets/" }
+        retrieved = "2026-12-16"
+        quotes { "transporting crude oil from the Arabian Gulf to the Mediterranean" }
+        sha256 = "fb4df0539bec3439efdb5fad1cdeb4f3f2455a4ec7d5618beaa7195c448c063c"
+      }
+      new {
+        text = #"""
+          Office of the Head of Government of Morocco, talks with the GCC Secretary-General (12 December
+          2024), https://www.cg.gov.ma/ar/node/12082 (retrieved 2026-12-16), in Arabic: "بحفظ أمن واستقرار
+          منطقة الخليج العربي" ("to preserve the security and stability of the Arabian Gulf region"). No
+          English Moroccan government text naming the water was found (they say "Arab Gulf" or "Gulf
+          region"); mapnews.ma and diplomatie.ma refused automated fetches.
+          """#
+        urls { "https://www.cg.gov.ma/ar/node/12082" }
+        retrieved = "2026-12-16"
+        quotes { "منطقة الخليج العربي" }
+        sha256 = "9ab672c22f0b5f0f91917c199f007ebd9e9d98edee1c5002fa649dfba31b25ab"
+      }
+      new {
+        text = #"""
+          WAFA (the official Palestinian news agency), statement of the Ministry of Foreign Affairs and
+          Expatriates on the attack on a Qatari gas tanker (1 November 2026),
+          https://www.wafa.ps/news/2026/11/1/الخارجية-تدين-استهداف-ناقلة-غاز-قطرية-في (retrieved 2026-12-16),
+          in Arabic: "في مياه الخليج العربي" ("in the waters of the Arabian Gulf").
+          """#
+        urls { "https://www.wafa.ps/news/2026/11/1/%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9-%D8%AA%D8%AF%D9%8A%D9%86-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D8%BA%D8%A7%D8%B2-%D9%82%D8%B7%D8%B1%D9%8A%D8%A9-%D9%81%D9%8A" }
+        retrieved = "2026-12-16"
+        quotes { "في مياه الخليج العربي" }
+        sha256 = "f16a7de7366e7af2092d98560814d35187ce0970765aa9313ff4fb41e3310977"
+      }
+    }
+  }
 }

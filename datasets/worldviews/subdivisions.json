@@ -15,6 +15,13 @@
       "archived": "cldr/2026-12-15/common/cldr-common-49.zip",
       "sha256": "78403d8d6fb1fed6e208bf9001bf5be00bb5abfd9f8110dae062bf49309d6a89",
       "licence": "Unicode-3.0"
+    },
+    "nlsc-county": {
+      "title": "National Land Surveying and Mapping Center (NLSC), Ministry of the Interior, Taiwan: county boundaries (直轄市、縣(市)界線 1140318), COUNTYCODE, COUNTYNAME, COUNTYENG; the twn pack's `counties` layer",
+      "url": "https://www.tgos.tw/tgos/VirtualDir/Product/1cd4f4c9-6b01-4cf9-bf6c-23a73aa17d24/直轄市、縣(市)界線1140318.zip",
+      "archived": "nlsc-taiwan-boundaries/2026-12-15/county/直轄市、縣(市)界線1140318.zip",
+      "sha256": "9ff4d337e03a711d7e17caaf4d0c46a0fe2c6bd3660b321a2e35123030d8491c",
+      "licence": "OGDL-Taiwan-1.0"
     }
   },
   "subdivisions": {
@@ -164,8 +171,27 @@
         "BD": {"country": "CN", "admin1": "iso:CN-FJ", "demote": true}
       },
       "decision": "0004",
-      "notes": "Kinmen: under the views giving China, Fujian, with Kinmen as its admin-2. Matsu (Lienchiang) has no admin-1 of its own in Natural Earth; it follows Taiwan's area until an admin-1 source draws it.",
-      "sources": ["naturalearth-admin1"]
+      "notes": "Kinmen: under the views giving China, Fujian, with Kinmen as its admin-2. The world pack adds the islands Natural Earth does not draw (Wuqiu, the islets) from NLSC's Kinmen County (packbuild.offshore_islands).",
+      "sources": ["naturalearth-admin1", "nlsc-county"]
+    },
+    "iso:TW-LIE": {
+      "ne_country": "TW",
+      "holder": "TW",
+      "disputed": true,
+      "area": "ne:1159321335",
+      "views": {
+        "RU": {"country": "CN", "admin1": "iso:CN-FJ", "demote": true},
+        "CN": {"country": "CN", "admin1": "iso:CN-FJ", "demote": true},
+        "NP": {"country": "CN", "admin1": "iso:CN-FJ", "demote": true},
+        "PK": {"country": "CN", "admin1": "iso:CN-FJ", "demote": true},
+        "EG": {"country": "CN", "admin1": "iso:CN-FJ", "demote": true},
+        "MA": {"country": "CN", "admin1": "iso:CN-FJ", "demote": true},
+        "ID": {"country": "CN", "admin1": "iso:CN-FJ", "demote": true},
+        "BD": {"country": "CN", "admin1": "iso:CN-FJ", "demote": true}
+      },
+      "decision": "0004",
+      "notes": "Matsu (Lienchiang County), as Kinmen: under the views giving China, Fujian, with Lienchiang as its admin-2. Natural Earth draws no Matsu land; the world pack draws it from NLSC's Lienchiang County (the twn pack's nlsc:09007, packbuild.offshore_islands) as the admin-1 iso:TW-LIE, ISO 3166-2:TW's code.",
+      "sources": ["nlsc-county"]
     }
   },
   "view_only": {

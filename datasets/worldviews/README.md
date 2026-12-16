@@ -28,7 +28,9 @@ contested ships until its record is approved.
 
 - **Disputed areas**: `ne:<NE_ID>`, Natural Earth's stable feature id, as the world pack's
   `worldviews` layer stores it. `ne_name` keeps Natural Earth's `BRK_NAME` (the register's
-  provisional `area:<name>` id) for reading.
+  provisional `area:<name>` id) for reading. A unit's `ne_name` is one of Natural Earth's English
+  name fields for the row (`NAME`, `NAME_LONG`, `ADMIN`, `FORMAL_EN` ...); `NAME_EN` only where it
+  shares a word with them (it is wrong for `PGA`, the Spratly Islands: "Wake Island").
 - **Countries and units**: the world pack's country ids, written as the answer gives them:
   ISO 3166-1 alpha-2 (`XK` for Kosovo), or `ne:XXX` for a Natural Earth unit without an ISO code.
 - **Admin-1**: the world pack's admin-1 ids (`iso:XX-YY`, `ne:...`), or a `view_only` id.
@@ -67,4 +69,10 @@ uv run python -m packbuild.worldviews check --packs <packs dir>   # also against
 ```
 
 The check fails on an unknown view code, a decision id the register does not have, or an id the
-packs do not carry, and on any departure from Natural Earth not marked with `ne`.
+packs do not carry, and on any departure from Natural Earth not marked with `ne`. With the raw
+archive (`$PACKBUILD_ARCHIVE`) or `--natural-earth COUNTRIES_SHP DISPUTED_SHP`, it also fails on an
+`ne_name` that is not Natural Earth's own name of its row.
+
+Admin-1 units Natural Earth does not draw are drawn into the world pack from a country source, and
+listed here like any other: `iso:TW-LIE` Lienchiang (Matsu) comes from NLSC's county file through
+the `twn` pack (placewise's `packbuild.offshore_islands`).

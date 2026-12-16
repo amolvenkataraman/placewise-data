@@ -130,6 +130,11 @@ perViewNote: Prose?
 /// What the maintainer must settle before approving.
 openQuestions: Listing<Prose>(!isEmpty)
 
+/// Corrections and audits after the record was proposed, oldest first: what changed in the record
+/// (or was checked and found right), when, and the sources that show it. A factual correction is
+/// recorded here and leaves [status] as it is; it is not an approval.
+history: Listing<HistoryEntry>
+
 // ----- where the Sandbox looks -----
 
 /// A point on the place and a web-map zoom framing all of it.
@@ -187,6 +192,7 @@ fixed markdown: String =
     "## Open questions",
     openQuestions.toList().map((it) -> item("- ", it)).join("\n"),
   ).join("\n\n")
+  + (if (history.isEmpty) "" else "\n\n## History\n\n" + renderHistory())
   + "\n"
 
 /// A list item: `marker` on the first line, the others indented under it.
@@ -209,6 +215,12 @@ local function renderOptions(): String =
       )
       .join("\n")
     + (if (optionsNote == null) "" else "\n\n\(optionsNote)")
+
+local function renderHistory(): String =
+  history.toList().map((h) ->
+    item("- ", "**\(h.date)** (\(h.kind)): \(h.change)")
+    + h.sources.toList().map((c) -> "\n" + item("  - ", c.text)).join("")
+  ).join("\n")
 
 local function renderPerView(): String =
   (perView.toList().map((t) ->
@@ -242,6 +254,18 @@ class Approval {
       + pins.entries
         .filter((e) -> have.contains(e.first) && snapshot[e.first] != e.second)
         .map((e) -> "\(e.first): pinned \(e.second) but approved \(snapshot[e.first]); approve it again or set status back to proposed")
+}
+
+/// One entry of a record's [history].
+class HistoryEntry {
+  date: Date
+  /// `correction`: a fact in the record was wrong and is fixed; `audit`: checked against the
+  /// sources and found right (or added to).
+  kind: "correction" | "audit"
+  /// What was found and what changed in the record and its datasets.
+  change: Prose
+  /// The sources that show it, as the record's own [sources] cite them.
+  sources: Listing<Citation>(!isEmpty)
 }
 
 class Summary {
