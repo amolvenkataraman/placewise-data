@@ -78,7 +78,7 @@ one of these ways and no other:
 - India's admin 2 from `ind-sa` replacing `ind`'s: 38,352, about 37% of them with another name
   (the newer districts, and OpenStreetMap's own outlines). `ind-sa` units carry no LGD code or
   state code.
-- A new admin 3: 79,369 (India 41%, China 26%, Algeria, Iran, Morocco, Jordan, Israel, Albania).
+- A new admin 3: 79,369 (India 51%, China 32%, then Algeria, Iran, Morocco, Jordan, Israel, Albania).
 - Search (`find`, `suggest`): -sa units enter about 1,100 queries' results.
 
 No country, admin 1, label or disputed answer changes.
