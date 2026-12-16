@@ -1,0 +1,126 @@
+name: attest
+
+# Sigstore provenance for a published data release (placewise#15; placewise's docs/determinism.md,
+# "Checking a release"). It lives here because data releases are published here: placewise's
+# packbuild.release runs `gh release create --repo amolvenkataraman/placewise-data`, which fires
+# `release: published` in this repository only, and the attestations are then stored with the
+# files they describe. Verify one with
+#
+#   gh attestation verify <file> --repo amolvenkataraman/placewise-data \
+#     --signer-workflow amolvenkataraman/placewise-data/.github/workflows/attest.yml
+#
+# or `placewise data verify --provenance`. It downloads the release's assets, checks every one
+# against its build-manifest.json and SHA256SUMS, and attests them with
+# actions/attest-build-provenance. It rebuilds nothing and fetches no raw data: the attestation
+# records what was published, under which manifest (code and lockfile commits, every input's
+# sha256), and when. It does not claim that CI built the packs; they are built locally and
+# reproducibly (placewise's packbuild.release). Run it by hand with a tag (workflow_dispatch) to
+# attest a release published before this workflow ran.
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Data release tag (e.g. 2026.12)"
+        required: true
+        type: string
+
+permissions:
+  contents: read
+  id-token: write # Sigstore signing certificate
+  attestations: write # store the attestations
+
+concurrency:
+  group: attest-${{ inputs.tag || github.event.release.tag_name }}
+  cancel-in-progress: false
+
+env:
+  TAG: ${{ inputs.tag || github.event.release.tag_name }}
+  # schema-2 archives stay at this release; every later release carries the same index.json, a
+  # pointer to it (placewise's packbuild.frozen: FROZEN_TAG and POINTER_SHA256; placewise's CI
+  # checks that these match)
+  FROZEN_TAG: "2026.11.1"
+  POINTER_SHA256: 988ed50e5ad3e222d67a4526bf2dd27150bc21acb0f51fbc9e4d536ca49d8342
+
+jobs:
+  attest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check the tag
+        run: |
+          if [[ ! "$TAG" =~ ^[0-9]{4}\.[0-9]{2}(\.[0-9]+)?$ ]]; then
+            echo "::error::$TAG is not a data release tag (CalVer, like 2026.12)"
+            exit 1
+          fi
+          if [[ "$TAG" == "$FROZEN_TAG" ]]; then
+            echo "::error::$FROZEN_TAG predates build manifests (#15); it is pinned by placewise's packbuild.frozen instead"
+            exit 1
+          fi
+
+      - name: Download the published assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir assets
+          gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --dir assets
+          ls -l assets
+
+      - name: Check them against build-manifest.json and SHA256SUMS
+        working-directory: assets
+        run: |
+          set -euo pipefail
+          if [[ ! -f build-manifest.json ]]; then
+            echo "::error::$TAG has no build-manifest.json"
+            exit 1
+          fi
+          jq -e '.schema == 1 and (.outputs | length > 0)' build-manifest.json > /dev/null
+          echo "release $(jq -r .release build-manifest.json)," \
+            "code $(jq -r .code.commit build-manifest.json)," \
+            "lockfile $(jq -r .data.commit build-manifest.json)"
+          if [[ "$(jq -r .release build-manifest.json)" != "$TAG" ]]; then
+            echo "::error::build-manifest.json describes release $(jq -r .release build-manifest.json), not $TAG"
+            exit 1
+          fi
+          # every output the manifest names: its sha256 and its size
+          jq -r '.outputs[] | "\(.sha256)  \(.name)"' build-manifest.json | sha256sum --check --strict
+          jq -r '.outputs[] | "\(.size) \(.name)"' build-manifest.json | while read -r size name; do
+            actual=$(stat -c %s -- "$name")
+            if [[ "$actual" != "$size" ]]; then
+              echo "::error::$name is $actual bytes; the manifest says $size"
+              exit 1
+            fi
+          done
+          # SHA256SUMS covers the manifest as well as the outputs
+          sha256sum --check --strict SHA256SUMS
+          # nothing published that the manifest does not account for
+          expected=$( { jq -r '.outputs[].name' build-manifest.json; echo build-manifest.json; echo SHA256SUMS; } | sort)
+          published=$(find . -maxdepth 1 -type f -printf '%f\n' | sort)
+          if [[ "$expected" != "$published" ]]; then
+            echo "::error::the release's assets are not the manifest's outputs"
+            diff <(echo "$expected") <(echo "$published") || true
+            exit 1
+          fi
+          # no schema-2 archive after the frozen release
+          if grep -E '\.tar\.xz$' <<< "$published"; then
+            echo "::error::no schema-2 archive is published after $FROZEN_TAG"
+            exit 1
+          fi
+          # index.json is the frozen pointer, byte for byte, so placewise 0.1.x and 0.2.x
+          # (which read releases/latest/download/index.json) keep installing data $FROZEN_TAG
+          if ! echo "$POINTER_SHA256  index.json" | sha256sum --check --strict; then
+            echo "::error::index.json is not the frozen pointer (placewise's packbuild/frozen-index.json)"
+            exit 1
+          fi
+
+      - name: Attest the published files
+        uses: actions/attest-build-provenance@v4
+        with:
+          subject-path: |
+            assets/*.pw
+            assets/index-v3.json
+            assets/index.json
+            assets/build-manifest.json
+            assets/SHA256SUMS
+            assets/ATTRIBUTION.md
+            assets/DISCLAIMER.md
