@@ -74,15 +74,37 @@ The global metadata table names each country's upstream, and placewise reads it 
   of the United Nations (FAO), edge-matched to the FAO GAUL admin 0 layer". FAO's GAUL 2024 in
   turn cites COD-AB for these countries ("China ... https://data.humdata.org/dataset/cod-ab-chn.
   Licence: CC BY-IGO", GAUL 2024 L2 metadata workbook). Neither names a national original. The
-  dataset `cod-ab-chn` was first created on 2018-01-11. Its provenance is the open question for
-  the maintainer (`research/china-family.md`).
-  **Release block:** the maintainer decided on 2026-12-15 that CHN, CUB, MAR and TJK must not
-  reach a published pack until the maintainer signs off. `sources.lock.json` carries a `publish`
-  block on `chn/chn_admin_boundaries.shp.zip` (whole file) and on
-  `global_admin2/global_admin2.gdb.zip` (those four countries only), and packbuild.release
-  refuses any pack built from them. Local builds and coverage may read them. (GHA, JPN and UZB
-  carry the same methodology line; the decision named only the four, and the per-country table in
-  `admin2-sources.md` takes JPN and the others from national sources.)
+  dataset `cod-ab-chn` was first created on 2018-01-11 (`research/china-family.md`).
+  **Release block (2026-12-15, lifted 2026-12-16).** On 2026-12-15 the maintainer blocked CHN,
+  CUB, MAR and TJK from published packs until they had re-read the terms: `sources.lock.json`
+  carried a `publish` block on `chn/chn_admin_boundaries.shp.zip` (whole file) and on
+  `global_admin2/global_admin2.gdb.zip` (those four countries only).
+  **Decision (maintainer, 2026-12-16, G2 round 1): ship them with a provenance caveat**, option
+  (a) of `research/china-family.md`. placewise relies on OCHA's published CC BY 3.0 IGO licence,
+  OCHA being an IGO and the licensor of a dataset it maintains, and records that the files name no
+  national original: FAO contributed them, edge-matched to FAO GAUL, and China's geometry likely
+  derives from NGCC data. Both blocks are removed (each entry's `note` cites this decision), and
+  the caveat travels with the data:
+  - the registry's `ocha-cod-ab` source record (placewise `src/placewise/sources/`) has a
+    `caveat`, which ATTRIBUTION.md prints under the source and every pack holding one of the four
+    countries carries in its manifest (`caveats`, keyed by source id). The text:
+
+    > CHN, CUB, MAR and TJK: the upstream national source is not named by OCHA or FAO (FAO
+    > contributed these files, edge-matched to FAO GAUL; China's likely derives from NGCC data);
+    > licensed by OCHA under CC BY 3.0 IGO, on whose published licence placewise relies
+    > (maintainer decision, 2026-12-16).
+
+  - Not a Pkl record in `decisions/`: the register's schema is for contested places (each record
+    needs places, a Sandbox focus and per-view answers, none of which a licence call has), and its
+    release gate keys on whole lockfile entries, so a `proposed` record pinning `global_admin2`
+    would hold back every one of the 149 countries built from that file, not these four. The
+    decision lives here, in `china-family.md` and in the lockfile notes.
+  - What it does not cover: GHA, JPN and UZB carry the same methodology line, but the decision
+    named only the four, and the per-country table in `admin2-sources.md` takes JPN, GHA and UZB
+    from national or geoBoundaries sources. They stay unsigned (placewise's
+    `packbuild.admin2.candidates` keeps them in the `blocked` class).
+  - If OCHA FISS (ocha-fis-data@un.org) or FAO ever names the upstream, or the upstream's own terms
+    turn out to forbid redistribution, the decision is to be reopened.
 
 ## Coverage
 
@@ -94,9 +116,12 @@ names where the source gives them. The per-country table, with population and ar
 
 ## Quirks and how packbuild uses it
 
-- Not built yet. It feeds the planned admin2 layers (placewise#25) and `chn/prefectures`
-  (placewise#24). COD-AB IND was archived to test whether it carries India's official boundary.
-  It does not: as archived, it splits Kashmir the GAUL way (Siachen, Azad Kashmir, Gilgit
+- It feeds the admin2 layers (placewise#25, `packbuild.admin2.packs`) and `chn`'s `admin2`
+  layer, the prefecture level (placewise#24, `packbuild.china`), both from `global_admin2`.
+  GAUL's disputed units there have their own `adm0_pcode` (`XAC`, `XAP`, `XPI`, `XSI`, `XSK`,
+  `XSR`, `XXX`) at level 0, so a build that reads a country's level-2 units by its ISO code never
+  takes them; the worldview tables (`datasets/worldviews/`, placewise#20) answer that ground.
+- COD-AB IND was archived to test whether it carries India's official boundary. It does not: as archived, it splits Kashmir the GAUL way (Siachen, Azad Kashmir, Gilgit
   Baltistan, Jammu and Kashmir; no Ladakh) and carries GAUL's disputed units
   (`research/maritime-and-official-views.md`).
 - The FAO-contributed files (CHN, IND, JPN, ...) are FAO GAUL. Their `srcid` values are GAUL unit
