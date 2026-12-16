@@ -41,6 +41,10 @@ inputs {
   }
 }
 datasets {
+  new { path = "datasets/worldviews/areas.json"; sha256 = "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf" }
+  new { path = "datasets/worldviews/maritime.json"; sha256 = "77f66200d9bbf49a2d71a3069f91a05227fd9b415edfcbad944719ee848067c3" }
+  new { path = "datasets/worldviews/subdivisions.json"; sha256 = "b7a6997d8714d412de445a6ebe4136246e1c95e8cbdee0509a34159d2a9acdde" }
+  new { path = "datasets/worldviews/units.json"; sha256 = "8cb5f506aec3287b245dba590add7d896fee24414212e5dbd895d5dd9b04bddf" }
 }
 
 // ----- index -----
