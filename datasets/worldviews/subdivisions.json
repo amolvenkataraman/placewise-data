@@ -19,7 +19,7 @@
   },
   "subdivisions": {
     "iso:UA-43": {
-      "ne_country": "UA",
+      "ne_country": "RU",
       "holder": "RU",
       "disputed": true,
       "area": "ne:1159321217",
@@ -56,11 +56,11 @@
         "UA": {"country": "UA"}
       },
       "decision": "0014",
-      "notes": "Crimea: Natural Earth codes the admin-1 for Ukraine inside Russia's de facto polygon; Russia / Crimea de facto, Ukraine / Crimea under every view but RU.",
+      "notes": "Crimea: Natural Earth codes the admin-1 for Ukraine (UKR) inside Russia's de facto polygon, and the world pack gives it Russia; Russia / Crimea de facto, Ukraine / Crimea under every view but RU (today's `iso:UA-43` handling, as data).",
       "sources": ["naturalearth-admin1"]
     },
     "iso:UA-40": {
-      "ne_country": "UA",
+      "ne_country": "RU",
       "holder": "RU",
       "disputed": true,
       "area": "ne:1159321217",
