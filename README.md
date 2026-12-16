@@ -78,39 +78,30 @@ copies placewise ships and the packs' curated layers. Changes to them are ordina
 
 ## What a release contains
 
-Each release is one flat set of files:
+Each release is one flat set of files. From data 2026.12 (placewise 0.3):
 
 | File | What it is |
 |---|---|
-| `index.json` | The pack index: one entry per pack with its version, schema, archive URL, SHA-256, size and source ids |
-| `<name>-<version>.tar.xz` | One archive per pack (e.g. `world-2026.11.tar.xz`, `us-2026.11.tar.xz`) |
+| `index-v3.json` | The pack index: one entry per pack with its version, URL, SHA-256, size, sources and coverage |
+| `<name>-<version>.pw` | One schema-3 pack per pack (e.g. `world-2026.12.pw`), read in place |
+| `index.json` | The frozen pointer for placewise 0.1.x and 0.2.x (below): the same bytes in every release |
 | `ATTRIBUTION.md` | The sources, licences and credit lines for the packs in this release |
+| `DISCLAIMER.md` | The disclaimer every release ships |
+| `build-manifest.json` | What the release was built from: placewise's and this repository's commits, the SHA-256 of every input and output |
 | `SHA256SUMS` | SHA-256 of every file above, in `sha256sum -c` format |
 
 - **Versions** are CalVer: `YYYY.MM` (the month the data was built), with an optional `.N` for a
   re-release in the same month (`2026.11.1`). The release tag is the data version.
-- **Schema.** `index.json` and each pack carry a `schema` number (currently `1`), the format
-  version described in placewise's
+- **Format**: placewise's
   [`docs/pack-format.md`](https://github.com/amolvenkataraman/placewise/blob/master/docs/pack-format.md).
-  placewise refuses schemas it cannot read; adding layers or fields is not a schema change.
-- **URLs in `index.json` are relative** (`"url": "world-2026.11.tar.xz"`), resolved against the
-  index's own location.
-
-`index.json` looks like this:
-
-```json
-{
-  "schema": 1,
-  "packs": {
-    "world": {"version": "2026.11", "schema": 1, "url": "world-2026.11.tar.xz",
-              "sha256": "…", "size_bytes": 10463416, "sources": ["naturalearth", "geonames", "ourairports"]}
-  }
-}
-```
-
-Each archive unpacks to one directory, `<name>-<version>/`, whose `pack.json` lists the SHA-256
-of every file in it. placewise checks the archive hash from the index, then every file hash,
-before it installs a pack.
+  URLs in the indexes are relative, resolved against the index's own location, except the
+  pointer's.
+- **index.json is frozen at data 2026.11.1** (decided 2026-12-16). Releases up to 2026.11.1 hold
+  `index.json` and one `.tar.xz` per pack (schema 2), which placewise 0.1.x and 0.2.x read; that
+  release stays published unchanged, and no later release has a `.tar.xz`. Those versions read
+  the latest release's `index.json`, so every later release uploads the same one: 2026.11.1's
+  index with each URL absolute at the 2026.11.1 release (placewise's
+  `packbuild/frozen-index.json`). They keep installing data 2026.11.1 with no setting changed.
 
 ## How placewise finds it
 
@@ -120,9 +111,26 @@ placewise's default index URL is the latest release's `index.json`:
 https://github.com/amolvenkataraman/placewise-data/releases/latest/download/index.json
 ```
 
-`placewise data install world` reads that index, downloads `world-<version>.tar.xz` from the same
-release, verifies it and unpacks it. Because only the latest release's index is read, every
-release lists every pack (an unchanged pack is uploaded again under the new release).
+placewise 0.3 reads `index-v3.json` beside it, and `placewise data install world` downloads
+`world-<version>.pw` from the same release and checks its size and SHA-256. Because only the
+latest release's index is read, every release lists every pack (an unchanged pack is uploaded
+again under the new release).
+
+## Provenance
+
+Every release from 2026.12 is attested with Sigstore by [`attest.yml`](.github/workflows/attest.yml),
+run when a release is published here: it checks every asset against `build-manifest.json` and
+`SHA256SUMS`, then attests them (`actions/attest-build-provenance`). The attestation proves what
+was published, when, and under which manifest; the packs are built locally and reproducibly, not
+in CI, and no raw data is uploaded. Check a file you downloaded with
+
+```
+gh attestation verify world-2026.12.pw --repo amolvenkataraman/placewise-data \
+  --signer-workflow amolvenkataraman/placewise-data/.github/workflows/attest.yml
+```
+
+or every installed pack at once with `placewise data verify --provenance` (placewise 0.3). The
+first release so attested is data 2026.12; 2026.11.1 predates build manifests.
 
 ## Mirrors
 
@@ -136,7 +144,7 @@ server or file system. Point placewise at it with any of:
   `index.json` is appended) tried in turn when the main one fails
 
 `file://` URLs work too, for an offline copy. Integrity does not depend on where the files come
-from: the hashes in `index.json` and `pack.json` are checked either way.
+from: the hashes in the index (and, for schema 2, `pack.json`) are checked either way.
 
 ## Sources lockfile
 
