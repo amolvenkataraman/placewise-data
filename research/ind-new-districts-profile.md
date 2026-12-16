@@ -1,6 +1,11 @@
 # India's 56 districts missing from India Post's directory: a profile (0.3.0)
 
-**For the maintainer to decide.** `ind-districts.md` lists 56 districts that the Local Government
+**Decided 2026-12-16** (the maintainer): (d) in the attribution-only `ind` pack, whose districts stay
+India Post's, the 56 answering their parent district (a documented gap), and (b) OpenStreetMap's
+whole current set of Indian districts in the opt-in `ind-sa` pack (`osm-sa-study.md`, "Decision";
+placewise's docs/share-alike.md). The profile below is what the decision rests on.
+
+`ind-districts.md` lists 56 districts that the Local Government
 Directory (LGD) has and India Post's directory (May 2024) lacks. A point in one of them answers
 with the district it was carved from. This profile measures how much that matters, what each
 district would take to fix, and how accurate each fix would be. Nothing here changes a pack.

@@ -13,10 +13,10 @@ uploaded.
 | `twn` | counties (22), townships (368), villages (7,986) | `nlsc-taiwan-boundaries` (NLSC, MOI; data.gov.tw 7442, 7441, 7438) | OGDL-Taiwan-1.0 (attribution) | **archived and complete** (maintainer's browser download, 2026-12-15; verified 2026-12-16, below) |
 | `chn` | provinces (31) | Natural Earth admin 1 (already shipped) or `ocha-cod-ab` admin 1 | public domain / CC BY 3.0 IGO | available |
 | `chn` | prefecture level (358 admin 2 units) | `ocha-cod-ab` (global admin 2, CHN) | CC BY 3.0 IGO as stated by OCHA | **shipping with a provenance caveat** (maintainer decision 2026-12-16, below) |
-| `chn` | county level (~2,800) | none licensable | - | **gap**. OSM (ODbL) for a `-sa` pack only |
+| `chn` | county level (~2,800) | none licensable | - | **gap**; OSM (ODbL) in the opt-in `chn-sa` (2,820 counties, decided 2026-12-16) |
 | `hkg` | 18 districts | Natural Earth admin 1 (`naturalearth`, 1:10m, already in the world pack) | public domain | available; the only attribution-free HK district geometry (2026-12-16 search, below) |
-| `hkg` | finer: DCCA, TPU; HAD's large-scale districts | HKSAR open data (HAD, C&SD, PlanD, EAC) | LicenseRef-HKSAR-Open-Data-Terms: **refused** (indemnity condition, no adaptation right) | **gap**; fallback OSM (ODbL) in `hkg-sa` |
-| `mac` | 7 parishes; statistical zones | none licensable | - | **gap**; fallback OSM (ODbL) in `mac-sa` |
+| `hkg` | finer: DCCA, TPU; HAD's large-scale districts | HKSAR open data (HAD, C&SD, PlanD, EAC) | LicenseRef-HKSAR-Open-Data-Terms: **refused** (indemnity condition, no adaptation right) | **gap**; OSM's 18 districts (ODbL) as admin 2 in the opt-in `world-country-sa` (decided 2026-12-16) |
+| `mac` | 7 parishes; statistical zones | none licensable | - | **gap**; OSM's parishes and Cotai (ODbL) in the opt-in `world-country-sa` (decided 2026-12-16) |
 
 ## Taiwan (`twn`)
 

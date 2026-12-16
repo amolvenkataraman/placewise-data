@@ -88,6 +88,26 @@ Cells: 28,626,429 blocks of 2 x 2 km of GHS-POP 2020 land inside the study count
 | FR | admin2 | `fra-attr/admin2` | 96.1% | 99.2% | 85.5% | 101 / 97 / 96 | 97.9% / 97.9% |
 | FR | admin3 | `fra-attr/admin3` | 96.2% | 99.6% | 85.2% | 34,877 / 34,675 / 33,083 | 99.6% / 99.6% |
 
+## Decision
+
+The maintainer's decision of 2026-12-16: the **moderate** rule over `attr+blocked`, less the levels an attribution-only source is planned for (TW admin 2+3), plus IN admin 2: 13 countries, 6 release assets at the study's sizes.
+
+| Country | Levels |
+|---|---|
+| AL | admin 2+3 |
+| CN | admin 3 |
+| DZ | admin 2+3 |
+| HK | admin 2 |
+| IL | admin 2+3 |
+| IN | admin 2+3 |
+| IR | admin 2+3 |
+| JO | admin 2+3 |
+| MA | admin 3 |
+| MO | admin 2 |
+| NI | admin 2 |
+| RU | admin 2 |
+| XK | admin 2 |
+
 ## Candidate rules
 
 - **strict** (gain >= 90.0%, people >= 1,000,000, agreement >= 90.0% or OSM's coverage >= 95.0%, over `attr`): 14 countries, 91.1 MB deflated: `chn-sa` (admin2+3, unverified), `hkg-sa` (admin2, unverified), `twn-sa` (admin3, unverified), `rus-sa` (admin2, unverified), `irn-sa` (admin2+3, unverified), `dza-sa` (admin2+3, unverified), `isr-sa` (admin2+3, unverified), `jor-sa` (admin2+3, unverified), `alb-sa` (admin2, unverified), `kos-sa` (admin2, unverified), `nic-sa` (admin2, unverified), `mar-sa` (admin2+3, unverified), `cub-sa` (admin2, unverified), `ind-sa` (admin2+3, unverified). Pooled as the planner would: 7 assets (twn-sa, dza-sa, chn-sa, ind-sa, irn-sa, rus-sa, world-sa).
