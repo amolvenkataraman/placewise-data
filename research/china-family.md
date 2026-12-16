@@ -12,7 +12,7 @@ uploaded.
 |---|---|---|---|---|
 | `twn` | counties (22), townships (368), villages (7,986) | `nlsc-taiwan-boundaries` (NLSC, MOI; data.gov.tw 7442, 7441, 7438) | OGDL-Taiwan-1.0 (attribution) | **archived and complete** (maintainer's browser download, 2026-12-15; verified 2026-12-16, below) |
 | `chn` | provinces (31) | Natural Earth admin 1 (already shipped) or `ocha-cod-ab` admin 1 | public domain / CC BY 3.0 IGO | available |
-| `chn` | prefecture level (358 admin 2 units) | `ocha-cod-ab` (`chn`) | CC BY 3.0 IGO as stated by OCHA | registered and archived; **provenance decision for the maintainer** (below) |
+| `chn` | prefecture level (358 admin 2 units) | `ocha-cod-ab` (global admin 2, CHN) | CC BY 3.0 IGO as stated by OCHA | **shipping with a provenance caveat** (maintainer decision 2026-12-16, below) |
 | `chn` | county level (~2,800) | none licensable | - | **gap**. OSM (ODbL) for a `-sa` pack only |
 | `hkg` | 18 districts | Natural Earth admin 1 (`naturalearth`, 1:10m, already in the world pack) | public domain | available; the only attribution-free HK district geometry (2026-12-16 search, below) |
 | `hkg` | finer: DCCA, TPU; HAD's large-scale districts | HKSAR open data (HAD, C&SD, PlanD, EAC) | LicenseRef-HKSAR-Open-Data-Terms: **refused** (indemnity condition, no adaptation right) | **gap**; fallback OSM (ODbL) in `hkg-sa` |
@@ -90,6 +90,15 @@ CC BY-SA 2.0), and its ADM0 carries a Pixabay licence. COD-AB and GAUL 2024 have
   licence for a dataset it maintains, and ship `chn` prefectures with the provenance caveat in the
   source record; or (b) ask OCHA FISS (ocha-fis-data@un.org) for the upstream first; or (c) ship
   provinces only.
+  **Decided 2026-12-16 (maintainer, G2 round 1): (a)**, for CHN and likewise for COD-AB's other
+  FAO contributions named in the 2026-12-15 block (CUB, MAR, TJK). The publish blocks in
+  `sources.lock.json` are removed, and the caveat in the `ocha-cod-ab` source record, printed in
+  ATTRIBUTION.md and carried in the manifest of every pack holding these countries, reads:
+  "CHN, CUB, MAR and TJK: the upstream national source is not named by OCHA or FAO (FAO
+  contributed these files, edge-matched to FAO GAUL; China's likely derives from NGCC data);
+  licensed by OCHA under CC BY 3.0 IGO, on whose published licence placewise relies (maintainer
+  decision, 2026-12-16)." Details, and why this is not a Pkl record in `decisions/`, in
+  `sources/ocha-cod-ab.md`.
 - **County level**: **no licensable source**. The only current county polygons are OSM (ODbL, a
   `-sa` pack) and NGCC's (restricted). The recorded gap is: `chn` admin 3 (county) is not shipped in
   attribution-only packs. It can be shipped in `chn-sa` if D10 accepts OSM. County names, codes and
@@ -194,14 +203,14 @@ OpenStreetMap, `coverage/computed/2026.11.1.md` for Natural Earth.
 | Option | Level | Licence, state | People | Land | Local names |
 |---|---|---|---|---|---|
 | Natural Earth admin 1 (world pack) | provinces (31) | public domain, **shipped** | 100.0% (admin 1) | 99.9% | via the names packs |
-| OCHA COD-AB CHN (`ocha-cod-ab`) | prefecture level (358) | CC BY 3.0 IGO, **publish-blocked** (FAO provenance) | 98.8% | 98.7% | 0% (English only) |
+| OCHA COD-AB CHN (`ocha-cod-ab`) | prefecture level (358) | CC BY 3.0 IGO, **shipping with a provenance caveat** (FAO provenance; decided 2026-12-16) | 98.8% | 98.7% | 0% (English only) |
 | geoBoundaries CHN ADM2 (`geoboundaries-chn`) | county level (2,391, c. 2002) | stated PDDL, **refused** (NGCC data relabelled by a blog); archived for this measurement only | 99.0% | 99.0% | 0% (pinyin) |
 | geoBoundaries CHN ADM3 | county level (2,867, OSM 2017) | ODbL | not fetched: an older copy of the OSM data below | | |
 | OpenStreetMap (`openstreetmap` `chn`, 2026-12) | prefecture (admin_level 5) / county (6) | ODbL, `-sa` only | 87.3% / 96.5%; as placewise admin 2, 97.8% | | 97.8% |
 
 **The mainland answer**: provinces are licensable and shipped. The prefecture level is licensable
-only through COD-AB CHN, which stays blocked until the maintainer signs off its provenance; signed
-off, it alone moves the world's admin 2 share from 75.7% to 93.7% of people. The county level has
+only through COD-AB CHN, which the maintainer signed off on 2026-12-16 with a provenance caveat (above);
+it alone moves the world's admin 2 share from 75.7% to 93.7% of people. The county level has
 **no licensable source**: the only current county polygons are OpenStreetMap's (`chn-sa`, if D10
 accepts it) and NGCC's (restricted); geoBoundaries' county file is NGCC's own data under a
 third party's dedication and is refused. County names, codes and seats remain available from

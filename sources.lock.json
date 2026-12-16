@@ -3827,11 +3827,7 @@
       "retrieved": "2026-12-15",
       "licence": "CC-BY-3.0-IGO",
       "archived": true,
-      "publish": {
-        "status": "blocked",
-        "reason": "FAO GAUL provenance unclear: OCHA's COD-AB boundaries for China, Cuba, Morocco and Tajikistan were contributed by FAO citing only \"HDX COD-AB (OCHA)\", FAO GAUL 2024 cites COD-AB back, and neither names a national original (research/sources/ocha-cod-ab.md, research/china-family.md, research/admin2-sources.md).",
-        "decision": "Maintainer decision of 2026-12-15 (placewise v0.3.0 data hygiene): never in a published pack until the maintainer signs off on the provenance (placewise#24, placewise#25); ask OCHA FISS for the national source."
-      }
+      "note": "Publish block removed by the maintainer's decision of 2026-12-16 (G2 round 1): COD-AB's FAO contributions for China, Cuba, Morocco and Tajikistan ship on OCHA's published CC BY 3.0 IGO licence, OCHA being the licensor of a dataset it maintains, with a provenance caveat in the source record: the files name no national original (FAO GAUL edge-matching; China's likely derives from NGCC data) (research/sources/ocha-cod-ab.md, research/china-family.md)."
     },
     {
       "source": "ocha-cod-ab",
@@ -3844,17 +3840,7 @@
       "retrieved": "2026-12-15",
       "licence": "CC-BY-3.0-IGO",
       "archived": true,
-      "publish": {
-        "status": "blocked",
-        "reason": "FAO GAUL provenance unclear: OCHA's COD-AB boundaries for China, Cuba, Morocco and Tajikistan were contributed by FAO citing only \"HDX COD-AB (OCHA)\", FAO GAUL 2024 cites COD-AB back, and neither names a national original (research/sources/ocha-cod-ab.md, research/china-family.md, research/admin2-sources.md).",
-        "decision": "Maintainer decision of 2026-12-15 (placewise v0.3.0 data hygiene): never in a published pack until the maintainer signs off on the provenance (placewise#24, placewise#25); ask OCHA FISS for the national source.",
-        "parts": [
-          "CHN",
-          "CUB",
-          "MAR",
-          "TJK"
-        ]
-      }
+      "note": "Publish block removed by the maintainer's decision of 2026-12-16 (G2 round 1): COD-AB's FAO contributions for China, Cuba, Morocco and Tajikistan ship on OCHA's published CC BY 3.0 IGO licence, OCHA being the licensor of a dataset it maintains, with a provenance caveat in the source record: the files name no national original (FAO GAUL edge-matching; China's likely derives from NGCC data) (research/sources/ocha-cod-ab.md, research/china-family.md)."
     },
     {
       "source": "ocha-cod-ab",

@@ -216,6 +216,7 @@ and `lock`. A new source also needs its `research/sources/<id>.md`, and a new li
 | `coverage/manual.csv` | The by-hand matrix: one row per ISO 3166-1 country x layer x admin level x language x worldview, with a status, the pack layers that cover it and notes |
 | `coverage/computed/osm-sa-study.json` and `.md` | The OpenStreetMap study (data#10): the same shares per country for the attribution-only sources, the publish-blocked ones and OpenStreetMap, apart and together, boundary agreement with national references, and candidate `-sa` rules. Written by placewise's `python -m packbuild.osm`; read with [`research/osm-sa-study.md`](research/osm-sa-study.md) |
 | `coverage/map.svg` | The map at the top of this README: each country shaded by its data-quality grade from the newest computed report. Written by placewise's `python -m packbuild.coverage map`, with the README's banner and map blocks |
+| `coverage/computed/ind-new-districts.json` | Per-district totals for India's 56 districts India Post's directory lacks: people and land (GHS-POP, inside OpenStreetMap's outlines, measured only), parents, PIN areas inside, cut and outside, the majority-rule error, gazette and Wikidata status. Written by `scripts/ind_new_districts/`; read with [`research/ind-new-districts-profile.md`](research/ind-new-districts-profile.md) |
 
 **Reading the computed report.** The world is cut into 2 x 2 km cells of the GHSL population grid
 (GHS-POP 2020, source `ghsl-pop`); a cell's people and land count where its centre falls. A

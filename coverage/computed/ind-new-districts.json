@@ -1,0 +1,2783 @@
+{
+ "generated": "2026-12-16",
+ "doc": "research/ind-new-districts-profile.md",
+ "inputs": {
+  "population": "ghsl-pop GHS_POP_E2020_GLOBE_R2023A_54009_1000 (1 km cells, block 1)",
+  "outlines": "openstreetmap ind 2026-12-15, admin_level 5 (ODbL; measured only, per-district totals published)",
+  "pin_areas": "indiapost-pincode-boundary, indiapost-pincode-directory (districts as packbuild.ind.districts.assign)",
+  "wikidata": "query.wikidata.org, 2026-12-16 (CC0)",
+  "lgd": "lgd-directory 31 Oct 2026 sub-district counts (cross-check only)"
+ },
+ "credits": [
+  "GHS-POP R2023A, European Commission, Joint Research Centre, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); changes: summed per district and PIN area, only totals published",
+  "Contains information from OpenStreetMap (https://www.openstreetmap.org/), which is made available here under the Open Database License (ODbL): https://opendatacommons.org/licenses/odbl/1-0/. © OpenStreetMap contributors",
+  "India Post PIN boundaries and directory, Department of Posts, GODL-India",
+  "Wikidata, CC0"
+ ],
+ "pin_class": {
+  "inside": "share of the PIN area's land in the district >= 0.95",
+  "outside": "<= 0.05",
+  "cut": "otherwise"
+ },
+ "summary": {
+  "india_pop": 1399817759.978537,
+  "new_pop": 46577115.440354,
+  "new_share": 0.033274,
+  "majority_wrong": 4569711.500341,
+  "majority_wrong_share_of_new": 0.098111,
+  "pins_reassigned": 831,
+  "unassigned_pop_in_new": 2178731.609799
+ },
+ "districts": [
+  {
+   "state": "IN-AP",
+   "name": "Alluri Sitharama Raju",
+   "directory_answers_as": "Visakhapatnam",
+   "lgd_code": "745",
+   "osm_relation": 13999461,
+   "wikidata": "Q110714850",
+   "measured": true,
+   "outline": "osm",
+   "gazette": {
+    "status": "fetched",
+    "note": "AP G.O.Ms.No.176, 2 Apr 2022 (Gazette No. 475); archive.org mirror, scan+OCR; mandals"
+   },
+   "wikidata_seat": [
+    "Paderu"
+   ],
+   "wikidata_seat_point": true,
+   "wikidata_item_point": true,
+   "seat_or_point_inside_osm": true,
+   "wikidata_subdistricts": 11,
+   "lgd_subdistricts": 11,
+   "wikidata_inception": "2022-04-04",
+   "population": 626409,
+   "land_km2": 6599,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-AP:visakhapatnam",
+     "share": 0.9863
+    }
+   ],
+   "pin_areas_touching": {
+    "outside": 7,
+    "cut": 14,
+    "inside": 7
+   },
+   "parents_pin_areas": {
+    "outside": 72,
+    "cut": 10,
+    "inside": 7
+   },
+   "majority": {
+    "pin_areas_moved": 10,
+    "people_left_with_parent": 104193,
+    "people_moved_in_wrongly": 14581,
+    "people_wrong": 118774,
+    "share_wrong": 0.1896
+   }
+  },
+  {
+   "state": "IN-AP",
+   "name": "Anakapalli",
+   "directory_answers_as": "Visakhapatnam",
+   "lgd_code": "744",
+   "osm_relation": 13999884,
+   "wikidata": "Q110714857",
+   "measured": true,
+   "outline": "osm",
+   "gazette": {
+    "status": "fetched",
+    "note": "G.O.Ms.No.178 (No. 477); mirror, scan+OCR; mandals"
+   },
+   "wikidata_seat": [
+    "Anakapalle"
+   ],
+   "wikidata_seat_point": true,
+   "wikidata_item_point": true,
+   "seat_or_point_inside_osm": true,
+   "wikidata_subdistricts": 24,
+   "lgd_subdistricts": 24,
+   "wikidata_inception": "2022-04-04",
+   "population": 2094010,
+   "land_km2": 4046,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-AP:visakhapatnam",
+     "share": 0.9836
+    }
+   ],
+   "pin_areas_touching": {
+    "cut": 16,
+    "inside": 28,
+    "outside": 2
+   },
+   "parents_pin_areas": {
+    "outside": 49,
+    "cut": 12,
+    "inside": 28
+   },
+   "majority": {
+    "pin_areas_moved": 37,
+    "people_left_with_parent": 52550,
+    "people_moved_in_wrongly": 116615,
+    "people_wrong": 169165,
+    "share_wrong": 0.0808
+   }
+  },
+  {
+   "state": "IN-AP",
+   "name": "Annamayya",
+   "directory_answers_as": "Chittoor",
+   "lgd_code": "753",
+   "osm_relation": 13997864,
+   "wikidata": "Q110714854",
+   "measured": true,
+   "outline": "osm",
+   "gazette": {
+    "status": "fetched",
+    "note": "G.O.Ms.No.196 (No. 495); mirror, scan+OCR; mandals"
+   },
+   "wikidata_seat": [
+    "Madanapalle",
+    "Rayachoti"
+   ],
+   "wikidata_seat_point": true,
+   "wikidata_item_point": true,
+   "seat_or_point_inside_osm": true,
+   "wikidata_subdistricts": 25,
+   "lgd_subdistricts": 25,
+   "wikidata_inception": "2022-04-04",
+   "population": 1538207,
+   "land_km2": 6502,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-AP:chittoor",
+     "share": 0.7736
+    },
+    {
+     "indiapost_district": "indiapost:district:IN-AP:ysr-kadapa",
+     "share": 0.2256
+    }
+   ],
+   "pin_areas_touching": {
+    "cut": 14,
+    "inside": 25,
+    "outside": 9
+   },
+   "parents_pin_areas": {
+    "outside": 146,
+    "cut": 14,
+    "inside": 25
+   },
+   "majority": {
+    "pin_areas_moved": 33,
+    "people_left_with_parent": 10657,
+    "people_moved_in_wrongly": 62036,
+    "people_wrong": 72693,
+    "share_wrong": 0.0473
+   }
+  },
+  {
+   "state": "IN-AP",
+   "name": "Bapatla",
+   "directory_answers_as": "Guntur",
+   "lgd_code": "750",
+   "osm_relation": 13998258,
+   "wikidata": "Q110876712",
+   "measured": true,
+   "outline": "osm",
+   "gazette": {
+    "status": "fetched",
+    "note": "G.O.Ms.No.187 (No. 486); mirror, scan+OCR; mandals"
+   },
+   "wikidata_seat": [
+    "Bapatla"
+   ],
+   "wikidata_seat_point": true,
+   "wikidata_item_point": true,
+   "seat_or_point_inside_osm": true,
+   "wikidata_subdistricts": 20,
+   "lgd_subdistricts": 20,
+   "wikidata_inception": "2022-04-04",
+   "population": 1299693,
+   "land_km2": 2881,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-AP:guntur",
+     "share": 0.5632
+    },
+    {
+     "indiapost_district": "indiapost:district:IN-AP:prakasam",
+     "share": 0.4368
+    }
+   ],
+   "pin_areas_touching": {
+    "cut": 25,
+    "outside": 10,
+    "inside": 25
+   },
+   "parents_pin_areas": {
+    "outside": 163,
+    "inside": 25,
+    "cut": 25
+   },
+   "majority": {
+    "pin_areas_moved": 42,
+    "people_left_with_parent": 42952,
+    "people_moved_in_wrongly": 68759,
+    "people_wrong": 111711,
+    "share_wrong": 0.086
+   }
+  },
+  {
+   "state": "IN-AP",
+   "name": "Dr. B.R. Ambedkar Konaseema",
+   "directory_answers_as": "East Godavari",
+   "lgd_code": "747",
+   "osm_relation": 13999603,
+   "wikidata": "Q110714859",
+   "measured": true,
+   "outline": "osm",
+   "gazette": {
+    "status": "fetched",
+    "note": "G.O.Ms.No.180 (No. 479, as Konaseema); mirror, scan+OCR; mandals"
+   },
+   "wikidata_seat": [
+    "Amalapuram"
+   ],
+   "wikidata_seat_point": true,
+   "wikidata_item_point": true,
+   "seat_or_point_inside_osm": true,
+   "wikidata_subdistricts": 19,
+   "lgd_subdistricts": 19,
+   "wikidata_inception": "2022-04-04",
+   "population": 1465959,
+   "land_km2": 2023,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-AP:east-godavari",
+     "share": 0.9991
+    }
+   ],
+   "pin_areas_touching": {
+    "cut": 21,
+    "inside": 30,
+    "outside": 6
+   },
+   "parents_pin_areas": {
+    "outside": 78,
+    "cut": 20,
+    "inside": 30
+   },
+   "majority": {
+    "pin_areas_moved": 44,
+    "people_left_with_parent": 53770,
+    "people_moved_in_wrongly": 41071,
+    "people_wrong": 94841,
+    "share_wrong": 0.0647
+   }
+  },
+  {
+   "state": "IN-AP",
+   "name": "Eluru",
+   "directory_answers_as": "West Godavari",
+   "lgd_code": "748",
+   "osm_relation": 13999189,
+   "wikidata": "Q110714851",
+   "measured": true,
+   "outline": "osm",
+   "gazette": {
+    "status": "fetched",
+    "note": "G.O.Ms.No.183 (No. 482); mirror, scan+OCR; mandals"
+   },
+   "wikidata_seat": [
+    "Eluru"
+   ],
+   "wikidata_seat_point": true,
+   "wikidata_item_point": true,
+   "seat_or_point_inside_osm": true,
+   "wikidata_subdistricts": 29,
+   "lgd_subdistricts": 28,
+   "wikidata_inception": "2022-04-04",
+   "population": 2092976,
+   "land_km2": 6569,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-AP:west-godavari",
+     "share": 0.7005
+    },
+    {
+     "indiapost_district": "indiapost:district:IN-AP:krishna",
+     "share": 0.2977
+    }
+   ],
+   "pin_areas_touching": {
+    "cut": 32,
+    "outside": 13,
+    "inside": 37
+   },
+   "parents_pin_areas": {
+    "outside": 163,
+    "cut": 30,
+    "inside": 37
+   },
+   "majority": {
+    "pin_areas_moved": 52,
+    "people_left_with_parent": 73863,
+    "people_moved_in_wrongly": 91061,
+    "people_wrong": 164924,
+    "share_wrong": 0.0788
+   }
+  },
+  {
+   "state": "IN-AP",
+   "name": "Kakinada",
+   "directory_answers_as": "East Godavari",
+   "lgd_code": "746",
+   "osm_relation": 13999862,
+   "wikidata": "Q110714860",
+   "measured": true,
+   "outline": "osm",
+   "gazette": {
+    "status": "fetched",
+    "note": "G.O.Ms.No.179 (No. 478); mirror, scan+OCR; mandals"
+   },
+   "wikidata_seat": [
+    "Kakinada"
+   ],
+   "wikidata_seat_point": true,
+   "wikidata_item_point": true,
+   "seat_or_point_inside_osm": true,
+   "wikidata_subdistricts": 21,
+   "lgd_subdistricts": 21,
+   "wikidata_inception": "2022-04-04",
+   "population": 2224018,
+   "land_km2": 3054,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-AP:east-godavari",
+     "share": 0.9985
+    }
+   ],
+   "pin_areas_touching": {
+    "cut": 19,
+    "inside": 24,
+    "outside": 4
+   },
+   "parents_pin_areas": {
+    "inside": 24,
+    "cut": 18,
+    "outside": 86
+   },
+   "majority": {
+    "pin_areas_moved": 37,
+    "people_left_with_parent": 68317,
+    "people_moved_in_wrongly": 65298,
+    "people_wrong": 133615,
+    "share_wrong": 0.0601
+   }
+  },
+  {
+   "state": "IN-AP",
+   "name": "Markapuram",
+   "directory_answers_as": "Prakasam",
+   "lgd_code": "790",
+   "osm_relation": 20182419,
+   "wikidata": "Q137785857",
+   "measured": true,
+   "outline": "osm",
+   "gazette": {
+    "status": "number",
+    "note": "probably G.O.Ms.No.524, 30 Dec 2025 (unconfirmed); text not found"
+   },
+   "wikidata_seat": [
+    "Markapur"
+   ],
+   "wikidata_seat_point": true,
+   "wikidata_item_point": true,
+   "seat_or_point_inside_osm": true,
+   "wikidata_subdistricts": 21,
+   "lgd_subdistricts": 21,
+   "wikidata_inception": null,
+   "population": 1249527,
+   "land_km2": 10124,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-AP:prakasam",
+     "share": 0.9863
+    }
+   ],
+   "pin_areas_touching": {
+    "outside": 11,
+    "cut": 19,
+    "inside": 30
+   },
+   "parents_pin_areas": {
+    "outside": 55,
+    "cut": 15,
+    "inside": 30
+   },
+   "majority": {
+    "pin_areas_moved": 39,
+    "people_left_with_parent": 44434,
+    "people_moved_in_wrongly": 29428,
+    "people_wrong": 73862,
+    "share_wrong": 0.0591
+   }
+  },
+  {
+   "state": "IN-AP",
+   "name": "NTR",
+   "directory_answers_as": "Krishna",
+   "lgd_code": "749",
+   "osm_relation": 14000341,
+   "wikidata": "Q110876763",
+   "measured": true,
+   "outline": "osm",
+   "gazette": {
+    "status": "fetched",
+    "note": "G.O.Ms.No.185 (No. 484); mirror, scan+OCR; mandals"
+   },
+   "wikidata_seat": [
+    "Vijayawada"
+   ],
+   "wikidata_seat_point": true,
+   "wikidata_item_point": false,
+   "seat_or_point_inside_osm": true,
+   "wikidata_subdistricts": 21,
+   "lgd_subdistricts": 20,
+   "wikidata_inception": "2022-04-04",
+   "population": 2319439,
+   "land_km2": 3304,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-AP:krishna",
+     "share": 0.9995
+    }
+   ],
+   "pin_areas_touching": {
+    "cut": 16,
+    "inside": 28,
+    "outside": 8
+   },
+   "parents_pin_areas": {
+    "inside": 28,
+    "cut": 15,
+    "outside": 75
+   },
+   "majority": {
+    "pin_areas_moved": 38,
+    "people_left_with_parent": 75001,
+    "people_moved_in_wrongly": 69632,
+    "people_wrong": 144633,
+    "share_wrong": 0.0624
+   }
+  },
+  {
+   "state": "IN-AP",
+   "name": "Nandyal",
+   "directory_answers_as": "Kurnool",
+   "lgd_code": "755",
+   "osm_relation": 14000280,
+   "wikidata": "Q110714861",
+   "measured": true,
+   "outline": "osm",
+   "gazette": {
+    "status": "fetched",
+    "note": "G.O.Ms.No.192 (No. 491); mirror, scan+OCR; mandals"
+   },
+   "wikidata_seat": [
+    "Nandyal"
+   ],
+   "wikidata_seat_point": true,
+   "wikidata_item_point": true,
+   "seat_or_point_inside_osm": true,
+   "wikidata_subdistricts": 31,
+   "lgd_subdistricts": 30,
+   "wikidata_inception": "2022-04-04",
+   "population": 1942507,
+   "land_km2": 9777,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-AP:kurnool",
+     "share": 0.9919
+    }
+   ],
+   "pin_areas_touching": {
+    "inside": 37,
+    "cut": 16,
+    "outside": 8
+   },
+   "parents_pin_areas": {
+    "outside": 37,
+    "cut": 12,
+    "inside": 37
+   },
+   "majority": {
+    "pin_areas_moved": 45,
+    "people_left_with_parent": 41142,
+    "people_moved_in_wrongly": 27500,
+    "people_wrong": 68642,
+    "share_wrong": 0.0353
+   }
+  },
+  {
+   "state": "IN-AP",
+   "name": "Palnadu",
+   "directory_answers_as": "Guntur",
+   "lgd_code": "751",
+   "osm_relation": 14000417,
+   "wikidata": "Q110714862",
+   "measured": true,
+   "outline": "osm",
+   "gazette": {
+    "status": "fetched",
+    "note": "G.O.Ms.No.188 (No. 487); mirror, scan+OCR; mandals"
+   },
+   "wikidata_seat": [
+    "Narasaraopet"
+   ],
+   "wikidata_seat_point": true,
+   "wikidata_item_point": true,
+   "seat_or_point_inside_osm": true,
+   "wikidata_subdistricts": 28,
+   "lgd_subdistricts": 28,
+   "wikidata_inception": "2022-04-04",
+   "population": 2296119,
+   "land_km2": 7337,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-AP:guntur",
+     "share": 0.9958
+    }
+   ],
+   "pin_areas_touching": {
+    "outside": 13,
+    "cut": 20,
+    "inside": 35
+   },
+   "parents_pin_areas": {
+    "outside": 64,
+    "cut": 14,
+    "inside": 35
+   },
+   "majority": {
+    "pin_areas_moved": 41,
+    "people_left_with_parent": 31346,
+    "people_moved_in_wrongly": 42636,
+    "people_wrong": 73982,
+    "share_wrong": 0.0322
+   }
+  },
+  {
+   "state": "IN-AP",
+   "name": "Parvathipuram Manyam",
+   "directory_answers_as": "Vizianagaram",
+   "lgd_code": "743",
+   "osm_relation": 13998425,
+   "wikidata": "Q110714856",
+   "measured": true,
+   "outline": "osm",
+   "gazette": {
+    "status": "fetched",
+    "note": "G.O.Ms.No.175 (No. 474); mirror, scan+OCR; mandals"
+   },
+   "wikidata_seat": [
+    "Parvathipuram"
+   ],
+   "wikidata_seat_point": true,
+   "wikidata_item_point": true,
+   "seat_or_point_inside_osm": true,
+   "wikidata_subdistricts": 15,
+   "lgd_subdistricts": 15,
+   "wikidata_inception": "2022-04-04",
+   "population": 1046770,
+   "land_km2": 3654,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-AP:vizianagaram",
+     "share": 0.7591
+    },
+    {
+     "indiapost_district": "indiapost:district:IN-AP:srikakulam",
+     "share": 0.2407
+    }
+   ],
+   "pin_areas_touching": {
+    "cut": 12,
+    "inside": 19,
+    "outside": 8
+   },
+   "parents_pin_areas": {
+    "outside": 98,
+    "cut": 12,
+    "inside": 19
+   },
+   "majority": {
+    "pin_areas_moved": 24,
+    "people_left_with_parent": 29452,
+    "people_moved_in_wrongly": 61358,
+    "people_wrong": 90810,
+    "share_wrong": 0.0868
+   }
+  },
+  {
+   "state": "IN-AP",
+   "name": "Polavaram",
+   "directory_answers_as": "East Godavari",
+   "lgd_code": "791",
+   "osm_relation": 20181344,
+   "wikidata": "Q137785865",
+   "measured": true,
+   "outline": "osm",
+   "gazette": {
+    "status": "number",
+    "note": "G.O.Ms.No.517, 30 Dec 2025 (news); text not found"
+   },
+   "wikidata_seat": [
+    "Rampachodavaram"
+   ],
+   "wikidata_seat_point": true,
+   "wikidata_item_point": true,
+   "seat_or_point_inside_osm": true,
+   "wikidata_subdistricts": 12,
+   "lgd_subdistricts": 12,
+   "wikidata_inception": "2025-12-31",
+   "population": 274923,
+   "land_km2": 6147,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-AP:east-godavari",
+     "share": 0.9944
+    }
+   ],
+   "pin_areas_touching": {
+    "outside": 7,
+    "cut": 10,
+    "inside": 9
+   },
+   "parents_pin_areas": {
+    "outside": 111,
+    "inside": 9,
+    "cut": 8
+   },
+   "majority": {
+    "pin_areas_moved": 13,
+    "people_left_with_parent": 10844,
+    "people_moved_in_wrongly": 14602,
+    "people_wrong": 25446,
+    "share_wrong": 0.0926
+   }
+  },
+  {
+   "state": "IN-AP",
+   "name": "Sri Sathya Sai",
+   "directory_answers_as": "Ananthapuramu",
+   "lgd_code": "754",
+   "osm_relation": 13997968,
+   "wikidata": "Q110714863",
+   "measured": true,
+   "outline": "osm",
+   "gazette": {
+    "status": "fetched",
+    "note": "G.O.Ms.No.194 (No. 493); mirror, scan+OCR; mandals"
+   },
+   "wikidata_seat": [
+    "Puttaparthi"
+   ],
+   "wikidata_seat_point": true,
+   "wikidata_item_point": true,
+   "seat_or_point_inside_osm": true,
+   "wikidata_subdistricts": 32,
+   "lgd_subdistricts": 32,
+   "wikidata_inception": "2022-04-04",
+   "population": 2036730,
+   "land_km2": 9003,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-AP:ananthapuramu",
+     "share": 0.9912
+    }
+   ],
+   "pin_areas_touching": {
+    "cut": 7,
+    "inside": 44,
+    "outside": 15
+   },
+   "parents_pin_areas": {
+    "outside": 46,
+    "inside": 44,
+    "cut": 5
+   },
+   "majority": {
+    "pin_areas_moved": 48,
+    "people_left_with_parent": 23669,
+    "people_moved_in_wrongly": 23642,
+    "people_wrong": 47311,
+    "share_wrong": 0.0232
+   }
+  },
+  {
+   "state": "IN-AP",
+   "name": "Tirupati",
+   "directory_answers_as": "Chittoor",
+   "lgd_code": "752",
+   "osm_relation": 13997802,
+   "wikidata": "Q110714853",
+   "measured": true,
+   "outline": "osm",
+   "gazette": {
+    "status": "fetched",
+    "note": "G.O.Ms.No.198 (No. 497); mirror, scan+OCR; mandals"
+   },
+   "wikidata_seat": [
+    "Tirupati"
+   ],
+   "wikidata_seat_point": true,
+   "wikidata_item_point": true,
+   "seat_or_point_inside_osm": true,
+   "wikidata_subdistricts": 36,
+   "lgd_subdistricts": 36,
+   "wikidata_inception": "2022-04-04",
+   "population": 2389549,
+   "land_km2": 10035,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-AP:chittoor",
+     "share": 0.6187
+    },
+    {
+     "indiapost_district": "indiapost:district:IN-AP:sri-potti-sriramulu-nellore",
+     "share": 0.2658
+    },
+    {
+     "indiapost_district": "indiapost:district:IN-AP:ysr-kadapa",
+     "share": 0.115
+    }
+   ],
+   "pin_areas_touching": {
+    "inside": 47,
+    "cut": 30,
+    "outside": 8
+   },
+   "parents_pin_areas": {
+    "outside": 189,
+    "inside": 47,
+    "cut": 30
+   },
+   "majority": {
+    "pin_areas_moved": 59,
+    "people_left_with_parent": 50365,
+    "people_moved_in_wrongly": 48681,
+    "people_wrong": 99046,
+    "share_wrong": 0.0414
+   }
+  },
+  {
+   "state": "IN-AR",
+   "name": "Bichom",
+   "directory_answers_as": "West Kameng",
+   "lgd_code": "787",
+   "osm_relation": 19969401,
+   "wikidata": "Q124811465",
+   "measured": true,
+   "outline": "osm",
+   "gazette": {
+    "status": "bill",
+    "note": "AR Act Law/Legn-5/2024, 23 Feb 2024 (Act 2 of 2024) not fetched (India Code serves HTML); Bill (Gazette No. 44) and Ordinance 2 of 2024 via PRS, text; villages by circle"
+   },
+   "wikidata_seat": [],
+   "wikidata_seat_point": false,
+   "wikidata_item_point": false,
+   "seat_or_point_inside_osm": null,
+   "wikidata_subdistricts": 3,
+   "lgd_subdistricts": 3,
+   "wikidata_inception": "2024-03-04",
+   "population": 12292,
+   "land_km2": 1661,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-AR:east-kameng",
+     "share": 0.928
+    },
+    {
+     "indiapost_district": "indiapost:district:IN-AR:west-kameng",
+     "share": 0.072
+    }
+   ],
+   "pin_areas_touching": {
+    "cut": 2,
+    "outside": 2
+   },
+   "parents_pin_areas": {
+    "outside": 5,
+    "cut": 2
+   },
+   "majority": {
+    "pin_areas_moved": 0,
+    "people_left_with_parent": 12292,
+    "people_moved_in_wrongly": 0,
+    "people_wrong": 12292,
+    "share_wrong": 1.0
+   }
+  },
+  {
+   "state": "IN-AR",
+   "name": "Kamle",
+   "directory_answers_as": "Lower Subansiri",
+   "lgd_code": "718",
+   "osm_relation": 9516226,
+   "wikidata": "Q48731073",
+   "measured": true,
+   "outline": "osm",
+   "gazette": {
+    "status": "number",
+    "note": "AR Re-organisation of Districts (Amendment) Act 2017 (Act 11 of 2017); text not found"
+   },
+   "wikidata_seat": [],
+   "wikidata_seat_point": false,
+   "wikidata_item_point": true,
+   "seat_or_point_inside_osm": true,
+   "wikidata_subdistricts": 5,
+   "lgd_subdistricts": 5,
+   "wikidata_inception": "2017-10-16",
+   "population": 25834,
+   "land_km2": 1902,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-AR:upper-subansiri",
+     "share": 0.5895
+    },
+    {
+     "indiapost_district": "indiapost:district:IN-AR:lower-subansiri",
+     "share": 0.2577
+    },
+    {
+     "indiapost_district": "indiapost:district:IN-AR:kurung-kumey",
+     "share": 0.058
+    },
+    {
+     "indiapost_district": "indiapost:district:IN-AR:papum-pare",
+     "share": 0.0558
+    },
+    {
+     "indiapost_district": "indiapost:district:IN-AS:lakhimpur",
+     "share": 0.0388
+    }
+   ],
+   "pin_areas_touching": {
+    "cut": 3,
+    "outside": 3
+   },
+   "parents_pin_areas": {
+    "outside": 25,
+    "cut": 3
+   },
+   "majority": {
+    "pin_areas_moved": 0,
+    "people_left_with_parent": 25834,
+    "people_moved_in_wrongly": 0,
+    "people_wrong": 25834,
+    "share_wrong": 1.0
+   }
+  },
+  {
+   "state": "IN-AR",
+   "name": "Keyi Panyor",
+   "directory_answers_as": "Lower Subansiri",
+   "lgd_code": "786",
+   "osm_relation": 19969417,
+   "wikidata": "Q124818540",
+   "measured": true,
+   "outline": "osm",
+   "gazette": {
+    "status": "bill",
+    "note": "same Act as Bichom; Bill via PRS, text; circles"
+   },
+   "wikidata_seat": [],
+   "wikidata_seat_point": false,
+   "wikidata_item_point": false,
+   "seat_or_point_inside_osm": null,
+   "wikidata_subdistricts": 4,
+   "lgd_subdistricts": 4,
+   "wikidata_inception": "2024-03-01",
+   "population": 36305,
+   "land_km2": 850,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-AR:lower-subansiri",
+     "share": 0.9516
+    },
+    {
+     "indiapost_district": "indiapost:district:IN-AR:papum-pare",
+     "share": 0.0484
+    }
+   ],
+   "pin_areas_touching": {
+    "cut": 3,
+    "outside": 2
+   },
+   "parents_pin_areas": {
+    "outside": 7,
+    "cut": 3
+   },
+   "majority": {
+    "pin_areas_moved": 0,
+    "people_left_with_parent": 36305,
+    "people_moved_in_wrongly": 0,
+    "people_wrong": 36305,
+    "share_wrong": 1.0
+   }
+  },
+  {
+   "state": "IN-AS",
+   "name": "Bajali",
+   "directory_answers_as": "Barpeta",
+   "lgd_code": "739",
+   "osm_relation": 16704179,
+   "wikidata": "Q101088203",
+   "measured": true,
+   "outline": "osm",
+   "gazette": {
+    "status": "number",
+    "note": "Assam ECF-No.367433/32, 11 Oct 2023 (recreation; RBI); dpns.assam.gov.in times out"
+   },
+   "wikidata_seat": [
+    "Pathsala"
+   ],
+   "wikidata_seat_point": true,
+   "wikidata_item_point": false,
+   "seat_or_point_inside_osm": true,
+   "wikidata_subdistricts": 2,
+   "lgd_subdistricts": 2,
+   "wikidata_inception": null,
+   "population": 261469,
+   "land_km2": 409,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-AS:barpeta",
+     "share": 0.9443
+    },
+    {
+     "indiapost_district": "indiapost:district:IN-AS:baksa",
+     "share": 0.031
+    },
+    {
+     "indiapost_district": "indiapost:district:IN-AS:nalbari",
+     "share": 0.0248
+    }
+   ],
+   "pin_areas_touching": {
+    "cut": 10,
+    "inside": 2,
+    "outside": 2
+   },
+   "parents_pin_areas": {
+    "outside": 51,
+    "inside": 2,
+    "cut": 10
+   },
+   "majority": {
+    "pin_areas_moved": 5,
+    "people_left_with_parent": 104818,
+    "people_moved_in_wrongly": 15067,
+    "people_wrong": 119885,
+    "share_wrong": 0.4585
+   }
+  },
+  {
+   "state": "IN-AS",
+   "name": "Tamulpur",
+   "directory_answers_as": "Baksa",
+   "lgd_code": "756",
+   "osm_relation": 16702229,
+   "wikidata": "Q110661970",
+   "measured": true,
+   "outline": "osm",
+   "gazette": {
+    "status": "number",
+    "note": "Assam ECF.No.367433/27, 7 Sep 2023 (recreation; RBI); gazette host times out"
+   },
+   "wikidata_seat": [],
+   "wikidata_seat_point": false,
+   "wikidata_item_point": true,
+   "seat_or_point_inside_osm": true,
+   "wikidata_subdistricts": 1,
+   "lgd_subdistricts": 2,
+   "wikidata_inception": "2022-01-23",
+   "population": 490873,
+   "land_km2": 857,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-AS:baksa",
+     "share": 0.8964
+    },
+    {
+     "indiapost_district": "indiapost:district:IN-AS:kamrup",
+     "share": 0.0632
+    },
+    {
+     "indiapost_district": "indiapost:district:IN-AS:udalguri",
+     "share": 0.0236
+    }
+   ],
+   "pin_areas_touching": {
+    "cut": 9,
+    "inside": 4,
+    "outside": 1
+   },
+   "parents_pin_areas": {
+    "outside": 49,
+    "cut": 6,
+    "inside": 4
+   },
+   "majority": {
+    "pin_areas_moved": 5,
+    "people_left_with_parent": 59567,
+    "people_moved_in_wrongly": 17851,
+    "people_wrong": 77418,
+    "share_wrong": 0.1577
+   }
+  },
+  {
+   "state": "IN-CG",
+   "name": "Khairagarh-Chhuikhadan-Gandai",
+   "directory_answers_as": "Rajnandgaon",
+   "lgd_code": "759",
+   "osm_relation": 14722673,
+   "wikidata": "Q113485010",
+   "measured": true,
+   "outline": "osm",
+   "gazette": {
+    "status": "number",
+    "note": "one of three CG notifications of 1 Sep 2022 (RBI); not matched, text not found"
+   },
+   "wikidata_seat": [],
+   "wikidata_seat_point": false,
+   "wikidata_item_point": true,
+   "seat_or_point_inside_osm": true,
+   "wikidata_subdistricts": 4,
+   "lgd_subdistricts": 4,
+   "wikidata_inception": "2022-09-01",
+   "population": 415090,
+   "land_km2": 2344,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-CG:rajnandgaon",
+     "share": 0.9891
+    },
+    {
+     "indiapost_district": "indiapost:district:IN-CG:durg",
+     "share": 0.0101
+    }
+   ],
+   "pin_areas_touching": {
+    "outside": 3,
+    "cut": 3,
+    "inside": 2
+   },
+   "parents_pin_areas": {
+    "outside": 28,
+    "cut": 3,
+    "inside": 2
+   },
+   "majority": {
+    "pin_areas_moved": 4,
+    "people_left_with_parent": 22653,
+    "people_moved_in_wrongly": 62870,
+    "people_wrong": 85523,
+    "share_wrong": 0.206
+   }
+  },
+  {
+   "state": "IN-CG",
+   "name": "Manendragarh-Chirmiri-Bharatpur(M C B)",
+   "directory_answers_as": "Korea",
+   "lgd_code": "760",
+   "osm_relation": 14769062,
+   "wikidata": "Q108427451",
+   "measured": true,
+   "outline": "osm",
+   "gazette": {
+    "status": "number",
+    "note": "one of two CG notifications of 8 Sep 2022 (RBI); not matched"
+   },
+   "wikidata_seat": [
+    "Manendragarh"
+   ],
+   "wikidata_seat_point": true,
+   "wikidata_item_point": true,
+   "seat_or_point_inside_osm": true,
+   "wikidata_subdistricts": 6,
+   "lgd_subdistricts": 6,
+   "wikidata_inception": "2022-09-08",
+   "population": 485377,
+   "land_km2": 4493,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-CG:korea",
+     "share": 0.977
+    },
+    {
+     "indiapost_district": "indiapost:district:IN-CG:korba",
+     "share": 0.021
+    }
+   ],
+   "pin_areas_touching": {
+    "outside": 4,
+    "cut": 4,
+    "inside": 11
+   },
+   "parents_pin_areas": {
+    "outside": 16,
+    "cut": 4,
+    "inside": 11
+   },
+   "majority": {
+    "pin_areas_moved": 13,
+    "people_left_with_parent": 28750,
+    "people_moved_in_wrongly": 13069,
+    "people_wrong": 41820,
+    "share_wrong": 0.0862
+   }
+  },
+  {
+   "state": "IN-CG",
+   "name": "Mohla-Manpur-Ambagarh Chouki",
+   "directory_answers_as": "Rajnandgaon",
+   "lgd_code": "761",
+   "osm_relation": 14769065,
+   "wikidata": "Q108569901",
+   "measured": true,
+   "outline": "osm",
+   "gazette": {
+    "status": "number",
+    "note": "one of three CG notifications of 1 Sep 2022 (RBI); not matched"
+   },
+   "wikidata_seat": [],
+   "wikidata_seat_point": false,
+   "wikidata_item_point": true,
+   "seat_or_point_inside_osm": true,
+   "wikidata_subdistricts": 5,
+   "lgd_subdistricts": 5,
+   "wikidata_inception": "2022-09-01",
+   "population": 331676,
+   "land_km2": 2496,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-CG:rajnandgaon",
+     "share": 0.9932
+    }
+   ],
+   "pin_areas_touching": {
+    "cut": 4,
+    "outside": 7
+   },
+   "parents_pin_areas": {
+    "cut": 4,
+    "outside": 10
+   },
+   "majority": {
+    "pin_areas_moved": 4,
+    "people_left_with_parent": 3440,
+    "people_moved_in_wrongly": 48698,
+    "people_wrong": 52138,
+    "share_wrong": 0.1572
+   }
+  },
+  {
+   "state": "IN-CG",
+   "name": "Sakti",
+   "directory_answers_as": "Janjgir-Champa",
+   "lgd_code": "762",
+   "osm_relation": 14722587,
+   "wikidata": "Q108569905",
+   "measured": true,
+   "outline": "osm",
+   "gazette": {
+    "status": "number",
+    "note": "one of two CG notifications of 8 Sep 2022 (RBI); not matched"
+   },
+   "wikidata_seat": [
+    "Sakti"
+   ],
+   "wikidata_seat_point": true,
+   "wikidata_item_point": true,
+   "seat_or_point_inside_osm": true,
+   "wikidata_subdistricts": 9,
+   "lgd_subdistricts": 9,
+   "wikidata_inception": "2022-09-08",
+   "population": 819455,
+   "land_km2": 1648,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-CG:janjgir-champa",
+     "share": 0.9969
+    }
+   ],
+   "pin_areas_touching": {
+    "outside": 7,
+    "cut": 6,
+    "inside": 4
+   },
+   "parents_pin_areas": {
+    "outside": 11,
+    "cut": 5,
+    "inside": 4
+   },
+   "majority": {
+    "pin_areas_moved": 8,
+    "people_left_with_parent": 4970,
+    "people_moved_in_wrongly": 98219,
+    "people_wrong": 103189,
+    "share_wrong": 0.1259
+   }
+  },
+  {
+   "state": "IN-CG",
+   "name": "Sarangarh-Bilaigarh",
+   "directory_answers_as": "Raigarh",
+   "lgd_code": "763",
+   "osm_relation": 14722644,
+   "wikidata": "Q108569900",
+   "measured": true,
+   "outline": "osm",
+   "gazette": {
+    "status": "number",
+    "note": "one of three CG notifications of 1 Sep 2022 (RBI); not matched"
+   },
+   "wikidata_seat": [
+    "Sarangarh"
+   ],
+   "wikidata_seat_point": true,
+   "wikidata_item_point": true,
+   "seat_or_point_inside_osm": true,
+   "wikidata_subdistricts": 6,
+   "lgd_subdistricts": 6,
+   "wikidata_inception": "2022-09-01",
+   "population": 715328,
+   "land_km2": 2208,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-CG:raigarh",
+     "share": 0.6252
+    },
+    {
+     "indiapost_district": "indiapost:district:IN-CG:baloda-bazar",
+     "share": 0.368
+    }
+   ],
+   "pin_areas_touching": {
+    "cut": 4,
+    "inside": 5,
+    "outside": 5
+   },
+   "parents_pin_areas": {
+    "outside": 24,
+    "inside": 5,
+    "cut": 3
+   },
+   "majority": {
+    "pin_areas_moved": 7,
+    "people_left_with_parent": 25926,
+    "people_moved_in_wrongly": 8010,
+    "people_wrong": 33936,
+    "share_wrong": 0.0474
+   }
+  },
+  {
+   "state": "IN-DL",
+   "name": "Outer North",
+   "directory_answers_as": "North West",
+   "lgd_code": "794",
+   "osm_relation": 21181211,
+   "wikidata": "Q140805546",
+   "measured": true,
+   "outline": "osm",
+   "gazette": {
+    "status": "fetched",
+    "note": "Delhi F.223/SDM-II(HQ)/Land/2025/285, 25 Dec 2025; revenue.delhi.gov.in, text; tehsils and villages"
+   },
+   "wikidata_seat": [],
+   "wikidata_seat_point": false,
+   "wikidata_item_point": true,
+   "seat_or_point_inside_osm": true,
+   "wikidata_subdistricts": 0,
+   "lgd_subdistricts": 3,
+   "wikidata_inception": "2025-12-25",
+   "population": 1897485,
+   "land_km2": 370,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-DL:north-west",
+     "share": 0.4144
+    },
+    {
+     "indiapost_district": "indiapost:district:IN-DL:north",
+     "share": 0.354
+    },
+    {
+     "indiapost_district": "indiapost:district:IN-DL:west",
+     "share": 0.2316
+    }
+   ],
+   "pin_areas_touching": {
+    "cut": 6,
+    "outside": 2,
+    "inside": 4
+   },
+   "parents_pin_areas": {
+    "outside": 20,
+    "cut": 6,
+    "inside": 4
+   },
+   "majority": {
+    "pin_areas_moved": 7,
+    "people_left_with_parent": 333177,
+    "people_moved_in_wrongly": 371555,
+    "people_wrong": 704732,
+    "share_wrong": 0.3714
+   }
+  },
+  {
+   "state": "IN-GA",
+   "name": "Kushavati",
+   "directory_answers_as": "South Goa",
+   "lgd_code": "793",
+   "osm_relation": 20712447,
+   "wikidata": "Q137802695",
+   "measured": true,
+   "outline": "osm",
+   "gazette": {
+    "status": "fetched",
+    "note": "Goa 16/29/1/2023-Rev-I/3259, 31 Dec 2025; goaprintingpress.gov.in, text; talukas and villages"
+   },
+   "wikidata_seat": [],
+   "wikidata_seat_point": false,
+   "wikidata_item_point": true,
+   "seat_or_point_inside_osm": true,
+   "wikidata_subdistricts": 0,
+   "lgd_subdistricts": 4,
+   "wikidata_inception": "2025-12-31",
+   "population": 208269,
+   "land_km2": 1567,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-GA:south-goa",
+     "share": 1.0
+    }
+   ],
+   "pin_areas_touching": {
+    "inside": 4,
+    "cut": 5,
+    "outside": 2
+   },
+   "parents_pin_areas": {
+    "outside": 35,
+    "cut": 5,
+    "inside": 4
+   },
+   "majority": {
+    "pin_areas_moved": 7,
+    "people_left_with_parent": 12618,
+    "people_moved_in_wrongly": 29144,
+    "people_wrong": 41761,
+    "share_wrong": 0.2005
+   }
+  },
+  {
+   "state": "IN-GJ",
+   "name": "Vav-Tharad",
+   "directory_answers_as": "Banas Kantha",
+   "lgd_code": "789",
+   "osm_relation": 19969313,
+   "wikidata": "Q131621560",
+   "measured": true,
+   "outline": "osm",
+   "gazette": {
+    "status": "number",
+    "note": "GHM/2025/210/M/RD/RCO/e-file/15/2025/5360/L1, 24 Sep 2025 (RBI); text not found"
+   },
+   "wikidata_seat": [
+    "Tharad"
+   ],
+   "wikidata_seat_point": true,
+   "wikidata_item_point": true,
+   "seat_or_point_inside_osm": true,
+   "wikidata_subdistricts": 10,
+   "lgd_subdistricts": 8,
+   "wikidata_inception": "2025-09-24",
+   "population": 1108017,
+   "land_km2": 4616,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-GJ:banas-kantha",
+     "share": 1.0
+    }
+   ],
+   "pin_areas_touching": {
+    "cut": 5,
+    "inside": 5,
+    "outside": 1
+   },
+   "parents_pin_areas": {
+    "outside": 19,
+    "cut": 5,
+    "inside": 5
+   },
+   "majority": {
+    "pin_areas_moved": 7,
+    "people_left_with_parent": 114024,
+    "people_moved_in_wrongly": 31695,
+    "people_wrong": 145719,
+    "share_wrong": 0.1315
+   }
+  },
+  {
+   "state": "IN-HR",
+   "name": "Hansi",
+   "directory_answers_as": "Hisar",
+   "lgd_code": "792",
+   "osm_relation": null,
+   "wikidata": "Q137640204",
+   "measured": true,
+   "outline": "osm tehsils Hansi+Narnaund+Bass (approximate)",
+   "gazette": {
+    "status": "number",
+    "note": "682-ARIC-03-2025/7392, 19 Dec 2025 (RBI); text not found"
+   },
+   "wikidata_seat": [],
+   "wikidata_seat_point": false,
+   "wikidata_item_point": false,
+   "seat_or_point_inside_osm": null,
+   "wikidata_subdistricts": 0,
+   "lgd_subdistricts": 4,
+   "wikidata_inception": "2025-12-16",
+   "population": 582842,
+   "land_km2": 1311,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-HR:hisar",
+     "share": 0.967
+    },
+    {
+     "indiapost_district": "indiapost:district:IN-HR:bhiwani",
+     "share": 0.0312
+    }
+   ],
+   "pin_areas_touching": {
+    "cut": 10,
+    "inside": 2,
+    "outside": 1
+   },
+   "parents_pin_areas": {
+    "outside": 25,
+    "cut": 9,
+    "inside": 2
+   },
+   "majority": {
+    "pin_areas_moved": 6,
+    "people_left_with_parent": 44289,
+    "people_moved_in_wrongly": 18640,
+    "people_wrong": 62929,
+    "share_wrong": 0.108
+   }
+  },
+  {
+   "state": "IN-KA",
+   "name": "Vijayanagara",
+   "directory_answers_as": "Ballari",
+   "lgd_code": "738",
+   "osm_relation": 12255259,
+   "wikidata": "Q104876850",
+   "measured": true,
+   "outline": "osm",
+   "gazette": {
+    "status": "fetched",
+    "note": "RD/04/LRD/2019, 8 Feb 2021; archive.org mirror, text PDF; taluks"
+   },
+   "wikidata_seat": [
+    "Hosapete"
+   ],
+   "wikidata_seat_point": true,
+   "wikidata_item_point": false,
+   "seat_or_point_inside_osm": true,
+   "wikidata_subdistricts": 6,
+   "lgd_subdistricts": 6,
+   "wikidata_inception": "2020-11-18",
+   "population": 1519621,
+   "land_km2": 5681,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-KA:ballari",
+     "share": 0.9952
+    }
+   ],
+   "pin_areas_touching": {
+    "inside": 18,
+    "outside": 14,
+    "cut": 15
+   },
+   "parents_pin_areas": {
+    "outside": 25,
+    "cut": 12,
+    "inside": 18
+   },
+   "majority": {
+    "pin_areas_moved": 28,
+    "people_left_with_parent": 10638,
+    "people_moved_in_wrongly": 10684,
+    "people_wrong": 21321,
+    "share_wrong": 0.014
+   }
+  },
+  {
+   "state": "IN-LA",
+   "name": "Changthang",
+   "directory_answers_as": "Leh Ladakh",
+   "lgd_code": "798",
+   "osm_relation": null,
+   "wikidata": "Q130265766",
+   "measured": false,
+   "outline": null,
+   "gazette": {
+    "status": "fetched",
+    "note": "Ladakh S.O. 180, 27 Apr 2026; ladakh.gov.in, text; 24 villages"
+   },
+   "wikidata_seat": [],
+   "wikidata_seat_point": false,
+   "wikidata_item_point": true,
+   "seat_or_point_inside_osm": null,
+   "wikidata_subdistricts": 0,
+   "lgd_subdistricts": 2,
+   "wikidata_inception": "2026-04-27"
+  },
+  {
+   "state": "IN-LA",
+   "name": "Drass",
+   "directory_answers_as": "Kargil",
+   "lgd_code": "801",
+   "osm_relation": 18205199,
+   "wikidata": "Q130265763",
+   "measured": true,
+   "outline": "osm",
+   "gazette": {
+    "status": "fetched",
+    "note": "Ladakh S.O. 180; ladakh.gov.in, text; villages"
+   },
+   "wikidata_seat": [],
+   "wikidata_seat_point": false,
+   "wikidata_item_point": true,
+   "seat_or_point_inside_osm": true,
+   "wikidata_subdistricts": 0,
+   "lgd_subdistricts": 1,
+   "wikidata_inception": "2026-04-27",
+   "population": 22504,
+   "land_km2": 1674,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-LA:kargil",
+     "share": 0.9828
+    },
+    {
+     "indiapost_district": "indiapost:district:IN-LA:leh-ladakh",
+     "share": 0.0172
+    }
+   ],
+   "pin_areas_touching": {
+    "outside": 2,
+    "cut": 2
+   },
+   "parents_pin_areas": {
+    "outside": 11,
+    "cut": 2
+   },
+   "majority": {
+    "pin_areas_moved": 1,
+    "people_left_with_parent": 2027,
+    "people_moved_in_wrongly": 0,
+    "people_wrong": 2027,
+    "share_wrong": 0.0901
+   }
+  },
+  {
+   "state": "IN-LA",
+   "name": "Nubra",
+   "directory_answers_as": "Leh Ladakh",
+   "lgd_code": "799",
+   "osm_relation": 10391802,
+   "wikidata": "Q130265765",
+   "measured": true,
+   "outline": "osm",
+   "gazette": {
+    "status": "fetched",
+    "note": "Ladakh S.O. 180, 27 Apr 2026; ladakh.gov.in, text; villages"
+   },
+   "wikidata_seat": [],
+   "wikidata_seat_point": false,
+   "wikidata_item_point": true,
+   "seat_or_point_inside_osm": true,
+   "wikidata_subdistricts": 0,
+   "lgd_subdistricts": 2,
+   "wikidata_inception": "2026-04-27",
+   "population": 24200,
+   "land_km2": 19113,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-LA:leh-ladakh",
+     "share": 1.0
+    }
+   ],
+   "pin_areas_touching": {
+    "outside": 1,
+    "cut": 4
+   },
+   "parents_pin_areas": {
+    "cut": 4,
+    "outside": 3
+   },
+   "majority": {
+    "pin_areas_moved": 0,
+    "people_left_with_parent": 24200,
+    "people_moved_in_wrongly": 0,
+    "people_wrong": 24200,
+    "share_wrong": 1.0
+   }
+  },
+  {
+   "state": "IN-LA",
+   "name": "Sankoo",
+   "directory_answers_as": "Kargil",
+   "lgd_code": "802",
+   "osm_relation": 10390948,
+   "wikidata": "Q141800218",
+   "measured": true,
+   "outline": "osm",
+   "gazette": {
+    "status": "number",
+    "note": "Ladakh S.O. 284, 16 Oct 2026 (press release); not on ladakh.gov.in's list"
+   },
+   "wikidata_seat": [],
+   "wikidata_seat_point": false,
+   "wikidata_item_point": true,
+   "seat_or_point_inside_osm": true,
+   "wikidata_subdistricts": 1,
+   "lgd_subdistricts": 2,
+   "wikidata_inception": "2026-04-27",
+   "population": 69743,
+   "land_km2": 1944,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-LA:kargil",
+     "share": 1.0
+    }
+   ],
+   "pin_areas_touching": {
+    "cut": 4,
+    "outside": 2
+   },
+   "parents_pin_areas": {
+    "cut": 4,
+    "outside": 2
+   },
+   "majority": {
+    "pin_areas_moved": 2,
+    "people_left_with_parent": 24421,
+    "people_moved_in_wrongly": 509,
+    "people_wrong": 24931,
+    "share_wrong": 0.3575
+   }
+  },
+  {
+   "state": "IN-LA",
+   "name": "Sham",
+   "directory_answers_as": "Leh Ladakh",
+   "lgd_code": "797",
+   "osm_relation": 10391801,
+   "wikidata": "Q130265764",
+   "measured": true,
+   "outline": "osm",
+   "gazette": {
+    "status": "fetched",
+    "note": "Ladakh S.O. 180; ladakh.gov.in, text; villages"
+   },
+   "wikidata_seat": [],
+   "wikidata_seat_point": false,
+   "wikidata_item_point": true,
+   "seat_or_point_inside_osm": true,
+   "wikidata_subdistricts": 0,
+   "lgd_subdistricts": 2,
+   "wikidata_inception": "2026-04-27",
+   "population": 19823,
+   "land_km2": 4540,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-LA:leh-ladakh",
+     "share": 0.884
+    },
+    {
+     "indiapost_district": "indiapost:district:IN-LA:kargil",
+     "share": 0.116
+    }
+   ],
+   "pin_areas_touching": {
+    "outside": 2,
+    "cut": 5
+   },
+   "parents_pin_areas": {
+    "outside": 8,
+    "cut": 5
+   },
+   "majority": {
+    "pin_areas_moved": 1,
+    "people_left_with_parent": 6812,
+    "people_moved_in_wrongly": 316,
+    "people_wrong": 7128,
+    "share_wrong": 0.3596
+   }
+  },
+  {
+   "state": "IN-LA",
+   "name": "Zanskar",
+   "directory_answers_as": "Kargil",
+   "lgd_code": "800",
+   "osm_relation": 10390947,
+   "wikidata": "Q147011",
+   "measured": true,
+   "outline": "osm",
+   "gazette": {
+    "status": "fetched",
+    "note": "Ladakh S.O. 180; ladakh.gov.in, text; villages"
+   },
+   "wikidata_seat": [],
+   "wikidata_seat_point": false,
+   "wikidata_item_point": true,
+   "seat_or_point_inside_osm": true,
+   "wikidata_subdistricts": 0,
+   "lgd_subdistricts": 1,
+   "wikidata_inception": "2026-04-27",
+   "population": 16775,
+   "land_km2": 7770,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-LA:kargil",
+     "share": 1.0
+    }
+   ],
+   "pin_areas_touching": {
+    "cut": 3,
+    "outside": 5
+   },
+   "parents_pin_areas": {
+    "outside": 3,
+    "cut": 3
+   },
+   "majority": {
+    "pin_areas_moved": 1,
+    "people_left_with_parent": 433,
+    "people_moved_in_wrongly": 90,
+    "people_wrong": 523,
+    "share_wrong": 0.0312
+   }
+  },
+  {
+   "state": "IN-ML",
+   "name": "Eastern West Khasi Hills",
+   "directory_answers_as": "West Khasi Hills",
+   "lgd_code": "740",
+   "osm_relation": 14723470,
+   "wikidata": "Q110442602",
+   "measured": true,
+   "outline": "osm",
+   "gazette": {
+    "status": "number",
+    "note": "Meghalaya HPL.84/2021/253, 9 Nov 2021 (district site); megpns.gov.in times out"
+   },
+   "wikidata_seat": [
+    "Mairang"
+   ],
+   "wikidata_seat_point": true,
+   "wikidata_item_point": true,
+   "seat_or_point_inside_osm": true,
+   "wikidata_subdistricts": 2,
+   "lgd_subdistricts": 2,
+   "wikidata_inception": "2021-01-01",
+   "population": 147163,
+   "land_km2": 1233,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-ML:west-khasi-hills",
+     "share": 0.9236
+    },
+    {
+     "indiapost_district": "indiapost:district:IN-ML:ri-bhoi",
+     "share": 0.042
+    },
+    {
+     "indiapost_district": "indiapost:district:IN-ML:south-west-khasi-hills",
+     "share": 0.0251
+    }
+   ],
+   "pin_areas_touching": {
+    "outside": 2,
+    "cut": 5
+   },
+   "parents_pin_areas": {
+    "outside": 10,
+    "cut": 4
+   },
+   "majority": {
+    "pin_areas_moved": 1,
+    "people_left_with_parent": 41655,
+    "people_moved_in_wrongly": 20085,
+    "people_wrong": 61740,
+    "share_wrong": 0.4195
+   }
+  },
+  {
+   "state": "IN-MP",
+   "name": "Maihar",
+   "directory_answers_as": "Satna",
+   "lgd_code": "784",
+   "osm_relation": 16702358,
+   "wikidata": "Q111675213",
+   "measured": true,
+   "outline": "osm",
+   "gazette": {
+    "status": "fetched",
+    "note": "MP Rajpatra No. 309, 5 Oct 2023; Zenodo (LGD upload), scan; tehsils"
+   },
+   "wikidata_seat": [
+    "Maihar"
+   ],
+   "wikidata_seat_point": true,
+   "wikidata_item_point": true,
+   "seat_or_point_inside_osm": true,
+   "wikidata_subdistricts": 3,
+   "lgd_subdistricts": 3,
+   "wikidata_inception": "2023-10-05",
+   "population": 880139,
+   "land_km2": 2441,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-MP:satna",
+     "share": 0.9839
+    },
+    {
+     "indiapost_district": "indiapost:district:IN-MP:katni",
+     "share": 0.0101
+    }
+   ],
+   "pin_areas_touching": {
+    "outside": 10,
+    "cut": 10,
+    "inside": 1
+   },
+   "parents_pin_areas": {
+    "outside": 28,
+    "cut": 8,
+    "inside": 1
+   },
+   "majority": {
+    "pin_areas_moved": 7,
+    "people_left_with_parent": 74826,
+    "people_moved_in_wrongly": 85483,
+    "people_wrong": 160309,
+    "share_wrong": 0.1821
+   }
+  },
+  {
+   "state": "IN-MP",
+   "name": "Mauganj",
+   "directory_answers_as": "Rewa",
+   "lgd_code": "766",
+   "osm_relation": 16701467,
+   "wikidata": "Q122417864",
+   "measured": true,
+   "outline": "osm",
+   "gazette": {
+    "status": "fetched",
+    "note": "MP Rajpatra No. 251, 13 Aug 2023; Zenodo (LGD upload), scan; tehsils"
+   },
+   "wikidata_seat": [
+    "Mauganj"
+   ],
+   "wikidata_seat_point": true,
+   "wikidata_item_point": true,
+   "seat_or_point_inside_osm": true,
+   "wikidata_subdistricts": 3,
+   "lgd_subdistricts": 3,
+   "wikidata_inception": "2023-08-13",
+   "population": 620413,
+   "land_km2": 1894,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-MP:rewa",
+     "share": 0.9985
+    }
+   ],
+   "pin_areas_touching": {
+    "outside": 2,
+    "cut": 7,
+    "inside": 3
+   },
+   "parents_pin_areas": {
+    "outside": 19,
+    "cut": 7,
+    "inside": 3
+   },
+   "majority": {
+    "pin_areas_moved": 6,
+    "people_left_with_parent": 80151,
+    "people_moved_in_wrongly": 34473,
+    "people_wrong": 114624,
+    "share_wrong": 0.1848
+   }
+  },
+  {
+   "state": "IN-MP",
+   "name": "Pandhurna",
+   "directory_answers_as": "Chhindwara",
+   "lgd_code": "785",
+   "osm_relation": 16702385,
+   "wikidata": "Q123286184",
+   "measured": true,
+   "outline": "osm",
+   "gazette": {
+    "status": "fetched",
+    "note": "MP Rajpatra No. 308, 5 Oct 2023; Zenodo (LGD upload), scan; tehsils"
+   },
+   "wikidata_seat": [
+    "Pandhurna"
+   ],
+   "wikidata_seat_point": true,
+   "wikidata_item_point": true,
+   "seat_or_point_inside_osm": true,
+   "wikidata_subdistricts": 2,
+   "lgd_subdistricts": 2,
+   "wikidata_inception": "2023-10-05",
+   "population": 407749,
+   "land_km2": 2038,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-MP:chhindwara",
+     "share": 0.9928
+    }
+   ],
+   "pin_areas_touching": {
+    "inside": 6,
+    "cut": 5,
+    "outside": 2
+   },
+   "parents_pin_areas": {
+    "outside": 15,
+    "inside": 6,
+    "cut": 4
+   },
+   "majority": {
+    "pin_areas_moved": 7,
+    "people_left_with_parent": 12942,
+    "people_moved_in_wrongly": 6668,
+    "people_wrong": 19610,
+    "share_wrong": 0.0481
+   }
+  },
+  {
+   "state": "IN-NL",
+   "name": "Chumoukedima",
+   "directory_answers_as": "Dimapur",
+   "lgd_code": "758",
+   "osm_relation": 14769140,
+   "wikidata": "Q110223837",
+   "measured": true,
+   "outline": "osm",
+   "gazette": {
+    "status": "fetched",
+    "note": "Nagaland GAB-VCOM/DIST.ADMIN/2019(Pt.-1)/118, 20 Dec 2021; ipr.nagaland.gov.in, scan+OCR; sub-divisions, villages"
+   },
+   "wikidata_seat": [
+    "Chümoukedima"
+   ],
+   "wikidata_seat_point": true,
+   "wikidata_item_point": true,
+   "seat_or_point_inside_osm": true,
+   "wikidata_subdistricts": 3,
+   "lgd_subdistricts": 3,
+   "wikidata_inception": "2021-12-18",
+   "population": 309772,
+   "land_km2": 740,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-NL:dimapur",
+     "share": 0.9903
+    }
+   ],
+   "pin_areas_touching": {
+    "cut": 6,
+    "inside": 2,
+    "outside": 1
+   },
+   "parents_pin_areas": {
+    "cut": 4,
+    "outside": 2,
+    "inside": 2
+   },
+   "majority": {
+    "pin_areas_moved": 4,
+    "people_left_with_parent": 138825,
+    "people_moved_in_wrongly": 10891,
+    "people_wrong": 149715,
+    "share_wrong": 0.4833
+   }
+  },
+  {
+   "state": "IN-NL",
+   "name": "Meluri",
+   "directory_answers_as": "Phek",
+   "lgd_code": "788",
+   "osm_relation": 19969223,
+   "wikidata": "Q131191793",
+   "measured": true,
+   "outline": "osm",
+   "gazette": {
+    "status": "number",
+    "note": "Nagaland GAB-I/Adm-1/CREATION/21, 2 Nov 2024 (RBI); text not found"
+   },
+   "wikidata_seat": [],
+   "wikidata_seat_point": false,
+   "wikidata_item_point": true,
+   "seat_or_point_inside_osm": true,
+   "wikidata_subdistricts": 0,
+   "lgd_subdistricts": 4,
+   "wikidata_inception": "2024-11-02",
+   "population": 23024,
+   "land_km2": 892,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-NL:phek",
+     "share": 0.997
+    }
+   ],
+   "pin_areas_touching": {
+    "inside": 1,
+    "outside": 2
+   },
+   "parents_pin_areas": {
+    "outside": 3,
+    "inside": 1
+   },
+   "majority": {
+    "pin_areas_moved": 1,
+    "people_left_with_parent": 330,
+    "people_moved_in_wrongly": 756,
+    "people_wrong": 1086,
+    "share_wrong": 0.0471
+   }
+  },
+  {
+   "state": "IN-NL",
+   "name": "Niuland",
+   "directory_answers_as": "Dimapur",
+   "lgd_code": "764",
+   "osm_relation": 16090862,
+   "wikidata": "Q110223839",
+   "measured": true,
+   "outline": "osm",
+   "gazette": {
+    "status": "number",
+    "note": "probably Nagaland .../117, 20 Dec 2021 (RBI series); text not found"
+   },
+   "wikidata_seat": [],
+   "wikidata_seat_point": false,
+   "wikidata_item_point": true,
+   "seat_or_point_inside_osm": false,
+   "wikidata_subdistricts": 1,
+   "lgd_subdistricts": 4,
+   "wikidata_inception": null,
+   "population": 6263,
+   "land_km2": 85,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-NL:dimapur",
+     "share": 1.0
+    }
+   ],
+   "pin_areas_touching": {
+    "cut": 2
+   },
+   "parents_pin_areas": {
+    "cut": 2,
+    "outside": 6
+   },
+   "majority": {
+    "pin_areas_moved": 0,
+    "people_left_with_parent": 6263,
+    "people_moved_in_wrongly": 0,
+    "people_wrong": 6263,
+    "share_wrong": 1.0
+   }
+  },
+  {
+   "state": "IN-NL",
+   "name": "Noklak",
+   "directory_answers_as": "(none)",
+   "lgd_code": "736",
+   "osm_relation": 9536752,
+   "wikidata": "Q48731903",
+   "measured": true,
+   "outline": "osm",
+   "gazette": {
+    "status": "number",
+    "note": "Nagaland GAB-6/ZBTO/67/2009, 21 Dec 2017 (RBI); text not found"
+   },
+   "wikidata_seat": [
+    "Noklak"
+   ],
+   "wikidata_seat_point": true,
+   "wikidata_item_point": true,
+   "seat_or_point_inside_osm": true,
+   "wikidata_subdistricts": 4,
+   "lgd_subdistricts": 4,
+   "wikidata_inception": "2017-12-22",
+   "population": 52829,
+   "land_km2": 975,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-NL:kiphire",
+     "share": 0.5213
+    },
+    {
+     "indiapost_district": "indiapost:district:IN-NL:tuensang",
+     "share": 0.4763
+    }
+   ],
+   "pin_areas_touching": {
+    "cut": 2,
+    "inside": 1,
+    "outside": 1
+   },
+   "parents_pin_areas": {
+    "outside": 2,
+    "cut": 2,
+    "inside": 1
+   },
+   "majority": {
+    "pin_areas_moved": 2,
+    "people_left_with_parent": 3614,
+    "people_moved_in_wrongly": 8790,
+    "people_wrong": 12404,
+    "share_wrong": 0.2348
+   }
+  },
+  {
+   "state": "IN-NL",
+   "name": "Shamator",
+   "directory_answers_as": "(none)",
+   "lgd_code": "765",
+   "osm_relation": 16090861,
+   "wikidata": "Q111529435",
+   "measured": true,
+   "outline": "osm",
+   "gazette": {
+    "status": "fetched",
+    "note": "Nagaland GAB-UCOM/DIST.ADMIN/2019(Pt.-1), 20 Jan 2022; ipr.nagaland.gov.in, scan+OCR; sub-divisions, circles"
+   },
+   "wikidata_seat": [],
+   "wikidata_seat_point": false,
+   "wikidata_item_point": true,
+   "seat_or_point_inside_osm": true,
+   "wikidata_subdistricts": 5,
+   "lgd_subdistricts": 5,
+   "wikidata_inception": null,
+   "population": 13592,
+   "land_km2": 197,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-NL:kiphire",
+     "share": 0.6759
+    },
+    {
+     "indiapost_district": "indiapost:district:IN-NL:tuensang",
+     "share": 0.3241
+    }
+   ],
+   "pin_areas_touching": {
+    "cut": 2,
+    "outside": 1
+   },
+   "parents_pin_areas": {
+    "outside": 3,
+    "cut": 2
+   },
+   "majority": {
+    "pin_areas_moved": 0,
+    "people_left_with_parent": 13592,
+    "people_moved_in_wrongly": 0,
+    "people_wrong": 13592,
+    "share_wrong": 1.0
+   }
+  },
+  {
+   "state": "IN-NL",
+   "name": "Tseminyu",
+   "directory_answers_as": "Kohima",
+   "lgd_code": "757",
+   "osm_relation": 14723514,
+   "wikidata": "Q110223836",
+   "measured": true,
+   "outline": "osm",
+   "gazette": {
+    "status": "fetched",
+    "note": "Nagaland .../116, 20 Dec 2021; ipr.nagaland.gov.in, scan+OCR; the former sub-division"
+   },
+   "wikidata_seat": [
+    "Tseminyu"
+   ],
+   "wikidata_seat_point": true,
+   "wikidata_item_point": true,
+   "seat_or_point_inside_osm": true,
+   "wikidata_subdistricts": 3,
+   "lgd_subdistricts": 3,
+   "wikidata_inception": null,
+   "population": 55872,
+   "land_km2": 290,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-NL:kohima",
+     "share": 0.9427
+    },
+    {
+     "indiapost_district": "indiapost:district:IN-NL:wokha",
+     "share": 0.0413
+    },
+    {
+     "indiapost_district": "indiapost:district:IN-NL:dimapur",
+     "share": 0.016
+    }
+   ],
+   "pin_areas_touching": {
+    "outside": 2,
+    "cut": 2
+   },
+   "parents_pin_areas": {
+    "outside": 17,
+    "cut": 2
+   },
+   "majority": {
+    "pin_areas_moved": 1,
+    "people_left_with_parent": 3202,
+    "people_moved_in_wrongly": 8080,
+    "people_wrong": 11283,
+    "share_wrong": 0.2019
+   }
+  },
+  {
+   "state": "IN-RJ",
+   "name": "Balotra",
+   "directory_answers_as": "Barmer",
+   "lgd_code": "775",
+   "osm_relation": 16701138,
+   "wikidata": "Q121335556",
+   "measured": true,
+   "outline": "osm",
+   "gazette": {
+    "status": "fetched",
+    "note": "RJ प. 9(18)राज-1/2022-(2), 5 Aug 2023; Zenodo (LGD upload), text; tehsils"
+   },
+   "wikidata_seat": [
+    "Balotra"
+   ],
+   "wikidata_seat_point": true,
+   "wikidata_item_point": false,
+   "seat_or_point_inside_osm": true,
+   "wikidata_subdistricts": 9,
+   "lgd_subdistricts": 9,
+   "wikidata_inception": "2023-08-07",
+   "population": 1261607,
+   "land_km2": 10211,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-RJ:barmer",
+     "share": 0.9976
+    }
+   ],
+   "pin_areas_touching": {
+    "outside": 9,
+    "cut": 4,
+    "inside": 13
+   },
+   "parents_pin_areas": {
+    "outside": 12,
+    "inside": 13,
+    "cut": 3
+   },
+   "majority": {
+    "pin_areas_moved": 15,
+    "people_left_with_parent": 10548,
+    "people_moved_in_wrongly": 89529,
+    "people_wrong": 100077,
+    "share_wrong": 0.0793
+   }
+  },
+  {
+   "state": "IN-RJ",
+   "name": "Beawar",
+   "directory_answers_as": "Ajmer",
+   "lgd_code": "774",
+   "osm_relation": 16700983,
+   "wikidata": "Q122971174",
+   "measured": true,
+   "outline": "osm",
+   "gazette": {
+    "status": "fetched",
+    "note": "RJ ...-(3); Zenodo, text; tehsils"
+   },
+   "wikidata_seat": [
+    "Beawar"
+   ],
+   "wikidata_seat_point": true,
+   "wikidata_item_point": false,
+   "seat_or_point_inside_osm": true,
+   "wikidata_subdistricts": 7,
+   "lgd_subdistricts": 7,
+   "wikidata_inception": "2023-08-07",
+   "population": 1291951,
+   "land_km2": 4463,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-RJ:ajmer",
+     "share": 0.5224
+    },
+    {
+     "indiapost_district": "indiapost:district:IN-RJ:pali",
+     "share": 0.39
+    },
+    {
+     "indiapost_district": "indiapost:district:IN-RJ:bhilwara",
+     "share": 0.0798
+    }
+   ],
+   "pin_areas_touching": {
+    "inside": 14,
+    "cut": 18,
+    "outside": 8
+   },
+   "parents_pin_areas": {
+    "outside": 106,
+    "cut": 16,
+    "inside": 14
+   },
+   "majority": {
+    "pin_areas_moved": 25,
+    "people_left_with_parent": 74872,
+    "people_moved_in_wrongly": 77518,
+    "people_wrong": 152390,
+    "share_wrong": 0.118
+   }
+  },
+  {
+   "state": "IN-RJ",
+   "name": "Deeg",
+   "directory_answers_as": "Bharatpur",
+   "lgd_code": "767",
+   "osm_relation": 16700632,
+   "wikidata": "Q122766908",
+   "measured": true,
+   "outline": "osm",
+   "gazette": {
+    "status": "fetched",
+    "note": "RJ ...-(4); Zenodo, text; tehsils"
+   },
+   "wikidata_seat": [
+    "Deeg"
+   ],
+   "wikidata_seat_point": true,
+   "wikidata_item_point": true,
+   "seat_or_point_inside_osm": true,
+   "wikidata_subdistricts": 9,
+   "lgd_subdistricts": 9,
+   "wikidata_inception": "2023-08-07",
+   "population": 1263428,
+   "land_km2": 2174,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-RJ:bharatpur",
+     "share": 0.9957
+    }
+   ],
+   "pin_areas_touching": {
+    "cut": 5,
+    "inside": 8,
+    "outside": 6
+   },
+   "parents_pin_areas": {
+    "outside": 20,
+    "inside": 8,
+    "cut": 5
+   },
+   "majority": {
+    "pin_areas_moved": 11,
+    "people_left_with_parent": 43221,
+    "people_moved_in_wrongly": 37007,
+    "people_wrong": 80228,
+    "share_wrong": 0.0635
+   }
+  },
+  {
+   "state": "IN-RJ",
+   "name": "Didwana-Kuchaman",
+   "directory_answers_as": "Nagaur",
+   "lgd_code": "768",
+   "osm_relation": 16700485,
+   "wikidata": "Q122971176",
+   "measured": true,
+   "outline": "osm",
+   "gazette": {
+    "status": "fetched",
+    "note": "RJ ...-(5); Zenodo, text; tehsils"
+   },
+   "wikidata_seat": [
+    "Didwana"
+   ],
+   "wikidata_seat_point": true,
+   "wikidata_item_point": false,
+   "seat_or_point_inside_osm": true,
+   "wikidata_subdistricts": 8,
+   "lgd_subdistricts": 8,
+   "wikidata_inception": "2023-08-07",
+   "population": 1870920,
+   "land_km2": 6826,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-RJ:nagaur",
+     "share": 0.9992
+    }
+   ],
+   "pin_areas_touching": {
+    "cut": 13,
+    "outside": 4,
+    "inside": 20
+   },
+   "parents_pin_areas": {
+    "cut": 11,
+    "outside": 21,
+    "inside": 20
+   },
+   "majority": {
+    "pin_areas_moved": 27,
+    "people_left_with_parent": 33376,
+    "people_moved_in_wrongly": 55050,
+    "people_wrong": 88426,
+    "share_wrong": 0.0473
+   }
+  },
+  {
+   "state": "IN-RJ",
+   "name": "Khairthal-Tijara",
+   "directory_answers_as": "Alwar",
+   "lgd_code": "770",
+   "osm_relation": 16700901,
+   "wikidata": "Q122971175",
+   "measured": true,
+   "outline": "osm",
+   "gazette": {
+    "status": "fetched",
+    "note": "RJ ...-(10); Zenodo, text; tehsils"
+   },
+   "wikidata_seat": [
+    "Khairthal"
+   ],
+   "wikidata_seat_point": true,
+   "wikidata_item_point": true,
+   "seat_or_point_inside_osm": true,
+   "wikidata_subdistricts": 7,
+   "lgd_subdistricts": 7,
+   "wikidata_inception": "2023-08-07",
+   "population": 1145317,
+   "land_km2": 2021,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-RJ:alwar",
+     "share": 0.9996
+    }
+   ],
+   "pin_areas_touching": {
+    "cut": 9,
+    "inside": 8,
+    "outside": 4
+   },
+   "parents_pin_areas": {
+    "outside": 30,
+    "inside": 8,
+    "cut": 9
+   },
+   "majority": {
+    "pin_areas_moved": 12,
+    "people_left_with_parent": 33161,
+    "people_moved_in_wrongly": 34422,
+    "people_wrong": 67582,
+    "share_wrong": 0.059
+   }
+  },
+  {
+   "state": "IN-RJ",
+   "name": "Kotputli-Behror",
+   "directory_answers_as": "Alwar",
+   "lgd_code": "782",
+   "osm_relation": 16700872,
+   "wikidata": "Q117313512",
+   "measured": true,
+   "outline": "osm",
+   "gazette": {
+    "status": "fetched",
+    "note": "RJ ...-(10); Zenodo, text; tehsils"
+   },
+   "wikidata_seat": [
+    "Kotputli"
+   ],
+   "wikidata_seat_point": true,
+   "wikidata_item_point": true,
+   "seat_or_point_inside_osm": true,
+   "wikidata_subdistricts": 8,
+   "lgd_subdistricts": 8,
+   "wikidata_inception": "2023-08-07",
+   "population": 1537073,
+   "land_km2": 2924,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-RJ:alwar",
+     "share": 0.5424
+    },
+    {
+     "indiapost_district": "indiapost:district:IN-RJ:jaipur",
+     "share": 0.4572
+    }
+   ],
+   "pin_areas_touching": {
+    "cut": 8,
+    "inside": 16,
+    "outside": 9
+   },
+   "parents_pin_areas": {
+    "cut": 8,
+    "outside": 104,
+    "inside": 16
+   },
+   "majority": {
+    "pin_areas_moved": 21,
+    "people_left_with_parent": 19162,
+    "people_moved_in_wrongly": 34737,
+    "people_wrong": 53898,
+    "share_wrong": 0.0351
+   }
+  },
+  {
+   "state": "IN-RJ",
+   "name": "Phalodi",
+   "directory_answers_as": "Jodhpur",
+   "lgd_code": "772",
+   "osm_relation": 16700635,
+   "wikidata": "Q122971167",
+   "measured": true,
+   "outline": "osm",
+   "gazette": {
+    "status": "fetched",
+    "note": "RJ ...-(9); Zenodo, text; tehsils"
+   },
+   "wikidata_seat": [
+    "Phalodi"
+   ],
+   "wikidata_seat_point": true,
+   "wikidata_item_point": true,
+   "seat_or_point_inside_osm": true,
+   "wikidata_subdistricts": 8,
+   "lgd_subdistricts": 8,
+   "wikidata_inception": "2023-08-07",
+   "population": 882978,
+   "land_km2": 9590,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-RJ:jodhpur",
+     "share": 0.9432
+    },
+    {
+     "indiapost_district": "indiapost:district:IN-RJ:jaisalmer",
+     "share": 0.0536
+    }
+   ],
+   "pin_areas_touching": {
+    "cut": 11,
+    "inside": 4,
+    "outside": 6
+   },
+   "parents_pin_areas": {
+    "outside": 43,
+    "cut": 11,
+    "inside": 4
+   },
+   "majority": {
+    "pin_areas_moved": 8,
+    "people_left_with_parent": 117905,
+    "people_moved_in_wrongly": 59006,
+    "people_wrong": 176910,
+    "share_wrong": 0.2004
+   }
+  },
+  {
+   "state": "IN-RJ",
+   "name": "Salumbar",
+   "directory_answers_as": "Udaipur",
+   "lgd_code": "777",
+   "osm_relation": 16700995,
+   "wikidata": "Q122971173",
+   "measured": true,
+   "outline": "osm",
+   "gazette": {
+    "status": "fetched",
+    "note": "RJ ...-(12); Zenodo, text; tehsils"
+   },
+   "wikidata_seat": [
+    "Salumbar"
+   ],
+   "wikidata_seat_point": true,
+   "wikidata_item_point": false,
+   "seat_or_point_inside_osm": true,
+   "wikidata_subdistricts": 5,
+   "lgd_subdistricts": 5,
+   "wikidata_inception": "2023-08-07",
+   "population": 701328,
+   "land_km2": 2648,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-RJ:udaipur",
+     "share": 0.9984
+    }
+   ],
+   "pin_areas_touching": {
+    "inside": 7,
+    "outside": 4,
+    "cut": 8
+   },
+   "parents_pin_areas": {
+    "outside": 25,
+    "inside": 7,
+    "cut": 8
+   },
+   "majority": {
+    "pin_areas_moved": 10,
+    "people_left_with_parent": 64481,
+    "people_moved_in_wrongly": 80745,
+    "people_wrong": 145226,
+    "share_wrong": 0.2071
+   }
+  },
+  {
+   "state": "IN-SK",
+   "name": "Pakyong",
+   "directory_answers_as": "Gangtok",
+   "lgd_code": "741",
+   "osm_relation": 14575603,
+   "wikidata": "Q108803704",
+   "measured": true,
+   "outline": "osm",
+   "gazette": {
+    "status": "fetched",
+    "note": "Sikkim Act 15 of 2021, Gazette Extraordinary No. 367, 13 Dec 2021; sikkim.gov.in, scan; sub-divisions, circles"
+   },
+   "wikidata_seat": [
+    "Pakyong"
+   ],
+   "wikidata_seat_point": true,
+   "wikidata_item_point": true,
+   "seat_or_point_inside_osm": false,
+   "wikidata_subdistricts": 3,
+   "lgd_subdistricts": 3,
+   "wikidata_inception": "2021-01-01",
+   "population": 96785,
+   "land_km2": 424,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-SK:gangtok",
+     "share": 0.8217
+    },
+    {
+     "indiapost_district": "indiapost:district:IN-SK:namchi",
+     "share": 0.1783
+    }
+   ],
+   "pin_areas_touching": {
+    "inside": 4,
+    "cut": 4
+   },
+   "parents_pin_areas": {
+    "outside": 6,
+    "cut": 4,
+    "inside": 4
+   },
+   "majority": {
+    "pin_areas_moved": 4,
+    "people_left_with_parent": 33937,
+    "people_moved_in_wrongly": 0,
+    "people_wrong": 33937,
+    "share_wrong": 0.3506
+   }
+  },
+  {
+   "state": "IN-SK",
+   "name": "Soreng",
+   "directory_answers_as": "Gyalshing",
+   "lgd_code": "742",
+   "osm_relation": 14768400,
+   "wikidata": "Q112939132",
+   "measured": true,
+   "outline": "osm",
+   "gazette": {
+    "status": "fetched",
+    "note": "same Act; sikkim.gov.in, scan; sub-divisions, circles"
+   },
+   "wikidata_seat": [
+    "Soreng"
+   ],
+   "wikidata_seat_point": true,
+   "wikidata_item_point": true,
+   "seat_or_point_inside_osm": true,
+   "wikidata_subdistricts": 2,
+   "lgd_subdistricts": 2,
+   "wikidata_inception": "2021-01-01",
+   "population": 49100,
+   "land_km2": 318,
+   "parents": [
+    {
+     "indiapost_district": "indiapost:district:IN-SK:gyalshing",
+     "share": 0.9101
+    },
+    {
+     "indiapost_district": "indiapost:district:IN-SK:namchi",
+     "share": 0.0739
+    },
+    {
+     "indiapost_district": "indiapost:district:IN-WB:darjeeling",
+     "share": 0.016
+    }
+   ],
+   "pin_areas_touching": {
+    "inside": 1,
+    "outside": 3,
+    "cut": 1
+   },
+   "parents_pin_areas": {
+    "outside": 47,
+    "inside": 1,
+    "cut": 1
+   },
+   "majority": {
+    "pin_areas_moved": 1,
+    "people_left_with_parent": 7076,
+    "people_moved_in_wrongly": 271,
+    "people_wrong": 7347,
+    "share_wrong": 0.1496
+   }
+  }
+ ]
+}
