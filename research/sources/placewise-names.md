@@ -22,6 +22,10 @@ Files (in `datasets/`):
   longer has.
 - `names/admin1.json`: English names of first-level subdivisions where Natural Earth's `name_en`
   is wrong or misleading.
+- `names/hkg.json`: the Traditional Chinese (`zh-Hant-HK`) names of Hong Kong's 18 districts as
+  the District Councils Ordinance (Cap. 547, Schedule 1) gives them, keyed by Natural Earth's
+  admin-1 id; Natural Earth's `name_zht` is wrong or short for 5 of them. `en` is kept for
+  reference only.
 - `airports/served.json`: the city each major airport serves (YYZ -> Toronto, not Mississauga):
   every OurAirports large airport with an IATA code and the medium airports with scheduled service
   in India, the US and Canada.
@@ -82,6 +86,7 @@ From the registry (`sources/places.json`, `boundaries.json`) and packbuild's REA
   (`packbuild.ind.names`); a directory district whose name, folded, is a curated district's name,
   former name or alias in the same state takes the curated name. Districts whose directory name is
   outdated: `research/ind-districts.md`.
+- Hong Kong pack (`hkg/districts`): local names from `names/hkg.json` (`packbuild.china`).
 
 ## Archived inputs
 
