@@ -1,0 +1,24 @@
+{
+  "_comment": "Local names of Hong Kong's 18 districts: a curated dataset (CC BY 4.0, see datasets/LICENSE.md). packbuild.china reads it for the hkg pack, whose outlines are Natural Earth's admin 1 units (ids as the world pack's). Natural Earth's name_zht is wrong for five of them (北方, 南方, 東方, 中西部, 島嶼 for 北區, 南區, 東區, 中西區, 離島區) and drops 區 from all but one of the rest; these are the districts' names as the District Councils Ordinance (Cap. 547, Schedule 1) gives them, in Traditional Chinese as used in Hong Kong (zh-Hant-HK). `en` is the Ordinance's English name, for reference: the pack shows the world pack's English name (datasets/names/admin1.json, else Natural Earth's).",
+  "source": "https://www.elegislation.gov.hk/hk/cap547 (Schedule 1)",
+  "districts": {
+    "ne:HKG-5153": {"en": "Central and Western", "zh-Hant-HK": "中西區"},
+    "ne:HKG-5154": {"en": "Wan Chai", "zh-Hant-HK": "灣仔區"},
+    "ne:HKG-5155": {"en": "Eastern", "zh-Hant-HK": "東區"},
+    "ne:HKG-5156": {"en": "Southern", "zh-Hant-HK": "南區"},
+    "ne:HKG-5157": {"en": "Yau Tsim Mong", "zh-Hant-HK": "油尖旺區"},
+    "ne:HKG-5158": {"en": "Kowloon City", "zh-Hant-HK": "九龍城區"},
+    "ne:HKG-5159": {"en": "Sham Shui Po", "zh-Hant-HK": "深水埗區"},
+    "ne:HKG-5160": {"en": "Wong Tai Sin", "zh-Hant-HK": "黃大仙區"},
+    "ne:HKG-5161": {"en": "Kwun Tong", "zh-Hant-HK": "觀塘區"},
+    "ne:HKG-5162": {"en": "Sai Kung", "zh-Hant-HK": "西貢區"},
+    "ne:HKG-5163": {"en": "Sha Tin", "zh-Hant-HK": "沙田區"},
+    "ne:HKG-5164": {"en": "Kwai Tsing", "zh-Hant-HK": "葵青區"},
+    "ne:HKG-5165": {"en": "Tsuen Wan", "zh-Hant-HK": "荃灣區"},
+    "ne:HKG-5166": {"en": "Tuen Mun", "zh-Hant-HK": "屯門區"},
+    "ne:HKG-5167": {"en": "Yuen Long", "zh-Hant-HK": "元朗區"},
+    "ne:HKG-5168": {"en": "North", "zh-Hant-HK": "北區"},
+    "ne:HKG-5169": {"en": "Tai Po", "zh-Hant-HK": "大埔區"},
+    "ne:HKG-5170": {"en": "Islands", "zh-Hant-HK": "離島區"}
+  }
+}
