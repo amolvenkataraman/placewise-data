@@ -48,10 +48,11 @@ national agency or an IGO, and that are the best licensable admin 2 for their co
   an open licence for its maps. Not used.
 - JPN, TWN, RUS and other OpenStreetMap-derived ADM2 (ODbL, CC BY-SA 2.0): share-alike, so `-sa`
   packs only.
-- CC BY 3.0 IGO and public-domain files that would be the best source for their country (EGY, UZB,
-  CPV; BEN, SLV, PRI, GUM, MNP): to use them, register them under their own licence ids, since one
-  registry source has one licence. They are listed in the admin 2 table with URL and size, and not
-  fetched.
+- CC BY 3.0 IGO and public-domain files that are the best source for their country are registered
+  under their own licence ids, since one registry source has one licence: `geoboundaries-igo` (EGY,
+  UZB, CPV) and `geoboundaries-pd` (BEN, PRI, GUM, MNP), archived 2026-12-16. El Salvador's
+  "public domain" ADM2 is traced from a Wikimedia Commons PNG, so it is not registered. China's ADM2
+  is archived as `geoboundaries-chn` for measurement only (publish-blocked).
 
 ## Coverage
 
