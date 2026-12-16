@@ -489,66 +489,6 @@
       "rule": "6",
       "decision": "0034",
       "rationale": "As the Sea of Japan (G1 answer 4)."
-    },
-    {
-      "id": "geonames:234077",
-      "lang": "da",
-      "name": "Busia",
-      "replaces": "Busia (Kenya)",
-      "source": "wikidata",
-      "rule": "2c",
-      "decision": "0001",
-      "rationale": "Natural Earth's populated place with GeoNames id 234077 (Busia, Uganda) carries the Wikidata item of Busia, Kenya (Q1111957), 2 km away across the border; the Ugandan town is Q1280038. This name is that item's, so it names the other country's town."
-    },
-    {
-      "id": "geonames:234077",
-      "lang": "fi",
-      "name": "Busia",
-      "replaces": "Busia (Kenia)",
-      "source": "wikidata",
-      "rule": "2c",
-      "decision": "0001",
-      "rationale": "Natural Earth's populated place with GeoNames id 234077 (Busia, Uganda) carries the Wikidata item of Busia, Kenya (Q1111957), 2 km away across the border; the Ugandan town is Q1280038. This name is that item's, so it names the other country's town."
-    },
-    {
-      "id": "geonames:234077",
-      "lang": "zu",
-      "name": "Busia, Yuganda",
-      "replaces": "Busia, Khenya",
-      "source": "wikidata",
-      "rule": "2c",
-      "decision": "0001",
-      "rationale": "Natural Earth's populated place with GeoNames id 234077 (Busia, Uganda) carries the Wikidata item of Busia, Kenya (Q1111957), 2 km away across the border; the Ugandan town is Q1280038. This name is that item's, so it names the other country's town."
-    },
-    {
-      "id": "ghs:UG:234077",
-      "lang": "da",
-      "name": "Busia",
-      "replaces": "Busia (Kenya)",
-      "source": "wikidata",
-      "rule": "2c",
-      "decision": "0001",
-      "rationale": "Natural Earth's populated place with GeoNames id 234077 (Busia, Uganda) carries the Wikidata item of Busia, Kenya (Q1111957), 2 km away across the border; the Ugandan town is Q1280038. This name is that item's, so it names the other country's town."
-    },
-    {
-      "id": "ghs:UG:234077",
-      "lang": "fi",
-      "name": "Busia",
-      "replaces": "Busia (Kenia)",
-      "source": "wikidata",
-      "rule": "2c",
-      "decision": "0001",
-      "rationale": "Natural Earth's populated place with GeoNames id 234077 (Busia, Uganda) carries the Wikidata item of Busia, Kenya (Q1111957), 2 km away across the border; the Ugandan town is Q1280038. This name is that item's, so it names the other country's town."
-    },
-    {
-      "id": "ghs:UG:234077",
-      "lang": "zu",
-      "name": "Busia, Yuganda",
-      "replaces": "Busia, Khenya",
-      "source": "wikidata",
-      "rule": "2c",
-      "decision": "0001",
-      "rationale": "Natural Earth's populated place with GeoNames id 234077 (Busia, Uganda) carries the Wikidata item of Busia, Kenya (Q1111957), 2 km away across the border; the Ugandan town is Q1280038. This name is that item's, so it names the other country's town."
     }
   ],
   "excluded_aliases": [
