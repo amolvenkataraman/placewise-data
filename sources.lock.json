@@ -4817,6 +4817,19 @@
     },
     {
       "source": "wikidata",
+      "download": "entity_q148",
+      "file": "entity_q148/Q148.json",
+      "kind": "file",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q148.json",
+      "sha256": "314e705b3f2ad5b7f2242c4a7dc141df2e94e9a9a3d524ebd5194862228fa8f9",
+      "size": 1076495,
+      "retrieved": "2026-12-16",
+      "licence": "CC0-1.0",
+      "archived": true,
+      "manual": true
+    },
+    {
+      "source": "wikidata",
       "download": "names_labels",
       "file": "names_labels/codes",
       "kind": "pages",
