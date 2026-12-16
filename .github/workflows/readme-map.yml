@@ -1,0 +1,30 @@
+name: readme-map
+
+# The README's targeted-release banner and its map (coverage/map.svg) are what release.json and the
+# newest coverage/computed/<data version>.json give now: placewise's
+# `python -m packbuild.coverage map --check` (stdlib only, no raw data) from a placewise checkout.
+# A change to release.json or a new coverage report therefore fails here until
+# `python -m packbuild.coverage map` is run and its result committed with it.
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          path: placewise-data
+      - uses: actions/checkout@v7
+        with:
+          repository: amolvenkataraman/placewise
+          path: placewise
+      - name: map and banner are current
+        working-directory: placewise
+        run: python3 -m packbuild.coverage map --check --data "$GITHUB_WORKSPACE/placewise-data"
