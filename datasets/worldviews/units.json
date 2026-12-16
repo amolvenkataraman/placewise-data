@@ -64,7 +64,7 @@
       "holder": "CN",
       "disputed": false,
       "views": {
-        "TW": {"country": "TW", "admin1": null}
+        "TW": {"country": "CN", "ne": "TWN"}
       },
       "decision": "0051",
       "sources": ["naturalearth-countries"],
@@ -187,7 +187,7 @@
         "RU": {"country": "CY", "admin1": null},
         "ES": {"country": "CY", "admin1": null},
         "CN": {"country": "CY", "admin1": null},
-        "TW": {"country": "CY", "admin1": null},
+        "TW": {"country": "ne:CYN", "ne": "CYP", "decision": "0051"},
         "IN": {"country": "CY", "admin1": null},
         "NP": {"country": "CY", "admin1": null},
         "PK": {"country": "CY", "admin1": null},

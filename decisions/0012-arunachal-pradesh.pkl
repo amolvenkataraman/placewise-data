@@ -13,7 +13,7 @@ supersededBy = null
 
 // ----- dependencies -----
 
-dependsOn { "0001" "0002" "0043" }
+dependsOn { "0001" "0002" "0043" "0051" }
 inputs {
   new {
     source = "naturalearth"
@@ -35,8 +35,8 @@ inputs {
   }
 }
 datasets {
-  new { path = "datasets/worldviews/areas.json"; sha256 = "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf" }
-  new { path = "datasets/worldviews/names.json"; sha256 = "c40a0a9f1a9de0b592a24682707d87932bbe70b6bee3b94e8046741473d3eae4" }
+  new { path = "datasets/worldviews/areas.json"; sha256 = "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc" }
+  new { path = "datasets/worldviews/names.json"; sha256 = "6f9827cb82f6ac3fabc2866b586cc97abc46a6f3cdbaf98f02c80e5b16428a4a" }
 }
 
 // ----- index -----
@@ -45,7 +45,7 @@ group = "South Asia"
 summary {
   title = "Arunachal Pradesh / Zangnan (+ Demchok, middle-sector valleys)"
   defaultAnswer = "India / Arunachal Pradesh; flag (new)"
-  differences = #"CN: China / Tibet, "Zangnan" (G1); TW: Taiwan"#
+  differences = #"CN: China / Tibet, "Zangnan" (G1)"#
   questions = "Demchok given to China by NE's US, GB, IL columns: keep?"
 }
 closerLook = null
@@ -90,7 +90,8 @@ currentBehaviour = #"""
     (`UNFLAGGED_HOLDERS`, [0003](0003-disputed-flag.pkl)).
   - `CN`: **China / Arunachal Pradesh** (an Indian state under China; see
     [0002](0002-views-and-admin1-under-a-view.pkl)), still not flagged.
-  - `TW`: Taiwan (Natural Earth `TWN`).
+  - `TW`: Taiwan (Natural Earth `TWN`), no admin-1, until the TW view was revised (2026-12-16): all
+    four areas now answer de facto under TW ([0051](0051-whole-country-view-claims.pkl)).
   - Demchok: Natural Earth gives China under US RU CN GB IL, Taiwan under TW, Pakistan under PK and
     TR. Samdu, Tirpani and Bara Hotii: China under RU and CN, Taiwan under TW.
   """#
@@ -210,13 +211,6 @@ answers {
     name = "Zangnan"
     disputed = "set"
   }
-  ["TW"] {
-    label = "Taiwan: Arunachal Pradesh"
-    country = "Taiwan"
-    admin1 = "none"
-    name = "Arunachal Pradesh"
-    disputed = "set"
-  }
 }
 
 perView {
@@ -238,24 +232,37 @@ perView {
         name = "Zangnan"
         disputed = "set"
       }
-      new {
-        view = "`TW`"
-        views { "TW" }
-        country = "Taiwan"
-        admin1 = "none"
-        name = "Arunachal Pradesh"
-        disputed = "set"
-      }
     }
   }
 }
 perViewNote = #"""
-  Demchok, Samdu, Tirpani, Bara Hotii: the view's country from Natural Earth; admin-1 the Indian
-  state de facto (Ladakh, Uttarakhand, Himachal Pradesh), Tibet under CN, none under other views
-  that move them; names unchanged; `disputed` set.
+  Demchok, Samdu, Tirpani, Bara Hotii: the view's country from Natural Earth (TW: de facto, India,
+  [0051](0051-whole-country-view-claims.pkl)); admin-1 the Indian state de facto (Ladakh,
+  Uttarakhand, Himachal Pradesh), Tibet under CN, none under other views that move them; names
+  unchanged; `disputed` set.
   """#
 
 openQuestions {
   #"CN-view label: settled at G1 ("Zangnan")."#
   "Demchok under US, GB and IL (Natural Earth: China): keep Natural Earth's columns (proposed)?"
+}
+
+history {
+  new {
+    date = "2026-12-16"
+    kind = "revision"
+    change = #"""
+      The TW view was revised at the maintainer's direction ([0051](0051-whole-country-view-claims.pkl)):
+      under TW, Arunachal Pradesh, Demchok and the Samdu, Tirpani and Bara Hotii valleys now answer de
+      facto, India with the polygon's admin-1 (were Taiwan, no admin-1); Natural Earth's `TWN` is
+      recorded in the dataset (`ne`). Status unchanged (proposed).
+      """#
+    sources {
+      new {
+        text = "The maintainer's direction, 2026-12-16, as [0051](0051-whole-country-view-claims.pkl) quotes it."
+        urls {}
+        quotes { "TW view = de facto outside Taiwan" }
+      }
+    }
+  }
 }

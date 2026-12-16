@@ -13,7 +13,7 @@ supersededBy = null
 
 // ----- dependencies -----
 
-dependsOn { "0001" "0043" }
+dependsOn { "0001" "0043" "0051" }
 inputs {
   new {
     source = "naturalearth"
@@ -36,9 +36,9 @@ inputs {
 }
 datasets {
   new { path = "datasets/names/overrides.json"; sha256 = "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02" }
-  new { path = "datasets/worldviews/areas.json"; sha256 = "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf" }
-  new { path = "datasets/worldviews/maritime.json"; sha256 = "77f66200d9bbf49a2d71a3069f91a05227fd9b415edfcbad944719ee848067c3" }
-  new { path = "datasets/worldviews/subdivisions.json"; sha256 = "1b4739d44a25157f1d15e1fcfb3e242d8b5c0e12b654502f0a76cf2f7aab55b8" }
+  new { path = "datasets/worldviews/areas.json"; sha256 = "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc" }
+  new { path = "datasets/worldviews/maritime.json"; sha256 = "5966afb9dd2fe10f1119a066f90b21fb8b99e546da55ec7af25c79b540f5aa73" }
+  new { path = "datasets/worldviews/subdivisions.json"; sha256 = "e13ce543f32f59f42fdfde292864dd229e0e02b10355866aaaf19e9a44fd2d83" }
 }
 
 // ----- index -----
@@ -47,7 +47,7 @@ group = "Europe, Middle East, Africa"
 summary {
   title = "Crimea and occupied Ukraine"
   defaultAnswer = "Crimea: Russia / Crimea (stable since 2014); Donetsk, Luhansk, Zaporizhzhia, Kherson: **Ukraine**, flagged (fragile: longer claim, 0043)"
-  differences = "RU: Russia for Crimea and the four oblasts; UA and every other view: Ukraine"
+  differences = "RU: Russia for Crimea and the four oblasts; UA and every other view but TW: Ukraine; TW: de facto (0051)"
   questions = #"RU view for the whole oblasts or only NE's DPR/LPR areas? Oblast names vs CLDR's "Donechchyna" ... (see Needs a closer look)"#
 }
 closerLook {
@@ -99,7 +99,8 @@ placesNote = #"""
 
 currentBehaviour = #"""
   - Crimea, de facto (2026.11 packs, Simferopol 44.95, 34.1): **Russia** / Crimea (`iso:UA-43`),
-    `disputed` "Crimea"; `RU` the same. Every other view: Ukraine / Crimea. The `disputed` flag is
+    `disputed` "Crimea"; `RU` the same, and `TW` since its revision (2026-12-16, de facto outside
+    Taiwan, [0051](0051-whole-country-view-claims.pkl)). Every other view: Ukraine / Crimea. The `disputed` flag is
     also set because the admin-1 is coded for Ukraine while the point lies in Russia (the "Crimea's
     existing suppression of `iso:UA-43`" named in amolvenkataraman/placewise#20).
   - Donetsk city (48.0, 37.8): **Ukraine** / Donets'k under every view, `disputed` not set: Natural
@@ -231,7 +232,8 @@ rationale = #"""
   Crimea's answers are the existing ones: Russia has administered it without interruption since
   2014 and the front has not reached it, so the dispute is stable and de facto answers the
   administrator; 30 of Natural Earth's 31 views and the UN General Assembly hold it to be Ukraine,
-  and those views say so. The admin-1 keeps the ISO 3166-2:UA ids in every view because ISO
+  and those views say so, except TW, which answers de facto outside Taiwan
+  ([0051](0051-whole-country-view-claims.pkl)). The admin-1 keeps the ISO 3166-2:UA ids in every view because ISO
   3166-2:RU has no code for it and ids are keys, not claims.
 
   The areas occupied since 2022 are the opposite case: the front still moves, so the dispute is
@@ -269,8 +271,8 @@ perView {
         disputed = "set"
       }
       new {
-        view = "`RU`"
-        views { "RU" }
+        view = "`RU`; `TW` ([0051](0051-whole-country-view-claims.pkl))"
+        views { "RU" "TW" }
         country = "Russia"
         admin1 = "Crimea / Sevastopol"
         name = "Crimea"
@@ -331,4 +333,24 @@ openQuestions {
     CLDR's admin-1 forms are "Donechchyna", "Luhanshchyna", "Zaporizhzhya", "Khersonshchyna" (a CLDR
     question for all Ukrainian oblasts under 0001 rule 3, not decided here).
     """#
+}
+
+history {
+  new {
+    date = "2026-12-16"
+    kind = "revision"
+    change = #"""
+      The TW view was revised at the maintainer's direction ([0051](0051-whole-country-view-claims.pkl)):
+      under TW, Crimea and Sevastopol now answer de facto, Russia (were Ukraine, Natural Earth's
+      `UKR`, now recorded in the dataset as `ne`); the four oblasts already answered Ukraine under TW.
+      Status unchanged (proposed).
+      """#
+    sources {
+      new {
+        text = "The maintainer's direction, 2026-12-16, as [0051](0051-whole-country-view-claims.pkl) quotes it."
+        urls {}
+        quotes { "TW view = de facto outside Taiwan" }
+      }
+    }
+  }
 }

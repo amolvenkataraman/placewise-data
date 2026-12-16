@@ -29,7 +29,7 @@ inputs {
   }
 }
 datasets {
-  new { path = "datasets/worldviews/maritime.json"; sha256 = "77f66200d9bbf49a2d71a3069f91a05227fd9b415edfcbad944719ee848067c3" }
+  new { path = "datasets/worldviews/maritime.json"; sha256 = "5966afb9dd2fe10f1119a066f90b21fb8b99e546da55ec7af25c79b540f5aa73" }
 }
 
 // ----- index -----

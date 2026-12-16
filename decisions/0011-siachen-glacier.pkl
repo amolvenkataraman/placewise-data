@@ -41,8 +41,8 @@ inputs {
   }
 }
 datasets {
-  new { path = "datasets/worldviews/areas.json"; sha256 = "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf" }
-  new { path = "datasets/worldviews/units.json"; sha256 = "d6ff8a84082fbc77490ab815cd0be1a884a20ff37eb431d71031d882bafc5733" }
+  new { path = "datasets/worldviews/areas.json"; sha256 = "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc" }
+  new { path = "datasets/worldviews/units.json"; sha256 = "a74aab88d2d9a017b3c43897347f0d61b2076c21e91b60c2da0815bd98c737e0" }
 }
 
 // ----- index -----

@@ -23,7 +23,7 @@ inputs {
   }
 }
 datasets {
-  new { path = "datasets/worldviews/names.json"; sha256 = "c40a0a9f1a9de0b592a24682707d87932bbe70b6bee3b94e8046741473d3eae4" }
+  new { path = "datasets/worldviews/names.json"; sha256 = "6f9827cb82f6ac3fabc2866b586cc97abc46a6f3cdbaf98f02c80e5b16428a4a" }
 }
 
 // ----- index -----

@@ -30,7 +30,7 @@
       "ne_note": "Admin. by China; Claimed by India",
       "holder": "CN",
       "views": {
-        "TW": {"country": "TW", "admin1": null},
+        "TW": {"country": "CN", "ne": "TWN", "decision": "0051"},
         "IN": {"country": "IN", "admin1": "iso:IN-LA"}
       },
       "claimants": ["CN", "TW", "IN"],
@@ -78,7 +78,7 @@
         "RU": {"country": "SS", "admin1": null},
         "ES": {"country": "SS", "admin1": null},
         "CN": {"country": "SS", "admin1": null},
-        "TW": {"country": "SS", "admin1": null}
+        "TW": {"country": "KE", "ne": "SDS", "decision": "0051"}
       },
       "claimants": ["KE", "SS"],
       "decision": "0028",
@@ -91,7 +91,7 @@
       "holder": "IN",
       "views": {
         "CN": {"country": "CN", "admin1": "iso:CN-XZ"},
-        "TW": {"country": "TW", "admin1": null}
+        "TW": {"country": "IN", "ne": "TWN", "decision": "0051"}
       },
       "claimants": ["IN", "CN", "TW"],
       "decision": "0012",
@@ -106,7 +106,7 @@
       "views": {
         "RU": {"country": "SY", "admin1": "iso:SY-QU"},
         "CN": {"country": "SY", "admin1": "iso:SY-QU"},
-        "TW": {"country": "SY", "admin1": "iso:SY-QU"},
+        "TW": {"country": "IL", "admin1": "iso:IL-Z", "ne": "SYR", "decision": "0051"},
         "IN": {"country": "SY", "admin1": "iso:SY-QU"},
         "NP": {"country": "SY", "admin1": "iso:SY-QU"},
         "PK": {"country": "SY", "admin1": "iso:SY-QU"},
@@ -226,7 +226,7 @@
         "RU": {"country": "EH"},
         "ES": {"country": "EH"},
         "CN": {"country": "EH"},
-        "TW": {"country": "EH"},
+        "TW": {"country": "MA", "ne": "SAH", "decision": "0051"},
         "NP": {"country": "EH"},
         "PK": {"country": "EH"},
         "DE": {"country": "EH"},
@@ -365,7 +365,7 @@
       "ne_note": "Admin. by China; Ceded to China by Pakistan; Claimed by India",
       "holder": "CN",
       "views": {
-        "TW": {"country": "TW", "admin1": null},
+        "TW": {"country": "CN", "ne": "TWN", "decision": "0051"},
         "IN": {"country": "IN", "admin1": "iso:IN-LA"}
       },
       "claimants": ["CN", "TW", "IN"],
@@ -512,7 +512,7 @@
         "US": {"country": "CN", "admin1": null},
         "RU": {"country": "CN", "admin1": null},
         "CN": {"country": "CN", "admin1": "iso:CN-XZ"},
-        "TW": {"country": "TW", "admin1": null},
+        "TW": {"country": "IN", "ne": "TWN", "decision": "0051"},
         "PK": {"country": "PK", "admin1": null},
         "GB": {"country": "CN", "admin1": null},
         "IL": {"country": "CN", "admin1": null},
@@ -530,7 +530,7 @@
       "views": {
         "RU": {"country": "CN", "admin1": null},
         "CN": {"country": "CN", "admin1": "iso:CN-XZ"},
-        "TW": {"country": "TW", "admin1": null}
+        "TW": {"country": "IN", "ne": "TWN", "decision": "0051"}
       },
       "claimants": ["IN", "CN", "TW"],
       "decision": "0012",
@@ -544,7 +544,7 @@
       "views": {
         "RU": {"country": "CN", "admin1": null},
         "CN": {"country": "CN", "admin1": "iso:CN-XZ"},
-        "TW": {"country": "TW", "admin1": null}
+        "TW": {"country": "IN", "ne": "TWN", "decision": "0051"}
       },
       "claimants": ["IN", "CN", "TW"],
       "decision": "0012",
@@ -558,7 +558,7 @@
       "views": {
         "RU": {"country": "CN", "admin1": null},
         "CN": {"country": "CN", "admin1": "iso:CN-XZ"},
-        "TW": {"country": "TW", "admin1": null}
+        "TW": {"country": "IN", "ne": "TWN", "decision": "0051"}
       },
       "claimants": ["IN", "CN", "TW"],
       "decision": "0012",
@@ -575,7 +575,7 @@
         "RU": {"country": "CY", "admin1": null},
         "ES": {"country": "CY", "admin1": null},
         "CN": {"country": "CY", "admin1": null},
-        "TW": {"country": "CY", "admin1": null},
+        "TW": {"country": "ne:CYN", "ne": "CYP", "decision": "0051"},
         "IN": {"country": "CY", "admin1": null},
         "NP": {"country": "CY", "admin1": null},
         "PK": {"country": "CY", "admin1": null},
@@ -675,7 +675,7 @@
       "holder": "BT",
       "views": {
         "CN": {"country": "CN", "admin1": "iso:CN-XZ"},
-        "TW": {"country": "TW", "admin1": null}
+        "TW": {"country": "BT", "ne": "TWN", "decision": "0051"}
       },
       "claimants": ["BT", "CN", "TW"],
       "decision": "0050",
@@ -688,7 +688,7 @@
       "holder": "BT",
       "views": {
         "CN": {"country": "CN", "admin1": "iso:CN-XZ"},
-        "TW": {"country": "TW", "admin1": null}
+        "TW": {"country": "BT", "ne": "TWN", "decision": "0051"}
       },
       "claimants": ["BT", "CN", "TW"],
       "decision": "0050",
@@ -704,7 +704,7 @@
         "FR": {"country": "UA"},
         "ES": {"country": "UA"},
         "CN": {"country": "UA"},
-        "TW": {"country": "UA"},
+        "TW": {"country": "RU", "ne": "UKR", "decision": "0051"},
         "IN": {"country": "UA"},
         "NP": {"country": "UA"},
         "PK": {"country": "UA"},
@@ -746,7 +746,7 @@
         "RU": {"country": "LB", "admin1": null},
         "ES": {"country": "LB", "admin1": null},
         "CN": {"country": "LB", "admin1": null},
-        "TW": {"country": "LB", "admin1": null},
+        "TW": {"country": "IL", "ne": "LBN", "decision": "0051"},
         "IN": {"country": "LB", "admin1": null},
         "NP": {"country": "LB", "admin1": null},
         "PK": {"country": "LB", "admin1": null},
@@ -785,7 +785,7 @@
         "RU": {"country": "SS", "admin1": null, "ne": "KEN"},
         "ES": {"country": "SS", "admin1": null, "ne": "KEN"},
         "CN": {"country": "SS", "admin1": null, "ne": "SDS"},
-        "TW": {"country": "SS", "admin1": null, "ne": "SDS"}
+        "TW": {"country": "KE", "ne": "SDS", "decision": "0051"}
       },
       "claimants": ["KE", "SS"],
       "decision": "0028",
@@ -1013,7 +1013,7 @@
       "admin1": "iso:RU-SAK",
       "views": {
         "CN": {"country": "JP", "admin1": "iso:JP-01"},
-        "TW": {"country": "JP", "admin1": "iso:JP-01"},
+        "TW": {"country": "RU", "admin1": "iso:RU-SAK", "ne": "JPN", "decision": "0051"},
         "JP": {"country": "JP", "admin1": "iso:JP-01"}
       },
       "claimants": ["RU", "JP"],

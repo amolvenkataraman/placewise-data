@@ -13,7 +13,7 @@ supersededBy = null
 
 // ----- dependencies -----
 
-dependsOn { "0001" "0002" "0043" }
+dependsOn { "0001" "0002" "0043" "0051" }
 inputs {
   new {
     source = "naturalearth"
@@ -35,7 +35,7 @@ inputs {
   }
 }
 datasets {
-  new { path = "datasets/worldviews/areas.json"; sha256 = "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf" }
+  new { path = "datasets/worldviews/areas.json"; sha256 = "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc" }
 }
 
 // ----- index -----
@@ -44,7 +44,7 @@ group = "Europe, Middle East, Africa"
 summary {
   title = "Ilemi Triangle"
   defaultAnswer = "Kenya / Turkana"
-  differences = "RU ES CN TW: South Sudan"
+  differences = "RU ES CN: South Sudan"
   questions = "NE's two overlapping rows disagree in RU, ES"
 }
 closerLook = null
@@ -79,12 +79,14 @@ currentBehaviour = #"""
   - De facto (2026.11 packs, 4.9, 35.3): Kenya / Rift Valley (Natural Earth's former province), 
     `disputed` "Ilemi Triangle".
   - `RU`, `CN` (Natural Earth `SDS`): South Sudan / Rift Valley (a Kenyan admin-1 under South Sudan).
+  - `TW` (Natural Earth `SDS`): South Sudan until the TW view's revision (2026-12-16); now de facto,
+    Kenya ([0051](0051-whole-country-view-claims.pkl)).
   """#
 
 options {
   new {
     number = "1"
-    title = "Kenya de facto, South Sudan under RU ES CN TW"
+    title = "Kenya de facto, South Sudan under RU ES CN"
     colon = false
     text = "(Natural Earth, proposed), admin-1 fixed."
   }
@@ -185,13 +187,6 @@ answers {
     name = "Ilemi Triangle"
     disputed = "set"
   }
-  ["TW"] {
-    label = "South Sudan: Ilemi Triangle"
-    country = "South Sudan"
-    admin1 = "none"
-    name = "Ilemi Triangle"
-    disputed = "set"
-  }
 }
 
 perView {
@@ -206,8 +201,8 @@ perView {
         disputed = "set"
       }
       new {
-        view = "`RU`, `ES`, `CN`, `TW`"
-        views { "RU" "ES" "CN" "TW" }
+        view = "`RU`, `ES`, `CN`"
+        views { "RU" "ES" "CN" }
         country = "South Sudan"
         admin1 = "none"
         name = "Ilemi Triangle"
@@ -222,7 +217,26 @@ openQuestions {
   #"""
     Natural Earth's two rows disagree in detail: the outer row ("Ilemi Triange", de facto South
     Sudan) gives Kenya under RU and ES, while the inner row gives South Sudan under RU, ES, CN and
-    TW. placewise applies each row to the points inside it; accept Natural Earth's columns as they
+    TW (TW now answers de facto, [0051](0051-whole-country-view-claims.pkl)). placewise applies each row to the points inside it; accept Natural Earth's columns as they
     are (proposed)? The `B17`/`B74` views fall back to de facto, as with the Golan's `B16`.
     """#
+}
+
+history {
+  new {
+    date = "2026-12-16"
+    kind = "revision"
+    change = #"""
+      The TW view was revised at the maintainer's direction ([0051](0051-whole-country-view-claims.pkl)):
+      under TW, both Ilemi rows now answer de facto, Kenya (were South Sudan, Natural Earth's `SDS`,
+      now recorded in the dataset as `ne`). Status unchanged (proposed).
+      """#
+    sources {
+      new {
+        text = "The maintainer's direction, 2026-12-16, as [0051](0051-whole-country-view-claims.pkl) quotes it."
+        urls {}
+        quotes { "TW view = de facto outside Taiwan" }
+      }
+    }
+  }
 }

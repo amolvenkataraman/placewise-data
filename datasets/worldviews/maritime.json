@@ -135,7 +135,7 @@
       "areas": ["ne:1159321213"],
       "holder": "RU",
       "claimants": ["RU", "JP"],
-      "views": {"CN": "JP", "TW": "JP", "JP": "JP"},
+      "views": {"CN": "JP", "JP": "JP"},
       "eez": [
         {
           "mrgid": 48950,
@@ -176,7 +176,6 @@
         "FR": "UA",
         "ES": "UA",
         "CN": "UA",
-        "TW": "UA",
         "IN": "UA",
         "NP": "UA",
         "PK": "UA",
@@ -262,7 +261,6 @@
         "RU": "EH",
         "ES": "EH",
         "CN": "EH",
-        "TW": "EH",
         "NP": "EH",
         "PK": "EH",
         "DE": "EH",

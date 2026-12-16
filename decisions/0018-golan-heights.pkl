@@ -13,7 +13,7 @@ supersededBy = null
 
 // ----- dependencies -----
 
-dependsOn { "0001" "0002" "0043" }
+dependsOn { "0001" "0002" "0043" "0051" }
 inputs {
   new {
     source = "naturalearth"
@@ -35,7 +35,7 @@ inputs {
   }
 }
 datasets {
-  new { path = "datasets/worldviews/areas.json"; sha256 = "76c9373b69f76d1ac4a23f03871be9f855d91fae1b1e23a0e00fce7399702abf" }
+  new { path = "datasets/worldviews/areas.json"; sha256 = "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc" }
 }
 
 // ----- index -----
@@ -83,6 +83,8 @@ currentBehaviour = #"""
   - Views Natural Earth gives its own unit `B16` (FR ES DE GB BR PT JP PL GR IT NL SE UA): B16 is not
     a country, so placewise falls back to de facto, Israel.
   - `US`: Israel (Natural Earth follows the 2019 US recognition).
+  - `TW`: Syria until its revision (2026-12-16); now de facto, Israel / Northern District, and
+    Shebaa Farms Israel ([0051](0051-whole-country-view-claims.pkl)).
   """#
 
 options {
@@ -209,16 +211,16 @@ perView {
   new {
     rows {
       new {
-        view = "`de_facto`, `US`, `IL`"
-        views { "de_facto" "US" "IL" }
+        view = "`de_facto`, `US`, `IL`; `TW` ([0051](0051-whole-country-view-claims.pkl))"
+        views { "de_facto" "US" "IL" "TW" }
         country = "Israel"
         admin1 = "Northern District (`iso:IL-Z`)"
         name = "Golan Heights"
         disputed = "set"
       }
       new {
-        view = "RU CN TW IN NP PK PS SA EG MA AR KO VN TR ID BD"
-        views { "RU" "CN" "TW" "IN" "NP" "PK" "PS" "SA" "EG" "MA" "AR" "KO" "VN" "TR" "ID" "BD" }
+        view = "RU CN IN NP PK PS SA EG MA AR KO VN TR ID BD"
+        views { "RU" "CN" "IN" "NP" "PK" "PS" "SA" "EG" "MA" "AR" "KO" "VN" "TR" "ID" "BD" }
         country = "Syria"
         admin1 = "Quneitra (`iso:SY-QU`)"
         name = "Golan Heights"
@@ -235,8 +237,28 @@ perView {
     }
   }
 }
-perViewNote = "Shebaa Farms: Israel de facto (and IL); Lebanon (no admin-1) in every other view; `disputed` set."
+perViewNote = "Shebaa Farms: Israel de facto (and IL, and TW by [0051](0051-whole-country-view-claims.pkl)); Lebanon (no admin-1) in every other view; `disputed` set."
 
 openQuestions {
   "`B16` views: keep the de facto fallback (proposed), or answer Syria (option 2), or no country?"
+}
+
+history {
+  new {
+    date = "2026-12-16"
+    kind = "revision"
+    change = #"""
+      The TW view was revised at the maintainer's direction ([0051](0051-whole-country-view-claims.pkl)):
+      under TW, the Golan Heights now answer de facto, Israel / Northern District (were Syria /
+      Quneitra, Natural Earth's `SYR`), and Shebaa Farms Israel (were Lebanon, `LBN`); both codes are
+      recorded in the dataset (`ne`). Status unchanged (proposed).
+      """#
+    sources {
+      new {
+        text = "The maintainer's direction, 2026-12-16, as [0051](0051-whole-country-view-claims.pkl) quotes it."
+        urls {}
+        quotes { "TW view = de facto outside Taiwan" }
+      }
+    }
+  }
 }
