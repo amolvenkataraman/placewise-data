@@ -12,20 +12,61 @@ For each country or territory in Natural Earth's admin 0 (the countries placewis
 
 Population is Natural Earth 10m admin 0 `POP_EST`. Area is the geodesic area of the Natural Earth polygons on WGS84 (land only, excluding Antarctica). Both are for an estimate. The computed coverage metrics (#6, `packbuild coverage`, GHS-POP) replace them once packs exist.
 
-## Coverage estimate
+## Coverage, measured (2026-12-16)
 
-| Admin 2 available from | Countries | Population | Land area (excl. Antarctica) |
+Measured by `python -m packbuild.admin2` (placewise `packbuild/admin2/`) with packbuild coverage's
+definitions: 34.6 million 2 km cells of GHS-POP 2020 land, each counted in the country the engine
+answers (de facto), population- and land-weighted (`packbuild/coverage/metrics.py`). Every
+candidate is read from the archive; the generated per-country table, with each country's chosen
+source, licence and share, is `coverage/computed/admin2-sources.md` (JSON beside it).
+
+| Admin 2 answered by | Population | Land |
+|---|---|---|
+| **today's packs** (usa/counties, can/cd, ind/districts; coverage 2026.11.1) | **22.5%** | 16.2% |
+| national portals (USA, CAN, IND India Post, JPN, DEU, FRA, GBR, AUS, TWN) | 27.4% | 23.0% |
+| COD-AB, national/IGO/NGO upstreams (157 countries) | 71.4% | 70.7% |
+| geoBoundaries, accepted files (11 countries) | 2.4% | 1.5% |
+| **any publishable today (`attr`)** | **75.9%** | **72.7%** |
+| **each country's chosen source, publishable today** | **75.7%** | |
+| COD-AB FAO contributions, publish-blocked (CHN, MAR, CUB, TJK; also JPN, GHA, UZB, which have better sources) | 21.1% | 8.0% |
+| **attr + blocked**, were CHN/MAR/CUB/TJK signed off | **94.6%** | **79.9%** |
+| each country's chosen source, blocked included | 94.4% | 79.5% |
+| every candidate, refused ones included (GADM, SALB, OSM-derived COD-AB; geoBoundaries CHN) | 98.8% | 95.8% |
+| local-language names, `attr` | 60.5% | |
+
+So the sources chosen here take admin 2 from **22.5% of the world's people today to 75.7%**
+with nothing blocked, and to **94.4%** once the maintainer signs off COD-AB's FAO contributions
+(China alone is 18.0 points). Countries over a million people with no publishable admin 2:
+Russia (148 M), Iran (87 M), Algeria (43 M), Jordan, the UAE, Israel, Hong Kong, Nicaragua,
+Turkmenistan, El Salvador, Somaliland, Georgia, Albania, Guinea-Bissau, Kosovo, Trinidad and
+Tobago and Mauritius (together 352 M, 4.5%; Mauritius has no admin 2 at all). For all of them except the UAE, El Salvador,
+Somaliland, Trinidad and Tobago and Mauritius, OpenStreetMap is the `-sa` fallback
+(`osm-sa-study.md`). The earlier estimate on Natural Earth's populations (76.6% / 95.5%) agrees
+to within a point.
+
+National portals for the largest gaps, searched 2026-12-15/16 (terms quoted in the second-pass
+table below): nothing publishable for Russia, Iran, Algeria, Jordan, Nicaragua, Turkmenistan,
+Georgia, Albania, Kosovo, Suriname, Montenegro or Brunei (unreachable hosts, non-commercial or
+login-gated terms, or nothing published).
+
+### Second pass: national portals for the gaps (2026-12-16)
+
+| Country | Product (publisher) | Terms | Verdict |
 |---|---|---|---|
-| national portal | 9 | 27.7% | 23.7% |
-| OCHA COD-AB | 145 | 46.4% | 48.9% |
-| geoBoundaries | 12 | 2.5% | 1.6% |
-| **licensable, unflagged (sum)** | 166 | 76.6% | 74.2% |
-| COD-AB, provenance flagged (CHN, MAR, CUB, TJK) | 4 | 19.0% | 7.6% |
-| **licensable incl. flagged** | 170 | 95.5% | 81.8% |
-| share-alike only (`-sa`) | 13 | 3.7% | 16.0% |
-| nothing licensable | 69 | 0.8% | 2.2% |
-
-So **76.6% of the world's population and 74.2% of its land area** have an admin 2 from a source that passes the gate without caveat. With China's COD-AB accepted, that becomes **95.5% and 81.8%**. The largest remaining holes are Russia (GADM- or OSM-derived only), Iran and Algeria (OSM only), Hong Kong (licence refused), Greenland (no admin 2) and the SALB-sourced countries (Jordan, Georgia), whose SALB terms are non-commercial.
+| RUS | none official; the public cadastral map (Rosreestr) | "exclusively for non-commercial use"; rosstat.gov.ru/opendata TLS error, nspd.gov.ru timeout | nothing; OSM `-sa` |
+| IRN | none (Statistical Centre and NCC hosts unreachable); HDX COD-AB IRN is OSM | HDX caveat: "derived from OpenStreetMap under ODbL 1.0 … not compatible with CC BY-IGO" | OSM `-sa` |
+| DZA | none (ons.dz certificate error, inct.mil.dz DNS failure); COD-AB DZA is OSM | - | OSM `-sa` |
+| JOR | none (data.gov.jo DNS failure); COD-AB JOR is SALB | - | gap |
+| ARE | Abu Dhabi SDI "Municipality" | "For use by Abu Dhabi government entities only" | refused |
+| ISR | CBS statistical areas 2011 (geo-layers, 2017-2020 editions) | CBS Open License v2.1 (attribution, no official-status suggestion) | attribution-only but **statistical areas, not admin 2**, and "not a basis for reconstructing boundaries"; candidate for a later analysis |
+| GEO, XKX | Global Map (NAPR 2013; Kosovo Cadastral Agency 2011) | "redistribution, or commercial use is not allowed without prior permission" / academic use | refused |
+| ALB | ASIG geoportal | login (CAS) | refused (registration) |
+| TTO | Caribbean Marine Atlas regional corporations | "No License Provided" | refused (none) |
+| MUS | COD-AB MUS (Statistics Mauritius) | CC BY 3.0 IGO | admin 1 only (12 districts): Mauritius has no admin 2 |
+| MLT | COD-AB MLT (Malta Planning Authority, 2026-12-06) | CC BY 3.0 IGO | 68 local councils as **admin 1**: Malta has no admin 2 |
+| SGP | URA Master Plan 2019 planning areas (data.gov.sg) | Singapore Open Data Licence v1.0: "You shall indemnify the Agency …" | refused (indemnity) |
+| KOR (upgrade) | SGIS boundaries, Statistics Korea (data.go.kr 15129688), 2025 Q2, 269 MB, no login | "이용허락범위 제한 없음" (no limit on scope of use) | candidate: needs an analysis of KOGL Type 0; COD-AB KOR already answers 96.8% |
+| MEX (upgrade) | INEGI Marco Geoestadístico 2024, 3.3 GB (`794551132173_s.zip`) | Términos de Libre Uso (accepted) | candidate: COD-AB MEX (INEGI 2020) already answers 99.7%; the 2024 edition adds local names and currency at 3.3 GB of archive |
 
 ## Large markets
 
@@ -68,7 +109,7 @@ Columns: population (millions, NE), the chosen source, its licence and family, t
 | AZE | Azerbaijan | 10.0 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 14, adm2 74 | 2015-01-01 | cod-ab-aze, 1.1 MB; upstream: FAO GAUL 2015 |
 | BDI | Burundi | 11.5 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 5, adm2 42, adm3 462, adm4 3067 | 2026-07-07 | cod-ab-bdi, 152.9 MB; upstream: Bureau de Centralisation de Géomatique (BCG) |
 | BEL | Belgium | 11.5 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 3, adm2 11, adm3 43, adm4 580 | 2026-12-06 | cod-ab-bel, 2.8 MB; upstream: National Geographic Institute |
-| BEN | Benin | 11.8 | `geoboundaries` | LicenseRef-public-domain | public-domain | adm2 77 | 2007 | geoBoundaries gbOpen ADM2, 0.4 MB; upstream: Map Maker Ltd., Stanford earthworks |
+| BEN | Benin | 11.8 | `geoboundaries-pd` | LicenseRef-public-domain | public-domain | adm2 77 | 2007 | geoBoundaries gbOpen ADM2, 0.4 MB; upstream: Map Maker Ltd., Stanford earthworks |
 | BFA | Burkina Faso | 20.3 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 17, adm2 47, adm3 351 | 2020-03-23 | cod-ab-bfa, 29.6 MB; upstream: Institut Geographique Burkina (IGB) |
 | BGD | Bangladesh | 163.0 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 8, adm2 64, adm3 507 | 2010-01-01 | cod-ab-bgd, 25.4 MB; upstream: Bangladesh Bureau of Statistics (BBS) |
 | BGR | Bulgaria | 7.0 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 28, adm2 265 | 2022-10-18 | cod-ab-bgr, 3.6 MB; upstream: UNICEF |
@@ -100,7 +141,7 @@ Columns: population (millions, NE), the chosen source, its licence and family, t
 | COK | Cook Is. | 0.0 | *none* | - | - | - | - | COD-AB: none; geoBoundaries: no ADM2 |
 | COL | Colombia | 50.3 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 33, adm2 1122 | 2019-12-01 | cod-ab-col, 107.3 MB; upstream: Departamento Administrativo Nacional de Estadística (DANE) |
 | COM | Comoros | 0.9 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 3, adm2 17, adm3 55 | 2019-12-05 | cod-ab-com, 0.9 MB; upstream: Comoros National Disaster Management Agency (COSEP-Centre des secours et de la protection civil) |
-| CPV | Cabo Verde | 0.5 | `geoboundaries` | CC-BY-3.0-IGO | attribution | adm2 32 | 2020 | geoBoundaries gbOpen ADM2, 9.2 MB; upstream: OCHA ROWCA, OCHA ROWCA |
+| CPV | Cabo Verde | 0.5 | `geoboundaries-igo` | CC-BY-3.0-IGO | attribution | adm2 32 | 2020 | geoBoundaries gbOpen ADM2, 9.2 MB; upstream: OCHA ROWCA, OCHA ROWCA |
 | CRI | Costa Rica | 5.0 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 7, adm2 84, adm3 492 | 2022-06-21 | cod-ab-cri, 43.0 MB; upstream: Costa Rica National Statistics Office (NSO) |
 | CUB | Cuba | 11.3 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 16, adm2 168 | 2026-01-22 | cod-ab-cub, 2.4 MB; upstream: HDX COD-AB (OCHA) (**provenance flagged**) |
 | CUW | Curaçao | 0.2 | *none* | - | - | - | - | COD-AB: none; geoBoundaries: no ADM2 |
@@ -115,7 +156,7 @@ Columns: population (millions, NE), the chosen source, its licence and family, t
 | DOM | Dominican Rep. | 10.7 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 10, adm2 32, adm3 155, adm4 386 | 2017-09-06 | cod-ab-dom, 23.2 MB; upstream: Oficina Nacional de Estadística |
 | DZA | Algeria | 43.1 | *share-alike only* | - | - | - | - | COD-AB: OpenStreetMap upstream (ODbL); geoBoundaries: LicenseRef-public-domain (public-domain, doubtful provenance: geoBoundaries, Wikimedia Commons) |
 | ECU | Ecuador | 17.4 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 25, adm2 224, adm3 1040 | 2017-05-30 | cod-ab-ecu, 49.6 MB; upstream: INEC - Instituto Nacional de Estadística y Censos |
-| EGY | Egypt | 100.4 | `geoboundaries` | CC-BY-3.0-IGO | attribution | adm2 365 | 2020 | geoBoundaries gbOpen ADM2, 6.6 MB; upstream: OCHA ROMENA/HDX, Central Agency for Public Mobilization and Statistics (CAPMAS) |
+| EGY | Egypt | 100.4 | `geoboundaries-igo` | CC-BY-3.0-IGO | attribution | adm2 365 | 2020 | geoBoundaries gbOpen ADM2, 6.6 MB; upstream: OCHA ROMENA/HDX, Central Agency for Public Mobilization and Statistics (CAPMAS) |
 | ERI | Eritrea | 6.1 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 6, adm2 58 | 2020-04-29 | cod-ab-eri, 3.4 MB; upstream: OCHA ROSEA |
 | ESB | Dhekelia | 0.0 | *none* | - | - | - | - | COD-AB: none; geoBoundaries: no ADM2 |
 | ESH | W. Sahara | 0.6 | *none* | - | - | - | - | COD-AB: non-commercial upstream (GADM); geoBoundaries: no ADM2 |
@@ -142,7 +183,7 @@ Columns: population (millions, NE), the chosen source, its licence and family, t
 | GRD | Grenada | 0.1 | *none* | - | - | - | - | COD-AB: no admin2; geoBoundaries: no ADM2 |
 | GRL | Greenland | 0.1 | *none* | - | - | - | - | COD-AB: no admin2; geoBoundaries: no ADM2 |
 | GTM | Guatemala | 16.6 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 22, adm2 342 | 2019-02-15 | cod-ab-gtm, 2.7 MB; upstream: Coordinadora Nacional Para La Reducción De Desastres |
-| GUM | Guam | 0.2 | `geoboundaries` | LicenseRef-public-domain | public-domain | adm2 19 | 2021 | geoBoundaries gbOpen ADM2, 0.1 MB; upstream: United States Census Bureau, MAF/TIGER |
+| GUM | Guam | 0.2 | `geoboundaries-pd` | LicenseRef-public-domain | public-domain | adm2 19 | 2021 | geoBoundaries gbOpen ADM2, 0.1 MB; upstream: United States Census Bureau, MAF/TIGER |
 | GUY | Guyana | 0.8 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 10, adm2 27 | 2021-06-23 | cod-ab-guy, 0.7 MB; upstream: DEVInfo LAC project |
 | HKG | Hong Kong | 7.5 | *none* | - | - | - | - | HKSAR open data terms refused (indemnity, no adaptation right; `licences/LicenseRef-HKSAR-Open-Data-Terms.md`); COD-AB: none; geoBoundaries: no ADM2 |
 | HMD | Heard I. and McDonald Is. | 0.0 | *none* | - | - | - | - | COD-AB: none; geoBoundaries: no ADM2 |
@@ -152,7 +193,7 @@ Columns: population (millions, NE), the chosen source, its licence and family, t
 | HUN | Hungary | 9.8 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 20, adm2 197 | 2022-03-09 | cod-ab-hun, 2.1 MB; upstream: OSM |
 | IDN | Indonesia | 270.6 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 34, adm2 522, adm3 7069, adm4 81912 | 2020-04-08 | cod-ab-idn, 465.9 MB; upstream: Badan Pusat Statistik (BPS - Statistics Indonesia) |
 | IMN | Isle of Man | 0.1 | *none* | - | - | - | - | COD-AB: no admin2; geoBoundaries: no ADM2 |
-| IND | India | 1366.4 | `lgd-directory` | LicenseRef-GODL-India | attribution | states, districts - already shipped | 2024 | already in ind pack (LGD); COD-AB IND archived for GAUL's disputed-unit geometries (not India's view: `maritime-and-official-views.md`) |
+| IND | India | 1366.4 | `indiapost-pincode-directory` | LicenseRef-GODL-India | attribution | states, districts (India Post, since data 2026.12; 56 newer districts missing: `ind-districts.md`) | 2024 | already in ind pack (LGD); COD-AB IND archived for GAUL's disputed-unit geometries (not India's view: `maritime-and-official-views.md`) |
 | IOT | Br. Indian Ocean Ter. | 0.0 | *none* | - | - | - | - | COD-AB: none; geoBoundaries: no ADM2 |
 | IRL | Ireland | 4.9 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 31, adm2 166, adm3 3455 | 2025-06-01 | cod-ab-irl, 17.0 MB; upstream: Lands Ireland |
 | IRN | Iran | 82.9 | *share-alike only* | - | - | - | - | COD-AB: OpenStreetMap upstream (ODbL); geoBoundaries: ODbL-1.0 (share-alike) |
@@ -200,7 +241,7 @@ Columns: population (millions, NE), the chosen source, its licence and family, t
 | MMR | Myanmar | 54.0 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 18, adm2 80, adm3 330 | 2024-03-11 | cod-ab-mmr, 10.7 MB; upstream: Myanmar Information Management Unit (MIMU) |
 | MNE | Montenegro | 0.6 | *share-alike only* | - | - | - | - | COD-AB: OpenStreetMap upstream (ODbL); geoBoundaries: no ADM2 |
 | MNG | Mongolia | 3.2 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 22, adm2 339 | 2020-10-26 | cod-ab-mng, 3.8 MB; upstream: National Statistical Office of Mongolia |
-| MNP | N. Mariana Is. | 0.1 | `geoboundaries` | LicenseRef-public-domain | public-domain | adm2 4 | 2021 | geoBoundaries gbOpen ADM2, 0.1 MB; upstream: United States Census Bureau, MAF/TIGER |
+| MNP | N. Mariana Is. | 0.1 | `geoboundaries-pd` | LicenseRef-public-domain | public-domain | adm2 4 | 2021 | geoBoundaries gbOpen ADM2, 0.1 MB; upstream: United States Census Bureau, MAF/TIGER |
 | MOZ | Mozambique | 30.4 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 11, adm2 161, adm3 457, adm4 1712 | 2017-01-01 | cod-ab-moz, 56.2 MB; upstream: INE- Instituto Nacional de Estatisca
   |
 | MRT | Mauritania | 4.5 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 15, adm2 63, adm3 238 | 2026-01-16 | cod-ab-mrt, 1.2 MB; upstream: OCHA (FISS) |
@@ -230,7 +271,7 @@ Columns: population (millions, NE), the chosen source, its licence and family, t
 | PLW | Palau | 0.0 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 16, adm2 77 | 2025-09-12 | cod-ab-plw, 0.2 MB; upstream: UNICEF |
 | PNG | Papua New Guinea | 8.8 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 22, adm2 87, adm3 326 | 2019-05-10 | cod-ab-png, 6.6 MB; upstream: Papua New Guinea National Statistics Office |
 | POL | Poland | 38.0 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 16, adm2 380, adm3 2477 | 2024-01-01 | cod-ab-pol, 24.2 MB; upstream: Head Office of Geodesy and Cartography |
-| PRI | Puerto Rico | 3.2 | `geoboundaries` | LicenseRef-public-domain | public-domain | adm2 78 | 2021 | geoBoundaries gbOpen ADM2, 0.6 MB; upstream: United States Census Bureau, MAF/TIGER |
+| PRI | Puerto Rico | 3.2 | `geoboundaries-pd` | LicenseRef-public-domain | public-domain | adm2 78 | 2021 | geoBoundaries gbOpen ADM2, 0.6 MB; upstream: United States Census Bureau, MAF/TIGER |
 | PRK | North Korea | 25.7 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 11, adm2 179 | 2008-01-01 | cod-ab-prk, 1.4 MB; upstream: World Food Programme |
 | PRT | Portugal | 10.3 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 29, adm2 308, adm3 3092 | 2024-02-26 | cod-ab-prt, 39.0 MB; upstream: Directorate General for Territory |
 | PRY | Paraguay | 7.0 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 18, adm2 263, adm3 7994 | 2022-01-01 | cod-ab-pry, 61.8 MB; upstream: Dirección General de Estadísticas, Encuestas y Censos (DGEEC), INE: Instituto Nacionel de Estadistica Paraguay  |
@@ -250,7 +291,7 @@ Columns: population (millions, NE), the chosen source, its licence and family, t
 | SHN | Saint Helena | 0.0 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 3, adm2 10 | 2024-01-18 | cod-ab-shn, 0.3 MB; upstream: Stanford University |
 | SLB | Solomon Is. | 0.7 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 10, adm2 50, adm3 183 | 2018-01-12 | cod-ab-slb, 12.3 MB; upstream: Solomon Islands National Statistics Office (SINSO), 2009 Census of Population and Housing	 |
 | SLE | Sierra Leone | 7.8 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 5, adm2 16, adm3 209, adm4 1319 | 2023-01-17 | cod-ab-sle, 5.8 MB; upstream: OCHA (SSL) revised by WFP |
-| SLV | El Salvador | 6.5 | `geoboundaries` | LicenseRef-public-domain | public-domain | adm2 272 | 2007 | geoBoundaries gbOpen ADM2, 1.1 MB; upstream: geoBoundaries |
+| SLV | El Salvador | 6.5 | *none* | - | - | - | - | geoBoundaries' 'public domain' ADM2 is traced from a Wikimedia Commons PNG (`File:El_Salvador_municipalities.png`): not credible, not registered (2026-12-16); COD-AB SLV: no admin2 |
 | SMR | San Marino | 0.0 | *share-alike only* | - | - | - | - | COD-AB: OpenStreetMap upstream (ODbL); geoBoundaries: no ADM2 |
 | SOL | Somaliland | 5.1 | *none* | - | - | - | - | COD-AB: none; geoBoundaries: no ADM2 |
 | SOM | Somalia | 10.2 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 18, adm2 91 | 1984-06-23 | cod-ab-som, 0.4 MB; upstream: OCHA Somalia |
@@ -279,7 +320,7 @@ Columns: population (millions, NE), the chosen source, its licence and family, t
 | TUN | Tunisia | 11.7 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 6, adm2 24, adm3 264, adm4 2084 | 2022-08-15 | cod-ab-tun, 27.6 MB; upstream: Institut National de la Statistique Tunisie |
 | TUR | Turkey | 83.4 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 81, adm2 973 | 2014-03-30 | cod-ab-tur, 20.5 MB; upstream: General Command of Mapping (obtained by Regional IM Working Group - Europe) |
 | TUV | Tuvalu | 0.0 | `geoboundaries` | CC-BY-4.0 | attribution | adm2 34 | 2017 | geoBoundaries gbOpen ADM2, 0.1 MB; upstream: Pacific Data Hub |
-| TWN | Taiwan | 23.6 | `nlsc-taiwan-boundaries` | OGDL-Taiwan-1.0 | attribution | counties (22), townships (368), villages (7,700+) | 2025-03-18 / 2026 | tgos.tw (3 zips; browser only) |
+| TWN | Taiwan | 23.6 | `nlsc-taiwan-boundaries` | OGDL-Taiwan-1.0 | attribution | counties (22), townships (368), villages (7,986) | 2025-03-18 / 2026-11-26 | archived (maintainer's browser download, tgos.tw) |
 | TZA | Tanzania | 58.0 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 31, adm2 170, adm3 3643 | 2018-10-19 | cod-ab-tza, 28.4 MB; upstream: Tanzania National Bureau of Statistics / UN OCHA ROSA |
 | UGA | Uganda | 44.3 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 4, adm2 135, adm3 203, adm4 1520 | 2020-06-11 | cod-ab-uga, 31.2 MB; upstream: Uganda Bureau of Statistics with support from WHO |
 | UKR | Ukraine | 44.4 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 27, adm2 139, adm3 1769 | 2025-09-01 | cod-ab-ukr, 38.0 MB; upstream: State Scientific Production Enterprise "Kartographia" |
@@ -287,7 +328,7 @@ Columns: population (millions, NE), the chosen source, its licence and family, t
 | URY | Uruguay | 3.5 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 19, adm2 203 | 2023-04-15 | cod-ab-ury, 1.2 MB; upstream: Instituto Nacional de Estadistica |
 | USA | United States of America | 328.2 | `uscensus` | LicenseRef-public-domain | public-domain | states, counties (3,144) - already shipped | 2025 | already in usa pack |
 | USG | USNB Guantanamo Bay | 0.0 | *none* | - | - | - | - | COD-AB: none; geoBoundaries: no ADM2 |
-| UZB | Uzbekistan | 33.6 | `geoboundaries` | CC-BY-3.0-IGO | attribution | adm2 199 | 2020 | geoBoundaries gbOpen ADM2, 1.0 MB; upstream: OCHA ROCCA |
+| UZB | Uzbekistan | 33.6 | `geoboundaries-igo` | CC-BY-3.0-IGO | attribution | adm2 199 | 2020 | geoBoundaries gbOpen ADM2, 1.0 MB; upstream: OCHA ROCCA |
 | VAT | Vatican | 0.0 | *none* | - | - | - | - | COD-AB: none; geoBoundaries: no ADM2 |
 | VCT | St. Vin. and Gren. | 0.1 | *none* | - | - | - | - | COD-AB: non-commercial upstream (GADM); geoBoundaries: no ADM2 |
 | VEN | Venezuela | 28.5 | `ocha-cod-ab` | CC-BY-3.0-IGO | attribution | adm1 25, adm2 336, adm3 1135 | 2018-05-02 | cod-ab-ven, 18.9 MB; upstream: Instituto Nacional de Estadística |
@@ -305,9 +346,11 @@ Columns: population (millions, NE), the chosen source, its licence and family, t
 
 ## What was fetched, and what was not
 
-Fetched into the archive (lockfile entries and hashes in the source records): COD-AB `global_admin2` (654 MB, covers every COD-AB row above in one edge-matched file) and `global_metadata`; COD-AB country files for CHN, KOR, BRA, MEX, IDN, IND, UKR and PAK; geoBoundaries metadata and the CC BY 4.0 ADM2 of GHA, NZL, GNQ and TUV; the national sources of JPN, DEU, FRA, GBR and AUS. Taiwan's files are registered but need a browser download (TGOS refuses scripts). With LSIB and the Marine Regions layers, this delivery archived 2.72 GB in total.
+Fetched into the archive (lockfile entries and hashes in the source records): COD-AB `global_admin2` (654 MB, covers every COD-AB row above in one edge-matched file) and `global_metadata`; COD-AB country files for CHN, KOR, BRA, MEX, IDN, IND, UKR and PAK; geoBoundaries metadata and the CC BY 4.0 ADM2 of GHA, NZL, GNQ and TUV; the national sources of JPN, DEU, FRA, GBR and AUS. Taiwan's files were then downloaded by the maintainer in a browser and archived (2026-12-15). With LSIB and the Marine Regions layers, this delivery archived 2.72 GB in total.
 
-Not fetched (URL, licence and size in the table): the other COD-AB country files, since the global admin 2 already holds their geometry; geoBoundaries files under CC BY 3.0 IGO or public domain (EGY, UZB, CPV, BEN, SLV, PRI, GUM, MNP; under 50 MB together). To fetch them, register each under its own licence id, because a registry source has one licence.
+Fetched on 2026-12-16 (data#9, second delivery), each registered under its own licence id: `geoboundaries-igo` (EGY, UZB, CPV; CC BY 3.0 IGO), `geoboundaries-pd` (BEN, PRI, GUM, MNP; public domain) and `geoboundaries-chn` (China ADM2, measured only, publish-blocked). 27 MB in all. El Salvador's file was not registered (traced from a Wikimedia PNG).
+
+Not fetched: the other COD-AB country files, since the global admin 2 already holds their geometry; Korea's SGIS boundaries (269 MB, licence to analyse) and INEGI's Marco Geoestadístico 2024 (3.3 GB), both upgrades of countries COD-AB already answers.
 
 ## Open items
 

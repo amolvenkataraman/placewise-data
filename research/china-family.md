@@ -10,12 +10,13 @@ uploaded.
 
 | Pack | Level | Chosen source | Licence | State |
 |---|---|---|---|---|
-| `twn` | counties (22), townships (368), villages (~7,700) | `nlsc-taiwan-boundaries` (NLSC, MOI; data.gov.tw 7442, 7441, 7438) | OGDL-Taiwan-1.0 (attribution) | registered; **not archived**: TGOS refuses scripts, needs a browser download and `sources add` |
+| `twn` | counties (22), townships (368), villages (7,986) | `nlsc-taiwan-boundaries` (NLSC, MOI; data.gov.tw 7442, 7441, 7438) | OGDL-Taiwan-1.0 (attribution) | **archived and complete** (maintainer's browser download, 2026-12-15; verified 2026-12-16, below) |
 | `chn` | provinces (31) | Natural Earth admin 1 (already shipped) or `ocha-cod-ab` admin 1 | public domain / CC BY 3.0 IGO | available |
 | `chn` | prefecture level (358 admin 2 units) | `ocha-cod-ab` (`chn`) | CC BY 3.0 IGO as stated by OCHA | registered and archived; **provenance decision for the maintainer** (below) |
 | `chn` | county level (~2,800) | none licensable | - | **gap**. OSM (ODbL) for a `-sa` pack only |
-| `hkg` | 18 districts; finer: DCCA, TPU | HKSAR open data (HAD, C&SD, PlanD, EAC) | LicenseRef-HKSAR-Open-Data-Terms: **refused** (indemnity condition, no adaptation right) | **gap pending the maintainer's decision**; OSM (ODbL) for `-sa` |
-| `mac` | 7 parishes; statistical zones | none licensable | - | **gap**; OSM (ODbL) for `-sa` |
+| `hkg` | 18 districts | Natural Earth admin 1 (`naturalearth`, 1:10m, already in the world pack) | public domain | available; the only attribution-free HK district geometry (2026-12-16 search, below) |
+| `hkg` | finer: DCCA, TPU; HAD's large-scale districts | HKSAR open data (HAD, C&SD, PlanD, EAC) | LicenseRef-HKSAR-Open-Data-Terms: **refused** (indemnity condition, no adaptation right) | **gap**; fallback OSM (ODbL) in `hkg-sa` |
+| `mac` | 7 parishes; statistical zones | none licensable | - | **gap**; fallback OSM (ODbL) in `mac-sa` |
 
 ## Taiwan (`twn`)
 
@@ -29,11 +30,28 @@ use the MOI codes:
 - 鄉鎮市區界線(TWD97經緯度), dataset 7441: 368 townships and districts, same edition;
 - 村里界圖(TWD97經緯度), dataset 7438: villages, updated yearly (modified 2026-11-30).
 
-They cover the areas the ROC administers, including Kinmen and Lienchiang (Matsu). The files are on
-TGOS (www.tgos.tw), which answered HTTP 403 to every scripted request on 2026-12-15, including its
-home page. NLSC's own open data host did not connect. One attempt per URL was made, then none.
-The source is registered with the exact URLs, and its lockfile entries say `archived: false`, with
-the `sources add` command to run after a browser download. Record: `sources/nlsc-taiwan-boundaries.md`.
+They cover the areas the ROC administers, including Kinmen and Lienchiang (Matsu).
+
+**Archived and complete** (verified 2026-12-16 against `sources.lock.json`; the archive's SHA-256s
+match): the maintainer downloaded all three from data.gov.tw in a browser on a network in Taiwan
+(TGOS answers this machine with HTTP 403) and archived them with `sources add`, plus the county
+edition in GML as a reference copy (`county_gml`, not read by the build). As read with GDAL:
+
+| Download | File | Features | Fields | Edition |
+|---|---|---|---|---|
+| `county` | `COUNTY_MOI_1140318.shp` | 22 | COUNTYID, COUNTYCODE, COUNTYNAME, **COUNTYENG** | 1140318 (2025-03-18) |
+| `town` | `TOWN_MOI_1140318.shp` | 368 | TOWNID, TOWNCODE, COUNTYNAME, TOWNNAME, **TOWNENG**, COUNTYID, COUNTYCODE | 1140318 |
+| `town` | `Town_Majia_Sanhe.shp` | 1 | as above | Sanhe village, an exclave of Majia township (Pingtung, `10013280`) |
+| `village` | `VILLAGE_NLSC_1151126.shp` | 7,986 | VILLCODE, COUNTYNAME, TOWNNAME, VILLNAME, **VILLENG**, ... , NOTE | 1151126 (2026-11-26) |
+| `village` | `Village_Sanhe.shp` | 1 | as above | the same exclave at village level |
+| `county_gml` | `COUNTY_MOI_1140318.gml` | 22 | 名稱, 行政區域代碼, 比例尺分母 | 1140318 |
+
+CRS: TWD97[2020] geographic (within a metre of WGS84). Each level carries an official English name
+(`*ENG`), which `twn` can use as its English names (#14). The `twn` build must add the Majia/Sanhe
+exclave file to Majia township (and village Sanhe). Coverage: townships answer **99.4% of
+Taiwan's people** and 88.0% of its land as admin 2, all with local (Traditional Chinese) names
+(`coverage/computed/admin2-sources.md`; the land share is lower because NLSC's coastline is
+detailed and the engine's Taiwan is Natural Earth's coarser outline).
 
 The alternatives are worse. geoBoundaries TWN ADM1 and ADM2 are OpenStreetMap-derived (ODbL and
 CC BY-SA 2.0), and its ADM0 carries a Pixabay licence. COD-AB and GAUL 2024 have nothing for Taiwan
@@ -163,3 +181,56 @@ the packs are built. COD-AB's admin 0 follows GAUL, and GAUL treats Hong Kong an
 separate admin 0 units, so they should not overlap. Taiwan is absent from the COD-AB CHN admin 1
 (31 units), which matches the default `de_facto` view. The CN view's merge comes from worldview data
 (D8), not from these files.
+
+## Second pass: every option measured (data#9, 2026-12-16)
+
+Shares of each place's people (and land) answered, measured with packbuild coverage's definitions
+(GHS-POP 2 km cells, de facto countries): `coverage/computed/admin2-sources.md` for the
+attribution-only, blocked and refused candidates, `coverage/computed/osm-sa-study.md` for
+OpenStreetMap, `coverage/computed/2026.11.1.md` for Natural Earth.
+
+### Mainland China
+
+| Option | Level | Licence, state | People | Land | Local names |
+|---|---|---|---|---|---|
+| Natural Earth admin 1 (world pack) | provinces (31) | public domain, **shipped** | 100.0% (admin 1) | 99.9% | via the names packs |
+| OCHA COD-AB CHN (`ocha-cod-ab`) | prefecture level (358) | CC BY 3.0 IGO, **publish-blocked** (FAO provenance) | 98.8% | 98.7% | 0% (English only) |
+| geoBoundaries CHN ADM2 (`geoboundaries-chn`) | county level (2,391, c. 2002) | stated PDDL, **refused** (NGCC data relabelled by a blog); archived for this measurement only | 99.0% | 99.0% | 0% (pinyin) |
+| geoBoundaries CHN ADM3 | county level (2,867, OSM 2017) | ODbL | not fetched: an older copy of the OSM data below | | |
+| OpenStreetMap (`openstreetmap` `chn`, 2026-12) | prefecture (admin_level 5) / county (6) | ODbL, `-sa` only | 87.3% / 96.5%; as placewise admin 2, 97.8% | | 97.8% |
+
+**The mainland answer**: provinces are licensable and shipped. The prefecture level is licensable
+only through COD-AB CHN, which stays blocked until the maintainer signs off its provenance; signed
+off, it alone moves the world's admin 2 share from 75.7% to 93.7% of people. The county level has
+**no licensable source**: the only current county polygons are OpenStreetMap's (`chn-sa`, if D10
+accepts it) and NGCC's (restricted); geoBoundaries' county file is NGCC's own data under a
+third party's dedication and is refused. County names, codes and seats remain available from
+Wikidata (CC0) for names packs.
+
+### Hong Kong and Macao: a wider search for attribution-only sources
+
+Searched on 2026-12-15/16 beyond DATA.GOV.HK and CSDI:
+
+| Candidate | Licence as stated | Geometry from | Verdict |
+|---|---|---|---|
+| Who's On First `whosonfirst-data-admin-hk` (18 regions) | CC0 / "CC-BY (equivalent)" | main geometry `src:geom: hk-gov` (DATA.GOV.HK); alternative `quattroshapes` = Natural Earth | refused (DATA.GOV.HK terms); the alternative adds nothing to Natural Earth |
+| Who's On First `whosonfirst-data-admin-mo` | as above | 1 region and 8 localities from Natural Earth; no parishes | nothing new |
+| Wikimedia Commons `Data:Hong Kong S.A.R./<district>.map` (Wikidata P3896) | CC0 | "Created from the Natural Earth Admin1 Polygons dataset" | the same as Natural Earth |
+| Overture Maps divisions; Kontur Boundaries HK and Macau (HDX) | ODbL | OpenStreetMap | share-alike, like OSM itself |
+| DSEC Statistical GIS, 2021 census (23 statistical districts; dsec.gov.mo/CensusGIS ArcGIS REST) | none found (`copyrightText` empty; disclaimer page 404) | DSEC | refused (unlicensed) |
+| hkdce/dcca-boundaries (GitHub) | none | EAC via DATA.GOV.HK | refused |
+| LandsD open data | points to the DATA.GOV.HK terms | - | refused |
+| GADM MAC level 2 | non-commercial | GADM | refused |
+| Zenodo, Dataverse, figshare | one HK TPU record "mixed licensing", geometry from PlanD via DATA.GOV.HK | - | refused |
+| data.gov.mo terms | not retrievable (app shell; some datasets "register for using the data") | - | no licence found |
+
+The DATA.GOV.HK terms are unchanged (v1.2, 26 May 2025: indemnity, no adaptation right).
+
+**Hong Kong**: Natural Earth's 18 districts (public domain, 1:10m, already the world pack's admin 1
+for HK, 100% of people) are the only attribution-free district geometry. Anything finer (DCCAs,
+TPUs) or more precise needs either the HKSAR terms (refused) or OpenStreetMap: OSM's districts
+answer 99.6% of Hong Kong's people (`hkg-sa`). **Macao**: no attribution-only subdivision exists
+anywhere; OSM's parishes answer 99.1% of its people (`mac-sa`). So, as G1 tentatively set: HK and
+MO at Natural Earth level in attribution-only packs, **OSM `-sa` the fallback** for anything finer.
+(geoBoundaries' refused China ADM2 also draws HK and MO as units, answering 80% and 62% of their
+people; it is not usable either.)
