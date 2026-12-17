@@ -36,7 +36,7 @@ inputs {
 }
 datasets {
   new { path = "datasets/worldviews/areas.json"; sha256 = "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc" }
-  new { path = "datasets/worldviews/names.json"; sha256 = "6f9827cb82f6ac3fabc2866b586cc97abc46a6f3cdbaf98f02c80e5b16428a4a" }
+  new { path = "datasets/worldviews/names.json"; sha256 = "9c26761cb25f9ad933e65ea33ab08474a1f7201e90bb72c8e02adbe98bb2d5bc" }
 }
 
 // ----- index -----
@@ -184,6 +184,8 @@ rule = #"""
   rule 7 (a view's government's official geographic name under that view, G1 answer 3, which names
   "Zangnan" as its example); [0002](0002-views-and-admin1-under-a-view.pkl) for the
   admin-1.
+  In the view's own language (its government's first, `datasets/languages/world.json`), the view's
+  name is its government's: CN "藏南" (zh-Hans); in other languages the view's English name.
   """#
 
 rationale = #"""
@@ -262,6 +264,27 @@ history {
         text = "The maintainer's direction, 2026-12-16, as [0051](0051-whole-country-view-claims.pkl) quotes it."
         urls {}
         quotes { "TW view = de facto outside Taiwan" }
+      }
+    }
+  }
+  new {
+    date = "2026-12-17"
+    kind = "audit"
+    change = #"""
+      The view's name in its government's language added (placewise G3: the names packs showed the
+      English view name in every language): CN "藏南" (zh-Hans), in
+      `datasets/worldviews/names.json` `languages`, each from the government's own usage. Under the view,
+      a query in that language gets it; in other languages the view's English name stays. Status
+      unchanged (proposed).
+      """#
+    sources {
+      new {
+        text = #"""
+          PRC Ministry of Civil Affairs, Announcement No. 566 (30 March 2024), reposted by the Tibet Autonomous Region Civil Affairs Department: 藏南 (Zangnan), https://mzt.xizang.gov.cn/zxzx/tzgg/202404/t20240403_410404.html (retrieved 2026-12-17): "我部会同有关部门对我国藏南地区部分地名进行了标准化处理".
+          """#
+        urls { "https://mzt.xizang.gov.cn/zxzx/tzgg/202404/t20240403_410404.html" }
+        retrieved = "2026-12-17"
+        quotes { #"我部会同有关部门对我国藏南地区部分地名进行了标准化处理"# }
       }
     }
   }

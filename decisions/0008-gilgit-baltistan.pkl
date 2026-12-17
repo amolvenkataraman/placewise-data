@@ -35,7 +35,7 @@ inputs {
   }
 }
 datasets {
-  new { path = "datasets/names/admin1.json"; sha256 = "2f9993c709c87516b3bcb3a6ac19dc3948fd7b9f5a94a9f612e8c6dde35e19f8" }
+  new { path = "datasets/names/admin1.json"; sha256 = "620c333cee465e0af66c96ddfdbde76353494a9479cce92dfebeea458c5cea84" }
   new { path = "datasets/worldviews/areas.json"; sha256 = "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc" }
 }
 

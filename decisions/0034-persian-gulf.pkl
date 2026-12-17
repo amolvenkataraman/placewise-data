@@ -23,8 +23,8 @@ inputs {
   }
 }
 datasets {
-  new { path = "datasets/names/overrides.json"; sha256 = "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02" }
-  new { path = "datasets/worldviews/names.json"; sha256 = "6f9827cb82f6ac3fabc2866b586cc97abc46a6f3cdbaf98f02c80e5b16428a4a" }
+  new { path = "datasets/names/overrides.json"; sha256 = "5dfea7f440526ee8c8afb582ee8ead75803600e47514693984a55a761cd78a65" }
+  new { path = "datasets/worldviews/names.json"; sha256 = "9c26761cb25f9ad933e65ea33ab08474a1f7201e90bb72c8e02adbe98bb2d5bc" }
 }
 
 // ----- index -----
@@ -154,6 +154,8 @@ rule = #"""
   have long disagreed on the name, the most widely used English name first) and rule 7 (a view's
   government's official geographic name under its view). G1 answer 4: "Persian Gulf (Arabian Gulf)"
   is dual by default.
+  In the view's own language (its government's first, `datasets/languages/world.json`), the view's
+  name is its government's: PS "الخليج العربي" (ar), SA "الخليج العربي" (ar), EG "الخليج العربي" (ar), MA "الخليج العربي" (ar); in other languages the view's English name.
   """#
 
 rationale = #"""
@@ -284,6 +286,27 @@ history {
         retrieved = "2026-12-16"
         quotes { "في مياه الخليج العربي" }
         sha256 = "f16a7de7366e7af2092d98560814d35187ce0970765aa9313ff4fb41e3310977"
+      }
+    }
+  }
+  new {
+    date = "2026-12-17"
+    kind = "audit"
+    change = #"""
+      The view's name in its government's language added (placewise G3: the names packs showed the
+      English view name in every language): PS "الخليج العربي" (ar), SA "الخليج العربي" (ar), EG "الخليج العربي" (ar), MA "الخليج العربي" (ar), in
+      `datasets/worldviews/names.json` `languages`, each from the government's own usage. Under the view,
+      a query in that language gets it; in other languages the view's English name stays. Status
+      unchanged (proposed).
+      """#
+    sources {
+      new {
+        text = #"""
+          Office of the Head of Government of Morocco (12 December 2024), in Arabic: الخليج العربي (the Arabian Gulf), https://www.cg.gov.ma/ar/node/12082 (retrieved 2026-12-17): "منطقة الخليج العربي".
+          """#
+        urls { "https://www.cg.gov.ma/ar/node/12082" }
+        retrieved = "2026-12-17"
+        quotes { #"منطقة الخليج العربي"# }
       }
     }
   }

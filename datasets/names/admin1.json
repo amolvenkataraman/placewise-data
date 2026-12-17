@@ -5,6 +5,13 @@
     {"id": "iso:BR-DF", "name": "Federal District", "ne_name_en": "Federal", "notes": "Distrito Federal, Brasília's district"},
     {"id": "iso:FR-64", "name": "Pyrénées-Atlantiques", "ne_name_en": "Pyrenees-Atlantics", "notes": "a French department's name is used as is in English"},
     {"id": "iso:IT-BZ", "name": "South Tyrol", "ne_name_en": "Trentino-South Tyrol", "notes": "the province of Bolzano, not its region (Trentino-Alto Adige)"},
-    {"id": "iso:DK-84", "name": "Capital Region of Denmark", "ne_name_en": "Denmark", "notes": "Region Hovedstaden"}
+    {"id": "iso:DK-84", "name": "Capital Region of Denmark", "ne_name_en": "Denmark", "notes": "Region Hovedstaden"},
+    {"id": "iso:KZ-AST", "name": "Astana", "ne_name_en": "Nur-Sultan", "notes": "the capital was renamed Astana again in 2022"},
+    {"id": "iso:BM-SGE", "name": "Saint George's", "ne_name_en": "Saint George", "notes": "St. George's Parish; Natural Earth drops the possessive (its name is \"Saint George's\")"},
+    {"id": "iso:MS-G", "name": "Saint Georges", "ne_name_en": "Saint George", "notes": "the parish of Saint Georges, as Natural Earth names it"},
+    {"id": "iso:SD-DE", "name": "Central Darfur", "ne_name_en": "Central Darfur", "notes": "Natural Earth codes Central Darfur (Zalingei) SD-DE, ISO 3166-2's code for East Darfur, whose name CLDR gives the code"},
+    {"id": "iso:TT-ETO", "name": "Eastern Tobago", "ne_name_en": "Tobago", "notes": "Natural Earth splits Tobago in two and names both halves \"Tobago\"; its name for this one"},
+    {"id": "iso:TT-WTO", "name": "Western Tobago", "ne_name_en": "Tobago", "notes": "as Eastern Tobago"},
+    {"id": "iso:PS-GZZ", "name": "Gaza Strip", "ne_name_en": "Gaza", "notes": "Natural Earth's one unit of the whole Gaza Strip; \"Gaza\" is also its city and governorate"}
   ]
 }
