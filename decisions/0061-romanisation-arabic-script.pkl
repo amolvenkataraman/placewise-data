@@ -1,0 +1,221 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0061"
+title = "Romanisation of Arabic-script names (Arabic, Persian, Urdu, Pashto): no computed fallback"
+heading = "English fallback names in Arabic script"
+status = "proposed"
+proposed = "2026-12-17"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn { "0001" "0056" }
+inputs {}
+datasets {}
+
+// ----- index -----
+
+group = "Rules"
+summary {
+  title = "Arabic-script romanisation"
+  defaultAnswer = "No computed scheme: source romanisations only (GeoNames, mostly BGN/PCGN); else the local script"
+  differences = "None"
+  questions = "No computed fallback (proposed), or a consonantal UN / BGN/PCGN transliteration for the ~150 features left?"
+}
+closerLook = null
+
+// ----- where the Sandbox looks -----
+
+focus { lat = 35.69439; lon = 51.42151; zoom = 3 }
+points {
+  new { name = "Noşratābād, Qazvin (نصرت آباد)"; lat = 36.16271; lon = 50.10051 }
+  new { name = "Sanaa, Yemen"; lat = 15.35452; lon = 44.20646 }
+  new { name = "Cairo, Egypt"; lat = 30.06263; lon = 31.24967 }
+  new { name = "Karachi, Pakistan"; lat = 24.8608; lon = 67.0104 }
+}
+
+// ----- the question -----
+
+question = #"""
+  Under [0056](0056-english-fallback-names.pkl), which scheme computes an English fallback for a
+  name written only in Arabic script (Arabic, Persian, Urdu, Pashto), or should none be computed?
+  """#
+
+places {
+  new Places.Country { code = "IR"; name = "Iran" }
+  new Places.Country { code = "YE"; name = "Yemen" }
+  new Places.Country { code = "EG"; name = "Egypt" }
+  new Places.Country { code = "SY"; name = "Syria" }
+  new Places.Country { code = "MA"; name = "Morocco" }
+  new Places.Country { code = "JO"; name = "Jordan" }
+  new Places.Country { code = "SA"; name = "Saudi Arabia" }
+  new Places.Country { code = "IQ"; name = "Iraq" }
+  new Places.Country { code = "PK"; name = "Pakistan" }
+  new Places.Country { code = "AF"; name = "Afghanistan" }
+}
+
+placesNote = #"""
+  - The countries whose features lack an English name and have an Arabic-script local name: Iran
+    (Persian), the Arab countries listed, Pakistan (Urdu) and Afghanistan (Persian, Pashto), the
+    last two with no count of their own in the gap. Points: worked examples, no quick-link.
+  """#
+
+currentBehaviour = #"""
+  2026.11.1 names tables: IR Persian 449 features without an English display name have a
+  Latin-script GeoNames main name, 147 have none; YE 243, EG 113, SY 110, MA 90, JO 75, SA 57,
+  IQ 46 (Arabic), nearly all with one. A request with `languages=["en"]` answers the local script
+  today: نصرت آباد, not "Noşratābād". GeoNames' main names for these countries are BGN/PCGN forms
+  with their diacritics ("Noşratābād", "Ţūlā", "Sīdī Sālim", "Rafaḩ"), so tier 2 of
+  [0056](0056-english-fallback-names.pkl) would answer them.
+  """#
+
+options {
+  new {
+    number = "1"
+    title = "No computed romanisation: tier 2 only"
+    colon = false
+    text = #"""
+      (proposed): source romanisations (GeoNames' main name, mostly BGN/PCGN; GNS once archived)
+      answer; a feature with none keeps the local script. Scheme id: none.
+      """#
+  }
+  new {
+    number = "2"
+    title = "A consonantal transliteration by the UN or BGN/PCGN tables"
+    text = #"""
+      letter-by-letter, without the short vowels the script does not write (نصرت آباد would give
+      something like "nṣrt ābād"). Deterministic, but both the UN and BGN/PCGN systems are defined
+      on the vowelled spelling, so the output is no form of the name any of them would give, and
+      is unpronounceable. Scheme ids would be `ungegn-ar-2017`, `bgn-pcgn-fa`.
+      """#
+  }
+  new {
+    number = "3"
+    title = "ALA-LC"
+    text = "the Library of Congress tables. A cataloguing system, with the same need for the vowels; no advantage for place names over the UN and BGN/PCGN systems."
+  }
+  new {
+    number = "4"
+    title = "Dictionary or model-based vocalisation, then a UN / BGN/PCGN table"
+    text = "would give pronounceable forms, but placewise would be guessing vowels: not reproducible from a published rule, and wrong in a way no reader can detect. Not pursued."
+  }
+}
+
+sources {
+  new {
+    text = #"""
+      UNGEGN Working Group on Romanization Systems, *Report on the current status of United Nations
+      romanization systems for geographical names*, Arabic (version 5.0, June 2018),
+      https://arhiiv.eki.ee/wgrs/rom1_ar.htm (retrieved 2026-12-17; the WGRS site has been an
+      archive since 2023, mirrored at https://unstats.un.org/unsd/ungegn/romanization/).
+      """#
+    urls { "https://arhiiv.eki.ee/wgrs/rom1_ar.htm" }
+    retrieved = "2026-12-17"
+    quotes {
+      "The current United Nations recommended romanization system was approved in 2017 (resolution XI/3)"
+      "The Arabic script usually omits vowel points and diacritical marks from writing which makes it difficult to obtain uniform results in the romanization of Arabic. It is essential to identify correctly the words which appear in any particular name and to know the standard Arabic-script spelling including the relevant vowels."
+      "The BGN/PCGN 1956 System is almost identical to the previous UN 1972 System."
+    }
+  }
+  new {
+    text = #"""
+      BGN/PCGN, *Romanization of Arabic* (BGN/PCGN 1956 system, revised presentation, November
+      2022), via https://www.gov.uk/government/publications/romanisation-systems (retrieved
+      2026-12-17).
+      """#
+    urls { "https://assets.publishing.service.gov.uk/media/637df1aae90e076b73e074c7/ROMANIZATION_OF_ARABIC_-_Nov_22.pdf" "https://www.gov.uk/government/publications/romanisation-systems" }
+    retrieved = "2026-12-17"
+    quotes {
+      "Uniform results in the romanization of Arabic are difficult to obtain, since vowel points and diacritical marks are generally omitted from both handwriting and printed script."
+      "the system is based insofar as possible on fully pointed Modern Standard Arabic (MSA)."
+    }
+  }
+  new {
+    text = #"""
+      UNGEGN WGRS report, Persian (version 4.0, February 2013), https://arhiiv.eki.ee/wgrs/rom1_fa.htm
+      (retrieved 2026-12-17). The 2012 UN system writes ش as "š" and خ as "x"; the earlier national
+      system of 1966 coincides with BGN/PCGN 1958.
+      """#
+    urls { "https://arhiiv.eki.ee/wgrs/rom1_fa.htm" }
+    retrieved = "2026-12-17"
+    quotes {
+      "The current United Nations recommended system was approved in 2012 (X/8), based on the system called ‘broad transcription’"
+      "The romanization is not fully reversible as it is based on pronunciation"
+    }
+  }
+  new {
+    text = #"""
+      BGN/PCGN, *Romanization of Persian* (BGN/PCGN 1958 system, updated 2019),
+      https://assets.publishing.service.gov.uk/media/5e1eeaafe5274a4f0f57553a/ROMANIZATION_OF_PERSIAN.pdf
+      (retrieved 2026-12-17): its table romanises ص as "ş" and long ا as "ā", the letters of
+      GeoNames' "Noşratābād".
+      """#
+    urls { "https://assets.publishing.service.gov.uk/media/5e1eeaafe5274a4f0f57553a/ROMANIZATION_OF_PERSIAN.pdf" }
+    retrieved = "2026-12-17"
+    quotes { "This system was adopted by the BGN in 1946 and by the PCGN in 1958." }
+  }
+  new {
+    text = #"""
+      UNGEGN WGRS report, Urdu (version 4.0, March 2016), https://arhiiv.eki.ee/wgrs/rom1_ur.htm,
+      and Pashto, https://arhiiv.eki.ee/wgrs/rom2_ps.htm (retrieved 2026-12-17).
+      """#
+    urls { "https://arhiiv.eki.ee/wgrs/rom1_ur.htm" "https://arhiiv.eki.ee/wgrs/rom2_ps.htm" }
+    retrieved = "2026-12-17"
+    quotes {
+      "Instead, in Pakistan the Hunterian system is officially used"
+      "No romanization system for Pashto (Afghan) has been approved at the United Nations conferences"
+    }
+  }
+  new {
+    text = #"""
+      Library of Congress, *ALA-LC Romanization Tables*, Arabic (2012),
+      https://www.loc.gov/catdir/cpso/romanization/arabic.pdf (retrieved 2026-12-17).
+      """#
+    urls { "https://www.loc.gov/catdir/cpso/roman.html" "https://www.loc.gov/catdir/cpso/romanization/arabic.pdf" }
+    retrieved = "2026-12-17"
+    quotes { "The signs listed below are frequently omitted from unvocalized Arabic writing and printing" }
+  }
+}
+
+rule = #"""
+  [0056](0056-english-fallback-names.pkl) applies, without tier 3: for a name in Arabic script
+  (Arabic, Persian, Urdu, Pashto and the other languages written in it), placewise computes no
+  romanisation. The English fallback is a source romanisation (GeoNames' main name, GNS approved
+  names once archived), else the local script. A script written without its short vowels gets a
+  computed fallback only from a source that supplies the vowels.
+  """#
+
+rationale = #"""
+  Every system's own text (UN, BGN/PCGN, ALA-LC) says it needs the vowelled spelling, which the
+  names tables do not have: a computed form would be a consonant skeleton no system produces and
+  no reader can say. GeoNames' main names already are BGN/PCGN forms for these countries and cover
+  nearly the whole Arab gap; what is left (about 150 in Iran) stays in Persian script, which is
+  honest. The current UN systems (Arabic 2017, Persian 2012) are not what GeoNames or most maps
+  use; GeoNames follows BGN/PCGN, so tier 2's forms will differ from the UN's (Persian ش is "sh" in
+  BGN/PCGN, "š" in the UN's).
+  """#
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = #"Noşratābād, languages=["en"]: "Noşratābād" (GeoNames, transliteration), not نصرت آباد"#
+    name = "Noşratābād"
+  }
+}
+
+perView {}
+perViewNote = "Not applicable: romanised names are the same in every view; each view answers as `de_facto`."
+
+openQuestions {
+  "No computed romanisation for Arabic script (proposed), or a consonantal transliteration (option 2) for the features left?"
+  #"""
+    GeoNames' BGN/PCGN forms keep diacritics ("Noşratābād", "Rafaḩ"): keep them as published
+    (proposed), or also store an ASCII-folded search key ("Nosratabad")?
+    """#
+  "Should GNS (BGN-approved names, not archived yet) rank above GeoNames' main name for these countries when it is archived?"
+}

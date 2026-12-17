@@ -1,0 +1,222 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0057"
+title = "Romanisation of names in China: Hanyu Pinyin, generic written separately, no tone marks"
+heading = "English fallback names in mainland China: Hanyu Pinyin"
+status = "proposed"
+proposed = "2026-12-17"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn { "0001" "0056" }
+inputs {}
+datasets {}
+
+// ----- index -----
+
+group = "Rules"
+summary {
+  title = "China: Hanyu Pinyin"
+  defaultAnswer = #"Hanyu Pinyin by GB/T 16159-2012: specific joined, generic separate, no tone marks (三沙市 "Sansha Shi"), scheme `hanyu-pinyin`"#
+  differences = "None"
+  questions = "Generic in pinyin (proposed) or dropped / translated? Polyphones and fused names: accept errors or tier 2 only?"
+}
+closerLook = null
+
+// ----- where the Sandbox looks -----
+
+focus { lat = 26.2342; lon = 105.426; zoom = 4 }
+points {
+  new { name = "Liuzhi, Guizhou (六枝)"; lat = 26.2342; lon = 105.426 }
+  new { name = "Sansha, Hainan (三沙市)"; lat = 16.83912; lon = 112.34064 }
+  new { name = "Lu'an, Anhui (六安)"; lat = 31.73561; lon = 116.51688 }
+  new { name = "Singapore (新加坡, Han names outside China)"; lat = 1.28967; lon = 103.85007 }
+}
+
+// ----- the question -----
+
+question = #"""
+  Under [0056](0056-english-fallback-names.pkl), which scheme computes the English fallback for a
+  place in mainland China whose only name is in Chinese characters, and how are the generic part
+  (市, 县, 区, 镇, 乡, 村 ...), word division and tones written?
+  """#
+
+places {
+  new Places.Country { code = "CN"; name = "China" }
+  new Places.Country { code = "SG"; name = "Singapore" }
+}
+
+placesNote = #"""
+  - `iso:CN`: mainland China. Taiwan, Hong Kong and Macao are [0058](0058-romanisation-tw.pkl) and
+    [0059](0059-romanisation-hk-mo.pkl). Names in China's other languages (Tibetan, Uyghur,
+    Mongolian ...) written in their own scripts are outside this record.
+  - `iso:SG`: Singapore, for Han-script names outside China, Taiwan, Hong Kong and Macao (see the
+    rule). Points: worked examples, no quick-link.
+  """#
+
+currentBehaviour = #"""
+  2026.11.1 names tables: in China, 1,659 Han-script features without an English display name have
+  a Latin-script GeoNames main name ("Liuzhi", "Sansha") and 700 have none; in Singapore 28 Han
+  features have one. A request with `languages=["en"]` answers the Chinese today: Sansha shows
+  三沙市, Liuzhi 六枝. GeoNames' main names for China are pinyin without tone marks, usually without
+  the generic ("Sansha", "Lu’an"), sometimes with it ("Lu’an Shi" among the alternates).
+  """#
+
+options {
+  new {
+    heading = "Scheme"
+    number = "1"
+    title = "Hanyu Pinyin"
+    colon = false
+    text = #"""
+      (proposed), id `hanyu-pinyin`: the UN-recommended system for Chinese geographical names
+      (1977, resolution III/8), China's national standard, and what GeoNames, GNS and English maps
+      use for China.
+      """#
+  }
+  new {
+    number = "2"
+    title = "Wade-Giles or Chinese Postal Map Romanisation"
+    text = #"""
+      historical ("Peking", "Tsingtao"); no longer used for mainland names by China, the UN or
+      BGN/PCGN. A computed form in them would be a form nobody uses today.
+      """#
+  }
+  new {
+    heading = "The generic"
+    number = "3"
+    title = "Written separately, in pinyin"
+    colon = false
+    text = #"""
+      (proposed): 三沙市 "Sansha Shi", 六枝特区 "Liuzhi Tequ", per GB/T 16159-2012 6.2.2.1
+      ("Běijīng Shì"). Unambiguous, and reversible to the Chinese.
+      """#
+  }
+  new {
+    number = "4"
+    title = "Dropped"
+    text = #"""
+      "Sansha", as GeoNames and English usage mostly write it. Shorter, but different units would
+      collide (吉林省 and 吉林市 both "Jilin"), and dropping needs a list of generics, which
+      GB/T 16159 6.2.2.3 shows is not mechanical (the town 王村〔镇〕 is "Wangcun", 村 being part
+      of the name).
+      """#
+  }
+  new {
+    number = "5"
+    title = "Translated"
+    text = #"""
+      "Sansha City", as Taiwan's rules do ([0058](0058-romanisation-tw.pkl)) and some Chinese
+      English-language signs. Reads best, but a translation of the generic is a claim about the
+      unit's status (a 县级市 is a "county-level city"), and 0001 leaves English names to sources.
+      """#
+  }
+  new {
+    heading = "Tones"
+    number = "6"
+    title = "No tone marks"
+    colon = false
+    text = #"""
+      (proposed): GB/T 16159 6.5.4 allows proper nouns without tones ("Beijing"), as maps and
+      signs write them; the apostrophe separating syllables (Xi'an) is kept.
+    """#
+  }
+  new {
+    number = "7"
+    title = "Tone marks"
+    text = "\"Sānshā Shì\": exact, but nobody writes place names so in English, and searching for them needs folding."
+  }
+}
+
+sources {
+  new {
+    text = #"""
+      UNGEGN WGRS report, Chinese (version 4.0, September 2013),
+      https://arhiiv.eki.ee/wgrs/rom1_zh.pdf (retrieved 2026-12-17).
+      """#
+    urls { "https://arhiiv.eki.ee/wgrs/rom1_zh.pdf" }
+    retrieved = "2026-12-17"
+    quotes {
+      "The United Nations conference approved the Scheme for a Chinese Phonetic Alphabet (Pinyin) in 1977 (III/8) for the romanization of Chinese geographical names."
+      "The system is used in China and in international cartographic products almost universally."
+    }
+  }
+  new {
+    text = #"""
+      GB/T 16159-2012, *汉语拼音正词法基本规则* (Basic rules of the Chinese phonetic alphabet
+      orthography), as transcribed at https://pinyin.info/rules/GBT16159-2012.html (retrieved
+      2026-12-17; a third-party copy: the official text on openstd.samr.gov.cn was not checked).
+      6.2.2.1 separates specific and generic (examples Běijīng Shì 北京市, Héběi Shěng 河北省);
+      6.2.2.3 joins names in which the generic has become part of the name (Hēilóngjiāng 黑龙江,
+      Wángcūn 王村〔镇〕); 6.5.4 lets proper nouns go without tones (Beijing).
+      """#
+    urls { "https://pinyin.info/rules/GBT16159-2012.html" }
+    retrieved = "2026-12-17"
+    quotes {
+      "汉语地名中的专名和通名，分写，每一分写部分的首字母大写。"
+      "已专名化的地名不再区分专名和通名，各音节连写。"
+      "在某些场合，专有名词的拼写，也可不标声调。"
+    }
+  }
+  new {
+    text = #"""
+      mozillazg, *python-pinyin* (pypinyin), https://github.com/mozillazg/python-pinyin, LICENSE
+      (retrieved 2026-12-17): MIT. A dictionary-based converter with phrase readings for
+      polyphonic characters; named as the likely implementation, not evaluated here.
+      """#
+    urls { "https://raw.githubusercontent.com/mozillazg/python-pinyin/master/LICENSE.txt" }
+    retrieved = "2026-12-17"
+    quotes { "The MIT License (MIT)" }
+  }
+}
+
+rule = #"""
+  [0056](0056-english-fallback-names.pkl) applies, with scheme `hanyu-pinyin` for Han-script names
+  in mainland China: Hanyu Pinyin per GB/T 16159-2012, the specific part's syllables joined, the
+  generic (市, 县, 区, 镇, 乡, 村, 特区, 自治县 ...) written separately in pinyin, each part
+  capitalised, the apostrophe before a syllable starting a, o or e, no tone marks. A name with no
+  generic is written joined. Han-script names outside China, Taiwan, Hong Kong and Macao
+  (Singapore, Malaysia) get no computed fallback: they are often transcriptions of Malay, English
+  or Tamil names, so a pinyin reading of the characters is not the place's name (新加坡 would be
+  "Xinjiapo").
+  """#
+
+rationale = #"""
+  Pinyin is the system every relevant authority uses for China (the UN, the PRC, BGN/PCGN, GeoNames),
+  and the most usable reading aid for an English speaker. The generic in pinyin is what the national
+  standard prescribes, keeps 吉林省 "Jilin Sheng" and 吉林市 "Jilin Shi" apart, and needs no judgement about what a
+  unit should be called in English; it also tells the reader the form is a romanisation, not an
+  English name. Tones are left out as in every map and sign. Two errors a computed form cannot
+  avoid, and the reason tier 2 ranks above it: polyphonic characters (六 is "lù" in 六安 Lu'an but
+  "liù" in 六枝 Liuzhi), and names whose generic has fused with the specific (王村镇). A dictionary
+  converter gets the common cases right; the 700 features without a GeoNames name are where the
+  rest show up.
+  """#
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = #"三沙市, languages=["en"]: "Sansha" (GeoNames, tier 2); computed form, where no source has one, "Sansha Shi""#
+    name = "Sansha"
+  }
+}
+
+perView {}
+perViewNote = "Not applicable: romanised names are the same in every view; each view answers as `de_facto`. (Under the TW view, mainland names are romanised the same way: [0051](0051-whole-country-view-claims.pkl) changes China's name, not its places'.)"
+
+openQuestions {
+  "Hanyu Pinyin (proposed) for mainland China?"
+  #"""
+    The generic: written separately in pinyin, "Sansha Shi" (proposed, GB/T 16159), dropped
+    ("Sansha", as GeoNames and most English usage), or translated ("Sansha City", as Taiwan's rules
+    do)? Note that tier 2 (GeoNames) mostly drops it, so the same country would show both styles.
+    """#
+  "Polyphones and fused names: accept a dictionary converter's errors for the ~700 features without a source romanisation, or list known exceptions in an override file?"
+  "Han-script names outside the Chinese-speaking regions (Singapore, Malaysia): no computed fallback (proposed)?"
+}

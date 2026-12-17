@@ -1,0 +1,197 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0059"
+title = "Romanisation of names in Hong Kong and Macao: the governments' own forms, no computed fallback"
+heading = "English fallback names in Hong Kong and Macao"
+status = "proposed"
+proposed = "2026-12-17"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn { "0001" "0056" }
+inputs {}
+datasets {}
+
+// ----- index -----
+
+group = "Rules"
+summary {
+  title = "Hong Kong and Macao: romanisation"
+  defaultAnswer = "No computed scheme: the governments' English and Portuguese names and source romanisations (GeoNames) only"
+  differences = "None"
+  questions = "No computed fallback (proposed), Jyutping, a Jyutping-to-government mapping, or Mandarin pinyin? Macao's codified syllabary later?"
+}
+closerLook = null
+
+// ----- where the Sandbox looks -----
+
+focus { lat = 22.38333; lon = 114.18333; zoom = 9 }
+points {
+  new { name = "Sha Tin, Hong Kong (沙田)"; lat = 22.38333; lon = 114.18333 }
+  new { name = "Taipa, Macao (氹仔)"; lat = 22.15583; lon = 113.55694 }
+}
+
+// ----- the question -----
+
+question = #"""
+  Under [0056](0056-english-fallback-names.pkl), which scheme, if any, computes the English
+  fallback for a Chinese-only name in Hong Kong or Macao, where the governments romanise Cantonese
+  in their own way?
+  """#
+
+places {
+  new Places.Country { code = "HK"; name = "Hong Kong" }
+  new Places.Country { code = "MO"; name = "Macao" }
+}
+
+placesNote = "- `iso:HK`, `iso:MO`: the two special administrative regions. Points: worked examples, no quick-link."
+
+currentBehaviour = #"""
+  2026.11.1 names tables: 31 Han-script features in Hong Kong lack an English display name, and all
+  31 have a Latin-script GeoNames main name, in the government's style ("Sha Tin", "Tuen Mun",
+  "Yuen Long"); Macao has no non-Latin gap counted. A request with `languages=["en"]` answers the
+  Chinese for those 31 today. GeoNames' Macao names mix the Portuguese-based government forms
+  ("Lai Chi Van", "Taipa", "Sé") with Mandarin pinyin ("Luhuan" for Coloane, "Zhuojiacun").
+  """#
+
+options {
+  new {
+    number = "1"
+    title = "No computed fallback"
+    colon = false
+    text = #"""
+      (proposed): the governments' English (Hong Kong) and Portuguese (Macao) names are real names
+      (tier 1, or Macao's Portuguese as a Latin-script local name, which needs no English entry
+      under 0056); GeoNames' government-style romanisations fill the rest (tier 2), today the whole
+      Hong Kong gap. A feature with none keeps its Chinese.
+      """#
+  }
+  new {
+    number = "2"
+    title = "Jyutping (LSHK, 1993)"
+    text = #"""
+      id `jyutping`: the Linguistic Society of Hong Kong's systematic romanisation, computable from
+      a character dictionary (PyCantonese, MIT). Accurate Cantonese, but not what any sign, map or
+      address in Hong Kong uses: 沙田 is "saa1 tin4" / "Saa Tin", not "Sha Tin". It would give a
+      second spelling of names the government spells otherwise.
+      """#
+  }
+  new {
+    number = "3"
+    title = "A Jyutping-to-government-style mapping"
+    text = #"""
+      id `hk-gov-cantonese`: reproduce the government's practice from Cantonese readings. Hong
+      Kong's practice is unpublished, so any mapping is reverse-engineered: one MIT library
+      (chunlaw/cantonese-romanisation) maps characters to lists of candidate government-style
+      spellings, which still leaves a choice per syllable. Macao is different: Decree-Law 88/85/M
+      approved a codified syllabary (Silabário Codificado de Romanização do Cantonense),
+      mandatory in official documents, so a documented table exists for Macao; it was not found
+      in machine-readable form, and whether it governs place names as well as personal names was
+      not verified.
+      """#
+  }
+  new {
+    number = "4"
+    title = "Mandarin pinyin"
+    text = #"""
+      as [0057](0057-romanisation-cn-hanyu-pinyin.pkl): deterministic and familiar, but no one in
+      either region calls 沙田 "Shatian"; it would contradict the governments' own names beside it.
+    """#
+  }
+}
+
+sources {
+  new {
+    text = #"""
+      Wikipedia, *Hong Kong Government Cantonese Romanisation*,
+      https://en.wikipedia.org/wiki/Hong_Kong_Government_Cantonese_Romanisation (retrieved
+      2026-12-17), citing the government's *A Gazetteer of Place Names in Hong Kong, Kowloon and the
+      New Territories* (1960), which was not consulted. No government page describing the system
+      was found.
+      """#
+    urls { "https://en.wikipedia.org/wiki/Hong_Kong_Government_Cantonese_Romanisation" }
+    retrieved = "2026-12-17"
+    quotes {
+      "The Hong Kong Government uses an unpublished system of romanisation of Cantonese for public purposes."
+      "It has not formally or publicly disclosed its method for determining the appropriate romanisation in any given instance."
+      "the Romanisation approach for place names in Hong Kong has been broadly consistent since before 1888"
+    }
+  }
+  new {
+    text = #"""
+      Macao, *Decreto-Lei n.º 88/85/M* of 11 October 1985, in force 1 January 1986, as reproduced
+      (Portuguese with a French translation) at https://axl.cefan.ulaval.ca/EtatsNsouverains/chine-macao-loi-88-1985.htm
+      (retrieved 2026-12-17; a secondary copy, the Boletim Oficial was not reached).
+      """#
+    urls { "https://axl.cefan.ulaval.ca/EtatsNsouverains/chine-macao-loi-88-1985.htm" }
+    retrieved = "2026-12-17"
+    quotes {
+      "É aprovado o Silabário Codificado de Romanização do Cantonense anexo ao presente diploma."
+      "É obrigatório o uso da romanização fixada no silabário em todos os documentos oficiais."
+      "Convindo evitar disparidades na romanização de nomes próprios escritos em caracteres chineses"
+    }
+  }
+  new {
+    text = "Linguistic Society of Hong Kong, *Jyutping*, https://lshk.org/jyutping-scheme/ (retrieved 2026-12-17)."
+    urls { "https://lshk.org/jyutping-scheme/" }
+    retrieved = "2026-12-17"
+    quotes { "was designed and proposed by the Linguistic Society of Hong Kong in 1993" }
+  }
+  new {
+    text = #"""
+      Jackson L. Lee, *PyCantonese*, https://github.com/jacksonllee/pycantonese, LICENSE.txt
+      (retrieved 2026-12-17): MIT; converts characters to Jyutping and Jyutping to Yale, IPA and
+      TIPA, with no government-style converter. chunlaw, *cantonese-romanisation*,
+      https://github.com/chunlaw/cantonese-romanisation (retrieved 2026-12-17): MIT; its own
+      description, quoted; the origin of its character table is not stated.
+      """#
+    urls { "https://raw.githubusercontent.com/jacksonllee/pycantonese/main/LICENSE.txt" "https://github.com/chunlaw/cantonese-romanisation" }
+    retrieved = "2026-12-17"
+    quotes { "MIT License" "Library for mapping Chinese character to Hong Kong Government Cantonese Romanisation" }
+  }
+  new {
+    text = "Wikipedia, *Macau Government Cantonese Romanization*, https://en.wikipedia.org/wiki/Macau_Government_Cantonese_Romanization (retrieved 2026-12-17): 石排灣 is \"Seac Pai Van\" in Macao."
+    urls { "https://en.wikipedia.org/wiki/Macau_Government_Cantonese_Romanization" }
+    retrieved = "2026-12-17"
+    quotes { "is based on Portuguese pronunciation rather than English" }
+  }
+}
+
+rule = #"""
+  [0056](0056-english-fallback-names.pkl) applies, without tier 3, in Hong Kong and Macao: the
+  governments' English and Portuguese names, then source romanisations in the government's style,
+  else the Chinese. A computed scheme is added only when it reproduces a government's documented
+  romanisation (for Macao, the 1985 codified syllabary, if obtained as a table), in a new record.
+  """#
+
+rationale = #"""
+  Both governments name nearly every place in a Latin-script form of their own (Hong Kong in
+  English, Macao in Portuguese), and the gap is small and fully covered by GeoNames in Hong Kong.
+  Any computed scheme would add a second, different spelling of names the government already
+  spells: Jyutping and pinyin are not what anyone in either region uses, and Hong Kong's own
+  practice is unpublished, so no deterministic rule reproduces it. Macao's syllabary is the
+  exception worth keeping in view.
+  """#
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = #"沙田, languages=["en"]: "Sha Tin" (government name, or GeoNames); a feature with no Latin form keeps its Chinese"#
+    name = "Sha Tin"
+  }
+}
+
+perView {}
+perViewNote = "Not applicable: romanised names are the same in every view; each view answers as `de_facto` (under CN, Hong Kong and Macao keep their own romanisations, not pinyin)."
+
+openQuestions {
+  "No computed fallback in Hong Kong and Macao (proposed), Jyutping (option 2), a government-style mapping (option 3), or pinyin (option 4)?"
+  "Macao: pursue the 1985 codified syllabary (Decree-Law 88/85/M) as a future scheme, if a machine-readable copy can be obtained?"
+  "GeoNames' Macao names in Mandarin pinyin (\"Luhuan\" for 路環, Coloane): prefer the Portuguese name where one exists (proposed), and drop pinyin forms from tier 2 in Macao?"
+}
