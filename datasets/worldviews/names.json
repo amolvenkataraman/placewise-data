@@ -35,6 +35,84 @@
       "archived": "wikidata/2026-12-16/entity_q148/Q148.json",
       "sha256": "314e705b3f2ad5b7f2242c4a7dc141df2e94e9a9a3d524ebd5194862228fa8f9",
       "licence": "CC0-1.0"
+    },
+    "prc-mca-zangnan-2024": {
+      "title": "PRC Ministry of Civil Affairs, Announcement No. 566 (30 March 2024), reposted by the Tibet Autonomous Region Civil Affairs Department: 藏南 (Zangnan)",
+      "url": "https://mzt.xizang.gov.cn/zxzx/tzgg/202404/t20240403_410404.html",
+      "retrieved": "2026-12-17",
+      "notes": "Quoted: \"我部会同有关部门对我国藏南地区部分地名进行了标准化处理\". Not archived (read with a fetch tool)."
+    },
+    "prc-diaoyu-white-paper": {
+      "title": "PRC State Council Information Office, white paper 《钓鱼岛是中国的固有领土》 (September 2012), on the Ministry of Foreign Affairs' site: 钓鱼岛 (Diaoyu Dao)",
+      "url": "https://www.mfa.gov.cn/web/ziliao_674904/zcwj_674915/201209/t20120925_7949931.shtml",
+      "retrieved": "2026-12-17",
+      "notes": "Quoted: \"钓鱼岛及其附属岛屿是中国领土不可分割的一部分。\". Not archived (read with a fetch tool)."
+    },
+    "roc-mofa-diaoyutai": {
+      "title": "ROC (Taiwan) Ministry of Foreign Affairs, home page: 釣魚臺列嶼 (Diaoyutai Islands)",
+      "url": "https://www.mofa.gov.tw/cp.aspx?n=1580",
+      "retrieved": "2026-12-17",
+      "notes": "Quoted: \"釣魚臺列嶼之主權聲明\". Not archived (read with a fetch tool)."
+    },
+    "shimane-takeshima": {
+      "title": "Shimane Prefecture, Web竹島問題研究所 (Web Takeshima Research Institute): 竹島 (Takeshima)",
+      "url": "https://www.pref.shimane.lg.jp/admin/pref/takeshima/web-takeshima/takeshima01/index.html",
+      "retrieved": "2026-12-17",
+      "notes": "Quoted: \"竹島の日を定める条例\". Not archived (read with a fetch tool)."
+    },
+    "cao-hoppo": {
+      "title": "Cabinet Office of Japan, 北方対策本部 (Northern Territories Affairs Administration): 北方領土 (Northern Territories)",
+      "url": "https://www8.cao.go.jp/hoppo/index.html",
+      "retrieved": "2026-12-17",
+      "notes": "Quoted: \"北方領土の概要\". Not archived (read with a fetch tool)."
+    },
+    "prc-mfa-nanhai-2016": {
+      "title": "PRC Ministry of Foreign Affairs, 《中国坚持通过谈判解决中国与菲律宾在南海的有关争议》 (July 2016): 西沙群岛, 南沙群岛 (Xisha, Nansha Islands)",
+      "url": "https://www.mfa.gov.cn/web/ziliao_674904/zcwj_674915/201607/t20160713_7949950.shtml",
+      "retrieved": "2026-12-17",
+      "notes": "Quoted: \"海南岛、东沙群岛、西沙群岛、中沙群岛、南沙群岛及其他附属岛屿\". Not archived (read with a fetch tool)."
+    },
+    "prc-mfa-2026-08-14": {
+      "title": "PRC Ministry of Foreign Affairs, spokesperson Guo Jiakun's press conference of 14 August 2026: 黄岩岛 (Huangyan Island)",
+      "url": "https://www.mfa.gov.cn/fyrbt_673021/202608/t20260814_12004509.shtml",
+      "retrieved": "2026-12-17",
+      "notes": "Quoted: \"黄岩岛是中国固有领土。\". Not archived (read with a fetch tool)."
+    },
+    "roc-ey-land": {
+      "title": "ROC (Taiwan) Executive Yuan, 國情簡介: 土地: 西沙群島, 南沙群島 (Xisha, Nansha Islands)",
+      "url": "https://www.ey.gov.tw/state/4447F4A951A1EC45/094b1d53-de8d-4393-bde6-ab092969cce4",
+      "retrieved": "2026-12-17",
+      "notes": "Quoted: \"南沙群島為南海四群島中最南之一群\". Not archived (read with a fetch tool)."
+    },
+    "vn-mofa-2020-08-31": {
+      "title": "Vietnam Ministry of Foreign Affairs spokesperson Lê Thị Thu Hằng (31 August 2020), as reported by VietnamPlus (Vietnam News Agency): quần đảo Hoàng Sa, quần đảo Trường Sa",
+      "url": "https://www.vietnamplus.vn/viet-nam-khang-dinh-chu-quyen-doi-voi-quan-dao-hoang-sa-va-truong-sa-post660520.vnp",
+      "retrieved": "2026-12-17",
+      "notes": "Quoted: \"mọi hoạt động ở quần đảo Hoàng Sa và quần đảo Trường Sa của Việt Nam mà không được Việt Nam cho phép là vi phạm chủ quyền.\". Not archived (read with a fetch tool)."
+    },
+    "ar-cancilleria-malvinas": {
+      "title": "Argentine Ministry of Foreign Affairs, Cuestión Islas Malvinas: Islas Malvinas",
+      "url": "https://www.cancilleria.gob.ar/es/politica-exterior/cuestion-malvinas",
+      "retrieved": "2026-12-17",
+      "notes": "Quoted: \"La Nación Argentina ratifica su legítima e imprescriptible soberanía sobre las Islas Malvinas\". Not archived (read with a fetch tool)."
+    },
+    "jcg-nihonkai": {
+      "title": "Japan Coast Guard Hydrographic and Oceanographic Department, 日本海呼称について: 日本海 (Sea of Japan)",
+      "url": "https://www1.kaiho.mlit.go.jp/nihonkai/index.html",
+      "retrieved": "2026-12-17",
+      "notes": "Quoted: \"日本海（Japan Sea）という呼称は、国際的に確立された唯一の呼称です。\". Not archived (read with a fetch tool)."
+    },
+    "kr-mof-east-sea-2024": {
+      "title": "Republic of Korea Ministry of Oceans and Fisheries, press release of 8 October 2024 on korea.kr: 동해 (East Sea)",
+      "url": "https://m.korea.kr/briefing/actuallyView.do?newsId=148934836",
+      "retrieved": "2026-12-17",
+      "notes": "Quoted: \"국제사회에서 동해 표기가 확산될 수 있도록\". Not archived (read with a fetch tool)."
+    },
+    "ma-cg-arabian-gulf": {
+      "title": "Office of the Head of Government of Morocco (12 December 2024), in Arabic: الخليج العربي (the Arabian Gulf)",
+      "url": "https://www.cg.gov.ma/ar/node/12082",
+      "retrieved": "2026-12-17",
+      "notes": "Quoted: \"منطقة الخليج العربي\". Not archived (read with a fetch tool)."
     }
   },
   "names": {
@@ -69,49 +147,75 @@
       "default": "Arunachal Pradesh",
       "views": {"CN": "Zangnan"},
       "decision": "0012",
-      "sources": ["naturalearth-disputed"]
+      "sources": ["naturalearth-disputed", "prc-mca-zangnan-2024"],
+      "languages": {
+        "CN": {"zh-Hans": "藏南"}
+      }
     },
     "ne:1159320959": {
       "kind": "area",
       "default": "Senkaku Islands",
       "views": {"CN": "Diaoyu Islands", "TW": "Diaoyutai Islands"},
       "decision": "0029",
-      "sources": ["naturalearth-disputed"]
+      "sources": ["naturalearth-disputed", "prc-diaoyu-white-paper", "roc-mofa-diaoyutai"],
+      "languages": {
+        "CN": {"zh-Hans": "钓鱼岛"},
+        "TW": {"zh-Hant": "釣魚臺列嶼"}
+      }
     },
     "ne:1159320995": {
       "kind": "area",
       "default": "Dokdo",
       "views": {"JP": "Takeshima"},
       "decision": "0030",
-      "sources": ["naturalearth-disputed"]
+      "sources": ["naturalearth-disputed", "shimane-takeshima"],
+      "languages": {
+        "JP": {"ja": "竹島"}
+      }
     },
     "ne:1159321213": {
       "kind": "area",
       "default": "Southern Kuril Islands",
       "views": {"JP": "Northern Territories"},
       "decision": "0031",
-      "sources": ["naturalearth-disputed"]
+      "sources": ["naturalearth-disputed", "cao-hoppo"],
+      "languages": {
+        "JP": {"ja": "北方領土"}
+      }
     },
     "ne:1159321165": {
       "kind": "area",
       "default": "Spratly Islands",
       "views": {"CN": "Nansha Islands", "TW": "Nansha Islands", "VN": "Truong Sa Islands"},
       "decision": "0032",
-      "sources": ["naturalearth-disputed"]
+      "sources": ["naturalearth-disputed", "prc-mfa-nanhai-2016", "roc-ey-land", "vn-mofa-2020-08-31"],
+      "languages": {
+        "CN": {"zh-Hans": "南沙群岛"},
+        "TW": {"zh-Hant": "南沙群島"},
+        "VN": {"vi": "Quần đảo Trường Sa"}
+      }
     },
     "ne:1159320477": {
       "kind": "area",
       "default": "Paracel Islands",
       "views": {"CN": "Xisha Islands", "TW": "Xisha Islands", "VN": "Hoang Sa Islands"},
       "decision": "0032",
-      "sources": ["naturalearth-disputed"]
+      "sources": ["naturalearth-disputed", "prc-mfa-nanhai-2016", "roc-ey-land", "vn-mofa-2020-08-31"],
+      "languages": {
+        "CN": {"zh-Hans": "西沙群岛"},
+        "TW": {"zh-Hant": "西沙群島"},
+        "VN": {"vi": "Quần đảo Hoàng Sa"}
+      }
     },
     "ne:1159321227": {
       "kind": "area",
       "default": "Scarborough Shoal",
       "views": {"CN": "Huangyan Island"},
       "decision": "0032",
-      "sources": ["naturalearth-disputed"]
+      "sources": ["naturalearth-disputed", "prc-mfa-2026-08-14"],
+      "languages": {
+        "CN": {"zh-Hans": "黄岩岛"}
+      }
     },
     "ne:1159320711": {
       "kind": "area",
@@ -119,7 +223,10 @@
       "views": {"AR": "Malvinas Islands"},
       "aliases": ["Islas Malvinas"],
       "decision": "0024",
-      "sources": ["naturalearth-disputed"]
+      "sources": ["naturalearth-disputed", "ar-cancilleria-malvinas"],
+      "languages": {
+        "AR": {"es": "Islas Malvinas"}
+      }
     },
     "ne:1159320765": {
       "kind": "area",
@@ -167,7 +274,11 @@
       "views": {"JP": "Sea of Japan", "KO": "East Sea"},
       "aliases": ["Sea of Japan", "East Sea"],
       "decision": "0033",
-      "sources": ["naturalearth-marine"]
+      "sources": ["naturalearth-marine", "jcg-nihonkai", "kr-mof-east-sea-2024"],
+      "languages": {
+        "JP": {"ja": "日本海"},
+        "KO": {"ko": "동해"}
+      }
     },
     "wikidata:Q34675": {
       "kind": "water",
@@ -175,7 +286,13 @@
       "views": {"PS": "Arabian Gulf", "SA": "Arabian Gulf", "EG": "Arabian Gulf", "MA": "Arabian Gulf"},
       "aliases": ["Persian Gulf", "Arabian Gulf"],
       "decision": "0034",
-      "sources": ["naturalearth-marine"]
+      "sources": ["naturalearth-marine", "ma-cg-arabian-gulf"],
+      "languages": {
+        "PS": {"ar": "الخليج العربي"},
+        "SA": {"ar": "الخليج العربي"},
+        "EG": {"ar": "الخليج العربي"},
+        "MA": {"ar": "الخليج العربي"}
+      }
     },
     "wikidata:Q12630": {
       "kind": "water",

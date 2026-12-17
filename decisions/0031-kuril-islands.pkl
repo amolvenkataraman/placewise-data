@@ -35,10 +35,10 @@ inputs {
   }
 }
 datasets {
-  new { path = "datasets/names/overrides.json"; sha256 = "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02" }
+  new { path = "datasets/names/overrides.json"; sha256 = "5dfea7f440526ee8c8afb582ee8ead75803600e47514693984a55a761cd78a65" }
   new { path = "datasets/worldviews/areas.json"; sha256 = "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc" }
   new { path = "datasets/worldviews/maritime.json"; sha256 = "5966afb9dd2fe10f1119a066f90b21fb8b99e546da55ec7af25c79b540f5aa73" }
-  new { path = "datasets/worldviews/names.json"; sha256 = "6f9827cb82f6ac3fabc2866b586cc97abc46a6f3cdbaf98f02c80e5b16428a4a" }
+  new { path = "datasets/worldviews/names.json"; sha256 = "9c26761cb25f9ad933e65ea33ab08474a1f7201e90bb72c8e02adbe98bb2d5bc" }
 }
 
 // ----- index -----
@@ -154,6 +154,8 @@ rule = #"""
   view (G1 answer 4, which names "Southern Kuril Islands"); [0002](0002-views-and-admin1-under-a-view.pkl)
   for the admin-1; [0043](0043-default-assignment-of-disputed-areas.pkl): stable de facto control
   (Soviet, then Russian, administration since 1945), so de facto Russia.
+  In the view's own language (its government's first, `datasets/languages/world.json`), the view's
+  name is its government's: JP "北方領土" (ja); in other languages the view's English name.
   """#
 
 rationale = #"""
@@ -241,6 +243,27 @@ history {
         text = "The maintainer's direction, 2026-12-16, as [0051](0051-whole-country-view-claims.pkl) quotes it."
         urls {}
         quotes { "TW view = de facto outside Taiwan" }
+      }
+    }
+  }
+  new {
+    date = "2026-12-17"
+    kind = "audit"
+    change = #"""
+      The view's name in its government's language added (placewise G3: the names packs showed the
+      English view name in every language): JP "北方領土" (ja), in
+      `datasets/worldviews/names.json` `languages`, each from the government's own usage. Under the view,
+      a query in that language gets it; in other languages the view's English name stays. Status
+      unchanged (proposed).
+      """#
+    sources {
+      new {
+        text = #"""
+          Cabinet Office of Japan, 北方対策本部 (Northern Territories Affairs Administration): 北方領土 (Northern Territories), https://www8.cao.go.jp/hoppo/index.html (retrieved 2026-12-17): "北方領土の概要".
+          """#
+        urls { "https://www8.cao.go.jp/hoppo/index.html" }
+        retrieved = "2026-12-17"
+        quotes { #"北方領土の概要"# }
       }
     }
   }

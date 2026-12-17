@@ -489,6 +489,46 @@
       "rule": "6",
       "decision": "0034",
       "rationale": "As the Sea of Japan (G1 answer 4)."
+    },
+    {
+      "id": "ne:1159115079",
+      "lang": "en",
+      "name": "North Pacific Ocean",
+      "replaces": "Pacific Ocean",
+      "source": "naturalearth-marine",
+      "rule": "2c",
+      "decision": "0001",
+      "rationale": "Natural Earth splits the ocean at the equator and links both halves to the whole ocean's Wikidata item, whose label (\"Pacific Ocean\") names neither half; the half keeps Natural Earth's name, the whole ocean's stays an alias."
+    },
+    {
+      "id": "ne:1159115099",
+      "lang": "en",
+      "name": "South Pacific Ocean",
+      "replaces": "Pacific Ocean",
+      "source": "naturalearth-marine",
+      "rule": "2c",
+      "decision": "0001",
+      "rationale": "Natural Earth splits the ocean at the equator and links both halves to the whole ocean's Wikidata item, whose label (\"Pacific Ocean\") names neither half; the half keeps Natural Earth's name, the whole ocean's stays an alias."
+    },
+    {
+      "id": "ne:1159115057",
+      "lang": "en",
+      "name": "North Atlantic Ocean",
+      "replaces": "Atlantic Ocean",
+      "source": "naturalearth-marine",
+      "rule": "2c",
+      "decision": "0001",
+      "rationale": "Natural Earth splits the ocean at the equator and links both halves to the whole ocean's Wikidata item, whose label (\"Atlantic Ocean\") names neither half; the half keeps Natural Earth's name, the whole ocean's stays an alias."
+    },
+    {
+      "id": "ne:1159115149",
+      "lang": "en",
+      "name": "South Atlantic Ocean",
+      "replaces": "Atlantic Ocean",
+      "source": "naturalearth-marine",
+      "rule": "2c",
+      "decision": "0001",
+      "rationale": "Natural Earth splits the ocean at the equator and links both halves to the whole ocean's Wikidata item, whose label (\"Atlantic Ocean\") names neither half; the half keeps Natural Earth's name, the whole ocean's stays an alias."
     }
   ],
   "excluded_aliases": [

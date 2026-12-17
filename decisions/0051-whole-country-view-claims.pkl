@@ -37,7 +37,7 @@ inputs {
 datasets {
   new { path = "datasets/worldviews/areas.json"; sha256 = "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc" }
   new { path = "datasets/worldviews/maritime.json"; sha256 = "5966afb9dd2fe10f1119a066f90b21fb8b99e546da55ec7af25c79b540f5aa73" }
-  new { path = "datasets/worldviews/names.json"; sha256 = "6f9827cb82f6ac3fabc2866b586cc97abc46a6f3cdbaf98f02c80e5b16428a4a" }
+  new { path = "datasets/worldviews/names.json"; sha256 = "9c26761cb25f9ad933e65ea33ab08474a1f7201e90bb72c8e02adbe98bb2d5bc" }
   new { path = "datasets/worldviews/subdivisions.json"; sha256 = "e13ce543f32f59f42fdfde292864dd229e0e02b10355866aaaf19e9a44fd2d83" }
   new { path = "datasets/worldviews/units.json"; sha256 = "e4a53d32b64bd2a6a56990f4e64759bc73f766246e9a13c5bb580eecf75fa311" }
 }

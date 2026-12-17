@@ -65,8 +65,8 @@ inputs {
   }
 }
 datasets {
-  new { path = "datasets/names/admin1.json"; sha256 = "2f9993c709c87516b3bcb3a6ac19dc3948fd7b9f5a94a9f612e8c6dde35e19f8" }
-  new { path = "datasets/names/overrides.json"; sha256 = "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02" }
+  new { path = "datasets/names/admin1.json"; sha256 = "620c333cee465e0af66c96ddfdbde76353494a9479cce92dfebeea458c5cea84" }
+  new { path = "datasets/names/overrides.json"; sha256 = "5dfea7f440526ee8c8afb582ee8ead75803600e47514693984a55a761cd78a65" }
 }
 
 // ----- index -----
@@ -380,4 +380,36 @@ openQuestions {
     here (not a Sandbox quick-link), flagged for a later batch.
     """#
   #"**Typography**: CLDR uses U+2019 in "Côte d’Ivoire"; see [0042](0042-cote-d-ivoire.pkl)."#
+}
+
+history {
+  new {
+    date = "2026-12-17"
+    kind = "audit"
+    change = #"""
+      The English names of the 0.3.0 names build checked against release 2026.11.1, feature by
+      feature (placewise `python -m packbuild.localnames english-diff`; placewise
+      `docs/deviations.md`, "English names in 0.3.0"). Fixed where the build broke this rule:
+      Natural Earth's pseudo-units with their sovereign's ISO code (Clipperton Island, Baikonur,
+      Brazilian Island, the Coral Sea Islands, Ashmore and Cartier Islands, the Australian Indian
+      Ocean Territories) keep Natural Earth's names (rule 2b), not the sovereign's; admin-1 English
+      names are CLDR's, else Natural Earth's `name_en` as the world pack takes it, before Wikidata's
+      label (rule 3); `datasets/names/admin1.json` gains Astana (Natural Earth: "Nur-Sultan"),
+      Saint George's (Bermuda), Saint Georges (Montserrat), Gaza Strip, Eastern and Western Tobago and Central Darfur; four overrides (rule 2c)
+      keep the North and South Atlantic and Pacific Oceans, which Natural Earth links to the whole
+      ocean's Wikidata item. CLDR's names of a subdivision code are not taken where the unit
+      carrying the code is another (Natural Earth codes Central Darfur SD-DE, Posavina BA-SRP and
+      shifts some 30 Ugandan districts' codes by one; CLDR's UA-26 "Prykarpattia" and UA-68
+      "Khmelnychchyna" name regions, not the oblasts), and a Wikidata item another source links a
+      feature to must name it (166 features of 2026.11.1, Blagoveshchensk to Nizhnekamsk among
+      them); Natural Earth's names stand. Status unchanged (proposed).
+      """#
+    sources {
+      new {
+        text = "The coordinator's instruction for placewise's 0.3.0 English names, 2026-12-17."
+        urls {}
+        quotes { "Classify each as following the CLDR-en-plus-overrides policy, or as a regression." }
+      }
+    }
+  }
 }
