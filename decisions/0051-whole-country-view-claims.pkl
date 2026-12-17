@@ -412,4 +412,23 @@ history {
       }
     }
   }
+  new {
+    date = "2026-12-17"
+    kind = "revision"
+    change = #"""
+      The maintainer endorsed option 2's exceptions on 2026-12-17: under TW the ROC's claims are
+      kept, so the Paracel Islands and the Spratly Islands (Taiping Island included) answer Taiwan /
+      Kaohsiung ([0032](0032-south-china-sea-islands.pkl)) and the Diaoyutai Islands Taiwan / Yilan
+      ([0029](0029-senkaku-diaoyu.pkl)). No answer or dataset changes; placewise's e2e tests
+      (`tests/e2e/test_e2e_china_family.py`) assert these answers under TW. The record stays
+      proposed: approval happens at the freeze (`decisions.py approve`).
+      """#
+    sources {
+      new {
+        text = "The maintainer's direction on 0051, 2026-12-17, relayed by the release coordinator."
+        urls {}
+        quotes { "under the TW view, keep the ROC claims" }
+      }
+    }
+  }
 }
