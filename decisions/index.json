@@ -11104,6 +11104,161 @@
         }
       ],
       "markdown": "# 0054: Characterising terms in aliases: dropped from search too\n\n## Question\n\n0001 rule 7 keeps characterising terms (\"occupied\", \"illegally occupied\") out of labels. Aliases\nare only search keys, never shown: may an alias carry one? The names prototype found seven\ncandidates in Wikidata and GeoNames.\n\n## Places affected\n\n- The features carrying the seven aliases (research/names-coverage.md, \"Characterising terms\";\n  coverage/names/2026.11.1.json, `characterising.characterising.examples`). No quick-link.\n\n## Current behaviour\n\nplacewise's names are English and its aliases curated (`datasets/names/aliases.json`); none of the seven is in a pack. The names packs of placewise#14 would take them from Wikidata and GeoNames.\n\n## Options considered\n\n1. **Drop them** (proposed): `datasets/names/overrides.json` `excluded_aliases`, `action` \"exclude\"; a name with only an explanatory qualifier is kept without it (`action` \"replace\").\n2. **Keep them searchable, never shown**: someone typing \"Red China\" finds China; but the search box's suggestions show the alias they matched.\n\n## Sources\n\n- research/names-coverage.md, \"Characterising terms\": \"Seven aliases match the regex, and none is\n  a label or an official name\", listing Wikidata en \"Red China\" and \"Communist China\", GeoNames\n  \"occupied Palestinian Territory\", Wikidata fr \"Cisjordanie occupée\", Wikidata ar \"مليلية\n  المغربية المحتلة\", GeoNames \"Pakistan Occupied Kashmir\" and \"Maida Island (during Japanese WW2\n  occupation)\"; \"Aliases go into search only, but they still need this filter.\"\n\n## Rule chosen\n\n[0001](0001-default-english-labels.pkl) rule 7 applies to aliases: a name that qualifies a side's\npresence or legitimacy (\"occupied\", a political epithet) is no name of the place and is dropped\nfrom every names pack and search index; the place's own name inside it (\"Cisjordanie\",\n\"مليلية\") is kept from its other sources. A name whose only addition is an explanatory\nqualifier keeps the name without the qualifier. Each case is a row of `excluded_aliases`.\n\n## Rationale\n\nSearch suggestions show the alias they matched, so a search key is displayed after all. The\nterms carry no information a searcher needs: every place keeps its real names. \"Maida Island\" is\na former Japanese name of an island off Labuan; its qualifier is history, not a judgement, so only\nthe qualifier goes.\n\n## Per-view answers\n\nNot applicable: aliases are the same in every view.\n\n## Open questions\n\n- Drop (proposed), or keep searchable but never suggested?\n"
+    },
+    {
+      "id": "0055",
+      "title": "The city of a Hong Kong or Macao point under CN",
+      "heading": "The city of a Hong Kong or Macao point under the CN view",
+      "status": "proposed",
+      "recorded_status": "proposed",
+      "file": "decisions/0055-city-across-a-sar-boundary-under-cn.pkl",
+      "sandbox": "http://127.0.0.1:8771/#decision=0055",
+      "group": "China, SARs, Taiwan and seas",
+      "summary": {
+        "title": "City under CN at the SAR boundaries",
+        "differences": "CN: a point within a few kilometres of Shenzhen is labelled Shenzhen (\"Shenzhen, Hong Kong, China\"); Hong Kong's own localities give way to GeoNames' Hong Kong",
+        "questions": "Does the SAR boundary hold for the city under CN (proposed), or may a mainland city label a Hong Kong or Macao point?",
+        "default": "A Hong Kong point is labelled with a Hong Kong place (Fanling, North District, Hong Kong)"
+      },
+      "closer_look": null,
+      "focus": {
+        "lat": 22.501,
+        "lon": 114.128,
+        "zoom": 11
+      },
+      "points": [
+        {
+          "name": "Sheung Shui, Hong Kong",
+          "lat": 22.501,
+          "lon": 114.128
+        },
+        {
+          "name": "Lo Wu, Hong Kong",
+          "lat": 22.529,
+          "lon": 114.113
+        },
+        {
+          "name": "Mong Kok, Hong Kong",
+          "lat": 22.3193,
+          "lon": 114.1694
+        },
+        {
+          "name": "Taipa, Macao",
+          "lat": 22.156,
+          "lon": 113.556
+        }
+      ],
+      "views": [
+        "de_facto",
+        "CN"
+      ],
+      "label": "Hong Kong / North District: Fanling",
+      "view_labels": {
+        "CN": "China / Hong Kong: Fanling"
+      },
+      "answers": {
+        "de_facto": {
+          "label": "Hong Kong / North District: Fanling",
+          "country": "Hong Kong",
+          "admin1": "North District",
+          "name": "Fanling",
+          "disputed": "not set"
+        },
+        "CN": {
+          "label": "China / Hong Kong: Fanling",
+          "country": "China",
+          "admin1": "Hong Kong (`iso:CN-HK`)",
+          "name": "Fanling",
+          "disputed": "not set"
+        }
+      },
+      "places": [
+        {
+          "id": "iso:HK",
+          "kind": "country",
+          "name": "Hong Kong"
+        },
+        {
+          "id": "iso:MO",
+          "kind": "country",
+          "name": "Macao"
+        },
+        {
+          "id": "iso:CN-HK",
+          "kind": "admin1",
+          "name": "Hong Kong"
+        },
+        {
+          "id": "iso:CN-MO",
+          "kind": "admin1",
+          "name": "Macao"
+        }
+      ],
+      "proposed": "2026-12-17",
+      "approval": null,
+      "expiry": {
+        "expired": false,
+        "reasons": []
+      },
+      "depends_on": [
+        "0002",
+        "0005",
+        "0006"
+      ],
+      "supersedes": [],
+      "superseded_by": null,
+      "dependencies": [
+        {
+          "kind": "decision",
+          "key": "decision 0002",
+          "ref": "0002",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        },
+        {
+          "kind": "decision",
+          "key": "decision 0005",
+          "ref": "0005",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        },
+        {
+          "kind": "decision",
+          "key": "decision 0006",
+          "ref": "0006",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        }
+      ],
+      "sources": [
+        {
+          "urls": [
+            "https://github.com/amolvenkataraman/placewise/blob/5b98f34/crates/placewise-engine/src/cities.rs"
+          ],
+          "retrieved": null,
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [],
+          "retrieved": null,
+          "sha256": null,
+          "archived": null
+        }
+      ],
+      "markdown": "# 0055: The city of a Hong Kong or Macao point under the CN view\n\n## Question\n\nUnder CN, Hong Kong and Macao are China's admin-1 units ([0005](0005-hong-kong.pkl),\n[0006](0006-macao.pkl)). Which city labels a point inside them: the same place the default view\ngives, or may a mainland city across the boundary (Shenzhen, Zhuhai) win, as a city of another\nprovince may elsewhere in China?\n\n## Places affected\n\n- `iso:HK` and `iso:MO` (de facto), `iso:CN-HK` and `iso:CN-MO` under CN. The points are Hong\n  Kong's New Territories near the Shenzhen boundary (Sheung Shui, Lo Wu), Kowloon (Mong Kok) and\n  Taipa (Macao). No quick-link of their own; 0005's is Shenzhen-Hong Kong.\n\n## Current behaviour\n\nplacewise master `5b98f34`, world 2026.12 with the chn, hkg and twn packs, `languages=[\"en\"]`:\n\n| Point | Default and TW | CN |\n|---|---|---|\n| Sheung Shui | Fanling, North District, Hong Kong | Shenzhen, Hong Kong, China |\n| Lo Wu | Fanling, North District, Hong Kong | Shenzhen, Hong Kong, China |\n| Mong Kok | Mong Kok, Yau Tsim Mong, Hong Kong | Hong Kong, China |\n| Taipa | Taipa, Macau, Macao | Taipa, Macao, China |\n\nThe city is the best GeoNames city by population over distance, \"never a city of another\ncountry\", where a point's country includes the view's: under CN, China's cities qualify inside\nHong Kong. A city in another admin-1 scores half, which Shenzhen, a few kilometres away and far\nlarger than Fanling, survives. Hong Kong's own localities (the `hkg` pack's, Mong Kok) answer only where the\ncountry is Hong Kong, so under CN the GeoNames city \"Hong Kong\" labels Kowloon. Macao has no\nmainland city near enough to win.\n\n## Options considered\n\n1. **Keep the rule**: the view's country's cities qualify, halved across an admin-1 boundary. Consistent with\n   every other province of China under CN, but it names a Hong Kong point after a city across a\n   controlled boundary that the default view's answer never crosses.\n2. **The SAR boundary holds for the city** (proposed): under a view that merges a territory into another country, the city and\n   locality come from the territory's own answer (the default view's: Fanling, Mong Kok, Taipa);\n   the view changes the country and admin-1 only, as 0005 and 0006 describe. Sheung Shui under\n   CN: \"Fanling, Hong Kong, China\".\n\n## Sources\n\n- placewise `crates/placewise-engine/src/cities.rs` at master `5b98f34`, the city rule's\n  documentation.\n- placewise-data [0005](0005-hong-kong.pkl) and [0006](0006-macao.pkl): under CN the admin-1 is Hong Kong (Macao) itself, its districts (parishes) the admin-2.\n\n## Rule chosen\n\nA view moves a place's country and admin-1; it does not move the place. Where a view merges a\nterritory into another country, the city and locality of a point inside it are what the\nterritory's own answer gives.\n\n## Rationale\n\nHong Kong and Macao keep their own boundaries, postal systems and place names under every view;\n0005 and 0006 already keep their districts as the admin-2 under CN. A label that names Shenzhen\nfor a point in Sheung Shui is wrong on the ground in any view, and the default view never gives\nit. Option 2 keeps the CN answer the default answer with China above Hong Kong.\n\n## Per-view answers\n\n| View | Country | Admin-1 | Name shown | `disputed` |\n|---|---|---|---|---|\n| `de_facto` | Hong Kong | North District | Fanling | not set |\n| `CN` | China | Hong Kong (`iso:CN-HK`) | Fanling (today: Shenzhen) | not set |\n\nSheung Shui (22.5010, 114.1280); the other views answer as `de_facto`.\n\n## Open questions\n\n- Does the SAR boundary hold for the city under CN (option 2, proposed), or does the view's country's rule apply (option 1)?\n- The same for Taiwan's cities under the views giving China (Kinmen keeps Jincheng today: no mainland city is near enough)?\n"
     }
   ]
 }

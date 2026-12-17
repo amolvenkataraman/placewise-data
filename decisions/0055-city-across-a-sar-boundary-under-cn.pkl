@@ -1,0 +1,182 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0055"
+title = "The city of a Hong Kong or Macao point under CN"
+heading = "The city of a Hong Kong or Macao point under the CN view"
+status = "proposed"
+proposed = "2026-12-17"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn { "0002" "0005" "0006" }
+inputs {
+}
+datasets {}
+
+// ----- index -----
+
+group = "China, SARs, Taiwan and seas"
+summary {
+  title = "City under CN at the SAR boundaries"
+  defaultAnswer = "A Hong Kong point is labelled with a Hong Kong place (Fanling, North District, Hong Kong)"
+  differences = "CN: a point within a few kilometres of Shenzhen is labelled Shenzhen (\"Shenzhen, Hong Kong, China\"); Hong Kong's own localities give way to GeoNames' Hong Kong"
+  questions = "Does the SAR boundary hold for the city under CN (proposed), or may a mainland city label a Hong Kong or Macao point?"
+}
+closerLook = null
+
+// ----- where the Sandbox looks -----
+
+focus { lat = 22.5010; lon = 114.1280; zoom = 11 }
+points {
+  new { name = "Sheung Shui, Hong Kong"; lat = 22.5010; lon = 114.1280 }
+  new { name = "Lo Wu, Hong Kong"; lat = 22.5290; lon = 114.1130 }
+  new { name = "Mong Kok, Hong Kong"; lat = 22.3193; lon = 114.1694 }
+  new { name = "Taipa, Macao"; lat = 22.1560; lon = 113.5560 }
+}
+
+// ----- the question -----
+
+question = #"""
+  Under CN, Hong Kong and Macao are China's admin-1 units ([0005](0005-hong-kong.pkl),
+  [0006](0006-macao.pkl)). Which city labels a point inside them: the same place the default view
+  gives, or may a mainland city across the boundary (Shenzhen, Zhuhai) win, as a city of another
+  province may elsewhere in China?
+  """#
+
+places {
+  new Places.Country { code = "HK"; name = "Hong Kong" }
+  new Places.Country { code = "MO"; name = "Macao" }
+  new Places.Subdivision { code = "CN-HK"; name = "Hong Kong" }
+  new Places.Subdivision { code = "CN-MO"; name = "Macao" }
+}
+
+placesNote = #"""
+  - `iso:HK` and `iso:MO` (de facto), `iso:CN-HK` and `iso:CN-MO` under CN. The points are Hong
+    Kong's New Territories near the Shenzhen boundary (Sheung Shui, Lo Wu), Kowloon (Mong Kok) and
+    Taipa (Macao). No quick-link of their own; 0005's is Shenzhen-Hong Kong.
+  """#
+
+currentBehaviour = #"""
+  placewise master `5b98f34`, world 2026.12 with the chn, hkg and twn packs, `languages=["en"]`:
+
+  | Point | Default and TW | CN |
+  |---|---|---|
+  | Sheung Shui | Fanling, North District, Hong Kong | Shenzhen, Hong Kong, China |
+  | Lo Wu | Fanling, North District, Hong Kong | Shenzhen, Hong Kong, China |
+  | Mong Kok | Mong Kok, Yau Tsim Mong, Hong Kong | Hong Kong, China |
+  | Taipa | Taipa, Macau, Macao | Taipa, Macao, China |
+
+  The city is the best GeoNames city by population over distance, "never a city of another
+  country", where a point's country includes the view's: under CN, China's cities qualify inside
+  Hong Kong. A city in another admin-1 scores half, which Shenzhen, a few kilometres away and far
+  larger than Fanling, survives. Hong Kong's own localities (the `hkg` pack's, Mong Kok) answer only where the
+  country is Hong Kong, so under CN the GeoNames city "Hong Kong" labels Kowloon. Macao has no
+  mainland city near enough to win.
+  """#
+
+options {
+  new {
+    number = "1"
+    title = "Keep the rule"
+    text = #"""
+      the view's country's cities qualify, halved across an admin-1 boundary. Consistent with
+      every other province of China under CN, but it names a Hong Kong point after a city across a
+      controlled boundary that the default view's answer never crosses.
+      """#
+  }
+  new {
+    number = "2"
+    title = "The SAR boundary holds for the city"
+    colon = false
+    text = #"""
+      (proposed): under a view that merges a territory into another country, the city and
+      locality come from the territory's own answer (the default view's: Fanling, Mong Kok, Taipa);
+      the view changes the country and admin-1 only, as 0005 and 0006 describe. Sheung Shui under
+      CN: "Fanling, Hong Kong, China".
+      """#
+  }
+}
+
+sources {
+  new {
+    text = #"""
+      placewise `crates/placewise-engine/src/cities.rs` at master `5b98f34`, the city rule's
+      documentation.
+      """#
+    urls { "https://github.com/amolvenkataraman/placewise/blob/5b98f34/crates/placewise-engine/src/cities.rs" }
+    quotes {
+      "halved for a city in another admin1 and never a city of another country (a disputed area's claimants all count as its country)"
+    }
+  }
+  new {
+    text = "placewise-data [0005](0005-hong-kong.pkl) and [0006](0006-macao.pkl): under CN the admin-1 is Hong Kong (Macao) itself, its districts (parishes) the admin-2."
+    urls {}
+    quotes {}
+  }
+}
+
+rule = #"""
+  A view moves a place's country and admin-1; it does not move the place. Where a view merges a
+  territory into another country, the city and locality of a point inside it are what the
+  territory's own answer gives.
+  """#
+
+rationale = #"""
+  Hong Kong and Macao keep their own boundaries, postal systems and place names under every view;
+  0005 and 0006 already keep their districts as the admin-2 under CN. A label that names Shenzhen
+  for a point in Sheung Shui is wrong on the ground in any view, and the default view never gives
+  it. Option 2 keeps the CN answer the default answer with China above Hong Kong.
+  """#
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = "Hong Kong / North District: Fanling"
+    country = "Hong Kong"
+    admin1 = "North District"
+    name = "Fanling"
+    disputed = "not set"
+  }
+  ["CN"] {
+    label = "China / Hong Kong: Fanling"
+    country = "China"
+    admin1 = "Hong Kong (`iso:CN-HK`)"
+    name = "Fanling"
+    disputed = "not set"
+  }
+}
+
+perView {
+  new {
+    rows {
+      new {
+        view = "`de_facto`"
+        views { "de_facto" }
+        country = "Hong Kong"
+        admin1 = "North District"
+        name = "Fanling"
+        disputed = "not set"
+      }
+      new {
+        view = "`CN`"
+        views { "CN" }
+        country = "China"
+        admin1 = "Hong Kong (`iso:CN-HK`)"
+        name = "Fanling (today: Shenzhen)"
+        disputed = "not set"
+      }
+    }
+  }
+}
+perViewNote = "Sheung Shui (22.5010, 114.1280); the other views answer as `de_facto`."
+
+openQuestions {
+  "Does the SAR boundary hold for the city under CN (option 2, proposed), or does the view's country's rule apply (option 1)?"
+  "The same for Taiwan's cities under the views giving China (Kinmen keeps Jincheng today: no mainland city is near enough)?"
+}
