@@ -80444,5 +80444,4344 @@
    "cell_share": 1.0,
    "cells": 791717
   }
- ]
+ ],
+ "english_names": {
+  "definitions": {
+   "features": "named features of the names table, by class (english.fallback.classify)",
+   "population": "the sum of those features' own population (the packs' population column; 0 where none)",
+   "english": "an English display name from a source",
+   "english_by_name_and_place": "of `english`, those whose English name came by linking on name and place",
+   "source": "no English name; the English fallback is a source's romanisation (kind transliteration)",
+   "romanized": "no English name; the English fallback is the build's romanisation (romanized:<scheme>)",
+   "latin": "no English name; the name shown is in Latin script",
+   "missing": "no English name, shown in another script, no fallback"
+  },
+  "classes": [
+   "english",
+   "source",
+   "romanized",
+   "latin",
+   "missing"
+  ],
+  "world": {
+   "features": {
+    "english": 601810,
+    "source": 6385,
+    "romanized": 456,
+    "latin": 83944,
+    "missing": 4
+   },
+   "population": {
+    "english": 18719287694,
+    "source": 166854565,
+    "romanized": 2457826,
+    "latin": 663699203,
+    "missing": 15275
+   },
+   "english_by_name_and_place": 0
+  },
+  "countries": {
+   "": {
+    "features": {
+     "english": 2354,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "population": {
+     "english": 5449959,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "AD": {
+    "features": {
+     "english": 51,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "population": {
+     "english": 276864,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "AE": {
+    "features": {
+     "english": 376,
+     "source": 18,
+     "romanized": 0,
+     "latin": 26,
+     "missing": 0
+    },
+    "population": {
+     "english": 38553632,
+     "source": 369517,
+     "romanized": 0,
+     "latin": 1007977,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "AF": {
+    "features": {
+     "english": 710,
+     "source": 5,
+     "romanized": 0,
+     "latin": 5,
+     "missing": 0
+    },
+    "population": {
+     "english": 72768586,
+     "source": 55931,
+     "romanized": 0,
+     "latin": 39279,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "AG": {
+    "features": {
+     "english": 38,
+     "source": 0,
+     "romanized": 0,
+     "latin": 8,
+     "missing": 0
+    },
+    "population": {
+     "english": 310836,
+     "source": 0,
+     "romanized": 0,
+     "latin": 29170,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "AI": {
+    "features": {
+     "english": 32,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "population": {
+     "english": 23847,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "AL": {
+    "features": {
+     "english": 640,
+     "source": 0,
+     "romanized": 0,
+     "latin": 106,
+     "missing": 0
+    },
+    "population": {
+     "english": 8719980,
+     "source": 0,
+     "romanized": 0,
+     "latin": 90761,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "AM": {
+    "features": {
+     "english": 783,
+     "source": 3,
+     "romanized": 0,
+     "latin": 31,
+     "missing": 0
+    },
+    "population": {
+     "english": 11404079,
+     "source": 8454,
+     "romanized": 0,
+     "latin": 187358,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "AO": {
+    "features": {
+     "english": 360,
+     "source": 0,
+     "romanized": 0,
+     "latin": 502,
+     "missing": 0
+    },
+    "population": {
+     "english": 89141815,
+     "source": 0,
+     "romanized": 0,
+     "latin": 12933820,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "AQ": {
+    "features": {
+     "english": 17,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "population": {
+     "english": 4490,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "AR": {
+    "features": {
+     "english": 2388,
+     "source": 0,
+     "romanized": 0,
+     "latin": 268,
+     "missing": 0
+    },
+    "population": {
+     "english": 135712061,
+     "source": 0,
+     "romanized": 0,
+     "latin": 2502381,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "AS": {
+    "features": {
+     "english": 30,
+     "source": 0,
+     "romanized": 0,
+     "latin": 2,
+     "missing": 0
+    },
+    "population": {
+     "english": 142503,
+     "source": 0,
+     "romanized": 0,
+     "latin": 8073,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "AT": {
+    "features": {
+     "english": 2733,
+     "source": 0,
+     "romanized": 0,
+     "latin": 1275,
+     "missing": 0
+    },
+    "population": {
+     "english": 25920973,
+     "source": 0,
+     "romanized": 0,
+     "latin": 2506724,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "AU": {
+    "features": {
+     "english": 7261,
+     "source": 0,
+     "romanized": 0,
+     "latin": 38,
+     "missing": 0
+    },
+    "population": {
+     "english": 113515038,
+     "source": 0,
+     "romanized": 0,
+     "latin": 430623,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "AW": {
+    "features": {
+     "english": 39,
+     "source": 0,
+     "romanized": 0,
+     "latin": 5,
+     "missing": 0
+    },
+    "population": {
+     "english": 316661,
+     "source": 0,
+     "romanized": 0,
+     "latin": 41103,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "AX": {
+    "features": {
+     "english": 31,
+     "source": 0,
+     "romanized": 0,
+     "latin": 3,
+     "missing": 0
+    },
+    "population": {
+     "english": 69825,
+     "source": 0,
+     "romanized": 0,
+     "latin": 14803,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "AZ": {
+    "features": {
+     "english": 780,
+     "source": 0,
+     "romanized": 0,
+     "latin": 13,
+     "missing": 0
+    },
+    "population": {
+     "english": 27975220,
+     "source": 0,
+     "romanized": 0,
+     "latin": 64509,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "BA": {
+    "features": {
+     "english": 689,
+     "source": 2,
+     "romanized": 0,
+     "latin": 34,
+     "missing": 0
+    },
+    "population": {
+     "english": 7332699,
+     "source": 6862,
+     "romanized": 0,
+     "latin": 86211,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "BB": {
+    "features": {
+     "english": 56,
+     "source": 0,
+     "romanized": 0,
+     "latin": 2,
+     "missing": 0
+    },
+    "population": {
+     "english": 686027,
+     "source": 0,
+     "romanized": 0,
+     "latin": 2387,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "BD": {
+    "features": {
+     "english": 953,
+     "source": 0,
+     "romanized": 0,
+     "latin": 167,
+     "missing": 0
+    },
+    "population": {
+     "english": 256812460,
+     "source": 0,
+     "romanized": 0,
+     "latin": 8441407,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "BE": {
+    "features": {
+     "english": 2252,
+     "source": 0,
+     "romanized": 0,
+     "latin": 831,
+     "missing": 0
+    },
+    "population": {
+     "english": 29842973,
+     "source": 0,
+     "romanized": 0,
+     "latin": 2520103,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "BF": {
+    "features": {
+     "english": 245,
+     "source": 0,
+     "romanized": 0,
+     "latin": 43,
+     "missing": 0
+    },
+    "population": {
+     "english": 32921012,
+     "source": 0,
+     "romanized": 0,
+     "latin": 603195,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "BG": {
+    "features": {
+     "english": 1290,
+     "source": 14,
+     "romanized": 0,
+     "latin": 2,
+     "missing": 0
+    },
+    "population": {
+     "english": 20381027,
+     "source": 36654,
+     "romanized": 0,
+     "latin": 28472,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "BH": {
+    "features": {
+     "english": 60,
+     "source": 0,
+     "romanized": 0,
+     "latin": 1,
+     "missing": 0
+    },
+    "population": {
+     "english": 4601536,
+     "source": 0,
+     "romanized": 0,
+     "latin": 72601,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "BI": {
+    "features": {
+     "english": 90,
+     "source": 0,
+     "romanized": 0,
+     "latin": 9,
+     "missing": 0
+    },
+    "population": {
+     "english": 16332209,
+     "source": 0,
+     "romanized": 0,
+     "latin": 136297,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "BJ": {
+    "features": {
+     "english": 160,
+     "source": 0,
+     "romanized": 0,
+     "latin": 51,
+     "missing": 0
+    },
+    "population": {
+     "english": 24265390,
+     "source": 0,
+     "romanized": 0,
+     "latin": 1383398,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "BL": {
+    "features": {
+     "english": 5,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "population": {
+     "english": 15949,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "BM": {
+    "features": {
+     "english": 23,
+     "source": 0,
+     "romanized": 0,
+     "latin": 11,
+     "missing": 0
+    },
+    "population": {
+     "english": 150288,
+     "source": 0,
+     "romanized": 0,
+     "latin": 53718,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "BN": {
+    "features": {
+     "english": 73,
+     "source": 0,
+     "romanized": 0,
+     "latin": 22,
+     "missing": 0
+    },
+    "population": {
+     "english": 1225052,
+     "source": 0,
+     "romanized": 0,
+     "latin": 272205,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "BO": {
+    "features": {
+     "english": 427,
+     "source": 0,
+     "romanized": 0,
+     "latin": 20,
+     "missing": 0
+    },
+    "population": {
+     "english": 33483320,
+     "source": 0,
+     "romanized": 0,
+     "latin": 114392,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "BQ": {
+    "features": {
+     "english": 10,
+     "source": 0,
+     "romanized": 0,
+     "latin": 1,
+     "missing": 0
+    },
+    "population": {
+     "english": 21887,
+     "source": 0,
+     "romanized": 0,
+     "latin": 3475,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "BR": {
+    "features": {
+     "english": 6457,
+     "source": 0,
+     "romanized": 0,
+     "latin": 4803,
+     "missing": 0
+    },
+    "population": {
+     "english": 728592238,
+     "source": 0,
+     "romanized": 0,
+     "latin": 63393392,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "BS": {
+    "features": {
+     "english": 142,
+     "source": 0,
+     "romanized": 0,
+     "latin": 11,
+     "missing": 0
+    },
+    "population": {
+     "english": 1401132,
+     "source": 0,
+     "romanized": 0,
+     "latin": 33610,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "BT": {
+    "features": {
+     "english": 122,
+     "source": 0,
+     "romanized": 0,
+     "latin": 2,
+     "missing": 0
+    },
+    "population": {
+     "english": 1590716,
+     "source": 0,
+     "romanized": 0,
+     "latin": 4302,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "BW": {
+    "features": {
+     "english": 191,
+     "source": 0,
+     "romanized": 0,
+     "latin": 31,
+     "missing": 0
+    },
+    "population": {
+     "english": 6461583,
+     "source": 0,
+     "romanized": 0,
+     "latin": 166251,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "BY": {
+    "features": {
+     "english": 869,
+     "source": 3,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "population": {
+     "english": 29503342,
+     "source": 1200,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "BZ": {
+    "features": {
+     "english": 147,
+     "source": 0,
+     "romanized": 0,
+     "latin": 27,
+     "missing": 0
+    },
+    "population": {
+     "english": 1175421,
+     "source": 0,
+     "romanized": 0,
+     "latin": 54088,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "CA": {
+    "features": {
+     "english": 10599,
+     "source": 0,
+     "romanized": 0,
+     "latin": 35444,
+     "missing": 0
+    },
+    "population": {
+     "english": 176841684,
+     "source": 0,
+     "romanized": 0,
+     "latin": 90135533,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "CC": {
+    "features": {
+     "english": 2,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "population": {
+     "english": 120,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "CD": {
+    "features": {
+     "english": 373,
+     "source": 0,
+     "romanized": 0,
+     "latin": 27,
+     "missing": 0
+    },
+    "population": {
+     "english": 169239883,
+     "source": 0,
+     "romanized": 0,
+     "latin": 2399274,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "CF": {
+    "features": {
+     "english": 123,
+     "source": 0,
+     "romanized": 0,
+     "latin": 8,
+     "missing": 0
+    },
+    "population": {
+     "english": 10748983,
+     "source": 0,
+     "romanized": 0,
+     "latin": 90553,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "CG": {
+    "features": {
+     "english": 136,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "population": {
+     "english": 15196544,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "CH": {
+    "features": {
+     "english": 2521,
+     "source": 0,
+     "romanized": 0,
+     "latin": 575,
+     "missing": 0
+    },
+    "population": {
+     "english": 24548791,
+     "source": 0,
+     "romanized": 0,
+     "latin": 2105243,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "CI": {
+    "features": {
+     "english": 915,
+     "source": 0,
+     "romanized": 0,
+     "latin": 3534,
+     "missing": 0
+    },
+    "population": {
+     "english": 56674915,
+     "source": 0,
+     "romanized": 0,
+     "latin": 13389297,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "CK": {
+    "features": {
+     "english": 26,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "population": {
+     "english": 46241,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "CL": {
+    "features": {
+     "english": 879,
+     "source": 0,
+     "romanized": 0,
+     "latin": 173,
+     "missing": 0
+    },
+    "population": {
+     "english": 63194738,
+     "source": 0,
+     "romanized": 0,
+     "latin": 3627308,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "CM": {
+    "features": {
+     "english": 342,
+     "source": 0,
+     "romanized": 0,
+     "latin": 23,
+     "missing": 0
+    },
+    "population": {
+     "english": 57711058,
+     "source": 0,
+     "romanized": 0,
+     "latin": 509305,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "CN": {
+    "features": {
+     "english": 10410,
+     "source": 2027,
+     "romanized": 0,
+     "latin": 2025,
+     "missing": 0
+    },
+    "population": {
+     "english": 3462226827,
+     "source": 98647671,
+     "romanized": 0,
+     "latin": 93203098,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "CO": {
+    "features": {
+     "english": 2094,
+     "source": 0,
+     "romanized": 0,
+     "latin": 230,
+     "missing": 0
+    },
+    "population": {
+     "english": 166580883,
+     "source": 0,
+     "romanized": 0,
+     "latin": 1280588,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "CR": {
+    "features": {
+     "english": 297,
+     "source": 0,
+     "romanized": 0,
+     "latin": 65,
+     "missing": 0
+    },
+    "population": {
+     "english": 11067067,
+     "source": 0,
+     "romanized": 0,
+     "latin": 583123,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "CU": {
+    "features": {
+     "english": 437,
+     "source": 0,
+     "romanized": 0,
+     "latin": 95,
+     "missing": 0
+    },
+    "population": {
+     "english": 37554270,
+     "source": 0,
+     "romanized": 0,
+     "latin": 3499015,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "CV": {
+    "features": {
+     "english": 126,
+     "source": 0,
+     "romanized": 0,
+     "latin": 97,
+     "missing": 0
+    },
+    "population": {
+     "english": 1716424,
+     "source": 0,
+     "romanized": 0,
+     "latin": 279516,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "CW": {
+    "features": {
+     "english": 47,
+     "source": 0,
+     "romanized": 0,
+     "latin": 5,
+     "missing": 0
+    },
+    "population": {
+     "english": 456898,
+     "source": 0,
+     "romanized": 0,
+     "latin": 46087,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "CX": {
+    "features": {
+     "english": 2,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "population": {
+     "english": 1355,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "CY": {
+    "features": {
+     "english": 266,
+     "source": 0,
+     "romanized": 0,
+     "latin": 2,
+     "missing": 0
+    },
+    "population": {
+     "english": 3512294,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "CZ": {
+    "features": {
+     "english": 3206,
+     "source": 0,
+     "romanized": 0,
+     "latin": 65,
+     "missing": 0
+    },
+    "population": {
+     "english": 34628995,
+     "source": 0,
+     "romanized": 0,
+     "latin": 347546,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "DD": {
+    "features": {
+     "english": 3,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "population": {
+     "english": 0,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "DE": {
+    "features": {
+     "english": 19952,
+     "source": 0,
+     "romanized": 0,
+     "latin": 1836,
+     "missing": 0
+    },
+    "population": {
+     "english": 279048011,
+     "source": 0,
+     "romanized": 0,
+     "latin": 14927476,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "DJ": {
+    "features": {
+     "english": 53,
+     "source": 4,
+     "romanized": 0,
+     "latin": 1,
+     "missing": 0
+    },
+    "population": {
+     "english": 4639841,
+     "source": 6962,
+     "romanized": 0,
+     "latin": 3500,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "DK": {
+    "features": {
+     "english": 1424,
+     "source": 0,
+     "romanized": 0,
+     "latin": 11,
+     "missing": 0
+    },
+    "population": {
+     "english": 19258085,
+     "source": 0,
+     "romanized": 0,
+     "latin": 107719,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "DM": {
+    "features": {
+     "english": 45,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "population": {
+     "english": 178452,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "DO": {
+    "features": {
+     "english": 380,
+     "source": 0,
+     "romanized": 0,
+     "latin": 69,
+     "missing": 0
+    },
+    "population": {
+     "english": 33695399,
+     "source": 0,
+     "romanized": 0,
+     "latin": 1104424,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "DZ": {
+    "features": {
+     "english": 1016,
+     "source": 18,
+     "romanized": 0,
+     "latin": 49,
+     "missing": 2
+    },
+    "population": {
+     "english": 99115503,
+     "source": 565480,
+     "romanized": 0,
+     "latin": 1606242,
+     "missing": 15275
+    },
+    "english_by_name_and_place": 0
+   },
+   "EC": {
+    "features": {
+     "english": 491,
+     "source": 0,
+     "romanized": 0,
+     "latin": 465,
+     "missing": 0
+    },
+    "population": {
+     "english": 51840377,
+     "source": 0,
+     "romanized": 0,
+     "latin": 1148913,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "EE": {
+    "features": {
+     "english": 1657,
+     "source": 0,
+     "romanized": 0,
+     "latin": 8,
+     "missing": 0
+    },
+    "population": {
+     "english": 4248591,
+     "source": 0,
+     "romanized": 0,
+     "latin": 139564,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "EG": {
+    "features": {
+     "english": 998,
+     "source": 113,
+     "romanized": 0,
+     "latin": 47,
+     "missing": 0
+    },
+    "population": {
+     "english": 222831501,
+     "source": 8416480,
+     "romanized": 0,
+     "latin": 3188335,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "EH": {
+    "features": {
+     "english": 18,
+     "source": 9,
+     "romanized": 0,
+     "latin": 6,
+     "missing": 0
+    },
+    "population": {
+     "english": 916685,
+     "source": 100614,
+     "romanized": 0,
+     "latin": 20581,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "ER": {
+    "features": {
+     "english": 61,
+     "source": 1,
+     "romanized": 0,
+     "latin": 2,
+     "missing": 0
+    },
+    "population": {
+     "english": 9003687,
+     "source": 2500,
+     "romanized": 0,
+     "latin": 46100,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "ES": {
+    "features": {
+     "english": 12124,
+     "source": 0,
+     "romanized": 0,
+     "latin": 1388,
+     "missing": 0
+    },
+    "population": {
+     "english": 145300128,
+     "source": 0,
+     "romanized": 0,
+     "latin": 3894782,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "ET": {
+    "features": {
+     "english": 566,
+     "source": 0,
+     "romanized": 0,
+     "latin": 128,
+     "missing": 0
+    },
+    "population": {
+     "english": 165610398,
+     "source": 0,
+     "romanized": 0,
+     "latin": 5038364,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "FI": {
+    "features": {
+     "english": 2552,
+     "source": 0,
+     "romanized": 0,
+     "latin": 121,
+     "missing": 0
+    },
+    "population": {
+     "english": 22048264,
+     "source": 0,
+     "romanized": 0,
+     "latin": 527386,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "FJ": {
+    "features": {
+     "english": 70,
+     "source": 0,
+     "romanized": 0,
+     "latin": 6,
+     "missing": 0
+    },
+    "population": {
+     "english": 1936958,
+     "source": 0,
+     "romanized": 0,
+     "latin": 31794,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "FK": {
+    "features": {
+     "english": 7,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "population": {
+     "english": 5611,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "FM": {
+    "features": {
+     "english": 39,
+     "source": 0,
+     "romanized": 0,
+     "latin": 36,
+     "missing": 0
+    },
+    "population": {
+     "english": 236954,
+     "source": 0,
+     "romanized": 0,
+     "latin": 1087,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "FO": {
+    "features": {
+     "english": 58,
+     "source": 0,
+     "romanized": 0,
+     "latin": 2,
+     "missing": 0
+    },
+    "population": {
+     "english": 101015,
+     "source": 0,
+     "romanized": 0,
+     "latin": 1158,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "FR": {
+    "features": {
+     "english": 13306,
+     "source": 0,
+     "romanized": 0,
+     "latin": 4579,
+     "missing": 0
+    },
+    "population": {
+     "english": 137356906,
+     "source": 0,
+     "romanized": 0,
+     "latin": 16129760,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "GA": {
+    "features": {
+     "english": 123,
+     "source": 0,
+     "romanized": 0,
+     "latin": 9,
+     "missing": 0
+    },
+    "population": {
+     "english": 7639005,
+     "source": 0,
+     "romanized": 0,
+     "latin": 21088,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "GB": {
+    "features": {
+     "english": 16312,
+     "source": 0,
+     "romanized": 0,
+     "latin": 59,
+     "missing": 0
+    },
+    "population": {
+     "english": 177484314,
+     "source": 0,
+     "romanized": 0,
+     "latin": 674783,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "GD": {
+    "features": {
+     "english": 30,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "population": {
+     "english": 167952,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "GE": {
+    "features": {
+     "english": 595,
+     "source": 2,
+     "romanized": 0,
+     "latin": 29,
+     "missing": 0
+    },
+    "population": {
+     "english": 10407170,
+     "source": 4067,
+     "romanized": 0,
+     "latin": 63590,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "GF": {
+    "features": {
+     "english": 17,
+     "source": 0,
+     "romanized": 0,
+     "latin": 7,
+     "missing": 0
+    },
+    "population": {
+     "english": 187865,
+     "source": 0,
+     "romanized": 0,
+     "latin": 29411,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "GG": {
+    "features": {
+     "english": 35,
+     "source": 0,
+     "romanized": 0,
+     "latin": 6,
+     "missing": 0
+    },
+    "population": {
+     "english": 113964,
+     "source": 0,
+     "romanized": 0,
+     "latin": 13271,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "GH": {
+    "features": {
+     "english": 406,
+     "source": 0,
+     "romanized": 0,
+     "latin": 13,
+     "missing": 0
+    },
+    "population": {
+     "english": 67913577,
+     "source": 0,
+     "romanized": 0,
+     "latin": 618161,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "GI": {
+    "features": {
+     "english": 5,
+     "source": 0,
+     "romanized": 0,
+     "latin": 4,
+     "missing": 0
+    },
+    "population": {
+     "english": 65625,
+     "source": 0,
+     "romanized": 0,
+     "latin": 21431,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "GL": {
+    "features": {
+     "english": 88,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "population": {
+     "english": 145969,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "GM": {
+    "features": {
+     "english": 121,
+     "source": 0,
+     "romanized": 0,
+     "latin": 59,
+     "missing": 0
+    },
+    "population": {
+     "english": 6424325,
+     "source": 0,
+     "romanized": 0,
+     "latin": 724887,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "GN": {
+    "features": {
+     "english": 171,
+     "source": 0,
+     "romanized": 0,
+     "latin": 37,
+     "missing": 0
+    },
+    "population": {
+     "english": 29324105,
+     "source": 0,
+     "romanized": 0,
+     "latin": 452341,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "GP": {
+    "features": {
+     "english": 22,
+     "source": 0,
+     "romanized": 0,
+     "latin": 8,
+     "missing": 0
+    },
+    "population": {
+     "english": 275438,
+     "source": 0,
+     "romanized": 0,
+     "latin": 83048,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "GQ": {
+    "features": {
+     "english": 65,
+     "source": 0,
+     "romanized": 0,
+     "latin": 1,
+     "missing": 0
+    },
+    "population": {
+     "english": 3659906,
+     "source": 0,
+     "romanized": 0,
+     "latin": 6335,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "GR": {
+    "features": {
+     "english": 2939,
+     "source": 43,
+     "romanized": 0,
+     "latin": 4,
+     "missing": 1
+    },
+    "population": {
+     "english": 35429978,
+     "source": 99166,
+     "romanized": 0,
+     "latin": 9792,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "GS": {
+    "features": {
+     "english": 4,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "population": {
+     "english": 32,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "GT": {
+    "features": {
+     "english": 570,
+     "source": 0,
+     "romanized": 0,
+     "latin": 227,
+     "missing": 0
+    },
+    "population": {
+     "english": 38418356,
+     "source": 0,
+     "romanized": 0,
+     "latin": 3669867,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "GU": {
+    "features": {
+     "english": 40,
+     "source": 0,
+     "romanized": 0,
+     "latin": 9,
+     "missing": 0
+    },
+    "population": {
+     "english": 372220,
+     "source": 0,
+     "romanized": 0,
+     "latin": 31551,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "GW": {
+    "features": {
+     "english": 65,
+     "source": 0,
+     "romanized": 0,
+     "latin": 29,
+     "missing": 0
+    },
+    "population": {
+     "english": 4408515,
+     "source": 0,
+     "romanized": 0,
+     "latin": 566254,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "GY": {
+    "features": {
+     "english": 76,
+     "source": 0,
+     "romanized": 0,
+     "latin": 4,
+     "missing": 0
+    },
+    "population": {
+     "english": 1794079,
+     "source": 0,
+     "romanized": 0,
+     "latin": 27330,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "HK": {
+    "features": {
+     "english": 118,
+     "source": 31,
+     "romanized": 0,
+     "latin": 219,
+     "missing": 0
+    },
+    "population": {
+     "english": 47618310,
+     "source": 853793,
+     "romanized": 0,
+     "latin": 3417249,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "HM": {
+    "features": {
+     "english": 2,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "population": {
+     "english": 0,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "HN": {
+    "features": {
+     "english": 616,
+     "source": 0,
+     "romanized": 0,
+     "latin": 74,
+     "missing": 0
+    },
+    "population": {
+     "english": 26223801,
+     "source": 0,
+     "romanized": 0,
+     "latin": 806314,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "HR": {
+    "features": {
+     "english": 1260,
+     "source": 0,
+     "romanized": 0,
+     "latin": 89,
+     "missing": 0
+    },
+    "population": {
+     "english": 11417325,
+     "source": 0,
+     "romanized": 0,
+     "latin": 101386,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "HT": {
+    "features": {
+     "english": 166,
+     "source": 0,
+     "romanized": 0,
+     "latin": 81,
+     "missing": 0
+    },
+    "population": {
+     "english": 25851979,
+     "source": 0,
+     "romanized": 0,
+     "latin": 1634495,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "HU": {
+    "features": {
+     "english": 1946,
+     "source": 0,
+     "romanized": 0,
+     "latin": 101,
+     "missing": 0
+    },
+    "population": {
+     "english": 36928733,
+     "source": 0,
+     "romanized": 0,
+     "latin": 850462,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "ID": {
+    "features": {
+     "english": 3221,
+     "source": 0,
+     "romanized": 0,
+     "latin": 2148,
+     "missing": 0
+    },
+    "population": {
+     "english": 563543813,
+     "source": 0,
+     "romanized": 0,
+     "latin": 21326064,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "IE": {
+    "features": {
+     "english": 1548,
+     "source": 0,
+     "romanized": 0,
+     "latin": 11,
+     "missing": 0
+    },
+    "population": {
+     "english": 9679550,
+     "source": 0,
+     "romanized": 0,
+     "latin": 331007,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "IL": {
+    "features": {
+     "english": 1244,
+     "source": 67,
+     "romanized": 0,
+     "latin": 46,
+     "missing": 0
+    },
+    "population": {
+     "english": 32277251,
+     "source": 520300,
+     "romanized": 0,
+     "latin": 216307,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "IM": {
+    "features": {
+     "english": 66,
+     "source": 0,
+     "romanized": 0,
+     "latin": 2,
+     "missing": 0
+    },
+    "population": {
+     "english": 165251,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "IN": {
+    "features": {
+     "english": 24426,
+     "source": 25,
+     "romanized": 0,
+     "latin": 3414,
+     "missing": 1
+    },
+    "population": {
+     "english": 2086683785,
+     "source": 391563,
+     "romanized": 0,
+     "latin": 58873422,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "IO": {
+    "features": {
+     "english": 3,
+     "source": 0,
+     "romanized": 0,
+     "latin": 1,
+     "missing": 0
+    },
+    "population": {
+     "english": 3000,
+     "source": 0,
+     "romanized": 0,
+     "latin": 3000,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "IQ": {
+    "features": {
+     "english": 606,
+     "source": 52,
+     "romanized": 0,
+     "latin": 37,
+     "missing": 0
+    },
+    "population": {
+     "english": 118521788,
+     "source": 4066373,
+     "romanized": 0,
+     "latin": 1678435,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "IR": {
+    "features": {
+     "english": 3405,
+     "source": 547,
+     "romanized": 0,
+     "latin": 432,
+     "missing": 0
+    },
+    "population": {
+     "english": 244903991,
+     "source": 4930874,
+     "romanized": 0,
+     "latin": 3606599,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "IS": {
+    "features": {
+     "english": 262,
+     "source": 0,
+     "romanized": 0,
+     "latin": 2,
+     "missing": 0
+    },
+    "population": {
+     "english": 1485755,
+     "source": 0,
+     "romanized": 0,
+     "latin": 6514,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "IT": {
+    "features": {
+     "english": 18510,
+     "source": 0,
+     "romanized": 0,
+     "latin": 578,
+     "missing": 0
+    },
+    "population": {
+     "english": 145452831,
+     "source": 0,
+     "romanized": 0,
+     "latin": 4254603,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "JE": {
+    "features": {
+     "english": 35,
+     "source": 0,
+     "romanized": 0,
+     "latin": 4,
+     "missing": 0
+    },
+    "population": {
+     "english": 194444,
+     "source": 0,
+     "romanized": 0,
+     "latin": 12864,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "JM": {
+    "features": {
+     "english": 168,
+     "source": 0,
+     "romanized": 0,
+     "latin": 25,
+     "missing": 0
+    },
+    "population": {
+     "english": 7731017,
+     "source": 0,
+     "romanized": 0,
+     "latin": 148574,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "JO": {
+    "features": {
+     "english": 303,
+     "source": 77,
+     "romanized": 0,
+     "latin": 25,
+     "missing": 0
+    },
+    "population": {
+     "english": 27853657,
+     "source": 898196,
+     "romanized": 0,
+     "latin": 548917,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "JP": {
+    "features": {
+     "english": 14120,
+     "source": 1050,
+     "romanized": 0,
+     "latin": 307,
+     "missing": 0
+    },
+    "population": {
+     "english": 466833488,
+     "source": 24007961,
+     "romanized": 0,
+     "latin": 4197122,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "KE": {
+    "features": {
+     "english": 549,
+     "source": 0,
+     "romanized": 0,
+     "latin": 235,
+     "missing": 0
+    },
+    "population": {
+     "english": 85438871,
+     "source": 0,
+     "romanized": 0,
+     "latin": 3674825,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "KG": {
+    "features": {
+     "english": 220,
+     "source": 37,
+     "romanized": 0,
+     "latin": 3,
+     "missing": 0
+    },
+    "population": {
+     "english": 13891772,
+     "source": 153620,
+     "romanized": 0,
+     "latin": 78284,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "KH": {
+    "features": {
+     "english": 249,
+     "source": 0,
+     "romanized": 0,
+     "latin": 340,
+     "missing": 0
+    },
+    "population": {
+     "english": 28556222,
+     "source": 0,
+     "romanized": 0,
+     "latin": 1857961,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "KI": {
+    "features": {
+     "english": 44,
+     "source": 0,
+     "romanized": 0,
+     "latin": 1,
+     "missing": 0
+    },
+    "population": {
+     "english": 275812,
+     "source": 0,
+     "romanized": 0,
+     "latin": 1170,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "KM": {
+    "features": {
+     "english": 123,
+     "source": 0,
+     "romanized": 0,
+     "latin": 8,
+     "missing": 0
+    },
+    "population": {
+     "english": 2107192,
+     "source": 0,
+     "romanized": 0,
+     "latin": 21499,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "KN": {
+    "features": {
+     "english": 52,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "population": {
+     "english": 133403,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "KP": {
+    "features": {
+     "english": 340,
+     "source": 41,
+     "romanized": 0,
+     "latin": 71,
+     "missing": 0
+    },
+    "population": {
+     "english": 56572643,
+     "source": 1994596,
+     "romanized": 0,
+     "latin": 4119279,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "KR": {
+    "features": {
+     "english": 1802,
+     "source": 144,
+     "romanized": 0,
+     "latin": 61,
+     "missing": 0
+    },
+    "population": {
+     "english": 183887939,
+     "source": 1736556,
+     "romanized": 0,
+     "latin": 1307498,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "KW": {
+    "features": {
+     "english": 80,
+     "source": 4,
+     "romanized": 0,
+     "latin": 5,
+     "missing": 0
+    },
+    "population": {
+     "english": 10907406,
+     "source": 79363,
+     "romanized": 0,
+     "latin": 96141,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "KY": {
+    "features": {
+     "english": 20,
+     "source": 0,
+     "romanized": 0,
+     "latin": 61,
+     "missing": 0
+    },
+    "population": {
+     "english": 146631,
+     "source": 0,
+     "romanized": 0,
+     "latin": 408008,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "KZ": {
+    "features": {
+     "english": 998,
+     "source": 59,
+     "romanized": 0,
+     "latin": 21,
+     "missing": 0
+    },
+    "population": {
+     "english": 52513137,
+     "source": 386492,
+     "romanized": 0,
+     "latin": 85376,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "LA": {
+    "features": {
+     "english": 151,
+     "source": 3,
+     "romanized": 0,
+     "latin": 76,
+     "missing": 0
+    },
+    "population": {
+     "english": 10784748,
+     "source": 6798,
+     "romanized": 0,
+     "latin": 308065,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "LB": {
+    "features": {
+     "english": 260,
+     "source": 2,
+     "romanized": 0,
+     "latin": 7,
+     "missing": 0
+    },
+    "population": {
+     "english": 17513762,
+     "source": 71310,
+     "romanized": 0,
+     "latin": 70642,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "LC": {
+    "features": {
+     "english": 50,
+     "source": 0,
+     "romanized": 0,
+     "latin": 20,
+     "missing": 0
+    },
+    "population": {
+     "english": 477237,
+     "source": 0,
+     "romanized": 0,
+     "latin": 26597,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "LI": {
+    "features": {
+     "english": 49,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "population": {
+     "english": 123033,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "LK": {
+    "features": {
+     "english": 458,
+     "source": 5,
+     "romanized": 0,
+     "latin": 12,
+     "missing": 0
+    },
+    "population": {
+     "english": 33324324,
+     "source": 109483,
+     "romanized": 0,
+     "latin": 176033,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "LR": {
+    "features": {
+     "english": 80,
+     "source": 0,
+     "romanized": 0,
+     "latin": 5,
+     "missing": 0
+    },
+    "population": {
+     "english": 11634781,
+     "source": 0,
+     "romanized": 0,
+     "latin": 107597,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "LS": {
+    "features": {
+     "english": 61,
+     "source": 0,
+     "romanized": 0,
+     "latin": 31,
+     "missing": 0
+    },
+    "population": {
+     "english": 4291545,
+     "source": 0,
+     "romanized": 0,
+     "latin": 138020,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "LT": {
+    "features": {
+     "english": 837,
+     "source": 0,
+     "romanized": 0,
+     "latin": 4,
+     "missing": 0
+    },
+    "population": {
+     "english": 8338930,
+     "source": 0,
+     "romanized": 0,
+     "latin": 35494,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "LU": {
+    "features": {
+     "english": 316,
+     "source": 0,
+     "romanized": 0,
+     "latin": 24,
+     "missing": 0
+    },
+    "population": {
+     "english": 1536675,
+     "source": 0,
+     "romanized": 0,
+     "latin": 87618,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "LV": {
+    "features": {
+     "english": 1656,
+     "source": 0,
+     "romanized": 0,
+     "latin": 11,
+     "missing": 0
+    },
+    "population": {
+     "english": 5831454,
+     "source": 0,
+     "romanized": 0,
+     "latin": 47980,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "LY": {
+    "features": {
+     "english": 273,
+     "source": 24,
+     "romanized": 0,
+     "latin": 23,
+     "missing": 0
+    },
+    "population": {
+     "english": 22631309,
+     "source": 477587,
+     "romanized": 0,
+     "latin": 342507,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "MA": {
+    "features": {
+     "english": 684,
+     "source": 97,
+     "romanized": 0,
+     "latin": 401,
+     "missing": 0
+    },
+    "population": {
+     "english": 76542251,
+     "source": 706720,
+     "romanized": 0,
+     "latin": 7070418,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "MC": {
+    "features": {
+     "english": 25,
+     "source": 0,
+     "romanized": 0,
+     "latin": 6,
+     "missing": 0
+    },
+    "population": {
+     "english": 142675,
+     "source": 0,
+     "romanized": 0,
+     "latin": 21239,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "MD": {
+    "features": {
+     "english": 303,
+     "source": 0,
+     "romanized": 0,
+     "latin": 4,
+     "missing": 0
+    },
+    "population": {
+     "english": 7510079,
+     "source": 0,
+     "romanized": 0,
+     "latin": 32108,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "ME": {
+    "features": {
+     "english": 216,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "population": {
+     "english": 1978013,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "MF": {
+    "features": {
+     "english": 6,
+     "source": 0,
+     "romanized": 0,
+     "latin": 7,
+     "missing": 0
+    },
+    "population": {
+     "english": 53528,
+     "source": 0,
+     "romanized": 0,
+     "latin": 18267,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "MG": {
+    "features": {
+     "english": 343,
+     "source": 0,
+     "romanized": 0,
+     "latin": 11,
+     "missing": 0
+    },
+    "population": {
+     "english": 44665886,
+     "source": 0,
+     "romanized": 0,
+     "latin": 164479,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "MH": {
+    "features": {
+     "english": 58,
+     "source": 0,
+     "romanized": 0,
+     "latin": 1,
+     "missing": 0
+    },
+    "population": {
+     "english": 125307,
+     "source": 0,
+     "romanized": 0,
+     "latin": 20301,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "MK": {
+    "features": {
+     "english": 527,
+     "source": 7,
+     "romanized": 0,
+     "latin": 2,
+     "missing": 0
+    },
+    "population": {
+     "english": 7113933,
+     "source": 71799,
+     "romanized": 0,
+     "latin": 22261,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "ML": {
+    "features": {
+     "english": 197,
+     "source": 0,
+     "romanized": 0,
+     "latin": 29,
+     "missing": 0
+    },
+    "population": {
+     "english": 40678306,
+     "source": 0,
+     "romanized": 0,
+     "latin": 627514,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "MM": {
+    "features": {
+     "english": 535,
+     "source": 20,
+     "romanized": 0,
+     "latin": 416,
+     "missing": 0
+    },
+    "population": {
+     "english": 105922670,
+     "source": 1426639,
+     "romanized": 0,
+     "latin": 5247249,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "MN": {
+    "features": {
+     "english": 378,
+     "source": 0,
+     "romanized": 0,
+     "latin": 170,
+     "missing": 0
+    },
+    "population": {
+     "english": 8471714,
+     "source": 0,
+     "romanized": 0,
+     "latin": 89006,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "MO": {
+    "features": {
+     "english": 9,
+     "source": 3,
+     "romanized": 0,
+     "latin": 1,
+     "missing": 0
+    },
+    "population": {
+     "english": 1402364,
+     "source": 112351,
+     "romanized": 0,
+     "latin": 22125,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "MP": {
+    "features": {
+     "english": 14,
+     "source": 0,
+     "romanized": 0,
+     "latin": 6,
+     "missing": 0
+    },
+    "population": {
+     "english": 190306,
+     "source": 0,
+     "romanized": 0,
+     "latin": 20450,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "MQ": {
+    "features": {
+     "english": 12,
+     "source": 0,
+     "romanized": 0,
+     "latin": 10,
+     "missing": 0
+    },
+    "population": {
+     "english": 191556,
+     "source": 0,
+     "romanized": 0,
+     "latin": 143897,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "MR": {
+    "features": {
+     "english": 148,
+     "source": 3,
+     "romanized": 0,
+     "latin": 15,
+     "missing": 0
+    },
+    "population": {
+     "english": 10064272,
+     "source": 23300,
+     "romanized": 0,
+     "latin": 167189,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "MS": {
+    "features": {
+     "english": 8,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "population": {
+     "english": 6649,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "MT": {
+    "features": {
+     "english": 252,
+     "source": 0,
+     "romanized": 0,
+     "latin": 6,
+     "missing": 0
+    },
+    "population": {
+     "english": 1875961,
+     "source": 0,
+     "romanized": 0,
+     "latin": 48076,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "MU": {
+    "features": {
+     "english": 161,
+     "source": 0,
+     "romanized": 0,
+     "latin": 33,
+     "missing": 0
+    },
+    "population": {
+     "english": 4733589,
+     "source": 0,
+     "romanized": 0,
+     "latin": 249887,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "MV": {
+    "features": {
+     "english": 89,
+     "source": 0,
+     "romanized": 0,
+     "latin": 8,
+     "missing": 0
+    },
+    "population": {
+     "english": 1153717,
+     "source": 0,
+     "romanized": 0,
+     "latin": 14785,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "MW": {
+    "features": {
+     "english": 129,
+     "source": 0,
+     "romanized": 0,
+     "latin": 4,
+     "missing": 0
+    },
+    "population": {
+     "english": 24153798,
+     "source": 0,
+     "romanized": 0,
+     "latin": 19143,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "MX": {
+    "features": {
+     "english": 8510,
+     "source": 0,
+     "romanized": 0,
+     "latin": 3972,
+     "missing": 0
+    },
+    "population": {
+     "english": 400690995,
+     "source": 0,
+     "romanized": 0,
+     "latin": 14433140,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "MY": {
+    "features": {
+     "english": 1302,
+     "source": 0,
+     "romanized": 0,
+     "latin": 428,
+     "missing": 0
+    },
+    "population": {
+     "english": 114996878,
+     "source": 0,
+     "romanized": 0,
+     "latin": 12496189,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "MZ": {
+    "features": {
+     "english": 227,
+     "source": 0,
+     "romanized": 0,
+     "latin": 50,
+     "missing": 0
+    },
+    "population": {
+     "english": 56157400,
+     "source": 0,
+     "romanized": 0,
+     "latin": 1291471,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "NA": {
+    "features": {
+     "english": 198,
+     "source": 0,
+     "romanized": 0,
+     "latin": 12,
+     "missing": 0
+    },
+    "population": {
+     "english": 5600502,
+     "source": 0,
+     "romanized": 0,
+     "latin": 80527,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "NC": {
+    "features": {
+     "english": 49,
+     "source": 0,
+     "romanized": 0,
+     "latin": 28,
+     "missing": 0
+    },
+    "population": {
+     "english": 869221,
+     "source": 0,
+     "romanized": 0,
+     "latin": 101861,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "NE": {
+    "features": {
+     "english": 183,
+     "source": 0,
+     "romanized": 0,
+     "latin": 2,
+     "missing": 0
+    },
+    "population": {
+     "english": 37803320,
+     "source": 0,
+     "romanized": 0,
+     "latin": 10657,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "NF": {
+    "features": {
+     "english": 5,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "population": {
+     "english": 3049,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "NG": {
+    "features": {
+     "english": 1344,
+     "source": 0,
+     "romanized": 0,
+     "latin": 873,
+     "missing": 0
+    },
+    "population": {
+     "english": 437796954,
+     "source": 0,
+     "romanized": 0,
+     "latin": 25618080,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "NI": {
+    "features": {
+     "english": 362,
+     "source": 0,
+     "romanized": 0,
+     "latin": 1,
+     "missing": 0
+    },
+    "population": {
+     "english": 16434334,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "NL": {
+    "features": {
+     "english": 3554,
+     "source": 0,
+     "romanized": 0,
+     "latin": 293,
+     "missing": 0
+    },
+    "population": {
+     "english": 62865485,
+     "source": 0,
+     "romanized": 0,
+     "latin": 2069449,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "NO": {
+    "features": {
+     "english": 3183,
+     "source": 0,
+     "romanized": 0,
+     "latin": 33,
+     "missing": 0
+    },
+    "population": {
+     "english": 15071131,
+     "source": 0,
+     "romanized": 0,
+     "latin": 73529,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "NP": {
+    "features": {
+     "english": 338,
+     "source": 1,
+     "romanized": 0,
+     "latin": 12,
+     "missing": 0
+    },
+    "population": {
+     "english": 39715578,
+     "source": 2210,
+     "romanized": 0,
+     "latin": 175183,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "NR": {
+    "features": {
+     "english": 30,
+     "source": 0,
+     "romanized": 0,
+     "latin": 2,
+     "missing": 0
+    },
+    "population": {
+     "english": 28708,
+     "source": 0,
+     "romanized": 0,
+     "latin": 3204,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "NU": {
+    "features": {
+     "english": 7,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "population": {
+     "english": 2244,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "NZ": {
+    "features": {
+     "english": 1260,
+     "source": 0,
+     "romanized": 0,
+     "latin": 163,
+     "missing": 0
+    },
+    "population": {
+     "english": 21046347,
+     "source": 0,
+     "romanized": 0,
+     "latin": 756741,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "OM": {
+    "features": {
+     "english": 145,
+     "source": 10,
+     "romanized": 0,
+     "latin": 2,
+     "missing": 0
+    },
+    "population": {
+     "english": 13204093,
+     "source": 57781,
+     "romanized": 0,
+     "latin": 18479,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "PA": {
+    "features": {
+     "english": 387,
+     "source": 0,
+     "romanized": 0,
+     "latin": 434,
+     "missing": 0
+    },
+    "population": {
+     "english": 10073704,
+     "source": 0,
+     "romanized": 0,
+     "latin": 955239,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "PE": {
+    "features": {
+     "english": 2411,
+     "source": 0,
+     "romanized": 0,
+     "latin": 210,
+     "missing": 0
+    },
+    "population": {
+     "english": 98126351,
+     "source": 0,
+     "romanized": 0,
+     "latin": 2018063,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "PF": {
+    "features": {
+     "english": 84,
+     "source": 0,
+     "romanized": 0,
+     "latin": 5,
+     "missing": 0
+    },
+    "population": {
+     "english": 943922,
+     "source": 0,
+     "romanized": 0,
+     "latin": 47180,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "PG": {
+    "features": {
+     "english": 182,
+     "source": 0,
+     "romanized": 0,
+     "latin": 12,
+     "missing": 0
+    },
+    "population": {
+     "english": 11792978,
+     "source": 0,
+     "romanized": 0,
+     "latin": 32309,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "PH": {
+    "features": {
+     "english": 5974,
+     "source": 0,
+     "romanized": 0,
+     "latin": 1632,
+     "missing": 0
+    },
+    "population": {
+     "english": 227631163,
+     "source": 0,
+     "romanized": 0,
+     "latin": 18378893,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "PK": {
+    "features": {
+     "english": 1478,
+     "source": 9,
+     "romanized": 0,
+     "latin": 249,
+     "missing": 0
+    },
+    "population": {
+     "english": 488127541,
+     "source": 694208,
+     "romanized": 0,
+     "latin": 7471699,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "PL": {
+    "features": {
+     "english": 7863,
+     "source": 0,
+     "romanized": 0,
+     "latin": 301,
+     "missing": 0
+    },
+    "population": {
+     "english": 111985340,
+     "source": 0,
+     "romanized": 0,
+     "latin": 2329132,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "PM": {
+    "features": {
+     "english": 7,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "population": {
+     "english": 20679,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "PN": {
+    "features": {
+     "english": 4,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "population": {
+     "english": 100,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "PR": {
+    "features": {
+     "english": 1152,
+     "source": 0,
+     "romanized": 0,
+     "latin": 33,
+     "missing": 0
+    },
+    "population": {
+     "english": 11785254,
+     "source": 0,
+     "romanized": 0,
+     "latin": 98290,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "PS": {
+    "features": {
+     "english": 556,
+     "source": 37,
+     "romanized": 0,
+     "latin": 35,
+     "missing": 0
+    },
+    "population": {
+     "english": 13378999,
+     "source": 178694,
+     "romanized": 0,
+     "latin": 206033,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "PT": {
+    "features": {
+     "english": 2105,
+     "source": 0,
+     "romanized": 0,
+     "latin": 241,
+     "missing": 0
+    },
+    "population": {
+     "english": 32486772,
+     "source": 0,
+     "romanized": 0,
+     "latin": 1865173,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "PW": {
+    "features": {
+     "english": 48,
+     "source": 0,
+     "romanized": 0,
+     "latin": 3,
+     "missing": 0
+    },
+    "population": {
+     "english": 83630,
+     "source": 0,
+     "romanized": 0,
+     "latin": 5064,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "PY": {
+    "features": {
+     "english": 304,
+     "source": 0,
+     "romanized": 0,
+     "latin": 33,
+     "missing": 0
+    },
+    "population": {
+     "english": 15992918,
+     "source": 0,
+     "romanized": 0,
+     "latin": 238365,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "QA": {
+    "features": {
+     "english": 126,
+     "source": 12,
+     "romanized": 0,
+     "latin": 3,
+     "missing": 0
+    },
+    "population": {
+     "english": 7118475,
+     "source": 393822,
+     "romanized": 0,
+     "latin": 228501,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "RE": {
+    "features": {
+     "english": 17,
+     "source": 0,
+     "romanized": 0,
+     "latin": 13,
+     "missing": 0
+    },
+    "population": {
+     "english": 644518,
+     "source": 0,
+     "romanized": 0,
+     "latin": 277668,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "RO": {
+    "features": {
+     "english": 5931,
+     "source": 0,
+     "romanized": 0,
+     "latin": 65,
+     "missing": 0
+    },
+    "population": {
+     "english": 73055143,
+     "source": 0,
+     "romanized": 0,
+     "latin": 258029,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "RS": {
+    "features": {
+     "english": 1262,
+     "source": 0,
+     "romanized": 0,
+     "latin": 32,
+     "missing": 0
+    },
+    "population": {
+     "english": 15673854,
+     "source": 0,
+     "romanized": 0,
+     "latin": 181645,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "RU": {
+    "features": {
+     "english": 12760,
+     "source": 424,
+     "romanized": 0,
+     "latin": 40,
+     "missing": 0
+    },
+    "population": {
+     "english": 481031160,
+     "source": 3967847,
+     "romanized": 0,
+     "latin": 488533,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "RW": {
+    "features": {
+     "english": 110,
+     "source": 0,
+     "romanized": 0,
+     "latin": 39,
+     "missing": 0
+    },
+    "population": {
+     "english": 19766097,
+     "source": 0,
+     "romanized": 0,
+     "latin": 756342,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "SA": {
+    "features": {
+     "english": 514,
+     "source": 57,
+     "romanized": 0,
+     "latin": 23,
+     "missing": 0
+    },
+    "population": {
+     "english": 104301416,
+     "source": 1002753,
+     "romanized": 0,
+     "latin": 1012956,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "SB": {
+    "features": {
+     "english": 66,
+     "source": 0,
+     "romanized": 0,
+     "latin": 13,
+     "missing": 0
+    },
+    "population": {
+     "english": 943854,
+     "source": 0,
+     "romanized": 0,
+     "latin": 179395,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "SC": {
+    "features": {
+     "english": 67,
+     "source": 0,
+     "romanized": 0,
+     "latin": 13,
+     "missing": 0
+    },
+    "population": {
+     "english": 286612,
+     "source": 0,
+     "romanized": 0,
+     "latin": 58920,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "SD": {
+    "features": {
+     "english": 310,
+     "source": 6,
+     "romanized": 0,
+     "latin": 42,
+     "missing": 0
+    },
+    "population": {
+     "english": 82591729,
+     "source": 0,
+     "romanized": 0,
+     "latin": 1325696,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "SE": {
+    "features": {
+     "english": 4693,
+     "source": 0,
+     "romanized": 0,
+     "latin": 30,
+     "missing": 0
+    },
+    "population": {
+     "english": 34031563,
+     "source": 0,
+     "romanized": 0,
+     "latin": 235416,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "SG": {
+    "features": {
+     "english": 231,
+     "source": 32,
+     "romanized": 0,
+     "latin": 51,
+     "missing": 0
+    },
+    "population": {
+     "english": 14957492,
+     "source": 1159228,
+     "romanized": 0,
+     "latin": 1569946,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "SH": {
+    "features": {
+     "english": 14,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "population": {
+     "english": 23620,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "SI": {
+    "features": {
+     "english": 1064,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "population": {
+     "english": 5075554,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "SJ": {
+    "features": {
+     "english": 2,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "population": {
+     "english": 2382,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "SK": {
+    "features": {
+     "english": 1231,
+     "source": 0,
+     "romanized": 0,
+     "latin": 51,
+     "missing": 0
+    },
+    "population": {
+     "english": 15740660,
+     "source": 0,
+     "romanized": 0,
+     "latin": 172741,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "SL": {
+    "features": {
+     "english": 155,
+     "source": 0,
+     "romanized": 0,
+     "latin": 10,
+     "missing": 0
+    },
+    "population": {
+     "english": 15587358,
+     "source": 0,
+     "romanized": 0,
+     "latin": 220959,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "SM": {
+    "features": {
+     "english": 41,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "population": {
+     "english": 137787,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "SN": {
+    "features": {
+     "english": 286,
+     "source": 0,
+     "romanized": 0,
+     "latin": 58,
+     "missing": 0
+    },
+    "population": {
+     "english": 44795534,
+     "source": 0,
+     "romanized": 0,
+     "latin": 1322061,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "SO": {
+    "features": {
+     "english": 177,
+     "source": 0,
+     "romanized": 0,
+     "latin": 17,
+     "missing": 0
+    },
+    "population": {
+     "english": 28744143,
+     "source": 0,
+     "romanized": 0,
+     "latin": 644740,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "SR": {
+    "features": {
+     "english": 83,
+     "source": 0,
+     "romanized": 0,
+     "latin": 8,
+     "missing": 0
+    },
+    "population": {
+     "english": 1603303,
+     "source": 0,
+     "romanized": 0,
+     "latin": 142559,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "SS": {
+    "features": {
+     "english": 84,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "population": {
+     "english": 16592421,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "ST": {
+    "features": {
+     "english": 28,
+     "source": 0,
+     "romanized": 0,
+     "latin": 15,
+     "missing": 0
+    },
+    "population": {
+     "english": 559175,
+     "source": 0,
+     "romanized": 0,
+     "latin": 38959,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "SU": {
+    "features": {
+     "english": 8,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "population": {
+     "english": 0,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "SV": {
+    "features": {
+     "english": 253,
+     "source": 0,
+     "romanized": 0,
+     "latin": 2,
+     "missing": 0
+    },
+    "population": {
+     "english": 15670704,
+     "source": 0,
+     "romanized": 0,
+     "latin": 21848,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "SX": {
+    "features": {
+     "english": 14,
+     "source": 0,
+     "romanized": 0,
+     "latin": 2,
+     "missing": 0
+    },
+    "population": {
+     "english": 88091,
+     "source": 0,
+     "romanized": 0,
+     "latin": 9601,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "SY": {
+    "features": {
+     "english": 606,
+     "source": 112,
+     "romanized": 0,
+     "latin": 126,
+     "missing": 0
+    },
+    "population": {
+     "english": 50095130,
+     "source": 728100,
+     "romanized": 0,
+     "latin": 620853,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "SZ": {
+    "features": {
+     "english": 40,
+     "source": 0,
+     "romanized": 0,
+     "latin": 6,
+     "missing": 0
+    },
+    "population": {
+     "english": 1807090,
+     "source": 0,
+     "romanized": 0,
+     "latin": 16295,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "TC": {
+    "features": {
+     "english": 17,
+     "source": 0,
+     "romanized": 0,
+     "latin": 7,
+     "missing": 0
+    },
+    "population": {
+     "english": 43388,
+     "source": 0,
+     "romanized": 0,
+     "latin": 47683,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "TD": {
+    "features": {
+     "english": 164,
+     "source": 1,
+     "romanized": 0,
+     "latin": 20,
+     "missing": 0
+    },
+    "population": {
+     "english": 26711567,
+     "source": 30936,
+     "romanized": 0,
+     "latin": 341985,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "TF": {
+    "features": {
+     "english": 7,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "population": {
+     "english": 230,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "TG": {
+    "features": {
+     "english": 83,
+     "source": 0,
+     "romanized": 0,
+     "latin": 13,
+     "missing": 0
+    },
+    "population": {
+     "english": 16057357,
+     "source": 0,
+     "romanized": 0,
+     "latin": 250964,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "TH": {
+    "features": {
+     "english": 1984,
+     "source": 847,
+     "romanized": 0,
+     "latin": 115,
+     "missing": 0
+    },
+    "population": {
+     "english": 138951080,
+     "source": 3638643,
+     "romanized": 0,
+     "latin": 2381272,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "TJ": {
+    "features": {
+     "english": 218,
+     "source": 12,
+     "romanized": 0,
+     "latin": 28,
+     "missing": 0
+    },
+    "population": {
+     "english": 18415386,
+     "source": 44001,
+     "romanized": 0,
+     "latin": 200560,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "TK": {
+    "features": {
+     "english": 4,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "population": {
+     "english": 1175,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "TL": {
+    "features": {
+     "english": 88,
+     "source": 0,
+     "romanized": 0,
+     "latin": 6,
+     "missing": 0
+    },
+    "population": {
+     "english": 2498107,
+     "source": 0,
+     "romanized": 0,
+     "latin": 28435,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "TM": {
+    "features": {
+     "english": 278,
+     "source": 0,
+     "romanized": 0,
+     "latin": 42,
+     "missing": 0
+    },
+    "population": {
+     "english": 14041730,
+     "source": 0,
+     "romanized": 0,
+     "latin": 208726,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "TN": {
+    "features": {
+     "english": 590,
+     "source": 8,
+     "romanized": 0,
+     "latin": 124,
+     "missing": 0
+    },
+    "population": {
+     "english": 32661254,
+     "source": 127367,
+     "romanized": 0,
+     "latin": 2360569,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "TO": {
+    "features": {
+     "english": 45,
+     "source": 0,
+     "romanized": 0,
+     "latin": 8,
+     "missing": 0
+    },
+    "population": {
+     "english": 274449,
+     "source": 0,
+     "romanized": 0,
+     "latin": 16964,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "TR": {
+    "features": {
+     "english": 5606,
+     "source": 0,
+     "romanized": 0,
+     "latin": 359,
+     "missing": 0
+    },
+    "population": {
+     "english": 306232096,
+     "source": 0,
+     "romanized": 0,
+     "latin": 3451431,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "TT": {
+    "features": {
+     "english": 84,
+     "source": 0,
+     "romanized": 0,
+     "latin": 1,
+     "missing": 0
+    },
+    "population": {
+     "english": 3319155,
+     "source": 0,
+     "romanized": 0,
+     "latin": 15067,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "TV": {
+    "features": {
+     "english": 15,
+     "source": 0,
+     "romanized": 0,
+     "latin": 1,
+     "missing": 0
+    },
+    "population": {
+     "english": 29771,
+     "source": 0,
+     "romanized": 0,
+     "latin": 1007,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "TW": {
+    "features": {
+     "english": 1599,
+     "source": 7,
+     "romanized": 0,
+     "latin": 3,
+     "missing": 0
+    },
+    "population": {
+     "english": 68180738,
+     "source": 351382,
+     "romanized": 0,
+     "latin": 7253,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "TZ": {
+    "features": {
+     "english": 605,
+     "source": 0,
+     "romanized": 0,
+     "latin": 149,
+     "missing": 0
+    },
+    "population": {
+     "english": 115282145,
+     "source": 0,
+     "romanized": 0,
+     "latin": 3269424,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "UA": {
+    "features": {
+     "english": 5005,
+     "source": 2,
+     "romanized": 456,
+     "latin": 877,
+     "missing": 0
+    },
+    "population": {
+     "english": 134292903,
+     "source": 3502,
+     "romanized": 2457826,
+     "latin": 12716073,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "UG": {
+    "features": {
+     "english": 460,
+     "source": 0,
+     "romanized": 0,
+     "latin": 83,
+     "missing": 0
+    },
+    "population": {
+     "english": 59915031,
+     "source": 0,
+     "romanized": 0,
+     "latin": 1838279,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "UM": {
+    "features": {
+     "english": 14,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "population": {
+     "english": 300,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "US": {
+    "features": {
+     "english": 278841,
+     "source": 0,
+     "romanized": 0,
+     "latin": 589,
+     "missing": 0
+    },
+    "population": {
+     "english": 1449115920,
+     "source": 0,
+     "romanized": 0,
+     "latin": 5052164,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "UY": {
+    "features": {
+     "english": 387,
+     "source": 0,
+     "romanized": 0,
+     "latin": 4,
+     "missing": 0
+    },
+    "population": {
+     "english": 11404570,
+     "source": 0,
+     "romanized": 0,
+     "latin": 6194,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "UZ": {
+    "features": {
+     "english": 577,
+     "source": 4,
+     "romanized": 0,
+     "latin": 123,
+     "missing": 0
+    },
+    "population": {
+     "english": 68832394,
+     "source": 105818,
+     "romanized": 0,
+     "latin": 2363157,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "VA": {
+    "features": {
+     "english": 23,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "population": {
+     "english": 1654,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "VC": {
+    "features": {
+     "english": 45,
+     "source": 0,
+     "romanized": 0,
+     "latin": 5,
+     "missing": 0
+    },
+    "population": {
+     "english": 272145,
+     "source": 0,
+     "romanized": 0,
+     "latin": 7244,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "VE": {
+    "features": {
+     "english": 893,
+     "source": 0,
+     "romanized": 0,
+     "latin": 179,
+     "missing": 0
+    },
+    "population": {
+     "english": 103635059,
+     "source": 0,
+     "romanized": 0,
+     "latin": 2178995,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "VG": {
+    "features": {
+     "english": 10,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "population": {
+     "english": 50240,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "VI": {
+    "features": {
+     "english": 37,
+     "source": 0,
+     "romanized": 0,
+     "latin": 1,
+     "missing": 0
+    },
+    "population": {
+     "english": 285874,
+     "source": 0,
+     "romanized": 0,
+     "latin": 1316,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "VN": {
+    "features": {
+     "english": 1057,
+     "source": 0,
+     "romanized": 0,
+     "latin": 1099,
+     "missing": 0
+    },
+    "population": {
+     "english": 215974964,
+     "source": 0,
+     "romanized": 0,
+     "latin": 26378144,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "VU": {
+    "features": {
+     "english": 55,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "population": {
+     "english": 484350,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "WF": {
+    "features": {
+     "english": 9,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "population": {
+     "english": 15396,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "WS": {
+    "features": {
+     "english": 52,
+     "source": 0,
+     "romanized": 0,
+     "latin": 12,
+     "missing": 0
+    },
+    "population": {
+     "english": 389226,
+     "source": 0,
+     "romanized": 0,
+     "latin": 61115,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "XK": {
+    "features": {
+     "english": 248,
+     "source": 1,
+     "romanized": 0,
+     "latin": 7,
+     "missing": 0
+    },
+    "population": {
+     "english": 5406077,
+     "source": 2000,
+     "romanized": 0,
+     "latin": 16490,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "XP": {
+    "features": {
+     "english": 1,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "population": {
+     "english": 0,
+     "source": 0,
+     "romanized": 0,
+     "latin": 0,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "YE": {
+    "features": {
+     "english": 297,
+     "source": 243,
+     "romanized": 0,
+     "latin": 75,
+     "missing": 0
+    },
+    "population": {
+     "english": 53556229,
+     "source": 3019041,
+     "romanized": 0,
+     "latin": 923313,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "YT": {
+    "features": {
+     "english": 42,
+     "source": 0,
+     "romanized": 0,
+     "latin": 16,
+     "missing": 0
+    },
+    "population": {
+     "english": 286766,
+     "source": 0,
+     "romanized": 0,
+     "latin": 72245,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "ZA": {
+    "features": {
+     "english": 1524,
+     "source": 0,
+     "romanized": 0,
+     "latin": 508,
+     "missing": 0
+    },
+    "population": {
+     "english": 185798369,
+     "source": 0,
+     "romanized": 0,
+     "latin": 5153945,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "ZM": {
+    "features": {
+     "english": 242,
+     "source": 0,
+     "romanized": 0,
+     "latin": 43,
+     "missing": 0
+    },
+    "population": {
+     "english": 41827748,
+     "source": 0,
+     "romanized": 0,
+     "latin": 1102665,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   },
+   "ZW": {
+    "features": {
+     "english": 203,
+     "source": 0,
+     "romanized": 0,
+     "latin": 7,
+     "missing": 0
+    },
+    "population": {
+     "english": 27481866,
+     "source": 0,
+     "romanized": 0,
+     "latin": 34693,
+     "missing": 0
+    },
+    "english_by_name_and_place": 0
+   }
+  }
+ }
 }

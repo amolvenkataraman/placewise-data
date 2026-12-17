@@ -1,0 +1,157 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0064"
+title = "Romanisation of Thai names: RTGS, from sources only for now"
+heading = "English fallback names in Thailand"
+status = "proposed"
+proposed = "2026-12-17"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn { "0001" "0056" }
+inputs {}
+datasets {}
+
+// ----- index -----
+
+group = "Rules"
+summary {
+  title = "Thailand: romanisation"
+  defaultAnswer = "RTGS is the scheme (`rtgs`); source romanisations only for now, no computed fallback"
+  differences = "None"
+  questions = "Leave the 87 features without a source romanisation in Thai (proposed), or compute with PyThaiNLP (rule-based royin, or the thai2rom model)?"
+}
+closerLook = null
+
+// ----- where the Sandbox looks -----
+
+focus { lat = 18.79038; lon = 98.98468; zoom = 5 }
+points {
+  new { name = "Chiang Mai (เชียงใหม่)"; lat = 18.79038; lon = 98.98468 }
+}
+
+// ----- the question -----
+
+question = #"""
+  Under [0056](0056-english-fallback-names.pkl), which romanisation is the scheme for Thai names,
+  and can placewise compute it reliably enough to use for the features no source romanises?
+  """#
+
+places {
+  new Places.Country { code = "TH"; name = "Thailand" }
+}
+
+placesNote = "- `iso:TH`. Point: a worked example, no quick-link."
+
+currentBehaviour = #"""
+  2026.11.1 names tables: 773 Thai features without an English display name have a Latin-script
+  GeoNames main name, 87 have none. A request with `languages=["en"]` answers the Thai today.
+  GeoNames' main names for Thailand are RTGS forms ("Thong Pha Phum", "Wiang Chai", "Na Kluea").
+  """#
+
+options {
+  new {
+    heading = "Scheme"
+    number = "1"
+    title = "RTGS (Royal Thai General System of Transcription)"
+    colon = false
+    text = #"""
+      (proposed), id `rtgs`: the Royal Institute's system, UN-recommended since 1967 (I/14), its
+      revised version endorsed by the government in 2000 and by the UN in 2002 (VIII/13); the form
+      of GeoNames' main names for Thailand. ASCII; tones and vowel length are not
+      marked. No other system is in official use, so no alternative scheme is listed.
+      """#
+  }
+  new {
+    heading = "Computing it"
+    number = "2"
+    title = "No computed fallback for now"
+    colon = false
+    text = #"""
+      (proposed): RTGS transcribes pronunciation, which Thai spelling does not determine without
+      word boundaries (Thai is written without spaces), implicit vowels and silent letters; the
+      87 features without a source keep their Thai.
+      """#
+  }
+  new {
+    number = "3"
+    title = "PyThaiNLP, rule-based (`royin`)"
+    text = #"""
+      Apache-2.0; segments words and applies RTGS rules. Its own documentation shows it wrong on
+      both of its examples (สามารถ "samant" for "samat", ภาพยนตร์ "phapn" for "phapphayon").
+      """#
+  }
+  new {
+    number = "4"
+    title = "PyThaiNLP, model-based (`thai2rom`)"
+    text = #"""
+      a neural model (Apache-2.0, trained on a CC0 dataset; needs PyTorch or ONNX) that gets those
+      examples right. Better output, but not a published rule: its errors cannot be predicted or
+      explained, and a model upgrade would change names.
+      """#
+  }
+}
+
+sources {
+  new {
+    text = "UNGEGN WGRS report, Thai, https://arhiiv.eki.ee/wgrs/rom1_th.htm (retrieved 2026-12-17). The revision's date is given as 2000 here; the often-cited 1999 (B.E. 2542) was not verified from a Royal Institute page."
+    urls { "https://arhiiv.eki.ee/wgrs/rom1_th.htm" }
+    retrieved = "2026-12-17"
+    quotes {
+      "The United Nations recommended system was first approved in 1967 (resolution I/14), based on the modified general system of the Royal Institute of Thailand."
+      "A revised version of the system was officially endorsed by the government of Thailand in 2000."
+      "In Thai writing word division is not ordinarily indicated which may complicate the romanization."
+    }
+  }
+  new {
+    text = #"""
+      PyThaiNLP, `pythainlp/transliterate/core.py` (`romanize`), dev branch,
+      https://github.com/PyThaiNLP/pythainlp/blob/dev/pythainlp/transliterate/core.py, and LICENSE
+      (Apache License 2.0), retrieved 2026-12-17. The thai2rom model files are distributed through
+      the PyThaiNLP corpus catalogue (Apache-2.0, dataset CC0-1.0, per the research for this record).
+      """#
+    urls { "https://github.com/PyThaiNLP/pythainlp/blob/dev/pythainlp/transliterate/core.py" "https://github.com/PyThaiNLP/pythainlp/blob/dev/LICENSE" }
+    retrieved = "2026-12-17"
+    quotes {
+      "*royin* (default) - based on the Royal Thai General System of\n          Transcription issued by the Royal Institute of Thailand"
+      ">>> romanize(\"สามารถ\", engine=\"royin\")\n        'samant'"
+      ">>> romanize(\"ภาพยนตร์\", engine=\"thai2rom\")  # doctest: +SKIP\n        'phapphayon'"
+    }
+  }
+}
+
+rule = #"""
+  [0056](0056-english-fallback-names.pkl) applies, without tier 3 for now: Thai names take a source
+  romanisation (GeoNames' main name, in RTGS), else the Thai. The scheme for Thai is RTGS (`rtgs`);
+  a computed fallback is added in a new record when an implementation is shown to reproduce
+  GeoNames' RTGS forms on the features that have them.
+  """#
+
+rationale = #"""
+  RTGS is the only official and UN system, and what sources already use, so the scheme is not in
+  question. Computing it is: the rule-based engine fails on its own examples, and the model-based
+  one is not a rule. GeoNames covers about 90% of the gap (773 of 860). The 773 features that have
+  both a Thai name and an RTGS form are a ready test set: an engine that reproduces them well can
+  be adopted later with evidence.
+  """#
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = #"เชียงใหม่, languages=["en"]: "Chiang Mai" (English name); a feature with only a GeoNames RTGS form shows it; one with neither keeps its Thai"#
+  }
+}
+
+perView {}
+perViewNote = "Not applicable: romanised names are the same in every view; each view answers as `de_facto`."
+
+openQuestions {
+  "RTGS as Thailand's scheme (proposed)?"
+  "No computed fallback for the 87 features without a source (proposed), or compute with PyThaiNLP (royin or thai2rom) after testing it against the 773 GeoNames forms?"
+}

@@ -1,0 +1,201 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0065"
+title = "Romanisation of Greek, Hebrew, Indic, Myanmar, Armenian and Georgian names: source romanisations only"
+heading = "English fallback names in the other scripts"
+status = "proposed"
+proposed = "2026-12-17"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn { "0001" "0056" }
+inputs {}
+datasets {}
+
+// ----- index -----
+
+group = "Rules"
+summary {
+  title = "Other scripts' romanisation"
+  defaultAnswer = "Source romanisations only; the national or UN scheme named for a future computed fallback"
+  differences = "None"
+  questions = "Tier 2 only for now (proposed)? The future scheme per script?"
+}
+closerLook = null
+
+// ----- where the Sandbox looks -----
+
+focus { lat = 40.64072; lon = 22.93493; zoom = 3 }
+points {
+  new { name = "Thessaloníki, Greece"; lat = 40.64072; lon = 22.93493 }
+  new { name = "Haifa, Israel"; lat = 32.81303; lon = 34.99928 }
+  new { name = "Varanasi, India"; lat = 25.31668; lon = 83.01041 }
+  new { name = "Yangon, Myanmar"; lat = 16.80528; lon = 96.15611 }
+  new { name = "Yerevan, Armenia"; lat = 40.17765; lon = 44.5126 }
+  new { name = "Tbilisi, Georgia"; lat = 41.69143; lon = 44.83412 }
+}
+
+// ----- the question -----
+
+question = #"""
+  Under [0056](0056-english-fallback-names.pkl), which scheme computes an English fallback for the
+  scripts with small gaps (Greek, Hebrew, the Indic scripts, Myanmar, Armenian, Georgian), and
+  should placewise compute one now?
+  """#
+
+places {
+  new Places.Country { code = "GR"; name = "Greece" }
+  new Places.Country { code = "CY"; name = "Cyprus" }
+  new Places.Country { code = "IL"; name = "Israel" }
+  new Places.Country { code = "IN"; name = "India" }
+  new Places.Country { code = "MM"; name = "Myanmar" }
+  new Places.Country { code = "AM"; name = "Armenia" }
+  new Places.Country { code = "GE"; name = "Georgia" }
+}
+
+placesNote = #"""
+  - The countries whose features in these scripts lack an English name (Cyprus for Greek, with
+    no count of its own). Points: worked examples, no quick-link.
+  """#
+
+currentBehaviour = #"""
+  2026.11.1 names tables, features without an English display name: GR 40, IL Hebrew 29, MM 20,
+  IN Indic about 16; AM and GE none counted. A request with `languages=["en"]` answers the local
+  script for them today. GeoNames' main names exist for most: Greek in ELOT 743 form with accents
+  ("Andravída", "Áno Kómi"), Hebrew in the UN form ("Tifraẖ", "Yif‘at"), Indian names in
+  Hunterian form with macrons ("Yavatmāl", "Sūjāngarh"), Burmese in local romanised spellings
+  ("Kyaung Kone", "Pya Tha Taik").
+  """#
+
+options {
+  new {
+    number = "1"
+    title = "Tier 2 only; the future scheme named"
+    colon = false
+    text = "(proposed): source romanisations answer; no computed fallback until a gap is worth it. The scheme a computed fallback would use is named per script below."
+  }
+  new {
+    number = "2"
+    title = "Compute now where a scheme is deterministic"
+    text = #"""
+      Greek (ELOT 743) and Georgian (the national system) are letter-for-letter from the written
+      form and could be computed now (scheme ids `elot-743`, `ge-national-2002`); Armenian
+      (BGN/PCGN 1981) nearly so. Hebrew, the Indic scripts and Burmese cannot be: Hebrew is written
+      without vowels, Hunterian is a transcription needing pronunciation, and Burmese spelling is
+      far from pronunciation.
+      """#
+  }
+}
+
+optionsNote = #"""
+  The scheme named for each script (for option 2 now, or later):
+
+  - **Greek**: ELOT 743, the UN system (1987, resolution V/19), official in Greece and Cyprus. Id `elot-743`.
+  - **Hebrew**: the UN system (1977, resolution III/13, amended 2007, IX/9), used on Israeli maps and road signs; needs the vowelled text. Id `ungegn-he-2007`.
+  - **Indic**: Hunterian, India's (and Pakistan's) practice, not the UN's Hindi system (1972, II/11), which India never implemented; ISO 15919 is a transliteration standard nobody uses for names. Id `hunterian`.
+  - **Burmese**: no UN or official system; BGN/PCGN 1970, which PCGN itself does not apply, preferring Roman-script sources. Id: none proposed.
+  - **Armenian**: no UN system; BGN/PCGN 1981. Id `bgn-pcgn-hy`.
+  - **Georgian**: the national system (2002, decree of 2011), adopted by BGN/PCGN in 2009; no UN system. Id `ge-national-2002`.
+  """#
+
+sources {
+  new {
+    text = "UNGEGN WGRS report, Greek, https://arhiiv.eki.ee/wgrs/rom1_el.htm (retrieved 2026-12-17)."
+    urls { "https://arhiiv.eki.ee/wgrs/rom1_el.htm" }
+    retrieved = "2026-12-17"
+    quotes {
+      "The United Nations recommended system was approved in 1987 (resolution V/19), based on the ELOT 743 conversion system"
+      "The system is used in Greece and Cyprus, also increasingly in international cartographic products."
+    }
+  }
+  new {
+    text = "UNGEGN WGRS report, Hebrew (version 4.0, February 2013), https://arhiiv.eki.ee/wgrs/rom1_he.htm (retrieved 2026-12-17); resolution IX/9, https://arhiiv.eki.ee/wgrs/res/res_9_9.htm."
+    urls { "https://arhiiv.eki.ee/wgrs/rom1_he.htm" "https://arhiiv.eki.ee/wgrs/res/res_9_9.htm" }
+    retrieved = "2026-12-17"
+    quotes {
+      "The correct romanization of the Hebrew script presumes the presence of fully pointed text, i.e. where all vowels are marked. These marks are usually omitted in everyday writing and print"
+      "The amended system is being applied in Israel to geographical names in maps and on road signs"
+    }
+  }
+  new {
+    text = "UNGEGN WGRS report, Hindi, https://arhiiv.eki.ee/wgrs/rom1_hi.htm (retrieved 2026-12-17)."
+    urls { "https://arhiiv.eki.ee/wgrs/rom1_hi.htm" }
+    retrieved = "2026-12-17"
+    quotes {
+      "It was stated in 1987 that the appropriate resolution had not been implemented in India and the Hunterian system was still in use in large-scale mapping"
+      "The Hunterian system is the actually used national system of romanization in India."
+    }
+  }
+  new {
+    text = #"""
+      UNGEGN WGRS report, Burmese (version 4.0, September 2013), https://arhiiv.eki.ee/wgrs/rom2_my.htm,
+      and PCGN, *Myanmar (Burma) factfile* (2025),
+      https://assets.publishing.service.gov.uk/media/68aee1c63a052c9c504c8e7e/Myanmar__Burma__factfile.pdf
+      (retrieved 2026-12-17).
+      """#
+    urls { "https://arhiiv.eki.ee/wgrs/rom2_my.htm" "https://assets.publishing.service.gov.uk/media/68aee1c63a052c9c504c8e7e/Myanmar__Burma__factfile.pdf" }
+    retrieved = "2026-12-17"
+    quotes {
+      "Currently there is no official system of romanization in Myanmar."
+      "the romanization system is difficult to apply successfully without knowledge of the language."
+    }
+  }
+  new {
+    text = "UNGEGN WGRS report, Armenian (version 4.0, March 2016), https://arhiiv.eki.ee/wgrs/rom2_hy.htm (retrieved 2026-12-17)."
+    urls { "https://arhiiv.eki.ee/wgrs/rom2_hy.htm" }
+    retrieved = "2026-12-17"
+    quotes {
+      "No romanization systems for Armenian have been put forward at the United Nations conferences"
+    }
+  }
+  new {
+    text = #"""
+      UNGEGN WGRS report, Georgian (version 4.1, December 2018), https://arhiiv.eki.ee/wgrs/rom2_ka.htm,
+      and BGN/PCGN, *Romanization of Georgian* (January 2025),
+      https://assets.publishing.service.gov.uk/media/67990616636f8db3c2707143/ROMANIZATION_OF_GEORGIAN_Jan_25.pdf
+      (retrieved 2026-12-17).
+      """#
+    urls { "https://arhiiv.eki.ee/wgrs/rom2_ka.htm" "https://assets.publishing.service.gov.uk/media/67990616636f8db3c2707143/ROMANIZATION_OF_GEORGIAN_Jan_25.pdf" }
+    retrieved = "2026-12-17"
+    quotes {
+      "On February 24, 2011 the system was approved by decree of the President of Georgia"
+      "This system was adopted by BGN and PCGN in 2009, superseding the BGN/PCGN system of 1981."
+    }
+  }
+}
+
+rule = #"""
+  [0056](0056-english-fallback-names.pkl) applies, without tier 3, for Greek, Hebrew, the Indic
+  scripts, Myanmar, Armenian and Georgian: source romanisations answer, else the local script. A
+  computed fallback, when one is added, uses the scheme named here (the UN-adopted system where
+  the country uses it, else the national system in use, else BGN/PCGN), in a new record.
+  """#
+
+rationale = #"""
+  The gaps are small (about 105 features) and GeoNames' main names cover most of them in the
+  scheme each country actually uses. Hebrew, Indic and Burmese cannot be computed from the written
+  form alone (the WGRS report says Hebrew needs the vowels; PCGN says Burmese needs knowledge of
+  the language). Greek and Georgian could be, cheaply (option 2): left to the maintainer.
+  """#
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = #"Thessaloníki, languages=["en"]: "Thessaloníki" (GeoNames); a feature without one keeps its local script"#
+  }
+}
+
+perView {}
+perViewNote = "Not applicable: romanised names are the same in every view; each view answers as `de_facto`."
+
+openQuestions {
+  "Tier 2 only (proposed), or compute Greek (ELOT 743) and Georgian (national system) now (option 2)?"
+  "India: Hunterian (proposed for a future scheme) rather than ISO 15919 or the UN's Hindi system?"
+  "Burmese: accept that no computed scheme exists (no UN or official system; PCGN itself prefers Roman-script sources)?"
+}

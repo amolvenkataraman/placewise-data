@@ -1,0 +1,252 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0062"
+title = "Romanisation of Japanese names: Hepburn-based (the 2025 Cabinet notice), computed for kana-only names"
+heading = "English fallback names in Japan"
+status = "proposed"
+proposed = "2026-12-17"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn { "0001" "0056" }
+inputs {
+  new {
+    source = "japanpost-ken-all-rome"
+    download = "ken_all_rome"
+    file = "ken_all_rome/KEN_ALL_ROME.zip"
+    sha256 = "21bcdd0557e07202f4a65a9aef22daf1f9b74a98be6121b28f9675b7c82fc9a7"
+  }
+}
+datasets {}
+
+// ----- index -----
+
+group = "Rules"
+summary {
+  title = "Japan: romanisation"
+  defaultAnswer = "Source romaji (GeoNames, Japan Post) first; computed only for kana-only names, by the 2025 Cabinet notice's Hepburn-based table, long vowels unmarked; scheme `ja-romaji-2025`"
+  differences = "None"
+  questions = "Long vowels unmarked (proposed), macrons, or doubled? Kanji names left to sources (proposed) or read by a dictionary?"
+}
+closerLook = null
+
+// ----- where the Sandbox looks -----
+
+focus { lat = 43.06667; lon = 141.35; zoom = 4 }
+points {
+  new { name = "Sapporo, Hokkaido (札幌市中央区: Japan Post \"Sapporo Shi Chuuou Ku\")"; lat = 43.06667; lon = 141.35 }
+  new { name = "Niseko, Hokkaido (ニセコ町, a kana name)"; lat = 42.80894; lon = 140.68596 }
+}
+
+// ----- the question -----
+
+question = #"""
+  Under [0056](0056-english-fallback-names.pkl), which romanisation computes the English fallback
+  for a Japanese name, how are long vowels written, and can it be computed at all for names in
+  kanji?
+  """#
+
+places {
+  new Places.Country { code = "JP"; name = "Japan" }
+}
+
+placesNote = "- `iso:JP`. Points: worked examples, no quick-link."
+
+currentBehaviour = #"""
+  2026.11.1 names tables: in Japan, 778 + 251 features without an English display name have a
+  Latin-script GeoNames main name (the coordinator's two counts); 12 are kana-only. A request with
+  `languages=["en"]` answers the Japanese today. The names prototype stores Japan Post's romaji
+  as `ja-Latn` search keys ("Sapporo Shi Chuuou Ku": Japan Post's own Hepburn variant, long vowels
+  doubled, generic spelt out; research/sources/japanpost-ken-all-rome.md). GeoNames' main names
+  are Hepburn without macrons, with or without the generic ("Inawashiro", "Nara-shi"), and
+  occasionally wrong ("Edogawe").
+  """#
+
+options {
+  new {
+    heading = "Scheme"
+    number = "1"
+    title = "Hepburn-based, as the 2025 Cabinet notice"
+    colon = false
+    text = #"""
+      (proposed), id `ja-romaji-2025`: Cabinet notice 4 of 22 December 2025 replaced the 1954
+      notice (Kunrei-shiki) with a table "based on Hepburn" (shi, chi, tsu, fu, ji; ん always
+      "n": shinbun, not shimbun), now the reference for every government body. The UN has never
+      adopted a Japanese system; modified Hepburn is what international maps use, and what GSI
+      has used on its maps since 2005.
+      """#
+  }
+  new {
+    number = "2"
+    title = "Kunrei-shiki or Nihon-shiki"
+    text = #"""
+      si, ti, tu, hu, zi: the 1954 notice's first table, repealed on 22 December 2025, and
+      misleading for English readers (ti for チ). Nihon-shiki is its reversible ancestor.
+    """#
+  }
+  new {
+    heading = "Long vowels"
+    number = "3"
+    title = "Unmarked"
+    colon = false
+    text = #"""
+      (proposed): "Tokyo", "Osaka", as GSI's maps and most road-sign committees write them (except
+      い-row long vowels and えい, written "ii" and "ei").
+      """#
+  }
+  new {
+    number = "4"
+    title = "Macrons"
+    text = "\"Tōkyō\", the 2025 notice's first form; exact, but rare on maps and signs, and needs folding for search."
+  }
+  new {
+    number = "5"
+    title = "Doubled vowels"
+    text = "\"Toukyou\", allowed by the 2025 notice and what Japan Post uses (\"Chuuou\"); unfamiliar to English readers."
+  }
+  new {
+    heading = "Which names"
+    number = "6"
+    title = "Kana-only names computed; kanji names from sources only"
+    colon = false
+    text = #"""
+      (proposed): a kanji name's reading cannot be derived from its characters (place-name readings
+      are irregular), so only names written wholly in kana are computed; kanji names rely on
+      GeoNames and Japan Post (tier 2).
+      """#
+  }
+  new {
+    number = "7"
+    title = "Dictionary readings for kanji names"
+    text = #"""
+      MeCab with UniDic, through cutlet (MIT): MeCab and UniDic are each available under BSD, GPL
+      or LGPL at the user's choice; pykakasi is GPL-3.0-or-later (it relicenses part of UniDic), so
+      not usable in a permissively licensed pack build. Readings of rare place names would often be
+      wrong with no sign of it; cutlet itself does not support macrons.
+      """#
+  }
+}
+
+sources {
+  new {
+    text = #"""
+      Agency for Cultural Affairs, *ローマ字のつづり方* (Cabinet notice 4 and Cabinet instruction 1
+      of 22 December 2025), https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/roma/index2.html,
+      and the page of the former notice,
+      https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/roma/index.html
+      (retrieved 2026-12-17). It follows the Council for Cultural Affairs' report 改定ローマ字のつづり方
+      (答申) of 20 August 2025.
+      """#
+    urls { "https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/roma/index2.html" "https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/roma/index.html" }
+    retrieved = "2026-12-17"
+    quotes {
+      "一般の社会生活において現代の国語を書き表すためのローマ字のつづり方のよりどころを、次のように定める。 なお、昭和二十九年内閣告示第一号は、廃止する。"
+      "今後、各行政機関においては、これを現代の国語を書き表すためのローマ字のつづり方のよりどころとするものとする。"
+      "このページの旧「ローマ字のつづり方」は、令和7年12月22日に廃止され、新たな内閣告示が実施されました。"
+    }
+  }
+  new {
+    text = #"""
+      *ローマ字のつづり方* (the notice's text),
+      https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/pdf/94303201_01.pdf,
+      and the Agency's Q&A, question 49,
+      https://www.bunka.go.jp/seisaku/kokugo_nihongo/kokugo_shisaku/pdf/94336801_01.pdf (retrieved
+      2026-12-17, by the research for this record): long vowels by macron (or circumflex) or doubled
+      vowels; no immediate change required of spellings in use; not a unification on Hepburn.
+      """#
+    urls { "https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/pdf/94303201_01.pdf" "https://www.bunka.go.jp/seisaku/kokugo_nihongo/kokugo_shisaku/pdf/94336801_01.pdf" }
+    retrieved = "2026-12-17"
+    quotes {
+      "長音で発音される語は、例の(1)に示すように、母音字の上に符号（「¯」）を付けて表す（必要な場合には「^」を用いても差し支えない。）ほか、(2)に示すように、母音字を並べてもよい。"
+      "各分野で用いることのある表記について直ちに変更を求めるものではない。"
+      "ヘボン式に統一するということではありません。"
+    }
+  }
+  new {
+    text = "UNGEGN WGRS report, Japanese (version 4.0, September 2013, before the 2025 notice), https://arhiiv.eki.ee/wgrs/rom2_ja.htm (retrieved 2026-12-17)."
+    urls { "https://arhiiv.eki.ee/wgrs/rom2_ja.htm" }
+    retrieved = "2026-12-17"
+    quotes {
+      "No romanization system for Japanese has been approved at the United Nations conferences on the standardization of geographical names."
+      "In international cartographic products the Modified Hepburn System remains the most used system."
+    }
+  }
+  new {
+    text = #"""
+      Road signs: MLIT Hokuriku Regional Bureau, Toyama road-sign committee, March 2021,
+      https://www.hrr.mlit.go.jp/toyama/upload/file/toyotaaraya/siryo3.pdf (retrieved 2026-12-17).
+      Rules for signs are set by regional committees and differ (Tokyo's allow macrons); no single
+      national MLIT rule on macrons was found. MLIT notice 327 of 2014 covers English generic
+      terms on signs, not the romanisation. Maps: GSI, 国土地理院時報 108 (2005),
+      https://www.gsi.go.jp/REPORT/JIHO/vol108-8.html, reports GSI's change from Kunrei-shiki to
+      Hepburn with long-vowel marks omitted as a rule (read through a summarising fetch only, so
+      not quoted).
+      """#
+    urls { "https://www.hrr.mlit.go.jp/toyama/upload/file/toyotaaraya/siryo3.pdf" "https://www.gsi.go.jp/REPORT/JIHO/vol108-8.html" }
+    retrieved = "2026-12-17"
+    quotes {
+      "ローマ字表記の方法はヘボン式によるものとし"
+      "長音を表す記号は、省略することを原則とする。"
+    }
+  }
+  new {
+    text = #"""
+      Libraries: cutlet, https://github.com/polm/cutlet (MIT; README: macrons "not supported");
+      MeCab, COPYING (BSD, GPL or LGPL); UniDic via unidic-py (GPL, LGPL or BSD); pykakasi,
+      https://github.com/miurahr/pykakasi (GPL-3.0-or-later). Retrieved 2026-12-17 by the research
+      for this record; not evaluated on place names.
+      """#
+    urls { "https://github.com/polm/cutlet" "https://github.com/taku910/mecab" "https://github.com/polm/unidic-py" "https://github.com/miurahr/pykakasi" }
+    retrieved = "2026-12-17"
+    quotes { "The modern Japanese UniDic is available under the GPL, LGPL, or BSD license" }
+  }
+  new {
+    text = #"""
+      Japan Post, *KEN_ALL_ROME*, archived (`japanpost-ken-all-rome`, SHA-256 in the inputs):
+      Hepburn romaji in capitals with long vowels doubled ("CHUUOU"); research/sources/japanpost-ken-all-rome.md.
+      """#
+    urls { "https://www.post.japanpost.jp/service/search/zipcode/download/roman-zip.html" }
+    retrieved = "2026-12-15"
+    quotes { "CHUUOU" }
+    sha256 = "21bcdd0557e07202f4a65a9aef22daf1f9b74a98be6121b28f9675b7c82fc9a7"
+  }
+}
+
+rule = #"""
+  [0056](0056-english-fallback-names.pkl) applies. Tier 2 is GeoNames' main name, then Japan
+  Post's romaji (title-cased, long vowels as published). Tier 3, scheme `ja-romaji-2025`, applies
+  to names written wholly in kana: the table of the Cabinet notice of 22 December 2025 (Hepburn-
+  based: shi, chi, tsu, fu, ji; ん "n"), long vowels unmarked except い-row long vowels and えい
+  ("ii", "ei"), particles and generics as spelt. Names containing kanji are not computed.
+  """#
+
+rationale = #"""
+  Japan's own standard moved to a Hepburn-based table in December 2025, ending the split between
+  the official Kunrei-shiki and the Hepburn everyone used; for an English reader Hepburn is the
+  readable one. Unmarked long vowels are how GSI's maps, most road signs and GeoNames write place
+  names, so computed and source forms agree. The rest of the gap (over 1,000 features) is kanji,
+  and kanji readings of place names cannot be computed reliably; GeoNames covers them.
+  """#
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = #"札幌市中央区, languages=["en"]: GeoNames' name, else "Sapporo Shi Chuuou Ku" (Japan Post); a kana-only name computed by `ja-romaji-2025`"#
+  }
+}
+
+perView {}
+perViewNote = "Not applicable: romanised names are the same in every view; each view answers as `de_facto`."
+
+openQuestions {
+  "Scheme: the 2025 Cabinet notice's Hepburn-based table (proposed)?"
+  "Long vowels: unmarked (proposed), macrons, or doubled? And should Japan Post's doubled vowels (\"Chuuou\") be normalised to the same style, or kept as published?"
+  "Kanji names: sources only (proposed), or dictionary readings (MeCab + UniDic under its BSD option, via cutlet)?"
+  "Names in kana with a kanji generic (ニセコ町, つくば市): compute the specific and read the generic from a table (町 is \"machi\" or \"cho\" by municipality), or leave them to sources (proposed)?"
+}

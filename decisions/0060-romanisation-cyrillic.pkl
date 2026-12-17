@@ -1,0 +1,333 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0060"
+title = "Romanisation of Cyrillic names, by country (Russia, Ukraine, Bulgaria, Belarus, Central Asia, Mongolia, Serbia, North Macedonia)"
+heading = "English fallback names in Cyrillic"
+status = "proposed"
+proposed = "2026-12-17"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn { "0001" "0056" }
+inputs {}
+datasets {}
+
+// ----- index -----
+
+group = "Rules"
+summary {
+  title = "Cyrillic romanisation"
+  defaultAnswer = "Per language: RU BGN/PCGN; UA national 2010; BG Streamlined System; BY national 2007; KK, KY, TG, MN BGN/PCGN; SR, MK the official Latin forms"
+  differences = "None"
+  questions = "RU: BGN/PCGN (proposed) or the UN's GOST system? UA, BY: computed national form above GeoNames' (proposed)? Kazakh Latin alphabet not yet usable"
+}
+closerLook = null
+
+// ----- where the Sandbox looks -----
+
+focus { lat = 49.98177; lon = 36.25475; zoom = 3 }
+points {
+  new { name = "Moscow, Russia"; lat = 55.75204; lon = 37.61781 }
+  new { name = "Kharkiv, Ukraine"; lat = 49.98177; lon = 36.25475 }
+  new { name = "Znamianka, Ukraine (Знам'янка)"; lat = 48.72066; lon = 32.65822 }
+  new { name = "Sofia, Bulgaria"; lat = 42.69751; lon = 23.32415 }
+  new { name = "Minsk, Belarus"; lat = 53.90019; lon = 27.56653 }
+  new { name = "Almaty, Kazakhstan"; lat = 43.25249; lon = 76.9115 }
+  new { name = "Bishkek, Kyrgyzstan"; lat = 42.87; lon = 74.59 }
+  new { name = "Dushanbe, Tajikistan"; lat = 38.53575; lon = 68.77905 }
+  new { name = "Ulaanbaatar, Mongolia"; lat = 47.90771; lon = 106.88324 }
+  new { name = "Belgrade, Serbia"; lat = 44.80401; lon = 20.46513 }
+  new { name = "Skopje, North Macedonia"; lat = 41.99646; lon = 21.43141 }
+}
+
+// ----- the question -----
+
+question = #"""
+  Under [0056](0056-english-fallback-names.pkl), which scheme computes the English fallback for a
+  name in Cyrillic, for each language written in it? The scheme follows the language of the
+  local name (a Russian name in Kazakhstan is romanised as Russian).
+  """#
+
+places {
+  new Places.Country { code = "RU"; name = "Russia" }
+  new Places.Country { code = "UA"; name = "Ukraine" }
+  new Places.Country { code = "BG"; name = "Bulgaria" }
+  new Places.Country { code = "BY"; name = "Belarus" }
+  new Places.Country { code = "KZ"; name = "Kazakhstan" }
+  new Places.Country { code = "KG"; name = "Kyrgyzstan" }
+  new Places.Country { code = "TJ"; name = "Tajikistan" }
+  new Places.Country { code = "MN"; name = "Mongolia" }
+  new Places.Country { code = "RS"; name = "Serbia" }
+  new Places.Country { code = "MK"; name = "North Macedonia" }
+}
+
+placesNote = "- The countries whose local names are written in Cyrillic. Points: each capital, as a worked example; no quick-link."
+
+currentBehaviour = #"""
+  2026.11.1 names tables, Cyrillic features without an English display name, with / without a
+  Latin-script GeoNames main name: UA 455 / -; RU 203 / 226; KZ 59, KG 35, BG 14 (with); TJ 24
+  (without). A request with `languages=["en"]` answers the Cyrillic name today. GeoNames' main
+  names follow no one system: Russia's are BGN/PCGN-like ("Urozhaynoye", "Neftekamsk"); Ukraine's
+  mix the national system ("Velyka Danylivka", "Odradokamianka" as an alternate) with the
+  superseded BGN/PCGN 1965 forms ("Znamyanka" for Знам'янка, "Slovyanka") and, in Crimea, forms
+  romanised from the Russian name ("Pyatikhatka" for П’ятихатка); Kazakhstan's mix Russian-based
+  and Kazakh-based forms ("Tokarevka", "Shalqar").
+  """#
+
+options {
+  new {
+    heading = "Russian"
+    number = "1"
+    title = "BGN/PCGN 1947"
+    colon = false
+    text = #"""
+      (proposed), id `bgn-pcgn-ru`: zh, kh, ts, ch, sh, shch, y, ye, yu, ya; ASCII apart from ë
+      and the optional middle dot (dropped). What English-language maps, GNS and most of GeoNames
+      use; readable without diacritics.
+      """#
+  }
+  new {
+    number = "2"
+    title = "The UN system (GOST 1983, resolution V/18 of 1987)"
+    text = "the UN-recommended system, used in Russian cartography: ž, č, š, šč, ju, ja. Official, but its háčeks mislead English readers (č read as c)."
+  }
+  new {
+    number = "3"
+    title = "GOST 7.79-2000 / ISO 9"
+    text = "a reversible one-letter-per-letter transliteration for documents (ISO 9:1995); diacritics throughout (ŝ for щ). Not a place-name system."
+  }
+  new {
+    number = "4"
+    title = "ICAO Doc 9303 (passports)"
+    text = "the scheme of Russian passports since FMS order 320 of 2012: ASCII (zh, kh, ts, ch, sh, shch, iu, ia). Designed for personal names on machine-readable documents, not for places."
+  }
+  new {
+    heading = "Ukrainian"
+    number = "5"
+    title = "The national system (Cabinet of Ministers resolution 55 of 27 January 2010)"
+    colon = false
+    text = #"""
+      (proposed), id `ua-national-2010`: UN-adopted in 2012 (X/9) and BGN/PCGN's since 2019;
+      required for geographical names in Ukraine; letter by letter, the soft sign and apostrophe
+      not rendered. Proposed to rank **above** GeoNames' main name for Ukrainian names, since that
+      is often the superseded BGN/PCGN 1965 form or one romanised from Russian.
+      """#
+  }
+  new {
+    heading = "Bulgarian"
+    number = "6"
+    title = "The Streamlined System (Transliteration Act 2009)"
+    colon = false
+    text = "(proposed), id `bg-streamlined`: UN-adopted in 2012 (X/7), BGN/PCGN's since 2013, the law in Bulgaria."
+  }
+  new {
+    heading = "Belarusian"
+    number = "7"
+    title = "The national system of 11 June 2007"
+    colon = false
+    text = #"""
+      (proposed), id `by-national-2007`: UN-adopted in 2012 (X/6). BGN/PCGN still use their 1979
+      system, which differs; the national system is what the country uses. Ranked above
+      GeoNames' main name as for Ukraine.
+      """#
+  }
+  new {
+    heading = "Kazakh, Kyrgyz, Tajik, Mongolian"
+    number = "8"
+    title = "BGN/PCGN for the language"
+    colon = false
+    text = #"""
+      (proposed): ids `bgn-pcgn-kk` (1979), `bgn-pcgn-ky` (1979; Kyrgyzstan's national system of
+      2008 is based on it), `bgn-pcgn-tg` (1994), `bgn-pcgn-mn` (1964). None of the four has a
+      UN system. A name whose language is Russian takes `bgn-pcgn-ru`.
+      """#
+  }
+  new {
+    number = "9"
+    title = "Kazakhstan's Latin alphabet"
+    text = #"""
+      decreed in 2017, replaced in 2018, revised in 2021 with a phased transition then announced
+      for 2023-2031; as of September 2026 its final form and orthography are still not approved.
+      Not usable as a scheme until they are.
+      """#
+  }
+  new {
+    heading = "Serbian and Macedonian"
+    number = "10"
+    title = "The official Latin forms"
+    colon = false
+    text = #"""
+      (proposed): Serbian Cyrillic maps one-to-one onto Serbian Latin (Gaj's alphabet, the UN
+      system of 1977, III/11), id `sr-latin`; Macedonian by the UN system of 1977 (III/11), id
+      `mk-ungegn-1977`. Both keep their diacritics (č, ć, š, ž, đ; ǵ, ḱ).
+      """#
+  }
+}
+
+sources {
+  new {
+    text = "UNGEGN WGRS report, Russian (version 4.0, March 2016), https://arhiiv.eki.ee/wgrs/rom1_ru.htm (retrieved 2026-12-17)."
+    urls { "https://arhiiv.eki.ee/wgrs/rom1_ru.htm" }
+    retrieved = "2026-12-17"
+    quotes {
+      "The United Nations recommended system was approved in 1987 (V/18), based on the official system of the Main Administration of Geodesy and Cartography of the former Soviet Union, also known as the GOST 1983 system (GOST 16876-71)."
+      "The system is used in the Russian Federation and increasingly in international cartographic products."
+    }
+  }
+  new {
+    text = "BGN/PCGN, *Romanization of Russian* (2022), https://assets.publishing.service.gov.uk/media/636cd2828fa8f5357a0c652c/ROMANIZATION_OF_RUSSIAN_2022_final.pdf (retrieved 2026-12-17)."
+    urls { "https://assets.publishing.service.gov.uk/media/636cd2828fa8f5357a0c652c/ROMANIZATION_OF_RUSSIAN_2022_final.pdf" "https://www.gov.uk/government/publications/romanisation-systems" }
+    retrieved = "2026-12-17"
+    quotes { "The BGN/PCGN system for Russian was adopted by the BGN in 1944 and by the PCGN in 1947" }
+  }
+  new {
+    text = #"""
+      FMS of Russia, order 320 of 15 October 2012 (passports), as published at
+      https://legalacts.ru/doc/prikaz-fms-rossii-ot-15102012-n-320/ (retrieved 2026-12-17). Whether
+      this edition is still in force, and which order replaced it, was not verified.
+      """#
+    urls { "https://legalacts.ru/doc/prikaz-fms-rossii-ot-15102012-n-320/" }
+    retrieved = "2026-12-17"
+    quotes { "в соответствии с рекомендованным ИКАО международным стандартом (Doc 9303, часть 1)" }
+  }
+  new {
+    text = #"""
+      Cabinet of Ministers of Ukraine, resolution 55 of 27 January 2010, *Про впорядкування
+      транслітерації українського алфавіту латиницею*, https://zakon.rada.gov.ua/laws/show/55-2010-%D0%BF/print
+      (retrieved 2026-12-17; in force, edition of 12 January 2016).
+      """#
+    urls { "https://zakon.rada.gov.ua/laws/show/55-2010-%D0%BF/print" }
+    retrieved = "2026-12-17"
+    quotes {
+      "Транслітерація прізвищ та імен осіб і географічних назв здійснюється шляхом відтворення кожної літери латиницею."
+      "М'який знак і апостроф латиницею не відтворюються."
+    }
+  }
+  new {
+    text = "UNGEGN WGRS report, Ukrainian (version 4.0, February 2013), https://arhiiv.eki.ee/wgrs/rom1_uk.htm; BGN/PCGN, *Romanization of Ukrainian* (2019 agreement), https://assets.publishing.service.gov.uk/media/621ca9858fa8f549069a65cf/ROMANIZATION_UKRAINIAN_Feb22_75_.pdf (retrieved 2026-12-17)."
+    urls { "https://arhiiv.eki.ee/wgrs/rom1_uk.htm" "https://assets.publishing.service.gov.uk/media/621ca9858fa8f549069a65cf/ROMANIZATION_UKRAINIAN_Feb22_75_.pdf" }
+    retrieved = "2026-12-17"
+    quotes {
+      "The United Nations recommended system was approved in 2012 (X/9), based on the rules for the romanization of Ukrainian adopted on January 27, 2010 by the Ukrainian Government"
+      "It is an adoption of the Ukrainian national system in use since 2010, and supersedes the BGN/PCGN 1965 System for Ukrainian."
+    }
+  }
+  new {
+    text = "UNGEGN WGRS report, Bulgarian (version 4.0, February 2013), https://arhiiv.eki.ee/wgrs/rom1_bg.htm; Bulgaria, *Transliteration Act* (English text, Ministry of Regional Development and Public Works), https://www.mrrb.bg/static/media/ups/articles/attachments/TRANSLITERATION%20ACT48938c89238d30492f9d6456d4b8ee7e.pdf (retrieved 2026-12-17)."
+    urls { "https://arhiiv.eki.ee/wgrs/rom1_bg.htm" "https://www.mrrb.bg/static/media/ups/articles/attachments/TRANSLITERATION%20ACT48938c89238d30492f9d6456d4b8ee7e.pdf" }
+    retrieved = "2026-12-17"
+    quotes {
+      "The current United Nations recommended romanization system was approved in 2012 (resolution X/7), based on the system finalized and officially adopted in Bulgaria in 2009 by the Transliteration Act"
+      "The rules for transliteration ensure unambiguous transmission of Bulgarian geographical names"
+    }
+  }
+  new {
+    text = "UNGEGN WGRS report, Belarusian, https://arhiiv.eki.ee/wgrs/rom1_be.htm; BGN/PCGN, *Romanization of Belarusian* (1979 system), https://assets.publishing.service.gov.uk/media/621cab058fa8f54915f43825/ROMANIZATION_BELARUSIAN_Feb22_62_.pdf (retrieved 2026-12-17)."
+    urls { "https://arhiiv.eki.ee/wgrs/rom1_be.htm" "https://assets.publishing.service.gov.uk/media/621cab058fa8f54915f43825/ROMANIZATION_BELARUSIAN_Feb22_62_.pdf" }
+    retrieved = "2026-12-17"
+    quotes {
+      "The United Nations recommended system was approved in 2012 (X/6), based on the national system of romanization that was adopted in its present form on 11 June, 2007 by the State Committee on Property, Republic of Belarus"
+    }
+  }
+  new {
+    text = #"""
+      UNGEGN WGRS report, Kazakh (version 4.0, March 2016), https://arhiiv.eki.ee/wgrs/rom2_kk.htm,
+      and the WGRS report to UNGEGN's 2021 session,
+      https://unstats.un.org/unsd/ungegn/sessions/2nd_session_2021/documents/GEGN.2_2021_93_CRP93_15_WGRSreport.pdf
+      (retrieved 2026-12-17).
+      """#
+    urls { "https://arhiiv.eki.ee/wgrs/rom2_kk.htm" "https://unstats.un.org/unsd/ungegn/sessions/2nd_session_2021/documents/GEGN.2_2021_93_CRP93_15_WGRSreport.pdf" }
+    retrieved = "2026-12-17"
+    quotes {
+      "No romanization systems for Kazakh have been put forward at the United Nations conferences on the standardization of geographical names or at sessions of the United Nations Group of Experts on Geographical Names."
+      "The WG will continue to monitor developments and has agreed that further evidence would be required before the alphabet can be documented for the UN."
+    }
+  }
+  new {
+    text = #"""
+      Kazakhstan's Latin alphabet, status: fbrk.kz, *Timeline for transition to Latin alphabet in
+      Kazakhstan has not yet been determined* (8 September 2026), attributing it to the Minister of
+      Education, https://fbrk.kz/en-gb/news/timeline-transition-latin-alphabet-kazakhstan-has-not-yet-been-determined
+      (retrieved 2026-12-17). The decree numbers of 2017 and 2018 were not verified.
+      """#
+    urls { "https://fbrk.kz/en-gb/news/timeline-transition-latin-alphabet-kazakhstan-has-not-yet-been-determined" }
+    retrieved = "2026-12-17"
+    quotes {
+      "Kazakhstan has not yet set specific dates for the transition of the Kazakh language to the Latin script."
+      "the final version of the alphabet and the rules of orthography have still not been approved by regulatory documents."
+    }
+  }
+  new {
+    text = "UNGEGN WGRS report, Kyrgyz, https://arhiiv.eki.ee/wgrs/rom2_ky.htm; Tajik, https://arhiiv.eki.ee/wgrs/rom2_tg.htm; Mongolian (Cyrillic), https://arhiiv.eki.ee/wgrs/rom2_mn.htm (retrieved 2026-12-17)."
+    urls { "https://arhiiv.eki.ee/wgrs/rom2_ky.htm" "https://arhiiv.eki.ee/wgrs/rom2_tg.htm" "https://arhiiv.eki.ee/wgrs/rom2_mn.htm" }
+    retrieved = "2026-12-17"
+    quotes {
+      "In 2008 the Government of Kyrgyzstan approved the national system of romanization that was based on the BGN/PCGN 1979 system"
+      "No information has been received on whether there exist any national systems of romanization in Tajikistan."
+      "No romanization system for Mongolian Cyrillic has been approved at the United Nations conferences on the standardization of geographical names."
+    }
+  }
+  new {
+    text = "UNGEGN WGRS report, Serbian, https://arhiiv.eki.ee/wgrs/rom1_sr.htm, and Macedonian, https://arhiiv.eki.ee/wgrs/rom1_mk.htm (retrieved 2026-12-17)."
+    urls { "https://arhiiv.eki.ee/wgrs/rom1_sr.htm" "https://arhiiv.eki.ee/wgrs/rom1_mk.htm" }
+    retrieved = "2026-12-17"
+    quotes {
+      "The United Nations recommended system was approved in 1977 (III/11), based on the Roman equivalent of the Serbo-Croatian Cyrillic alphabet"
+      "The system is used in Serbia, Montenegro, and Bosnia and Herzegovina."
+    }
+  }
+}
+
+rule = #"""
+  [0056](0056-english-fallback-names.pkl) applies, with the scheme chosen by the language of the
+  local name, not the country: Russian `bgn-pcgn-ru`, Ukrainian `ua-national-2010`, Bulgarian
+  `bg-streamlined`, Belarusian `by-national-2007`, Kazakh `bgn-pcgn-kk`, Kyrgyz `bgn-pcgn-ky`,
+  Tajik `bgn-pcgn-tg`, Mongolian `bgn-pcgn-mn`, Serbian `sr-latin`, Macedonian `mk-ungegn-1977`.
+  Where a country's law fixes the romanisation of geographical names and the UN has adopted it
+  (Ukraine, Bulgaria, Belarus), that system is used; elsewhere BGN/PCGN, the system English-
+  language maps use. For Ukrainian and Belarusian names the computed national form ranks above
+  GeoNames' main name (an exception to 0056's tier order), since GeoNames' forms there are often
+  superseded systems' or romanised from Russian; elsewhere tier 2 comes first. Which language a
+  name in Crimea is in is [0048](0048-disputed-areas-languages.pkl)'s question, not this record's.
+  """#
+
+rationale = #"""
+  Russia: the UN system is the official one, but its háčeks (č, š, ž) are not how English readers
+  know Russian names; BGN/PCGN is ASCII, and what GeoNames, GNS and English maps already use, so
+  computed names match tier 2's. Ukraine, Bulgaria and Belarus have a law-backed, UN-adopted system
+  for geographical names, and the first two are BGN/PCGN's too: no reason to use another. For
+  Ukraine, GeoNames often holds the BGN/PCGN 1965 form that BGN/PCGN themselves replaced with the
+  national system in 2019 ("Znamyanka" where the law gives "Znamianka"), so the computed national
+  form, which is fully determined by the written name, should win there. The Central Asian languages and Mongolian have no UN or (except Kyrgyz)
+  documented national system; Kazakhstan's Latin alphabet is not final. Serbian and Macedonian
+  have their own Latin forms, which a romanisation should reproduce.
+  """#
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = #"Знам'янка, languages=["en"]: "Znamianka" (ua-national-2010), not GeoNames' "Znamyanka" (BGN/PCGN 1965)"#
+    name = "Znamianka"
+  }
+}
+
+perView {}
+perViewNote = "Not applicable: romanised names are the same in every view; each view answers as `de_facto`. The scheme follows the name's language; where a view changes a disputed area's local language ([0048](0048-disputed-areas-languages.pkl), Crimea), the romanisation follows the name that view shows."
+
+openQuestions {
+  "Russian: BGN/PCGN 1947 (proposed) or the UN's GOST 1983 system (official, with háčeks)?"
+  #"""
+    Ukrainian and Belarusian: rank the computed national form above GeoNames' main name (proposed,
+    an exception to 0056's tier order), or keep 0056's order and accept Russian-based forms where
+    GeoNames has them?
+    """#
+  "Belarusian: the national / UN system (proposed) rather than BGN/PCGN 1979?"
+  "Kazakhstan: BGN/PCGN Kazakh (Cyrillic) until a Latin alphabet is approved (proposed)? And confirm the scheme follows the name's language (Russian names in Kazakhstan by `bgn-pcgn-ru`)."
+  "Russian BGN/PCGN keeps ë and its optional middle dot: fold ë to e and drop the dot in the stored form (proposed: keep ë, drop the dot)?"
+}

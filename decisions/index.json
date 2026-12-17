@@ -11259,6 +11259,1613 @@
         }
       ],
       "markdown": "# 0055: The city of a Hong Kong or Macao point under the CN view\n\n## Question\n\nUnder CN, Hong Kong and Macao are China's admin-1 units ([0005](0005-hong-kong.pkl),\n[0006](0006-macao.pkl)). Which city labels a point inside them: the same place the default view\ngives, or may a mainland city across the boundary (Shenzhen, Zhuhai) win, as a city of another\nprovince may elsewhere in China?\n\n## Places affected\n\n- `iso:HK` and `iso:MO` (de facto), `iso:CN-HK` and `iso:CN-MO` under CN. The points are Hong\n  Kong's New Territories near the Shenzhen boundary (Sheung Shui, Lo Wu), Kowloon (Mong Kok) and\n  Taipa (Macao). No quick-link of their own; 0005's is Shenzhen-Hong Kong.\n\n## Current behaviour\n\nplacewise master `5b98f34`, world 2026.12 with the chn, hkg and twn packs, `languages=[\"en\"]`:\n\n| Point | Default and TW | CN |\n|---|---|---|\n| Sheung Shui | Fanling, North District, Hong Kong | Shenzhen, Hong Kong, China |\n| Lo Wu | Fanling, North District, Hong Kong | Shenzhen, Hong Kong, China |\n| Mong Kok | Mong Kok, Yau Tsim Mong, Hong Kong | Hong Kong, China |\n| Taipa | Taipa, Macau, Macao | Taipa, Macao, China |\n\nThe city is the best GeoNames city by population over distance, \"never a city of another\ncountry\", where a point's country includes the view's: under CN, China's cities qualify inside\nHong Kong. A city in another admin-1 scores half, which Shenzhen, a few kilometres away and far\nlarger than Fanling, survives. Hong Kong's own localities (the `hkg` pack's, Mong Kok) answer only where the\ncountry is Hong Kong, so under CN the GeoNames city \"Hong Kong\" labels Kowloon. Macao has no\nmainland city near enough to win.\n\n## Options considered\n\n1. **Keep the rule**: the view's country's cities qualify, halved across an admin-1 boundary. Consistent with\n   every other province of China under CN, but it names a Hong Kong point after a city across a\n   controlled boundary that the default view's answer never crosses.\n2. **The SAR boundary holds for the city** (proposed): under a view that merges a territory into another country, the city and\n   locality come from the territory's own answer (the default view's: Fanling, Mong Kok, Taipa);\n   the view changes the country and admin-1 only, as 0005 and 0006 describe. Sheung Shui under\n   CN: \"Fanling, Hong Kong, China\".\n\n## Sources\n\n- placewise `crates/placewise-engine/src/cities.rs` at master `5b98f34`, the city rule's\n  documentation.\n- placewise-data [0005](0005-hong-kong.pkl) and [0006](0006-macao.pkl): under CN the admin-1 is Hong Kong (Macao) itself, its districts (parishes) the admin-2.\n\n## Rule chosen\n\nA view moves a place's country and admin-1; it does not move the place. Where a view merges a\nterritory into another country, the city and locality of a point inside it are what the\nterritory's own answer gives.\n\n## Rationale\n\nHong Kong and Macao keep their own boundaries, postal systems and place names under every view;\n0005 and 0006 already keep their districts as the admin-2 under CN. A label that names Shenzhen\nfor a point in Sheung Shui is wrong on the ground in any view, and the default view never gives\nit. Option 2 keeps the CN answer the default answer with China above Hong Kong.\n\n## Per-view answers\n\n| View | Country | Admin-1 | Name shown | `disputed` |\n|---|---|---|---|---|\n| `de_facto` | Hong Kong | North District | Fanling | not set |\n| `CN` | China | Hong Kong (`iso:CN-HK`) | Fanling (today: Shenzhen) | not set |\n\nSheung Shui (22.5010, 114.1280); the other views answer as `de_facto`.\n\n## Open questions\n\n- Does the SAR boundary hold for the city under CN (option 2, proposed), or does the view's country's rule apply (option 1)?\n- The same for Taiwan's cities under the views giving China (Kinmen keeps Jincheng today: no mainland city is near enough)?\n"
+    },
+    {
+      "id": "0056",
+      "title": "English fallback names: source and computed romanisations (the rule every romanisation entry applies)",
+      "heading": "English fallback names",
+      "status": "proposed",
+      "recorded_status": "proposed",
+      "file": "decisions/0056-english-fallback-names.pkl",
+      "sandbox": "http://127.0.0.1:8771/#decision=0056",
+      "group": "Rules",
+      "summary": {
+        "title": "English fallback names (rule)",
+        "differences": "None: names are the same in every view",
+        "questions": "Tiers as proposed, or no fallback (today)? Tag `en` or `<lang>-Latn`? Latin-script local names left without an English entry?",
+        "default": "Real English names first; else a source romanisation; else a computed one by the region's scheme; marked `transliteration`, never a display name or `name_en`"
+      },
+      "closer_look": null,
+      "focus": {
+        "lat": 26.2342,
+        "lon": 105.426,
+        "zoom": 2
+      },
+      "points": [
+        {
+          "name": "Liuzhi, Guizhou (六枝, GeoNames \"Liuzhi\")",
+          "lat": 26.2342,
+          "lon": 105.426
+        },
+        {
+          "name": "Sansha, Hainan (三沙市)",
+          "lat": 16.83912,
+          "lon": 112.34064
+        },
+        {
+          "name": "Noşratābād, Iran (نصرت آباد)",
+          "lat": 36.16271,
+          "lon": 50.10051
+        },
+        {
+          "name": "Kharkiv, Ukraine",
+          "lat": 49.98177,
+          "lon": 36.25475
+        }
+      ],
+      "views": [
+        "de_facto"
+      ],
+      "label": "Sansha, languages=[\"en\"]: \"Sansha\" (GeoNames, transliteration), not 三沙市",
+      "view_labels": {},
+      "answers": {
+        "de_facto": {
+          "label": "Sansha, languages=[\"en\"]: \"Sansha\" (GeoNames, transliteration), not 三沙市",
+          "country": null,
+          "admin1": null,
+          "name": "Sansha",
+          "disputed": null
+        }
+      },
+      "places": [
+        {
+          "id": "*",
+          "kind": "everywhere",
+          "name": "Every place the rule covers"
+        }
+      ],
+      "proposed": "2026-12-17",
+      "approval": null,
+      "expiry": {
+        "expired": false,
+        "reasons": []
+      },
+      "depends_on": [
+        "0001"
+      ],
+      "supersedes": [],
+      "superseded_by": null,
+      "dependencies": [
+        {
+          "kind": "decision",
+          "key": "decision 0001",
+          "ref": "0001",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        }
+      ],
+      "sources": [
+        {
+          "urls": [
+            "https://download.geonames.org/export/dump/readme.txt"
+          ],
+          "retrieved": "2026-12-17",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://github.com/amolvenkataraman/placewise-data/blob/main/research/names-coverage.md"
+          ],
+          "retrieved": null,
+          "sha256": null,
+          "archived": null
+        }
+      ],
+      "markdown": "# 0056: English fallback names\n\n## Question\n\nWhen a caller asks for English and a place has no English name in any source, what does\nplacewise answer: the local-script name (today), a romanisation taken from a source, or one\ncomputed at build time? How is a romanisation marked so it is never mistaken for an English or\nofficial name, and does a place whose local name is already in Latin script (French, Portuguese)\nneed any English entry?\n\n## Places affected\n\n- `*`: every feature of the names tables (692,599 in 2026.11.1). The per-region schemes are\n  separate records: China ([0057](0057-romanisation-cn-hanyu-pinyin.pkl)), Taiwan\n  ([0058](0058-romanisation-tw.pkl)), Hong Kong and Macao ([0059](0059-romanisation-hk-mo.pkl)),\n  Cyrillic ([0060](0060-romanisation-cyrillic.pkl)), Arabic script\n  ([0061](0061-romanisation-arabic-script.pkl)), Japanese ([0062](0062-romanisation-japanese.pkl)),\n  Korean ([0063](0063-romanisation-korean.pkl)), Thai ([0064](0064-romanisation-thai.pkl)) and\n  the other scripts ([0065](0065-romanisation-other-scripts.pkl)). The points are worked\n  examples, no quick-link.\n\n## Current behaviour\n\nIn the 2026.11.1 names tables (692,599 features), 90,789 features have no English display name\n(counted by the coordinator of placewise's English-gap work, 2026-12-17). 78,289 of them have a\nLatin-script local name (CA 35,444, BR 4,803, FR 4,567, MX 3,972 ...); about 12,500 have only a\nnon-Latin one. For those, a request with `languages=[\"en\"]` answers the local script: Sansha\nshows 三沙市, Liuzhi 六枝. The names prototype already stores some romanisations as search keys,\nnever displayed: GeoNames' `piny` rows as `zh-Latn-pinyin`, MOI's Hanyu Pinyin column as\n`zh-Latn-pinyin`, Japan Post's romaji as `ja-Latn` (research/sources/geonames.md,\nmoi-place-name-romanization.md, japanpost-ken-all-rome.md). GeoNames' own main `name` is not\nused as a fallback today.\n\nNon-Latin features without an English display name, by region and script, with and without a\nLatin-script GeoNames main name: CN Han 1,659 / 700; JP 778 + 251 with (kana-only 12); TH Thai\n773 / 87; UA Cyrillic 455 / -; RU Cyrillic 203 / 226; IR Persian 449 / 147; YE 243, EG 113, SY\n110, MA 90, JO 75, SA 57, IQ 46 (Arabic, nearly all with); KR Hangul 144 / 13; KP 41 / 12; KZ 59,\nKG 35, BG 14 (Cyrillic); TJ 24 without; HK Han 31 with; SG Han 28 with; GR 40, IL Hebrew 29, MM 20,\nIN Indic about 16.\n\n## Options considered\n\nThe fallback:\n1. **Tiers: real English, then source romanisation, then computed romanisation** (proposed): (1) real English names from sources (Wikidata `en` labels, CLDR, overrides ...),\n   recovered further by linking Wikidata on name, coordinates and country with distance and\n   type guards; (2) where none exists, a romanisation a source publishes: GeoNames' main `name`\n   when it is in Latin script (usually the BGN/PCGN or national romanisation: 六枝 \"Liuzhi\",\n   Салгани \"Salgany\", نصرت آباد \"Noşratābād\"), and the national romanisation datasets (Taiwan's\n   MOI place-name romanisation, Japan Post's romaji); (3) where neither exists, a romanisation\n   computed at build time by the region's scheme (the per-region records). Tiers 2 and 3 are\n   stored as tag `en`, kind `transliteration`; tier 2 with the source's own id as source, tier 3\n   with source `romanized:<scheme-id>`.\n2. **No fallback: the local script**: today's answer. Honest (nothing is made up), but an English reader gets 三沙市 or نصرت آباد,\n   which they can neither read nor type back into a search.\n3. **The fallback as a display name**: tiers 2 and 3 fill `name_en` and the label like a real English name. Simplest for callers,\n   but a computed \"Sansha Shi\" would then stand beside curated English names with nothing to\n   tell them apart, and would leak into everything that reads `name_en` as English (decision\n   [0001](0001-default-english-labels.pkl)'s labels among them).\n\nLatin-script local names:\n4. **No English entry** (proposed): \"Trois-Rivières\" or \"São José dos Campos\" is already readable and typeable by an\n   English reader; the local-language fallback answers it. The gap metric reports such\n   features separately, as \"Latin-script, no English name\", not as missing.\n5. **Copy the local name as a transliteration**: an `en` transliteration identical to the local name. Adds 78,289 rows that carry no\n   information, and would make a later real English name look like a change of the\n   transliteration.\n\n## Sources\n\n- GeoNames, *readme for the GeoNames dump*, https://download.geonames.org/export/dump/readme.txt\n  (retrieved 2026-12-17): the main `name` field is \"name of geographical point (utf8)\"; the\n  readme does not say which romanisation it is in. The romanisation is observed, not\n  documented: in the archived `cities1000` of 2026-12-15 the main names are BGN/PCGN-like for\n  Iran and the Arab countries (\"Ţūlā\", \"Sīdī Sālim\"), McCune-Reischauer for North Korea\n  (\"Hamhŭng\", \"Sinch'ŏn-ŭp\"), mostly Revised Romanization but sometimes McCune-Reischauer for\n  South Korea (\"Suncheon\", \"Chinju\"), pinyin for China and most of Taiwan (\"Banqiao\", \"Xinying\")\n  with customary forms for the large Taiwanese cities (\"Taipei\", \"Kaohsiung\", \"Hsinchu\",\n  \"Keelung\"), Russian-based forms beside Ukrainian national ones for Ukraine (\"Pyatikhatka\",\n  \"Velyka Danylivka\"), and a mixture of Portuguese and pinyin for Macao (\"Lai Chi Van\", \"Sé\",\n  \"Luhuan\").\n- research/names-coverage.md, \"Proposed ranking rule\": \"Aliases and transliterations are search\n  keys and never displayed.\"\n\n## Rule chosen\n\n- **Tiers.** A feature's English answer is, in order: a real English name from a source\n  ([0001](0001-default-english-labels.pkl)); else a source romanisation (GeoNames' main `name` in\n  Latin script, a national romanisation dataset); else a computed romanisation by the scheme the\n  region's record names. A region whose record names no computed scheme stops at tier 2.\n- **Marking.** Tiers 2 and 3 are tag `en`, kind `transliteration`; tier 2's source is the\n  source's own id (`geonames`, `moi-place-name-romanization`, `japanpost-ken-all-rome`), tier 3's\n  is `romanized:<scheme-id>` with the scheme id from the region's record (`hanyu-pinyin`,\n  `bgn-pcgn-ru` ...). A transliteration is never kind `official` or a display name, never\n  `name_en`, and never a label under [0001](0001-default-english-labels.pkl).\n- **Resolution.** For a request with languages L1 ... Ln, the first Li with a real display name\n  answers. Only when none has one, and English is among them, does an `en` transliteration\n  answer, before the local-language fallback; tier 2 before tier 3, unless a region's record\n  ranks its computed scheme first (proposed for Ukrainian and Belarusian names in\n  [0060](0060-romanisation-cyrillic.pkl), where the scheme is the national law and GeoNames'\n  forms often follow superseded systems).\n- **Latin-script local names** get no English entry; they answer through the local-language\n  fallback, and the gap metric counts them as \"Latin-script, no English name\".\n- **Schemes.** Each region's computed scheme, with its id, is approved in its own record; a new\n  scheme or a change of scheme is a new record. Tone marks and diacritics follow the scheme's\n  own place-name practice as each record states.\n\n## Rationale\n\nOptions 2 and 3 both fail English readers in a different way: option 2 shows a script they cannot\nread; option 3 presents a computed string as if it were the place's English name. The tiers keep\nthe honest ordering (a name someone published beats one placewise computes), and the marking\nlets callers, the Sandbox and the release gate tell the three apart. GeoNames' main names are\nnot documented as any one system and are mixed within a country (the source above), but they\nare a romanisation someone chose for the place, often the BGN/PCGN or national form, and cover\nmost of the non-Latin gap; a computed scheme only fills what is left (about 2,600 features by\nthe counts above, most of them in China, Russia and Iran). A Latin-script name needs no\nromanisation: copying it under `en` would add rows that say nothing.\n\n## Per-view answers\n\nNot applicable: romanised names are the same in every view; each view answers as `de_facto`.\n\n## Open questions\n\n- The tiers (option 1, proposed), no fallback (option 2, today) or the fallback as a display name (option 3)?\n- Tag: `en` with kind `transliteration` (proposed, the implementation's design), or a BCP 47\n  romanisation tag (`zh-Latn-pinyin`, `ru-Latn-bgn`, as the names prototype stores GeoNames'\n  `piny` rows and Japan Post's romaji today)? `en` makes the fallback easy to find for an English\n  request; a `-Latn` tag says what it is (a romanisation of Chinese, not English) without\n  relying on `kind`.\n- GeoNames' main `name` as tier 2: it documents no system, and mixes systems within one country\n  (Ukraine's Russian-based \"Pyatikhatka\", South Korea's \"Chinju\", Macao's pinyin \"Luhuan\"). Take\n  it as it is (proposed), or prefer a computed scheme where a region's record says the scheme is\n  more reliable?\n- Latin-script local names: no English entry, reported as \"Latin-script, no English name\" (proposed)?\n- Should a tier-3 (computed) romanisation be searchable as well as shown, or shown only?\n"
+    },
+    {
+      "id": "0057",
+      "title": "Romanisation of names in China: Hanyu Pinyin, generic written separately, no tone marks",
+      "heading": "English fallback names in mainland China: Hanyu Pinyin",
+      "status": "proposed",
+      "recorded_status": "proposed",
+      "file": "decisions/0057-romanisation-cn-hanyu-pinyin.pkl",
+      "sandbox": "http://127.0.0.1:8771/#decision=0057",
+      "group": "Rules",
+      "summary": {
+        "title": "China: Hanyu Pinyin",
+        "differences": "None",
+        "questions": "Generic in pinyin (proposed) or dropped / translated? Polyphones and fused names: accept errors or tier 2 only?",
+        "default": "Hanyu Pinyin by GB/T 16159-2012: specific joined, generic separate, no tone marks (三沙市 \"Sansha Shi\"), scheme `hanyu-pinyin`"
+      },
+      "closer_look": null,
+      "focus": {
+        "lat": 26.2342,
+        "lon": 105.426,
+        "zoom": 4
+      },
+      "points": [
+        {
+          "name": "Liuzhi, Guizhou (六枝)",
+          "lat": 26.2342,
+          "lon": 105.426
+        },
+        {
+          "name": "Sansha, Hainan (三沙市)",
+          "lat": 16.83912,
+          "lon": 112.34064
+        },
+        {
+          "name": "Lu'an, Anhui (六安)",
+          "lat": 31.73561,
+          "lon": 116.51688
+        },
+        {
+          "name": "Singapore (新加坡, Han names outside China)",
+          "lat": 1.28967,
+          "lon": 103.85007
+        }
+      ],
+      "views": [
+        "de_facto"
+      ],
+      "label": "三沙市, languages=[\"en\"]: \"Sansha\" (GeoNames, tier 2); computed form, where no source has one, \"Sansha Shi\"",
+      "view_labels": {},
+      "answers": {
+        "de_facto": {
+          "label": "三沙市, languages=[\"en\"]: \"Sansha\" (GeoNames, tier 2); computed form, where no source has one, \"Sansha Shi\"",
+          "country": null,
+          "admin1": null,
+          "name": "Sansha",
+          "disputed": null
+        }
+      },
+      "places": [
+        {
+          "id": "iso:CN",
+          "kind": "country",
+          "name": "China"
+        },
+        {
+          "id": "iso:SG",
+          "kind": "country",
+          "name": "Singapore"
+        }
+      ],
+      "proposed": "2026-12-17",
+      "approval": null,
+      "expiry": {
+        "expired": false,
+        "reasons": []
+      },
+      "depends_on": [
+        "0001",
+        "0056"
+      ],
+      "supersedes": [],
+      "superseded_by": null,
+      "dependencies": [
+        {
+          "kind": "decision",
+          "key": "decision 0001",
+          "ref": "0001",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        },
+        {
+          "kind": "decision",
+          "key": "decision 0056",
+          "ref": "0056",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        }
+      ],
+      "sources": [
+        {
+          "urls": [
+            "https://arhiiv.eki.ee/wgrs/rom1_zh.pdf"
+          ],
+          "retrieved": "2026-12-17",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://pinyin.info/rules/GBT16159-2012.html"
+          ],
+          "retrieved": "2026-12-17",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://raw.githubusercontent.com/mozillazg/python-pinyin/master/LICENSE.txt"
+          ],
+          "retrieved": "2026-12-17",
+          "sha256": null,
+          "archived": null
+        }
+      ],
+      "markdown": "# 0057: English fallback names in mainland China: Hanyu Pinyin\n\n## Question\n\nUnder [0056](0056-english-fallback-names.pkl), which scheme computes the English fallback for a\nplace in mainland China whose only name is in Chinese characters, and how are the generic part\n(市, 县, 区, 镇, 乡, 村 ...), word division and tones written?\n\n## Places affected\n\n- `iso:CN`: mainland China. Taiwan, Hong Kong and Macao are [0058](0058-romanisation-tw.pkl) and\n  [0059](0059-romanisation-hk-mo.pkl). Names in China's other languages (Tibetan, Uyghur,\n  Mongolian ...) written in their own scripts are outside this record.\n- `iso:SG`: Singapore, for Han-script names outside China, Taiwan, Hong Kong and Macao (see the\n  rule). Points: worked examples, no quick-link.\n\n## Current behaviour\n\n2026.11.1 names tables: in China, 1,659 Han-script features without an English display name have\na Latin-script GeoNames main name (\"Liuzhi\", \"Sansha\") and 700 have none; in Singapore 28 Han\nfeatures have one. A request with `languages=[\"en\"]` answers the Chinese today: Sansha shows\n三沙市, Liuzhi 六枝. GeoNames' main names for China are pinyin without tone marks, usually without\nthe generic (\"Sansha\", \"Lu’an\"), sometimes with it (\"Lu’an Shi\" among the alternates).\n\n## Options considered\n\nScheme:\n1. **Hanyu Pinyin** (proposed), id `hanyu-pinyin`: the UN-recommended system for Chinese geographical names\n   (1977, resolution III/8), China's national standard, and what GeoNames, GNS and English maps\n   use for China.\n2. **Wade-Giles or Chinese Postal Map Romanisation**: historical (\"Peking\", \"Tsingtao\"); no longer used for mainland names by China, the UN or\n   BGN/PCGN. A computed form in them would be a form nobody uses today.\n\nThe generic:\n3. **Written separately, in pinyin** (proposed): 三沙市 \"Sansha Shi\", 六枝特区 \"Liuzhi Tequ\", per GB/T 16159-2012 6.2.2.1\n   (\"Běijīng Shì\"). Unambiguous, and reversible to the Chinese.\n4. **Dropped**: \"Sansha\", as GeoNames and English usage mostly write it. Shorter, but different units would\n   collide (吉林省 and 吉林市 both \"Jilin\"), and dropping needs a list of generics, which\n   GB/T 16159 6.2.2.3 shows is not mechanical (the town 王村〔镇〕 is \"Wangcun\", 村 being part\n   of the name).\n5. **Translated**: \"Sansha City\", as Taiwan's rules do ([0058](0058-romanisation-tw.pkl)) and some Chinese\n   English-language signs. Reads best, but a translation of the generic is a claim about the\n   unit's status (a 县级市 is a \"county-level city\"), and 0001 leaves English names to sources.\n\nTones:\n6. **No tone marks**   (proposed): GB/T 16159 6.5.4 allows proper nouns without tones (\"Beijing\"), as maps and\n     signs write them; the apostrophe separating syllables (Xi'an) is kept.\n7. **Tone marks**: \"Sānshā Shì\": exact, but nobody writes place names so in English, and searching for them needs folding.\n\n## Sources\n\n- UNGEGN WGRS report, Chinese (version 4.0, September 2013),\n  https://arhiiv.eki.ee/wgrs/rom1_zh.pdf (retrieved 2026-12-17).\n- GB/T 16159-2012, *汉语拼音正词法基本规则* (Basic rules of the Chinese phonetic alphabet\n  orthography), as transcribed at https://pinyin.info/rules/GBT16159-2012.html (retrieved\n  2026-12-17; a third-party copy: the official text on openstd.samr.gov.cn was not checked).\n  6.2.2.1 separates specific and generic (examples Běijīng Shì 北京市, Héběi Shěng 河北省);\n  6.2.2.3 joins names in which the generic has become part of the name (Hēilóngjiāng 黑龙江,\n  Wángcūn 王村〔镇〕); 6.5.4 lets proper nouns go without tones (Beijing).\n- mozillazg, *python-pinyin* (pypinyin), https://github.com/mozillazg/python-pinyin, LICENSE\n  (retrieved 2026-12-17): MIT. A dictionary-based converter with phrase readings for\n  polyphonic characters; named as the likely implementation, not evaluated here.\n\n## Rule chosen\n\n[0056](0056-english-fallback-names.pkl) applies, with scheme `hanyu-pinyin` for Han-script names\nin mainland China: Hanyu Pinyin per GB/T 16159-2012, the specific part's syllables joined, the\ngeneric (市, 县, 区, 镇, 乡, 村, 特区, 自治县 ...) written separately in pinyin, each part\ncapitalised, the apostrophe before a syllable starting a, o or e, no tone marks. A name with no\ngeneric is written joined. Han-script names outside China, Taiwan, Hong Kong and Macao\n(Singapore, Malaysia) get no computed fallback: they are often transcriptions of Malay, English\nor Tamil names, so a pinyin reading of the characters is not the place's name (新加坡 would be\n\"Xinjiapo\").\n\n## Rationale\n\nPinyin is the system every relevant authority uses for China (the UN, the PRC, BGN/PCGN, GeoNames),\nand the most usable reading aid for an English speaker. The generic in pinyin is what the national\nstandard prescribes, keeps 吉林省 \"Jilin Sheng\" and 吉林市 \"Jilin Shi\" apart, and needs no judgement about what a\nunit should be called in English; it also tells the reader the form is a romanisation, not an\nEnglish name. Tones are left out as in every map and sign. Two errors a computed form cannot\navoid, and the reason tier 2 ranks above it: polyphonic characters (六 is \"lù\" in 六安 Lu'an but\n\"liù\" in 六枝 Liuzhi), and names whose generic has fused with the specific (王村镇). A dictionary\nconverter gets the common cases right; the 700 features without a GeoNames name are where the\nrest show up.\n\n## Per-view answers\n\nNot applicable: romanised names are the same in every view; each view answers as `de_facto`. (Under the TW view, mainland names are romanised the same way: [0051](0051-whole-country-view-claims.pkl) changes China's name, not its places'.)\n\n## Open questions\n\n- Hanyu Pinyin (proposed) for mainland China?\n- The generic: written separately in pinyin, \"Sansha Shi\" (proposed, GB/T 16159), dropped\n  (\"Sansha\", as GeoNames and most English usage), or translated (\"Sansha City\", as Taiwan's rules\n  do)? Note that tier 2 (GeoNames) mostly drops it, so the same country would show both styles.\n- Polyphones and fused names: accept a dictionary converter's errors for the ~700 features without a source romanisation, or list known exceptions in an override file?\n- Han-script names outside the Chinese-speaking regions (Singapore, Malaysia): no computed fallback (proposed)?\n"
+    },
+    {
+      "id": "0058",
+      "title": "Romanisation of names in Taiwan: Hanyu Pinyin with MOI's English generics, after the customary forms",
+      "heading": "English fallback names in Taiwan",
+      "status": "proposed",
+      "recorded_status": "proposed",
+      "file": "decisions/0058-romanisation-tw.pkl",
+      "sandbox": "http://127.0.0.1:8771/#decision=0058",
+      "group": "Rules",
+      "summary": {
+        "title": "Taiwan: romanisation",
+        "differences": "None",
+        "questions": "Hanyu Pinyin (proposed), Tongyong or Wade-Giles for computed names? Generic translated per MOI (proposed) or in pinyin as in China?",
+        "default": "Customary and MOI-recommended forms first (\"Kaohsiung City\"); computed Hanyu Pinyin with MOI's English generics only for the rest (\"Xinying District\"), scheme `hanyu-pinyin-tw`"
+      },
+      "closer_look": null,
+      "focus": {
+        "lat": 25.05306,
+        "lon": 121.52639,
+        "zoom": 6
+      },
+      "points": [
+        {
+          "name": "Taipei (臺北市)",
+          "lat": 25.05306,
+          "lon": 121.52639
+        },
+        {
+          "name": "Hsinchu (新竹市)",
+          "lat": 24.80361,
+          "lon": 120.96861
+        },
+        {
+          "name": "Xinying, Tainan (新營區)",
+          "lat": 23.30694,
+          "lon": 120.31056
+        },
+        {
+          "name": "Banqiao, New Taipei (板橋區)",
+          "lat": 25.01427,
+          "lon": 121.46719
+        }
+      ],
+      "views": [
+        "de_facto"
+      ],
+      "label": "高雄市, languages=[\"en\"]: \"Kaohsiung City\" (MOI recommended form); a name without one, e.g. 新營區: \"Xinying District\"",
+      "view_labels": {},
+      "answers": {
+        "de_facto": {
+          "label": "高雄市, languages=[\"en\"]: \"Kaohsiung City\" (MOI recommended form); a name without one, e.g. 新營區: \"Xinying District\"",
+          "country": null,
+          "admin1": null,
+          "name": "Kaohsiung City",
+          "disputed": null
+        }
+      },
+      "places": [
+        {
+          "id": "iso:TW",
+          "kind": "country",
+          "name": "Taiwan"
+        }
+      ],
+      "proposed": "2026-12-17",
+      "approval": null,
+      "expiry": {
+        "expired": false,
+        "reasons": []
+      },
+      "depends_on": [
+        "0001",
+        "0056"
+      ],
+      "supersedes": [],
+      "superseded_by": null,
+      "dependencies": [
+        {
+          "kind": "input",
+          "key": "input moi-place-name-romanization/place_names/download",
+          "ref": "moi-place-name-romanization/place_names/download",
+          "pinned": "6e352eaf6a6f2204975a5156d957f9b5803eb95dabce3aba137d53c8a9af4ba4",
+          "current": "6e352eaf6a6f2204975a5156d957f9b5803eb95dabce3aba137d53c8a9af4ba4",
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        },
+        {
+          "kind": "decision",
+          "key": "decision 0001",
+          "ref": "0001",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        },
+        {
+          "kind": "decision",
+          "key": "decision 0056",
+          "ref": "0056",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        }
+      ],
+      "sources": [
+        {
+          "urls": [
+            "https://data.gov.tw/dataset/7064"
+          ],
+          "retrieved": "2026-12-15",
+          "sha256": "6e352eaf6a6f2204975a5156d957f9b5803eb95dabce3aba137d53c8a9af4ba4",
+          "archived": "moi-place-name-romanization/place_names/download"
+        },
+        {
+          "urls": [
+            "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060113"
+          ],
+          "retrieved": "2026-12-17",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL000499"
+          ],
+          "retrieved": "2026-12-17",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://www.taipeitimes.com/News/front/archives/2009/01/03/2003432775",
+            "https://en.wikipedia.org/wiki/Tongyong_Pinyin"
+          ],
+          "retrieved": "2026-12-17",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://zh.wikisource.org/wiki/%E5%9C%B0%E5%90%8D%E8%AD%AF%E5%AF%AB%E5%8E%9F%E5%89%87_(%E6%B0%91%E5%9C%8B92%E5%B9%B412%E6%9C%88)"
+          ],
+          "retrieved": "2026-12-17",
+          "sha256": null,
+          "archived": null
+        }
+      ],
+      "markdown": "# 0058: English fallback names in Taiwan\n\n## Question\n\nUnder [0056](0056-english-fallback-names.pkl), which scheme computes the English fallback for a\nplace in Taiwan with no English name and no source romanisation: Hanyu Pinyin, Tongyong Pinyin\nor Wade-Giles, and how is the generic written?\n\n## Places affected\n\n- `iso:TW`: the areas the ROC administers (Taiwan, Penghu, Kinmen, Matsu). Points: worked\n  examples, no quick-link.\n\n## Current behaviour\n\nTaiwan is not among the regions with a non-Latin gap in the 2026.11.1 counts: the names prototype\nalready takes MOI's recommended form (`Suggestion`) as an `en` name of kind `official`, and its\nHanyu Pinyin column as a `zh-Latn-pinyin` search key (research/sources/moi-place-name-romanization.md).\nA feature without either would answer its Chinese with `languages=[\"en\"]`. MOI's file gives, for\neach of its 96,361 names, Tongyong Pinyin, Hanyu Pinyin and a recommended form: for 高雄市\n\"Gaosyong City\", \"Gaoxiong City\", \"Kaohsiung City\"; for 新竹市 \"Sinjhu City\", \"Xinzhu City\",\n\"Hsinchu City\"; for 淡水區 \"Danshuei District\", \"Danshui District\", \"Tamsui District\"; for 新營區\n\"Sinying District\", \"Xinying District\", \"Xinying District\". GeoNames' main names for Taiwan are\ncustomary forms for the large cities (\"Taipei\", \"Kaohsiung\", \"Hsinchu\", \"Keelung\") and pinyin\nelsewhere (\"Banqiao\", \"Xinying\").\n\n## Options considered\n\nScheme for computed names:\n1. **Hanyu Pinyin** (proposed), id `hanyu-pinyin-tw`: the ROC's standard since the central government's\n   guidelines in force from 1 January 2009 (the Ministry of Education's 中文譯音使用原則, amended\n   2011: \"以漢語拼音為準\"), MOI's own pinyin column, and the basis of most of MOI's recommended\n   forms. Also, as the coordinator notes, the most sensible reading aid for an English speaker\n   who knows any Mandarin romanisation: it is the one taught worldwide and used for the\n   mainland.\n2. **Tongyong Pinyin**: the ROC's system from 2002 to 2008, still used by some southern local governments (the\n   districts of Kaohsiung are an often-cited case; not verified here) and in MOI's\n   `CommonPhonetic` column. Distinctively Taiwanese, but superseded nationally.\n3. **Wade-Giles and postal forms**: what Taiwan's best-known names are spelt in (\"Taipei\", \"Kaohsiung\", \"Keelung\", \"Hsinchu\",\n   \"Changhua\"), which MOI keeps as recommended forms. They are customary spellings of\n   individual names, not a scheme anyone applies to new names; applied mechanically, Wade-Giles\n   would give forms nobody uses (\"Hsin-ying Ch'ü\"). They come from tiers 1-2, not from a\n   computed scheme.\n\nThe generic:\n4. **Translated, as MOI's rules prescribe** (proposed): 市 City, 縣 County, 鄉 and 鎮 Township, 區 District, 村 and 里 Village (MOI,\n   標準地名譯寫準則, art. 6), so a computed name reads like MOI's own forms (\"Xinying\n   District\").\n5. **In pinyin, as in China**: \"Xinying Qu\", the same rule as [0057](0057-romanisation-cn-hanyu-pinyin.pkl); consistent across the strait, but unlike every form Taiwan publishes.\n\n## Sources\n\n- Ministry of the Interior (ROC), *地名譯寫資料* (place-name romanisation data), edition of\n  2025-05-28, https://data.gov.tw/dataset/7064, archived (`moi-place-name-romanization`,\n  SHA-256 in the inputs): columns `CommonPhonetic` (Tongyong), `ChinesePhonetic` (Hanyu) and\n  `Suggestion` (recommended); for 高雄市 \"Gaosyong City\", \"Gaoxiong City\", \"Kaohsiung City\".\n  Of its 9,673 administrative rows, 378 have a recommended form that differs from the Hanyu\n  Pinyin column: 342 whose pinyin column is empty or \"NULL\", and 36 where the recommended form\n  is a customary spelling (\"Kaohsiung City\", \"Pingtung County\", \"Kinmen County\", \"Shihlin\n  District\", \"Tamsui District\") or corrects the pinyin column (counted 2026-12-17).\n- Ministry of the Interior (ROC), *標準地名譯寫準則* (rules for romanising standard place names),\n  https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060113 (retrieved 2026-12-17): names are\n  transliterated, generics translated (art. 2); exceptions for history, custom or\n  international usage when the central authority approves (art. 4); art. 6 lists 市 City, 縣\n  County, 鄉、鎮 Township, 區 District, 村（里） Village. The rules do not name the pinyin system.\n- Ministry of Education (ROC), *中文譯音使用原則* (principles for the romanisation of Chinese),\n  promulgated 2002-09-18, amended 2011-03-21, https://edu.law.moe.gov.tw/LawContent.aspx?id=GL000499\n  (retrieved 2026-12-17).\n- Taipei Times, *No aid for Tongyong, official says* (3 January 2009),\n  https://www.taipeitimes.com/News/front/archives/2009/01/03/2003432775 (retrieved 2026-12-17):\n  the new guidelines override the 2002 rule that Tongyong Pinyin prevailed. The effective date\n  of 1 January 2009 is from secondary sources (Wikipedia, *Tongyong Pinyin*); no gov.tw page\n  stating it was retrieved.\n- Wikisource, *地名譯寫原則* (MOI, December 2003, since repealed),\n  https://zh.wikisource.org/wiki/地名譯寫原則_(民國92年12月) (retrieved 2026-12-17): the\n  Tongyong-era principles already kept the customary forms of administrative names.\n\n## Rule chosen\n\n[0056](0056-english-fallback-names.pkl) applies. In Taiwan tiers 1 and 2 come first, and they\ncarry the customary forms: MOI's recommended form (`Suggestion`, kind `official` `en`, which\nalready counts as a real English name), then GeoNames' main name. For what is left, the computed\nscheme `hanyu-pinyin-tw` writes the specific in Hanyu Pinyin without tone marks, syllables\njoined, the apostrophe before a, o or e (MOI art. 5), and the generic translated by MOI's table\n(art. 6-9: City, County, Township, District, Village, Mountain, River ...), separated by a space.\nA computed form never replaces a customary one: \"Kaohsiung\", never \"Gaoxiong\".\n\n## Rationale\n\nThe tension the coordinator raised is real, though its premise is only half right: officially\nTaiwan has used Hanyu Pinyin since 2009, but unevenly, and its best-known names are not in\npinyin: an English reader in Taiwan sees \"Taipei\" and \"Kaohsiung\", not \"Taibei\" and \"Gaoxiong\". But those\nare individual customary spellings, which MOI's dataset and GeoNames already supply, not a scheme\nthat could be applied to an unknown name. For the names left, the ROC's own rule is Hanyu Pinyin\n(since 2009), MOI's file holds a Hanyu Pinyin column for every name, and MOI's recommended form\nis that pinyin wherever the ministry has not kept a customary spelling (only 36 of its 9,673\nadministrative rows recommend anything else beside a filled pinyin column). Pinyin is also what an English speaker most likely knows how to\nread. Tongyong is superseded; Wade-Giles applied mechanically gives forms nobody uses. The generic\nfollows MOI rather than China's standard, so computed names look like the ministry's own\n(\"Xinying District\"), which tier 2 shows beside them.\n\n## Per-view answers\n\nNot applicable: romanised names are the same in every view; each view answers as `de_facto` (under CN, Taiwan's names stay Taiwan's romanisations: [0057](0057-romanisation-cn-hanyu-pinyin.pkl)'s generic rule does not apply to them).\n\n## Open questions\n\n- Computed names: Hanyu Pinyin (proposed), Tongyong Pinyin, or Wade-Giles?\n- The generic: translated per MOI's rules, \"Xinying District\" (proposed), or in pinyin as in China, \"Xinying Qu\"?\n- Customary forms (Taipei, Kaohsiung, Keelung, Hsinchu, Tamsui): confirmed to come only from tiers\n  1-2 (MOI's recommended forms, GeoNames), never computed (proposed)? Or should a short list of\n  customary specifics also be applied inside computed names (a village in Kaohsiung)?\n- Taiwanese Hokkien, Hakka and indigenous-language names: their official romanised forms (0046's open question) are out of this record's scope; confirm.\n"
+    },
+    {
+      "id": "0059",
+      "title": "Romanisation of names in Hong Kong and Macao: the governments' own forms, no computed fallback",
+      "heading": "English fallback names in Hong Kong and Macao",
+      "status": "proposed",
+      "recorded_status": "proposed",
+      "file": "decisions/0059-romanisation-hk-mo.pkl",
+      "sandbox": "http://127.0.0.1:8771/#decision=0059",
+      "group": "Rules",
+      "summary": {
+        "title": "Hong Kong and Macao: romanisation",
+        "differences": "None",
+        "questions": "No computed fallback (proposed), Jyutping, a Jyutping-to-government mapping, or Mandarin pinyin? Macao's codified syllabary later?",
+        "default": "No computed scheme: the governments' English and Portuguese names and source romanisations (GeoNames) only"
+      },
+      "closer_look": null,
+      "focus": {
+        "lat": 22.38333,
+        "lon": 114.18333,
+        "zoom": 9
+      },
+      "points": [
+        {
+          "name": "Sha Tin, Hong Kong (沙田)",
+          "lat": 22.38333,
+          "lon": 114.18333
+        },
+        {
+          "name": "Taipa, Macao (氹仔)",
+          "lat": 22.15583,
+          "lon": 113.55694
+        }
+      ],
+      "views": [
+        "de_facto"
+      ],
+      "label": "沙田, languages=[\"en\"]: \"Sha Tin\" (government name, or GeoNames); a feature with no Latin form keeps its Chinese",
+      "view_labels": {},
+      "answers": {
+        "de_facto": {
+          "label": "沙田, languages=[\"en\"]: \"Sha Tin\" (government name, or GeoNames); a feature with no Latin form keeps its Chinese",
+          "country": null,
+          "admin1": null,
+          "name": "Sha Tin",
+          "disputed": null
+        }
+      },
+      "places": [
+        {
+          "id": "iso:HK",
+          "kind": "country",
+          "name": "Hong Kong"
+        },
+        {
+          "id": "iso:MO",
+          "kind": "country",
+          "name": "Macao"
+        }
+      ],
+      "proposed": "2026-12-17",
+      "approval": null,
+      "expiry": {
+        "expired": false,
+        "reasons": []
+      },
+      "depends_on": [
+        "0001",
+        "0056"
+      ],
+      "supersedes": [],
+      "superseded_by": null,
+      "dependencies": [
+        {
+          "kind": "decision",
+          "key": "decision 0001",
+          "ref": "0001",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        },
+        {
+          "kind": "decision",
+          "key": "decision 0056",
+          "ref": "0056",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        }
+      ],
+      "sources": [
+        {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Hong_Kong_Government_Cantonese_Romanisation"
+          ],
+          "retrieved": "2026-12-17",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://axl.cefan.ulaval.ca/EtatsNsouverains/chine-macao-loi-88-1985.htm"
+          ],
+          "retrieved": "2026-12-17",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://lshk.org/jyutping-scheme/"
+          ],
+          "retrieved": "2026-12-17",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://raw.githubusercontent.com/jacksonllee/pycantonese/main/LICENSE.txt",
+            "https://github.com/chunlaw/cantonese-romanisation"
+          ],
+          "retrieved": "2026-12-17",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://en.wikipedia.org/wiki/Macau_Government_Cantonese_Romanization"
+          ],
+          "retrieved": "2026-12-17",
+          "sha256": null,
+          "archived": null
+        }
+      ],
+      "markdown": "# 0059: English fallback names in Hong Kong and Macao\n\n## Question\n\nUnder [0056](0056-english-fallback-names.pkl), which scheme, if any, computes the English\nfallback for a Chinese-only name in Hong Kong or Macao, where the governments romanise Cantonese\nin their own way?\n\n## Places affected\n\n- `iso:HK`, `iso:MO`: the two special administrative regions. Points: worked examples, no quick-link.\n\n## Current behaviour\n\n2026.11.1 names tables: 31 Han-script features in Hong Kong lack an English display name, and all\n31 have a Latin-script GeoNames main name, in the government's style (\"Sha Tin\", \"Tuen Mun\",\n\"Yuen Long\"); Macao has no non-Latin gap counted. A request with `languages=[\"en\"]` answers the\nChinese for those 31 today. GeoNames' Macao names mix the Portuguese-based government forms\n(\"Lai Chi Van\", \"Taipa\", \"Sé\") with Mandarin pinyin (\"Luhuan\" for Coloane, \"Zhuojiacun\").\n\n## Options considered\n\n1. **No computed fallback** (proposed): the governments' English (Hong Kong) and Portuguese (Macao) names are real names\n   (tier 1, or Macao's Portuguese as a Latin-script local name, which needs no English entry\n   under 0056); GeoNames' government-style romanisations fill the rest (tier 2), today the whole\n   Hong Kong gap. A feature with none keeps its Chinese.\n2. **Jyutping (LSHK, 1993)**: id `jyutping`: the Linguistic Society of Hong Kong's systematic romanisation, computable from\n   a character dictionary (PyCantonese, MIT). Accurate Cantonese, but not what any sign, map or\n   address in Hong Kong uses: 沙田 is \"saa1 tin4\" / \"Saa Tin\", not \"Sha Tin\". It would give a\n   second spelling of names the government spells otherwise.\n3. **A Jyutping-to-government-style mapping**: id `hk-gov-cantonese`: reproduce the government's practice from Cantonese readings. Hong\n   Kong's practice is unpublished, so any mapping is reverse-engineered: one MIT library\n   (chunlaw/cantonese-romanisation) maps characters to lists of candidate government-style\n   spellings, which still leaves a choice per syllable. Macao is different: Decree-Law 88/85/M\n   approved a codified syllabary (Silabário Codificado de Romanização do Cantonense),\n   mandatory in official documents, so a documented table exists for Macao; it was not found\n   in machine-readable form, and whether it governs place names as well as personal names was\n   not verified.\n4. **Mandarin pinyin**:   as [0057](0057-romanisation-cn-hanyu-pinyin.pkl): deterministic and familiar, but no one in\n     either region calls 沙田 \"Shatian\"; it would contradict the governments' own names beside it.\n\n## Sources\n\n- Wikipedia, *Hong Kong Government Cantonese Romanisation*,\n  https://en.wikipedia.org/wiki/Hong_Kong_Government_Cantonese_Romanisation (retrieved\n  2026-12-17), citing the government's *A Gazetteer of Place Names in Hong Kong, Kowloon and the\n  New Territories* (1960), which was not consulted. No government page describing the system\n  was found.\n- Macao, *Decreto-Lei n.º 88/85/M* of 11 October 1985, in force 1 January 1986, as reproduced\n  (Portuguese with a French translation) at https://axl.cefan.ulaval.ca/EtatsNsouverains/chine-macao-loi-88-1985.htm\n  (retrieved 2026-12-17; a secondary copy, the Boletim Oficial was not reached).\n- Linguistic Society of Hong Kong, *Jyutping*, https://lshk.org/jyutping-scheme/ (retrieved 2026-12-17).\n- Jackson L. Lee, *PyCantonese*, https://github.com/jacksonllee/pycantonese, LICENSE.txt\n  (retrieved 2026-12-17): MIT; converts characters to Jyutping and Jyutping to Yale, IPA and\n  TIPA, with no government-style converter. chunlaw, *cantonese-romanisation*,\n  https://github.com/chunlaw/cantonese-romanisation (retrieved 2026-12-17): MIT; its own\n  description, quoted; the origin of its character table is not stated.\n- Wikipedia, *Macau Government Cantonese Romanization*, https://en.wikipedia.org/wiki/Macau_Government_Cantonese_Romanization (retrieved 2026-12-17): 石排灣 is \"Seac Pai Van\" in Macao.\n\n## Rule chosen\n\n[0056](0056-english-fallback-names.pkl) applies, without tier 3, in Hong Kong and Macao: the\ngovernments' English and Portuguese names, then source romanisations in the government's style,\nelse the Chinese. A computed scheme is added only when it reproduces a government's documented\nromanisation (for Macao, the 1985 codified syllabary, if obtained as a table), in a new record.\n\n## Rationale\n\nBoth governments name nearly every place in a Latin-script form of their own (Hong Kong in\nEnglish, Macao in Portuguese), and the gap is small and fully covered by GeoNames in Hong Kong.\nAny computed scheme would add a second, different spelling of names the government already\nspells: Jyutping and pinyin are not what anyone in either region uses, and Hong Kong's own\npractice is unpublished, so no deterministic rule reproduces it. Macao's syllabary is the\nexception worth keeping in view.\n\n## Per-view answers\n\nNot applicable: romanised names are the same in every view; each view answers as `de_facto` (under CN, Hong Kong and Macao keep their own romanisations, not pinyin).\n\n## Open questions\n\n- No computed fallback in Hong Kong and Macao (proposed), Jyutping (option 2), a government-style mapping (option 3), or pinyin (option 4)?\n- Macao: pursue the 1985 codified syllabary (Decree-Law 88/85/M) as a future scheme, if a machine-readable copy can be obtained?\n- GeoNames' Macao names in Mandarin pinyin (\"Luhuan\" for 路環, Coloane): prefer the Portuguese name where one exists (proposed), and drop pinyin forms from tier 2 in Macao?\n"
+    },
+    {
+      "id": "0060",
+      "title": "Romanisation of Cyrillic names, by country (Russia, Ukraine, Bulgaria, Belarus, Central Asia, Mongolia, Serbia, North Macedonia)",
+      "heading": "English fallback names in Cyrillic",
+      "status": "proposed",
+      "recorded_status": "proposed",
+      "file": "decisions/0060-romanisation-cyrillic.pkl",
+      "sandbox": "http://127.0.0.1:8771/#decision=0060",
+      "group": "Rules",
+      "summary": {
+        "title": "Cyrillic romanisation",
+        "differences": "None",
+        "questions": "RU: BGN/PCGN (proposed) or the UN's GOST system? UA, BY: computed national form above GeoNames' (proposed)? Kazakh Latin alphabet not yet usable",
+        "default": "Per language: RU BGN/PCGN; UA national 2010; BG Streamlined System; BY national 2007; KK, KY, TG, MN BGN/PCGN; SR, MK the official Latin forms"
+      },
+      "closer_look": null,
+      "focus": {
+        "lat": 49.98177,
+        "lon": 36.25475,
+        "zoom": 3
+      },
+      "points": [
+        {
+          "name": "Moscow, Russia",
+          "lat": 55.75204,
+          "lon": 37.61781
+        },
+        {
+          "name": "Kharkiv, Ukraine",
+          "lat": 49.98177,
+          "lon": 36.25475
+        },
+        {
+          "name": "Znamianka, Ukraine (Знам'янка)",
+          "lat": 48.72066,
+          "lon": 32.65822
+        },
+        {
+          "name": "Sofia, Bulgaria",
+          "lat": 42.69751,
+          "lon": 23.32415
+        },
+        {
+          "name": "Minsk, Belarus",
+          "lat": 53.90019,
+          "lon": 27.56653
+        },
+        {
+          "name": "Almaty, Kazakhstan",
+          "lat": 43.25249,
+          "lon": 76.9115
+        },
+        {
+          "name": "Bishkek, Kyrgyzstan",
+          "lat": 42.87,
+          "lon": 74.59
+        },
+        {
+          "name": "Dushanbe, Tajikistan",
+          "lat": 38.53575,
+          "lon": 68.77905
+        },
+        {
+          "name": "Ulaanbaatar, Mongolia",
+          "lat": 47.90771,
+          "lon": 106.88324
+        },
+        {
+          "name": "Belgrade, Serbia",
+          "lat": 44.80401,
+          "lon": 20.46513
+        },
+        {
+          "name": "Skopje, North Macedonia",
+          "lat": 41.99646,
+          "lon": 21.43141
+        }
+      ],
+      "views": [
+        "de_facto"
+      ],
+      "label": "Знам'янка, languages=[\"en\"]: \"Znamianka\" (ua-national-2010), not GeoNames' \"Znamyanka\" (BGN/PCGN 1965)",
+      "view_labels": {},
+      "answers": {
+        "de_facto": {
+          "label": "Знам'янка, languages=[\"en\"]: \"Znamianka\" (ua-national-2010), not GeoNames' \"Znamyanka\" (BGN/PCGN 1965)",
+          "country": null,
+          "admin1": null,
+          "name": "Znamianka",
+          "disputed": null
+        }
+      },
+      "places": [
+        {
+          "id": "iso:RU",
+          "kind": "country",
+          "name": "Russia"
+        },
+        {
+          "id": "iso:UA",
+          "kind": "country",
+          "name": "Ukraine"
+        },
+        {
+          "id": "iso:BG",
+          "kind": "country",
+          "name": "Bulgaria"
+        },
+        {
+          "id": "iso:BY",
+          "kind": "country",
+          "name": "Belarus"
+        },
+        {
+          "id": "iso:KZ",
+          "kind": "country",
+          "name": "Kazakhstan"
+        },
+        {
+          "id": "iso:KG",
+          "kind": "country",
+          "name": "Kyrgyzstan"
+        },
+        {
+          "id": "iso:TJ",
+          "kind": "country",
+          "name": "Tajikistan"
+        },
+        {
+          "id": "iso:MN",
+          "kind": "country",
+          "name": "Mongolia"
+        },
+        {
+          "id": "iso:RS",
+          "kind": "country",
+          "name": "Serbia"
+        },
+        {
+          "id": "iso:MK",
+          "kind": "country",
+          "name": "North Macedonia"
+        }
+      ],
+      "proposed": "2026-12-17",
+      "approval": null,
+      "expiry": {
+        "expired": false,
+        "reasons": []
+      },
+      "depends_on": [
+        "0001",
+        "0056"
+      ],
+      "supersedes": [],
+      "superseded_by": null,
+      "dependencies": [
+        {
+          "kind": "decision",
+          "key": "decision 0001",
+          "ref": "0001",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        },
+        {
+          "kind": "decision",
+          "key": "decision 0056",
+          "ref": "0056",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        }
+      ],
+      "sources": [
+        {
+          "urls": [
+            "https://arhiiv.eki.ee/wgrs/rom1_ru.htm"
+          ],
+          "retrieved": "2026-12-17",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://assets.publishing.service.gov.uk/media/636cd2828fa8f5357a0c652c/ROMANIZATION_OF_RUSSIAN_2022_final.pdf",
+            "https://www.gov.uk/government/publications/romanisation-systems"
+          ],
+          "retrieved": "2026-12-17",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://legalacts.ru/doc/prikaz-fms-rossii-ot-15102012-n-320/"
+          ],
+          "retrieved": "2026-12-17",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://zakon.rada.gov.ua/laws/show/55-2010-%D0%BF/print"
+          ],
+          "retrieved": "2026-12-17",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://arhiiv.eki.ee/wgrs/rom1_uk.htm",
+            "https://assets.publishing.service.gov.uk/media/621ca9858fa8f549069a65cf/ROMANIZATION_UKRAINIAN_Feb22_75_.pdf"
+          ],
+          "retrieved": "2026-12-17",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://arhiiv.eki.ee/wgrs/rom1_bg.htm",
+            "https://www.mrrb.bg/static/media/ups/articles/attachments/TRANSLITERATION%20ACT48938c89238d30492f9d6456d4b8ee7e.pdf"
+          ],
+          "retrieved": "2026-12-17",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://arhiiv.eki.ee/wgrs/rom1_be.htm",
+            "https://assets.publishing.service.gov.uk/media/621cab058fa8f54915f43825/ROMANIZATION_BELARUSIAN_Feb22_62_.pdf"
+          ],
+          "retrieved": "2026-12-17",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://arhiiv.eki.ee/wgrs/rom2_kk.htm",
+            "https://unstats.un.org/unsd/ungegn/sessions/2nd_session_2021/documents/GEGN.2_2021_93_CRP93_15_WGRSreport.pdf"
+          ],
+          "retrieved": "2026-12-17",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://fbrk.kz/en-gb/news/timeline-transition-latin-alphabet-kazakhstan-has-not-yet-been-determined"
+          ],
+          "retrieved": "2026-12-17",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://arhiiv.eki.ee/wgrs/rom2_ky.htm",
+            "https://arhiiv.eki.ee/wgrs/rom2_tg.htm",
+            "https://arhiiv.eki.ee/wgrs/rom2_mn.htm"
+          ],
+          "retrieved": "2026-12-17",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://arhiiv.eki.ee/wgrs/rom1_sr.htm",
+            "https://arhiiv.eki.ee/wgrs/rom1_mk.htm"
+          ],
+          "retrieved": "2026-12-17",
+          "sha256": null,
+          "archived": null
+        }
+      ],
+      "markdown": "# 0060: English fallback names in Cyrillic\n\n## Question\n\nUnder [0056](0056-english-fallback-names.pkl), which scheme computes the English fallback for a\nname in Cyrillic, for each language written in it? The scheme follows the language of the\nlocal name (a Russian name in Kazakhstan is romanised as Russian).\n\n## Places affected\n\n- The countries whose local names are written in Cyrillic. Points: each capital, as a worked example; no quick-link.\n\n## Current behaviour\n\n2026.11.1 names tables, Cyrillic features without an English display name, with / without a\nLatin-script GeoNames main name: UA 455 / -; RU 203 / 226; KZ 59, KG 35, BG 14 (with); TJ 24\n(without). A request with `languages=[\"en\"]` answers the Cyrillic name today. GeoNames' main\nnames follow no one system: Russia's are BGN/PCGN-like (\"Urozhaynoye\", \"Neftekamsk\"); Ukraine's\nmix the national system (\"Velyka Danylivka\", \"Odradokamianka\" as an alternate) with the\nsuperseded BGN/PCGN 1965 forms (\"Znamyanka\" for Знам'янка, \"Slovyanka\") and, in Crimea, forms\nromanised from the Russian name (\"Pyatikhatka\" for П’ятихатка); Kazakhstan's mix Russian-based\nand Kazakh-based forms (\"Tokarevka\", \"Shalqar\").\n\n## Options considered\n\nRussian:\n1. **BGN/PCGN 1947** (proposed), id `bgn-pcgn-ru`: zh, kh, ts, ch, sh, shch, y, ye, yu, ya; ASCII apart from ë\n   and the optional middle dot (dropped). What English-language maps, GNS and most of GeoNames\n   use; readable without diacritics.\n2. **The UN system (GOST 1983, resolution V/18 of 1987)**: the UN-recommended system, used in Russian cartography: ž, č, š, šč, ju, ja. Official, but its háčeks mislead English readers (č read as c).\n3. **GOST 7.79-2000 / ISO 9**: a reversible one-letter-per-letter transliteration for documents (ISO 9:1995); diacritics throughout (ŝ for щ). Not a place-name system.\n4. **ICAO Doc 9303 (passports)**: the scheme of Russian passports since FMS order 320 of 2012: ASCII (zh, kh, ts, ch, sh, shch, iu, ia). Designed for personal names on machine-readable documents, not for places.\n\nUkrainian:\n5. **The national system (Cabinet of Ministers resolution 55 of 27 January 2010)** (proposed), id `ua-national-2010`: UN-adopted in 2012 (X/9) and BGN/PCGN's since 2019;\n   required for geographical names in Ukraine; letter by letter, the soft sign and apostrophe\n   not rendered. Proposed to rank **above** GeoNames' main name for Ukrainian names, since that\n   is often the superseded BGN/PCGN 1965 form or one romanised from Russian.\n\nBulgarian:\n6. **The Streamlined System (Transliteration Act 2009)** (proposed), id `bg-streamlined`: UN-adopted in 2012 (X/7), BGN/PCGN's since 2013, the law in Bulgaria.\n\nBelarusian:\n7. **The national system of 11 June 2007** (proposed), id `by-national-2007`: UN-adopted in 2012 (X/6). BGN/PCGN still use their 1979\n   system, which differs; the national system is what the country uses. Ranked above\n   GeoNames' main name as for Ukraine.\n\nKazakh, Kyrgyz, Tajik, Mongolian:\n8. **BGN/PCGN for the language** (proposed): ids `bgn-pcgn-kk` (1979), `bgn-pcgn-ky` (1979; Kyrgyzstan's national system of\n   2008 is based on it), `bgn-pcgn-tg` (1994), `bgn-pcgn-mn` (1964). None of the four has a\n   UN system. A name whose language is Russian takes `bgn-pcgn-ru`.\n9. **Kazakhstan's Latin alphabet**: decreed in 2017, replaced in 2018, revised in 2021 with a phased transition then announced\n   for 2023-2031; as of September 2026 its final form and orthography are still not approved.\n   Not usable as a scheme until they are.\n\nSerbian and Macedonian:\n10. **The official Latin forms** (proposed): Serbian Cyrillic maps one-to-one onto Serbian Latin (Gaj's alphabet, the UN\n    system of 1977, III/11), id `sr-latin`; Macedonian by the UN system of 1977 (III/11), id\n    `mk-ungegn-1977`. Both keep their diacritics (č, ć, š, ž, đ; ǵ, ḱ).\n\n## Sources\n\n- UNGEGN WGRS report, Russian (version 4.0, March 2016), https://arhiiv.eki.ee/wgrs/rom1_ru.htm (retrieved 2026-12-17).\n- BGN/PCGN, *Romanization of Russian* (2022), https://assets.publishing.service.gov.uk/media/636cd2828fa8f5357a0c652c/ROMANIZATION_OF_RUSSIAN_2022_final.pdf (retrieved 2026-12-17).\n- FMS of Russia, order 320 of 15 October 2012 (passports), as published at\n  https://legalacts.ru/doc/prikaz-fms-rossii-ot-15102012-n-320/ (retrieved 2026-12-17). Whether\n  this edition is still in force, and which order replaced it, was not verified.\n- Cabinet of Ministers of Ukraine, resolution 55 of 27 January 2010, *Про впорядкування\n  транслітерації українського алфавіту латиницею*, https://zakon.rada.gov.ua/laws/show/55-2010-%D0%BF/print\n  (retrieved 2026-12-17; in force, edition of 12 January 2016).\n- UNGEGN WGRS report, Ukrainian (version 4.0, February 2013), https://arhiiv.eki.ee/wgrs/rom1_uk.htm; BGN/PCGN, *Romanization of Ukrainian* (2019 agreement), https://assets.publishing.service.gov.uk/media/621ca9858fa8f549069a65cf/ROMANIZATION_UKRAINIAN_Feb22_75_.pdf (retrieved 2026-12-17).\n- UNGEGN WGRS report, Bulgarian (version 4.0, February 2013), https://arhiiv.eki.ee/wgrs/rom1_bg.htm; Bulgaria, *Transliteration Act* (English text, Ministry of Regional Development and Public Works), https://www.mrrb.bg/static/media/ups/articles/attachments/TRANSLITERATION%20ACT48938c89238d30492f9d6456d4b8ee7e.pdf (retrieved 2026-12-17).\n- UNGEGN WGRS report, Belarusian, https://arhiiv.eki.ee/wgrs/rom1_be.htm; BGN/PCGN, *Romanization of Belarusian* (1979 system), https://assets.publishing.service.gov.uk/media/621cab058fa8f54915f43825/ROMANIZATION_BELARUSIAN_Feb22_62_.pdf (retrieved 2026-12-17).\n- UNGEGN WGRS report, Kazakh (version 4.0, March 2016), https://arhiiv.eki.ee/wgrs/rom2_kk.htm,\n  and the WGRS report to UNGEGN's 2021 session,\n  https://unstats.un.org/unsd/ungegn/sessions/2nd_session_2021/documents/GEGN.2_2021_93_CRP93_15_WGRSreport.pdf\n  (retrieved 2026-12-17).\n- Kazakhstan's Latin alphabet, status: fbrk.kz, *Timeline for transition to Latin alphabet in\n  Kazakhstan has not yet been determined* (8 September 2026), attributing it to the Minister of\n  Education, https://fbrk.kz/en-gb/news/timeline-transition-latin-alphabet-kazakhstan-has-not-yet-been-determined\n  (retrieved 2026-12-17). The decree numbers of 2017 and 2018 were not verified.\n- UNGEGN WGRS report, Kyrgyz, https://arhiiv.eki.ee/wgrs/rom2_ky.htm; Tajik, https://arhiiv.eki.ee/wgrs/rom2_tg.htm; Mongolian (Cyrillic), https://arhiiv.eki.ee/wgrs/rom2_mn.htm (retrieved 2026-12-17).\n- UNGEGN WGRS report, Serbian, https://arhiiv.eki.ee/wgrs/rom1_sr.htm, and Macedonian, https://arhiiv.eki.ee/wgrs/rom1_mk.htm (retrieved 2026-12-17).\n\n## Rule chosen\n\n[0056](0056-english-fallback-names.pkl) applies, with the scheme chosen by the language of the\nlocal name, not the country: Russian `bgn-pcgn-ru`, Ukrainian `ua-national-2010`, Bulgarian\n`bg-streamlined`, Belarusian `by-national-2007`, Kazakh `bgn-pcgn-kk`, Kyrgyz `bgn-pcgn-ky`,\nTajik `bgn-pcgn-tg`, Mongolian `bgn-pcgn-mn`, Serbian `sr-latin`, Macedonian `mk-ungegn-1977`.\nWhere a country's law fixes the romanisation of geographical names and the UN has adopted it\n(Ukraine, Bulgaria, Belarus), that system is used; elsewhere BGN/PCGN, the system English-\nlanguage maps use. For Ukrainian and Belarusian names the computed national form ranks above\nGeoNames' main name (an exception to 0056's tier order), since GeoNames' forms there are often\nsuperseded systems' or romanised from Russian; elsewhere tier 2 comes first. Which language a\nname in Crimea is in is [0048](0048-disputed-areas-languages.pkl)'s question, not this record's.\n\n## Rationale\n\nRussia: the UN system is the official one, but its háčeks (č, š, ž) are not how English readers\nknow Russian names; BGN/PCGN is ASCII, and what GeoNames, GNS and English maps already use, so\ncomputed names match tier 2's. Ukraine, Bulgaria and Belarus have a law-backed, UN-adopted system\nfor geographical names, and the first two are BGN/PCGN's too: no reason to use another. For\nUkraine, GeoNames often holds the BGN/PCGN 1965 form that BGN/PCGN themselves replaced with the\nnational system in 2019 (\"Znamyanka\" where the law gives \"Znamianka\"), so the computed national\nform, which is fully determined by the written name, should win there. The Central Asian languages and Mongolian have no UN or (except Kyrgyz)\ndocumented national system; Kazakhstan's Latin alphabet is not final. Serbian and Macedonian\nhave their own Latin forms, which a romanisation should reproduce.\n\n## Per-view answers\n\nNot applicable: romanised names are the same in every view; each view answers as `de_facto`. The scheme follows the name's language; where a view changes a disputed area's local language ([0048](0048-disputed-areas-languages.pkl), Crimea), the romanisation follows the name that view shows.\n\n## Open questions\n\n- Russian: BGN/PCGN 1947 (proposed) or the UN's GOST 1983 system (official, with háčeks)?\n- Ukrainian and Belarusian: rank the computed national form above GeoNames' main name (proposed,\n  an exception to 0056's tier order), or keep 0056's order and accept Russian-based forms where\n  GeoNames has them?\n- Belarusian: the national / UN system (proposed) rather than BGN/PCGN 1979?\n- Kazakhstan: BGN/PCGN Kazakh (Cyrillic) until a Latin alphabet is approved (proposed)? And confirm the scheme follows the name's language (Russian names in Kazakhstan by `bgn-pcgn-ru`).\n- Russian BGN/PCGN keeps ë and its optional middle dot: fold ë to e and drop the dot in the stored form (proposed: keep ë, drop the dot)?\n"
+    },
+    {
+      "id": "0061",
+      "title": "Romanisation of Arabic-script names (Arabic, Persian, Urdu, Pashto): no computed fallback",
+      "heading": "English fallback names in Arabic script",
+      "status": "proposed",
+      "recorded_status": "proposed",
+      "file": "decisions/0061-romanisation-arabic-script.pkl",
+      "sandbox": "http://127.0.0.1:8771/#decision=0061",
+      "group": "Rules",
+      "summary": {
+        "title": "Arabic-script romanisation",
+        "differences": "None",
+        "questions": "No computed fallback (proposed), or a consonantal UN / BGN/PCGN transliteration for the ~150 features left?",
+        "default": "No computed scheme: source romanisations only (GeoNames, mostly BGN/PCGN); else the local script"
+      },
+      "closer_look": null,
+      "focus": {
+        "lat": 35.69439,
+        "lon": 51.42151,
+        "zoom": 3
+      },
+      "points": [
+        {
+          "name": "Noşratābād, Qazvin (نصرت آباد)",
+          "lat": 36.16271,
+          "lon": 50.10051
+        },
+        {
+          "name": "Sanaa, Yemen",
+          "lat": 15.35452,
+          "lon": 44.20646
+        },
+        {
+          "name": "Cairo, Egypt",
+          "lat": 30.06263,
+          "lon": 31.24967
+        },
+        {
+          "name": "Karachi, Pakistan",
+          "lat": 24.8608,
+          "lon": 67.0104
+        }
+      ],
+      "views": [
+        "de_facto"
+      ],
+      "label": "Noşratābād, languages=[\"en\"]: \"Noşratābād\" (GeoNames, transliteration), not نصرت آباد",
+      "view_labels": {},
+      "answers": {
+        "de_facto": {
+          "label": "Noşratābād, languages=[\"en\"]: \"Noşratābād\" (GeoNames, transliteration), not نصرت آباد",
+          "country": null,
+          "admin1": null,
+          "name": "Noşratābād",
+          "disputed": null
+        }
+      },
+      "places": [
+        {
+          "id": "iso:IR",
+          "kind": "country",
+          "name": "Iran"
+        },
+        {
+          "id": "iso:YE",
+          "kind": "country",
+          "name": "Yemen"
+        },
+        {
+          "id": "iso:EG",
+          "kind": "country",
+          "name": "Egypt"
+        },
+        {
+          "id": "iso:SY",
+          "kind": "country",
+          "name": "Syria"
+        },
+        {
+          "id": "iso:MA",
+          "kind": "country",
+          "name": "Morocco"
+        },
+        {
+          "id": "iso:JO",
+          "kind": "country",
+          "name": "Jordan"
+        },
+        {
+          "id": "iso:SA",
+          "kind": "country",
+          "name": "Saudi Arabia"
+        },
+        {
+          "id": "iso:IQ",
+          "kind": "country",
+          "name": "Iraq"
+        },
+        {
+          "id": "iso:PK",
+          "kind": "country",
+          "name": "Pakistan"
+        },
+        {
+          "id": "iso:AF",
+          "kind": "country",
+          "name": "Afghanistan"
+        }
+      ],
+      "proposed": "2026-12-17",
+      "approval": null,
+      "expiry": {
+        "expired": false,
+        "reasons": []
+      },
+      "depends_on": [
+        "0001",
+        "0056"
+      ],
+      "supersedes": [],
+      "superseded_by": null,
+      "dependencies": [
+        {
+          "kind": "decision",
+          "key": "decision 0001",
+          "ref": "0001",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        },
+        {
+          "kind": "decision",
+          "key": "decision 0056",
+          "ref": "0056",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        }
+      ],
+      "sources": [
+        {
+          "urls": [
+            "https://arhiiv.eki.ee/wgrs/rom1_ar.htm"
+          ],
+          "retrieved": "2026-12-17",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://assets.publishing.service.gov.uk/media/637df1aae90e076b73e074c7/ROMANIZATION_OF_ARABIC_-_Nov_22.pdf",
+            "https://www.gov.uk/government/publications/romanisation-systems"
+          ],
+          "retrieved": "2026-12-17",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://arhiiv.eki.ee/wgrs/rom1_fa.htm"
+          ],
+          "retrieved": "2026-12-17",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://assets.publishing.service.gov.uk/media/5e1eeaafe5274a4f0f57553a/ROMANIZATION_OF_PERSIAN.pdf"
+          ],
+          "retrieved": "2026-12-17",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://arhiiv.eki.ee/wgrs/rom1_ur.htm",
+            "https://arhiiv.eki.ee/wgrs/rom2_ps.htm"
+          ],
+          "retrieved": "2026-12-17",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://www.loc.gov/catdir/cpso/roman.html",
+            "https://www.loc.gov/catdir/cpso/romanization/arabic.pdf"
+          ],
+          "retrieved": "2026-12-17",
+          "sha256": null,
+          "archived": null
+        }
+      ],
+      "markdown": "# 0061: English fallback names in Arabic script\n\n## Question\n\nUnder [0056](0056-english-fallback-names.pkl), which scheme computes an English fallback for a\nname written only in Arabic script (Arabic, Persian, Urdu, Pashto), or should none be computed?\n\n## Places affected\n\n- The countries whose features lack an English name and have an Arabic-script local name: Iran\n  (Persian), the Arab countries listed, Pakistan (Urdu) and Afghanistan (Persian, Pashto), the\n  last two with no count of their own in the gap. Points: worked examples, no quick-link.\n\n## Current behaviour\n\n2026.11.1 names tables: IR Persian 449 features without an English display name have a\nLatin-script GeoNames main name, 147 have none; YE 243, EG 113, SY 110, MA 90, JO 75, SA 57,\nIQ 46 (Arabic), nearly all with one. A request with `languages=[\"en\"]` answers the local script\ntoday: نصرت آباد, not \"Noşratābād\". GeoNames' main names for these countries are BGN/PCGN forms\nwith their diacritics (\"Noşratābād\", \"Ţūlā\", \"Sīdī Sālim\", \"Rafaḩ\"), so tier 2 of\n[0056](0056-english-fallback-names.pkl) would answer them.\n\n## Options considered\n\n1. **No computed romanisation: tier 2 only** (proposed): source romanisations (GeoNames' main name, mostly BGN/PCGN; GNS once archived)\n   answer; a feature with none keeps the local script. Scheme id: none.\n2. **A consonantal transliteration by the UN or BGN/PCGN tables**: letter-by-letter, without the short vowels the script does not write (نصرت آباد would give\n   something like \"nṣrt ābād\"). Deterministic, but both the UN and BGN/PCGN systems are defined\n   on the vowelled spelling, so the output is no form of the name any of them would give, and\n   is unpronounceable. Scheme ids would be `ungegn-ar-2017`, `bgn-pcgn-fa`.\n3. **ALA-LC**: the Library of Congress tables. A cataloguing system, with the same need for the vowels; no advantage for place names over the UN and BGN/PCGN systems.\n4. **Dictionary or model-based vocalisation, then a UN / BGN/PCGN table**: would give pronounceable forms, but placewise would be guessing vowels: not reproducible from a published rule, and wrong in a way no reader can detect. Not pursued.\n\n## Sources\n\n- UNGEGN Working Group on Romanization Systems, *Report on the current status of United Nations\n  romanization systems for geographical names*, Arabic (version 5.0, June 2018),\n  https://arhiiv.eki.ee/wgrs/rom1_ar.htm (retrieved 2026-12-17; the WGRS site has been an\n  archive since 2023, mirrored at https://unstats.un.org/unsd/ungegn/romanization/).\n- BGN/PCGN, *Romanization of Arabic* (BGN/PCGN 1956 system, revised presentation, November\n  2022), via https://www.gov.uk/government/publications/romanisation-systems (retrieved\n  2026-12-17).\n- UNGEGN WGRS report, Persian (version 4.0, February 2013), https://arhiiv.eki.ee/wgrs/rom1_fa.htm\n  (retrieved 2026-12-17). The 2012 UN system writes ش as \"š\" and خ as \"x\"; the earlier national\n  system of 1966 coincides with BGN/PCGN 1958.\n- BGN/PCGN, *Romanization of Persian* (BGN/PCGN 1958 system, updated 2019),\n  https://assets.publishing.service.gov.uk/media/5e1eeaafe5274a4f0f57553a/ROMANIZATION_OF_PERSIAN.pdf\n  (retrieved 2026-12-17): its table romanises ص as \"ş\" and long ا as \"ā\", the letters of\n  GeoNames' \"Noşratābād\".\n- UNGEGN WGRS report, Urdu (version 4.0, March 2016), https://arhiiv.eki.ee/wgrs/rom1_ur.htm,\n  and Pashto, https://arhiiv.eki.ee/wgrs/rom2_ps.htm (retrieved 2026-12-17).\n- Library of Congress, *ALA-LC Romanization Tables*, Arabic (2012),\n  https://www.loc.gov/catdir/cpso/romanization/arabic.pdf (retrieved 2026-12-17).\n\n## Rule chosen\n\n[0056](0056-english-fallback-names.pkl) applies, without tier 3: for a name in Arabic script\n(Arabic, Persian, Urdu, Pashto and the other languages written in it), placewise computes no\nromanisation. The English fallback is a source romanisation (GeoNames' main name, GNS approved\nnames once archived), else the local script. A script written without its short vowels gets a\ncomputed fallback only from a source that supplies the vowels.\n\n## Rationale\n\nEvery system's own text (UN, BGN/PCGN, ALA-LC) says it needs the vowelled spelling, which the\nnames tables do not have: a computed form would be a consonant skeleton no system produces and\nno reader can say. GeoNames' main names already are BGN/PCGN forms for these countries and cover\nnearly the whole Arab gap; what is left (about 150 in Iran) stays in Persian script, which is\nhonest. The current UN systems (Arabic 2017, Persian 2012) are not what GeoNames or most maps\nuse; GeoNames follows BGN/PCGN, so tier 2's forms will differ from the UN's (Persian ش is \"sh\" in\nBGN/PCGN, \"š\" in the UN's).\n\n## Per-view answers\n\nNot applicable: romanised names are the same in every view; each view answers as `de_facto`.\n\n## Open questions\n\n- No computed romanisation for Arabic script (proposed), or a consonantal transliteration (option 2) for the features left?\n- GeoNames' BGN/PCGN forms keep diacritics (\"Noşratābād\", \"Rafaḩ\"): keep them as published\n  (proposed), or also store an ASCII-folded search key (\"Nosratabad\")?\n- Should GNS (BGN-approved names, not archived yet) rank above GeoNames' main name for these countries when it is archived?\n"
+    },
+    {
+      "id": "0062",
+      "title": "Romanisation of Japanese names: Hepburn-based (the 2025 Cabinet notice), computed for kana-only names",
+      "heading": "English fallback names in Japan",
+      "status": "proposed",
+      "recorded_status": "proposed",
+      "file": "decisions/0062-romanisation-japanese.pkl",
+      "sandbox": "http://127.0.0.1:8771/#decision=0062",
+      "group": "Rules",
+      "summary": {
+        "title": "Japan: romanisation",
+        "differences": "None",
+        "questions": "Long vowels unmarked (proposed), macrons, or doubled? Kanji names left to sources (proposed) or read by a dictionary?",
+        "default": "Source romaji (GeoNames, Japan Post) first; computed only for kana-only names, by the 2025 Cabinet notice's Hepburn-based table, long vowels unmarked; scheme `ja-romaji-2025`"
+      },
+      "closer_look": null,
+      "focus": {
+        "lat": 43.06667,
+        "lon": 141.35,
+        "zoom": 4
+      },
+      "points": [
+        {
+          "name": "Sapporo, Hokkaido (札幌市中央区: Japan Post \"Sapporo Shi Chuuou Ku\")",
+          "lat": 43.06667,
+          "lon": 141.35
+        },
+        {
+          "name": "Niseko, Hokkaido (ニセコ町, a kana name)",
+          "lat": 42.80894,
+          "lon": 140.68596
+        }
+      ],
+      "views": [
+        "de_facto"
+      ],
+      "label": "札幌市中央区, languages=[\"en\"]: GeoNames' name, else \"Sapporo Shi Chuuou Ku\" (Japan Post); a kana-only name computed by `ja-romaji-2025`",
+      "view_labels": {},
+      "answers": {
+        "de_facto": {
+          "label": "札幌市中央区, languages=[\"en\"]: GeoNames' name, else \"Sapporo Shi Chuuou Ku\" (Japan Post); a kana-only name computed by `ja-romaji-2025`",
+          "country": null,
+          "admin1": null,
+          "name": null,
+          "disputed": null
+        }
+      },
+      "places": [
+        {
+          "id": "iso:JP",
+          "kind": "country",
+          "name": "Japan"
+        }
+      ],
+      "proposed": "2026-12-17",
+      "approval": null,
+      "expiry": {
+        "expired": false,
+        "reasons": []
+      },
+      "depends_on": [
+        "0001",
+        "0056"
+      ],
+      "supersedes": [],
+      "superseded_by": null,
+      "dependencies": [
+        {
+          "kind": "input",
+          "key": "input japanpost-ken-all-rome/ken_all_rome/KEN_ALL_ROME.zip",
+          "ref": "japanpost-ken-all-rome/ken_all_rome/KEN_ALL_ROME.zip",
+          "pinned": "21bcdd0557e07202f4a65a9aef22daf1f9b74a98be6121b28f9675b7c82fc9a7",
+          "current": "21bcdd0557e07202f4a65a9aef22daf1f9b74a98be6121b28f9675b7c82fc9a7",
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        },
+        {
+          "kind": "decision",
+          "key": "decision 0001",
+          "ref": "0001",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        },
+        {
+          "kind": "decision",
+          "key": "decision 0056",
+          "ref": "0056",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        }
+      ],
+      "sources": [
+        {
+          "urls": [
+            "https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/roma/index2.html",
+            "https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/roma/index.html"
+          ],
+          "retrieved": "2026-12-17",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/pdf/94303201_01.pdf",
+            "https://www.bunka.go.jp/seisaku/kokugo_nihongo/kokugo_shisaku/pdf/94336801_01.pdf"
+          ],
+          "retrieved": "2026-12-17",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://arhiiv.eki.ee/wgrs/rom2_ja.htm"
+          ],
+          "retrieved": "2026-12-17",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://www.hrr.mlit.go.jp/toyama/upload/file/toyotaaraya/siryo3.pdf",
+            "https://www.gsi.go.jp/REPORT/JIHO/vol108-8.html"
+          ],
+          "retrieved": "2026-12-17",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://github.com/polm/cutlet",
+            "https://github.com/taku910/mecab",
+            "https://github.com/polm/unidic-py",
+            "https://github.com/miurahr/pykakasi"
+          ],
+          "retrieved": "2026-12-17",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://www.post.japanpost.jp/service/search/zipcode/download/roman-zip.html"
+          ],
+          "retrieved": "2026-12-15",
+          "sha256": "21bcdd0557e07202f4a65a9aef22daf1f9b74a98be6121b28f9675b7c82fc9a7",
+          "archived": "japanpost-ken-all-rome/ken_all_rome/KEN_ALL_ROME.zip"
+        }
+      ],
+      "markdown": "# 0062: English fallback names in Japan\n\n## Question\n\nUnder [0056](0056-english-fallback-names.pkl), which romanisation computes the English fallback\nfor a Japanese name, how are long vowels written, and can it be computed at all for names in\nkanji?\n\n## Places affected\n\n- `iso:JP`. Points: worked examples, no quick-link.\n\n## Current behaviour\n\n2026.11.1 names tables: in Japan, 778 + 251 features without an English display name have a\nLatin-script GeoNames main name (the coordinator's two counts); 12 are kana-only. A request with\n`languages=[\"en\"]` answers the Japanese today. The names prototype stores Japan Post's romaji\nas `ja-Latn` search keys (\"Sapporo Shi Chuuou Ku\": Japan Post's own Hepburn variant, long vowels\ndoubled, generic spelt out; research/sources/japanpost-ken-all-rome.md). GeoNames' main names\nare Hepburn without macrons, with or without the generic (\"Inawashiro\", \"Nara-shi\"), and\noccasionally wrong (\"Edogawe\").\n\n## Options considered\n\nScheme:\n1. **Hepburn-based, as the 2025 Cabinet notice** (proposed), id `ja-romaji-2025`: Cabinet notice 4 of 22 December 2025 replaced the 1954\n   notice (Kunrei-shiki) with a table \"based on Hepburn\" (shi, chi, tsu, fu, ji; ん always\n   \"n\": shinbun, not shimbun), now the reference for every government body. The UN has never\n   adopted a Japanese system; modified Hepburn is what international maps use, and what GSI\n   has used on its maps since 2005.\n2. **Kunrei-shiki or Nihon-shiki**:   si, ti, tu, hu, zi: the 1954 notice's first table, repealed on 22 December 2025, and\n     misleading for English readers (ti for チ). Nihon-shiki is its reversible ancestor.\n\nLong vowels:\n3. **Unmarked** (proposed): \"Tokyo\", \"Osaka\", as GSI's maps and most road-sign committees write them (except\n   い-row long vowels and えい, written \"ii\" and \"ei\").\n4. **Macrons**: \"Tōkyō\", the 2025 notice's first form; exact, but rare on maps and signs, and needs folding for search.\n5. **Doubled vowels**: \"Toukyou\", allowed by the 2025 notice and what Japan Post uses (\"Chuuou\"); unfamiliar to English readers.\n\nWhich names:\n6. **Kana-only names computed; kanji names from sources only** (proposed): a kanji name's reading cannot be derived from its characters (place-name readings\n   are irregular), so only names written wholly in kana are computed; kanji names rely on\n   GeoNames and Japan Post (tier 2).\n7. **Dictionary readings for kanji names**: MeCab with UniDic, through cutlet (MIT): MeCab and UniDic are each available under BSD, GPL\n   or LGPL at the user's choice; pykakasi is GPL-3.0-or-later (it relicenses part of UniDic), so\n   not usable in a permissively licensed pack build. Readings of rare place names would often be\n   wrong with no sign of it; cutlet itself does not support macrons.\n\n## Sources\n\n- Agency for Cultural Affairs, *ローマ字のつづり方* (Cabinet notice 4 and Cabinet instruction 1\n  of 22 December 2025), https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/roma/index2.html,\n  and the page of the former notice,\n  https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/roma/index.html\n  (retrieved 2026-12-17). It follows the Council for Cultural Affairs' report 改定ローマ字のつづり方\n  (答申) of 20 August 2025.\n- *ローマ字のつづり方* (the notice's text),\n  https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/pdf/94303201_01.pdf,\n  and the Agency's Q&A, question 49,\n  https://www.bunka.go.jp/seisaku/kokugo_nihongo/kokugo_shisaku/pdf/94336801_01.pdf (retrieved\n  2026-12-17, by the research for this record): long vowels by macron (or circumflex) or doubled\n  vowels; no immediate change required of spellings in use; not a unification on Hepburn.\n- UNGEGN WGRS report, Japanese (version 4.0, September 2013, before the 2025 notice), https://arhiiv.eki.ee/wgrs/rom2_ja.htm (retrieved 2026-12-17).\n- Road signs: MLIT Hokuriku Regional Bureau, Toyama road-sign committee, March 2021,\n  https://www.hrr.mlit.go.jp/toyama/upload/file/toyotaaraya/siryo3.pdf (retrieved 2026-12-17).\n  Rules for signs are set by regional committees and differ (Tokyo's allow macrons); no single\n  national MLIT rule on macrons was found. MLIT notice 327 of 2014 covers English generic\n  terms on signs, not the romanisation. Maps: GSI, 国土地理院時報 108 (2005),\n  https://www.gsi.go.jp/REPORT/JIHO/vol108-8.html, reports GSI's change from Kunrei-shiki to\n  Hepburn with long-vowel marks omitted as a rule (read through a summarising fetch only, so\n  not quoted).\n- Libraries: cutlet, https://github.com/polm/cutlet (MIT; README: macrons \"not supported\");\n  MeCab, COPYING (BSD, GPL or LGPL); UniDic via unidic-py (GPL, LGPL or BSD); pykakasi,\n  https://github.com/miurahr/pykakasi (GPL-3.0-or-later). Retrieved 2026-12-17 by the research\n  for this record; not evaluated on place names.\n- Japan Post, *KEN_ALL_ROME*, archived (`japanpost-ken-all-rome`, SHA-256 in the inputs):\n  Hepburn romaji in capitals with long vowels doubled (\"CHUUOU\"); research/sources/japanpost-ken-all-rome.md.\n\n## Rule chosen\n\n[0056](0056-english-fallback-names.pkl) applies. Tier 2 is GeoNames' main name, then Japan\nPost's romaji (title-cased, long vowels as published). Tier 3, scheme `ja-romaji-2025`, applies\nto names written wholly in kana: the table of the Cabinet notice of 22 December 2025 (Hepburn-\nbased: shi, chi, tsu, fu, ji; ん \"n\"), long vowels unmarked except い-row long vowels and えい\n(\"ii\", \"ei\"), particles and generics as spelt. Names containing kanji are not computed.\n\n## Rationale\n\nJapan's own standard moved to a Hepburn-based table in December 2025, ending the split between\nthe official Kunrei-shiki and the Hepburn everyone used; for an English reader Hepburn is the\nreadable one. Unmarked long vowels are how GSI's maps, most road signs and GeoNames write place\nnames, so computed and source forms agree. The rest of the gap (over 1,000 features) is kanji,\nand kanji readings of place names cannot be computed reliably; GeoNames covers them.\n\n## Per-view answers\n\nNot applicable: romanised names are the same in every view; each view answers as `de_facto`.\n\n## Open questions\n\n- Scheme: the 2025 Cabinet notice's Hepburn-based table (proposed)?\n- Long vowels: unmarked (proposed), macrons, or doubled? And should Japan Post's doubled vowels (\"Chuuou\") be normalised to the same style, or kept as published?\n- Kanji names: sources only (proposed), or dictionary readings (MeCab + UniDic under its BSD option, via cutlet)?\n- Names in kana with a kanji generic (ニセコ町, つくば市): compute the specific and read the generic from a table (町 is \"machi\" or \"cho\" by municipality), or leave them to sources (proposed)?\n"
+    },
+    {
+      "id": "0063",
+      "title": "Romanisation of Korean names: Revised Romanization in South Korea, McCune-Reischauer in North Korea",
+      "heading": "English fallback names in Korea",
+      "status": "proposed",
+      "recorded_status": "proposed",
+      "file": "decisions/0063-romanisation-korean.pkl",
+      "sandbox": "http://127.0.0.1:8771/#decision=0063",
+      "group": "Rules",
+      "summary": {
+        "title": "Korea: romanisation",
+        "differences": "None",
+        "questions": "KP: McCune-Reischauer (proposed), RR, or the DPRK's own system? Breves kept?",
+        "default": "KR: Revised Romanization (2000), generics hyphenated (\"Inwang-ri\"), scheme `rr-2000`; KP: McCune-Reischauer as BGN/PCGN apply it, scheme `mr-bgn-pcgn`"
+      },
+      "closer_look": null,
+      "focus": {
+        "lat": 37.5,
+        "lon": 127.5,
+        "zoom": 5
+      },
+      "points": [
+        {
+          "name": "Suncheon, South Korea (순천시)",
+          "lat": 34.9505,
+          "lon": 127.48784
+        },
+        {
+          "name": "Hamhŭng, North Korea (함흥시)",
+          "lat": 39.91833,
+          "lon": 127.53639
+        }
+      ],
+      "views": [
+        "de_facto"
+      ],
+      "label": "인왕리, languages=[\"en\"]: \"Inwang-ri\" (rr-2000) where no source has one; 함흥시: \"Hamhŭng\" (GeoNames, McCune-Reischauer)",
+      "view_labels": {},
+      "answers": {
+        "de_facto": {
+          "label": "인왕리, languages=[\"en\"]: \"Inwang-ri\" (rr-2000) where no source has one; 함흥시: \"Hamhŭng\" (GeoNames, McCune-Reischauer)",
+          "country": null,
+          "admin1": null,
+          "name": null,
+          "disputed": null
+        }
+      },
+      "places": [
+        {
+          "id": "iso:KR",
+          "kind": "country",
+          "name": "South Korea"
+        },
+        {
+          "id": "iso:KP",
+          "kind": "country",
+          "name": "North Korea"
+        }
+      ],
+      "proposed": "2026-12-17",
+      "approval": null,
+      "expiry": {
+        "expired": false,
+        "reasons": []
+      },
+      "depends_on": [
+        "0001",
+        "0056"
+      ],
+      "supersedes": [],
+      "superseded_by": null,
+      "dependencies": [
+        {
+          "kind": "decision",
+          "key": "decision 0001",
+          "ref": "0001",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        },
+        {
+          "kind": "decision",
+          "key": "decision 0056",
+          "ref": "0056",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        }
+      ],
+      "sources": [
+        {
+          "urls": [
+            "https://korean.go.kr/niklintro2/20years05_01_03.jsp"
+          ],
+          "retrieved": "2026-12-17",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://ko.wikisource.org/wiki/%EA%B5%AD%EC%96%B4%EC%9D%98_%EB%A1%9C%EB%A7%88%EC%9E%90_%ED%91%9C%EA%B8%B0%EB%B2%95"
+          ],
+          "retrieved": "2026-12-17",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://arhiiv.eki.ee/wgrs/rom2_ko.htm"
+          ],
+          "retrieved": "2026-12-17",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/693724/ROMANIZATION_OF_KOREAN-__MOCT_for_ROK.pdf",
+            "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1105126/ROMANIZATION_OF_KOREAN-_MR_for_DPRK.pdf"
+          ],
+          "retrieved": "2026-12-17",
+          "sha256": null,
+          "archived": null
+        }
+      ],
+      "markdown": "# 0063: English fallback names in Korea\n\n## Question\n\nUnder [0056](0056-english-fallback-names.pkl), which romanisation computes the English fallback\nfor a Hangul name in South Korea, and which in North Korea, where the two states use different\nsystems?\n\n## Places affected\n\n- `iso:KR`, `iso:KP`. Points: worked examples, no quick-link.\n\n## Current behaviour\n\n2026.11.1 names tables: South Korea, 144 Hangul features without an English display name have a\nLatin-script GeoNames main name and 13 have none; North Korea, 41 and 12. A request with\n`languages=[\"en\"]` answers the Hangul today. GeoNames' main names are mostly Revised\nRomanization in the South, with some McCune-Reischauer left (\"Suncheon\", \"Yeongdeok\", but\n\"Chinju\"), and McCune-Reischauer with breves and apostrophes in the North (\"Hamhŭng\",\n\"P’yŏngsŏng\", \"Sinch’ŏn-ŭp\"). MOLIT's legal-dong list, the national gazetteer the names\nprototype reads for South Korea, has Korean names only, no romanisation\n(research/sources/molit-legal-dong.md); no national romanisation dataset is archived for Korea.\n\n## Options considered\n\nSouth Korea:\n1. **Revised Romanization of Korean (2000)** (proposed), id `rr-2000`: the Ministry of Culture and Tourism's notice 2000-8 of 7 July 2000,\n   used on every South Korean sign and map, adopted by BGN/PCGN for South Korea in 2011. ASCII.\n   Administrative generics (도, 시, 군, 구, 읍, 면, 리, 동) are written after a hyphen, with no\n   sound change across it (\"Samjuk-myeon\", \"Inwang-ri\"); natural features are written joined.\n2. **McCune-Reischauer**: South Korea's system from 1984 to 2000; superseded there.\n\nNorth Korea:\n3. **McCune-Reischauer, as BGN/PCGN apply it** (proposed), id `mr-bgn-pcgn`: what BGN/PCGN use for North Korea since 2011, and what GeoNames'\n   North Korean names are in. Breves and apostrophes\n   (\"Hamhŭng\", \"P'yŏngyang\").\n4. **Revised Romanization for the whole peninsula**: one scheme for one language (\"Hamheung\"); simpler, but it is the South's system, which the\n   North does not use, and it would disagree with every source romanisation of North Korean\n   names.\n5. **The DPRK's own system**: adopted in 1992, presented to UNGEGN in 1994, updated in 2002 and 2012 (WGRS report). It is\n   often described as a McCune-Reischauer variant without diacritics; that description and its\n   tables were not verified here, and no source in the archive uses it.\n\n## Sources\n\n- National Institute of Korean Language, history of the romanisation rules,\n  https://korean.go.kr/niklintro2/20years05_01_03.jsp (retrieved 2026-12-17). The current\n  amendment is reported to be notice 2014-42 (not verified).\n- *국어의 로마자 표기법* (the rules' text), Wikisource,\n  https://ko.wikisource.org/wiki/국어의_로마자_표기법 (retrieved 2026-12-17), section 3, article\n  5: administrative units after a hyphen, sound changes across it not written (examples 삼죽면\n  Samjuk-myeon, 인왕리 Inwang-ri); 시, 군, 읍 may be omitted.\n- UNGEGN WGRS report, Korean, https://arhiiv.eki.ee/wgrs/rom2_ko.htm (retrieved 2026-12-17).\n- BGN/PCGN, *Romanization of Korean* for the Republic of Korea, and for the DPRK\n  (McCune-Reischauer, 1945 agreement), both checked September 2022, via\n  https://www.gov.uk/government/publications/romanisation-systems (retrieved 2026-12-17).\n\n## Rule chosen\n\n[0056](0056-english-fallback-names.pkl) applies, with the scheme chosen by the country the\nfeature is in (the state whose naming practice it follows), not by the language: South Korea\n`rr-2000` (Revised Romanization, administrative generics after a hyphen, no sound change across\nit, natural features joined); North Korea `mr-bgn-pcgn` (McCune-Reischauer as BGN/PCGN apply it,\nbreves and apostrophes kept).\n\n## Rationale\n\nEach half of the peninsula has its own practice, and the English-language authority (BGN/PCGN)\nfollows both: RR for the South since 2011, McCune-Reischauer for the North. Using each keeps\ncomputed names consistent with the source romanisations beside them, which are already split the\nsame way. RR for the North would be simpler but describes no practice there. The DPRK's own\nsystem is the strongest claim on paper, but its tables were not verified and no source in the\narchive uses it; McCune-Reischauer is proposed on that evidence, and the choice is contested.\nBoth systems romanise pronunciation, not spelling (신라 \"Silla\"), but by published rules, so a\ncomputed form is deterministic.\n\n## Per-view answers\n\nNot applicable: romanised names are the same in every view; each view answers as `de_facto` (the KO view's assignments do not change a place's romanisation).\n\n## Open questions\n\n- South Korea: Revised Romanization (proposed)?\n- North Korea: McCune-Reischauer as BGN/PCGN apply it (proposed; contested), Revised Romanization for the whole peninsula, or the DPRK's own system once its tables are verified?\n- McCune-Reischauer's breves and apostrophes (\"Hamhŭng\", \"P'yŏngyang\"): keep them (proposed, as BGN/PCGN and GeoNames), or drop them?\n- RR permits omitting the 시, 군, 읍 generics: keep them (proposed, as in the computed form of every other unit) or drop them?\n"
+    },
+    {
+      "id": "0064",
+      "title": "Romanisation of Thai names: RTGS, from sources only for now",
+      "heading": "English fallback names in Thailand",
+      "status": "proposed",
+      "recorded_status": "proposed",
+      "file": "decisions/0064-romanisation-thai.pkl",
+      "sandbox": "http://127.0.0.1:8771/#decision=0064",
+      "group": "Rules",
+      "summary": {
+        "title": "Thailand: romanisation",
+        "differences": "None",
+        "questions": "Leave the 87 features without a source romanisation in Thai (proposed), or compute with PyThaiNLP (rule-based royin, or the thai2rom model)?",
+        "default": "RTGS is the scheme (`rtgs`); source romanisations only for now, no computed fallback"
+      },
+      "closer_look": null,
+      "focus": {
+        "lat": 18.79038,
+        "lon": 98.98468,
+        "zoom": 5
+      },
+      "points": [
+        {
+          "name": "Chiang Mai (เชียงใหม่)",
+          "lat": 18.79038,
+          "lon": 98.98468
+        }
+      ],
+      "views": [
+        "de_facto"
+      ],
+      "label": "เชียงใหม่, languages=[\"en\"]: \"Chiang Mai\" (English name); a feature with only a GeoNames RTGS form shows it; one with neither keeps its Thai",
+      "view_labels": {},
+      "answers": {
+        "de_facto": {
+          "label": "เชียงใหม่, languages=[\"en\"]: \"Chiang Mai\" (English name); a feature with only a GeoNames RTGS form shows it; one with neither keeps its Thai",
+          "country": null,
+          "admin1": null,
+          "name": null,
+          "disputed": null
+        }
+      },
+      "places": [
+        {
+          "id": "iso:TH",
+          "kind": "country",
+          "name": "Thailand"
+        }
+      ],
+      "proposed": "2026-12-17",
+      "approval": null,
+      "expiry": {
+        "expired": false,
+        "reasons": []
+      },
+      "depends_on": [
+        "0001",
+        "0056"
+      ],
+      "supersedes": [],
+      "superseded_by": null,
+      "dependencies": [
+        {
+          "kind": "decision",
+          "key": "decision 0001",
+          "ref": "0001",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        },
+        {
+          "kind": "decision",
+          "key": "decision 0056",
+          "ref": "0056",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        }
+      ],
+      "sources": [
+        {
+          "urls": [
+            "https://arhiiv.eki.ee/wgrs/rom1_th.htm"
+          ],
+          "retrieved": "2026-12-17",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://github.com/PyThaiNLP/pythainlp/blob/dev/pythainlp/transliterate/core.py",
+            "https://github.com/PyThaiNLP/pythainlp/blob/dev/LICENSE"
+          ],
+          "retrieved": "2026-12-17",
+          "sha256": null,
+          "archived": null
+        }
+      ],
+      "markdown": "# 0064: English fallback names in Thailand\n\n## Question\n\nUnder [0056](0056-english-fallback-names.pkl), which romanisation is the scheme for Thai names,\nand can placewise compute it reliably enough to use for the features no source romanises?\n\n## Places affected\n\n- `iso:TH`. Point: a worked example, no quick-link.\n\n## Current behaviour\n\n2026.11.1 names tables: 773 Thai features without an English display name have a Latin-script\nGeoNames main name, 87 have none. A request with `languages=[\"en\"]` answers the Thai today.\nGeoNames' main names for Thailand are RTGS forms (\"Thong Pha Phum\", \"Wiang Chai\", \"Na Kluea\").\n\n## Options considered\n\nScheme:\n1. **RTGS (Royal Thai General System of Transcription)** (proposed), id `rtgs`: the Royal Institute's system, UN-recommended since 1967 (I/14), its\n   revised version endorsed by the government in 2000 and by the UN in 2002 (VIII/13); the form\n   of GeoNames' main names for Thailand. ASCII; tones and vowel length are not\n   marked. No other system is in official use, so no alternative scheme is listed.\n\nComputing it:\n2. **No computed fallback for now** (proposed): RTGS transcribes pronunciation, which Thai spelling does not determine without\n   word boundaries (Thai is written without spaces), implicit vowels and silent letters; the\n   87 features without a source keep their Thai.\n3. **PyThaiNLP, rule-based (`royin`)**: Apache-2.0; segments words and applies RTGS rules. Its own documentation shows it wrong on\n   both of its examples (สามารถ \"samant\" for \"samat\", ภาพยนตร์ \"phapn\" for \"phapphayon\").\n4. **PyThaiNLP, model-based (`thai2rom`)**: a neural model (Apache-2.0, trained on a CC0 dataset; needs PyTorch or ONNX) that gets those\n   examples right. Better output, but not a published rule: its errors cannot be predicted or\n   explained, and a model upgrade would change names.\n\n## Sources\n\n- UNGEGN WGRS report, Thai, https://arhiiv.eki.ee/wgrs/rom1_th.htm (retrieved 2026-12-17). The revision's date is given as 2000 here; the often-cited 1999 (B.E. 2542) was not verified from a Royal Institute page.\n- PyThaiNLP, `pythainlp/transliterate/core.py` (`romanize`), dev branch,\n  https://github.com/PyThaiNLP/pythainlp/blob/dev/pythainlp/transliterate/core.py, and LICENSE\n  (Apache License 2.0), retrieved 2026-12-17. The thai2rom model files are distributed through\n  the PyThaiNLP corpus catalogue (Apache-2.0, dataset CC0-1.0, per the research for this record).\n\n## Rule chosen\n\n[0056](0056-english-fallback-names.pkl) applies, without tier 3 for now: Thai names take a source\nromanisation (GeoNames' main name, in RTGS), else the Thai. The scheme for Thai is RTGS (`rtgs`);\na computed fallback is added in a new record when an implementation is shown to reproduce\nGeoNames' RTGS forms on the features that have them.\n\n## Rationale\n\nRTGS is the only official and UN system, and what sources already use, so the scheme is not in\nquestion. Computing it is: the rule-based engine fails on its own examples, and the model-based\none is not a rule. GeoNames covers about 90% of the gap (773 of 860). The 773 features that have\nboth a Thai name and an RTGS form are a ready test set: an engine that reproduces them well can\nbe adopted later with evidence.\n\n## Per-view answers\n\nNot applicable: romanised names are the same in every view; each view answers as `de_facto`.\n\n## Open questions\n\n- RTGS as Thailand's scheme (proposed)?\n- No computed fallback for the 87 features without a source (proposed), or compute with PyThaiNLP (royin or thai2rom) after testing it against the 773 GeoNames forms?\n"
+    },
+    {
+      "id": "0065",
+      "title": "Romanisation of Greek, Hebrew, Indic, Myanmar, Armenian and Georgian names: source romanisations only",
+      "heading": "English fallback names in the other scripts",
+      "status": "proposed",
+      "recorded_status": "proposed",
+      "file": "decisions/0065-romanisation-other-scripts.pkl",
+      "sandbox": "http://127.0.0.1:8771/#decision=0065",
+      "group": "Rules",
+      "summary": {
+        "title": "Other scripts' romanisation",
+        "differences": "None",
+        "questions": "Tier 2 only for now (proposed)? The future scheme per script?",
+        "default": "Source romanisations only; the national or UN scheme named for a future computed fallback"
+      },
+      "closer_look": null,
+      "focus": {
+        "lat": 40.64072,
+        "lon": 22.93493,
+        "zoom": 3
+      },
+      "points": [
+        {
+          "name": "Thessaloníki, Greece",
+          "lat": 40.64072,
+          "lon": 22.93493
+        },
+        {
+          "name": "Haifa, Israel",
+          "lat": 32.81303,
+          "lon": 34.99928
+        },
+        {
+          "name": "Varanasi, India",
+          "lat": 25.31668,
+          "lon": 83.01041
+        },
+        {
+          "name": "Yangon, Myanmar",
+          "lat": 16.80528,
+          "lon": 96.15611
+        },
+        {
+          "name": "Yerevan, Armenia",
+          "lat": 40.17765,
+          "lon": 44.5126
+        },
+        {
+          "name": "Tbilisi, Georgia",
+          "lat": 41.69143,
+          "lon": 44.83412
+        }
+      ],
+      "views": [
+        "de_facto"
+      ],
+      "label": "Thessaloníki, languages=[\"en\"]: \"Thessaloníki\" (GeoNames); a feature without one keeps its local script",
+      "view_labels": {},
+      "answers": {
+        "de_facto": {
+          "label": "Thessaloníki, languages=[\"en\"]: \"Thessaloníki\" (GeoNames); a feature without one keeps its local script",
+          "country": null,
+          "admin1": null,
+          "name": null,
+          "disputed": null
+        }
+      },
+      "places": [
+        {
+          "id": "iso:GR",
+          "kind": "country",
+          "name": "Greece"
+        },
+        {
+          "id": "iso:CY",
+          "kind": "country",
+          "name": "Cyprus"
+        },
+        {
+          "id": "iso:IL",
+          "kind": "country",
+          "name": "Israel"
+        },
+        {
+          "id": "iso:IN",
+          "kind": "country",
+          "name": "India"
+        },
+        {
+          "id": "iso:MM",
+          "kind": "country",
+          "name": "Myanmar"
+        },
+        {
+          "id": "iso:AM",
+          "kind": "country",
+          "name": "Armenia"
+        },
+        {
+          "id": "iso:GE",
+          "kind": "country",
+          "name": "Georgia"
+        }
+      ],
+      "proposed": "2026-12-17",
+      "approval": null,
+      "expiry": {
+        "expired": false,
+        "reasons": []
+      },
+      "depends_on": [
+        "0001",
+        "0056"
+      ],
+      "supersedes": [],
+      "superseded_by": null,
+      "dependencies": [
+        {
+          "kind": "decision",
+          "key": "decision 0001",
+          "ref": "0001",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        },
+        {
+          "kind": "decision",
+          "key": "decision 0056",
+          "ref": "0056",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        }
+      ],
+      "sources": [
+        {
+          "urls": [
+            "https://arhiiv.eki.ee/wgrs/rom1_el.htm"
+          ],
+          "retrieved": "2026-12-17",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://arhiiv.eki.ee/wgrs/rom1_he.htm",
+            "https://arhiiv.eki.ee/wgrs/res/res_9_9.htm"
+          ],
+          "retrieved": "2026-12-17",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://arhiiv.eki.ee/wgrs/rom1_hi.htm"
+          ],
+          "retrieved": "2026-12-17",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://arhiiv.eki.ee/wgrs/rom2_my.htm",
+            "https://assets.publishing.service.gov.uk/media/68aee1c63a052c9c504c8e7e/Myanmar__Burma__factfile.pdf"
+          ],
+          "retrieved": "2026-12-17",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://arhiiv.eki.ee/wgrs/rom2_hy.htm"
+          ],
+          "retrieved": "2026-12-17",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://arhiiv.eki.ee/wgrs/rom2_ka.htm",
+            "https://assets.publishing.service.gov.uk/media/67990616636f8db3c2707143/ROMANIZATION_OF_GEORGIAN_Jan_25.pdf"
+          ],
+          "retrieved": "2026-12-17",
+          "sha256": null,
+          "archived": null
+        }
+      ],
+      "markdown": "# 0065: English fallback names in the other scripts\n\n## Question\n\nUnder [0056](0056-english-fallback-names.pkl), which scheme computes an English fallback for the\nscripts with small gaps (Greek, Hebrew, the Indic scripts, Myanmar, Armenian, Georgian), and\nshould placewise compute one now?\n\n## Places affected\n\n- The countries whose features in these scripts lack an English name (Cyprus for Greek, with\n  no count of its own). Points: worked examples, no quick-link.\n\n## Current behaviour\n\n2026.11.1 names tables, features without an English display name: GR 40, IL Hebrew 29, MM 20,\nIN Indic about 16; AM and GE none counted. A request with `languages=[\"en\"]` answers the local\nscript for them today. GeoNames' main names exist for most: Greek in ELOT 743 form with accents\n(\"Andravída\", \"Áno Kómi\"), Hebrew in the UN form (\"Tifraẖ\", \"Yif‘at\"), Indian names in\nHunterian form with macrons (\"Yavatmāl\", \"Sūjāngarh\"), Burmese in local romanised spellings\n(\"Kyaung Kone\", \"Pya Tha Taik\").\n\n## Options considered\n\n1. **Tier 2 only; the future scheme named** (proposed): source romanisations answer; no computed fallback until a gap is worth it. The scheme a computed fallback would use is named per script below.\n2. **Compute now where a scheme is deterministic**: Greek (ELOT 743) and Georgian (the national system) are letter-for-letter from the written\n   form and could be computed now (scheme ids `elot-743`, `ge-national-2002`); Armenian\n   (BGN/PCGN 1981) nearly so. Hebrew, the Indic scripts and Burmese cannot be: Hebrew is written\n   without vowels, Hunterian is a transcription needing pronunciation, and Burmese spelling is\n   far from pronunciation.\n\nThe scheme named for each script (for option 2 now, or later):\n\n- **Greek**: ELOT 743, the UN system (1987, resolution V/19), official in Greece and Cyprus. Id `elot-743`.\n- **Hebrew**: the UN system (1977, resolution III/13, amended 2007, IX/9), used on Israeli maps and road signs; needs the vowelled text. Id `ungegn-he-2007`.\n- **Indic**: Hunterian, India's (and Pakistan's) practice, not the UN's Hindi system (1972, II/11), which India never implemented; ISO 15919 is a transliteration standard nobody uses for names. Id `hunterian`.\n- **Burmese**: no UN or official system; BGN/PCGN 1970, which PCGN itself does not apply, preferring Roman-script sources. Id: none proposed.\n- **Armenian**: no UN system; BGN/PCGN 1981. Id `bgn-pcgn-hy`.\n- **Georgian**: the national system (2002, decree of 2011), adopted by BGN/PCGN in 2009; no UN system. Id `ge-national-2002`.\n\n## Sources\n\n- UNGEGN WGRS report, Greek, https://arhiiv.eki.ee/wgrs/rom1_el.htm (retrieved 2026-12-17).\n- UNGEGN WGRS report, Hebrew (version 4.0, February 2013), https://arhiiv.eki.ee/wgrs/rom1_he.htm (retrieved 2026-12-17); resolution IX/9, https://arhiiv.eki.ee/wgrs/res/res_9_9.htm.\n- UNGEGN WGRS report, Hindi, https://arhiiv.eki.ee/wgrs/rom1_hi.htm (retrieved 2026-12-17).\n- UNGEGN WGRS report, Burmese (version 4.0, September 2013), https://arhiiv.eki.ee/wgrs/rom2_my.htm,\n  and PCGN, *Myanmar (Burma) factfile* (2025),\n  https://assets.publishing.service.gov.uk/media/68aee1c63a052c9c504c8e7e/Myanmar__Burma__factfile.pdf\n  (retrieved 2026-12-17).\n- UNGEGN WGRS report, Armenian (version 4.0, March 2016), https://arhiiv.eki.ee/wgrs/rom2_hy.htm (retrieved 2026-12-17).\n- UNGEGN WGRS report, Georgian (version 4.1, December 2018), https://arhiiv.eki.ee/wgrs/rom2_ka.htm,\n  and BGN/PCGN, *Romanization of Georgian* (January 2025),\n  https://assets.publishing.service.gov.uk/media/67990616636f8db3c2707143/ROMANIZATION_OF_GEORGIAN_Jan_25.pdf\n  (retrieved 2026-12-17).\n\n## Rule chosen\n\n[0056](0056-english-fallback-names.pkl) applies, without tier 3, for Greek, Hebrew, the Indic\nscripts, Myanmar, Armenian and Georgian: source romanisations answer, else the local script. A\ncomputed fallback, when one is added, uses the scheme named here (the UN-adopted system where\nthe country uses it, else the national system in use, else BGN/PCGN), in a new record.\n\n## Rationale\n\nThe gaps are small (about 105 features) and GeoNames' main names cover most of them in the\nscheme each country actually uses. Hebrew, Indic and Burmese cannot be computed from the written\nform alone (the WGRS report says Hebrew needs the vowels; PCGN says Burmese needs knowledge of\nthe language). Greek and Georgian could be, cheaply (option 2): left to the maintainer.\n\n## Per-view answers\n\nNot applicable: romanised names are the same in every view; each view answers as `de_facto`.\n\n## Open questions\n\n- Tier 2 only (proposed), or compute Greek (ELOT 743) and Georgian (national system) now (option 2)?\n- India: Hunterian (proposed for a future scheme) rather than ISO 15919 or the UN's Hindi system?\n- Burmese: accept that no computed scheme exists (no UN or official system; PCGN itself prefers Roman-script sources)?\n"
     }
   ]
 }

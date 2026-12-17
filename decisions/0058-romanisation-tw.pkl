@@ -1,0 +1,250 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0058"
+title = "Romanisation of names in Taiwan: Hanyu Pinyin with MOI's English generics, after the customary forms"
+heading = "English fallback names in Taiwan"
+status = "proposed"
+proposed = "2026-12-17"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn { "0001" "0056" }
+inputs {
+  new {
+    source = "moi-place-name-romanization"
+    download = "place_names"
+    file = "place_names/download"
+    sha256 = "6e352eaf6a6f2204975a5156d957f9b5803eb95dabce3aba137d53c8a9af4ba4"
+  }
+}
+datasets {}
+
+// ----- index -----
+
+group = "Rules"
+summary {
+  title = "Taiwan: romanisation"
+  defaultAnswer = #"Customary and MOI-recommended forms first ("Kaohsiung City"); computed Hanyu Pinyin with MOI's English generics only for the rest ("Xinying District"), scheme `hanyu-pinyin-tw`"#
+  differences = "None"
+  questions = "Hanyu Pinyin (proposed), Tongyong or Wade-Giles for computed names? Generic translated per MOI (proposed) or in pinyin as in China?"
+}
+closerLook = null
+
+// ----- where the Sandbox looks -----
+
+focus { lat = 25.05306; lon = 121.52639; zoom = 6 }
+points {
+  new { name = "Taipei (臺北市)"; lat = 25.05306; lon = 121.52639 }
+  new { name = "Hsinchu (新竹市)"; lat = 24.80361; lon = 120.96861 }
+  new { name = "Xinying, Tainan (新營區)"; lat = 23.30694; lon = 120.31056 }
+  new { name = "Banqiao, New Taipei (板橋區)"; lat = 25.01427; lon = 121.46719 }
+}
+
+// ----- the question -----
+
+question = #"""
+  Under [0056](0056-english-fallback-names.pkl), which scheme computes the English fallback for a
+  place in Taiwan with no English name and no source romanisation: Hanyu Pinyin, Tongyong Pinyin
+  or Wade-Giles, and how is the generic written?
+  """#
+
+places {
+  new Places.Country { code = "TW"; name = "Taiwan" }
+}
+
+placesNote = #"""
+  - `iso:TW`: the areas the ROC administers (Taiwan, Penghu, Kinmen, Matsu). Points: worked
+    examples, no quick-link.
+  """#
+
+currentBehaviour = #"""
+  Taiwan is not among the regions with a non-Latin gap in the 2026.11.1 counts: the names prototype
+  already takes MOI's recommended form (`Suggestion`) as an `en` name of kind `official`, and its
+  Hanyu Pinyin column as a `zh-Latn-pinyin` search key (research/sources/moi-place-name-romanization.md).
+  A feature without either would answer its Chinese with `languages=["en"]`. MOI's file gives, for
+  each of its 96,361 names, Tongyong Pinyin, Hanyu Pinyin and a recommended form: for 高雄市
+  "Gaosyong City", "Gaoxiong City", "Kaohsiung City"; for 新竹市 "Sinjhu City", "Xinzhu City",
+  "Hsinchu City"; for 淡水區 "Danshuei District", "Danshui District", "Tamsui District"; for 新營區
+  "Sinying District", "Xinying District", "Xinying District". GeoNames' main names for Taiwan are
+  customary forms for the large cities ("Taipei", "Kaohsiung", "Hsinchu", "Keelung") and pinyin
+  elsewhere ("Banqiao", "Xinying").
+  """#
+
+options {
+  new {
+    heading = "Scheme for computed names"
+    number = "1"
+    title = "Hanyu Pinyin"
+    colon = false
+    text = #"""
+      (proposed), id `hanyu-pinyin-tw`: the ROC's standard since the central government's
+      guidelines in force from 1 January 2009 (the Ministry of Education's 中文譯音使用原則, amended
+      2011: "以漢語拼音為準"), MOI's own pinyin column, and the basis of most of MOI's recommended
+      forms. Also, as the coordinator notes, the most sensible reading aid for an English speaker
+      who knows any Mandarin romanisation: it is the one taught worldwide and used for the
+      mainland.
+      """#
+  }
+  new {
+    number = "2"
+    title = "Tongyong Pinyin"
+    text = #"""
+      the ROC's system from 2002 to 2008, still used by some southern local governments (the
+      districts of Kaohsiung are an often-cited case; not verified here) and in MOI's
+      `CommonPhonetic` column. Distinctively Taiwanese, but superseded nationally.
+      """#
+  }
+  new {
+    number = "3"
+    title = "Wade-Giles and postal forms"
+    text = #"""
+      what Taiwan's best-known names are spelt in ("Taipei", "Kaohsiung", "Keelung", "Hsinchu",
+      "Changhua"), which MOI keeps as recommended forms. They are customary spellings of
+      individual names, not a scheme anyone applies to new names; applied mechanically, Wade-Giles
+      would give forms nobody uses ("Hsin-ying Ch'ü"). They come from tiers 1-2, not from a
+      computed scheme.
+      """#
+  }
+  new {
+    heading = "The generic"
+    number = "4"
+    title = "Translated, as MOI's rules prescribe"
+    colon = false
+    text = #"""
+      (proposed): 市 City, 縣 County, 鄉 and 鎮 Township, 區 District, 村 and 里 Village (MOI,
+      標準地名譯寫準則, art. 6), so a computed name reads like MOI's own forms ("Xinying
+      District").
+      """#
+  }
+  new {
+    number = "5"
+    title = "In pinyin, as in China"
+    text = #""Xinying Qu", the same rule as [0057](0057-romanisation-cn-hanyu-pinyin.pkl); consistent across the strait, but unlike every form Taiwan publishes."#
+  }
+}
+
+sources {
+  new {
+    text = #"""
+      Ministry of the Interior (ROC), *地名譯寫資料* (place-name romanisation data), edition of
+      2025-05-28, https://data.gov.tw/dataset/7064, archived (`moi-place-name-romanization`,
+      SHA-256 in the inputs): columns `CommonPhonetic` (Tongyong), `ChinesePhonetic` (Hanyu) and
+      `Suggestion` (recommended); for 高雄市 "Gaosyong City", "Gaoxiong City", "Kaohsiung City".
+      Of its 9,673 administrative rows, 378 have a recommended form that differs from the Hanyu
+      Pinyin column: 342 whose pinyin column is empty or "NULL", and 36 where the recommended form
+      is a customary spelling ("Kaohsiung City", "Pingtung County", "Kinmen County", "Shihlin
+      District", "Tamsui District") or corrects the pinyin column (counted 2026-12-17).
+      """#
+    urls { "https://data.gov.tw/dataset/7064" }
+    retrieved = "2026-12-15"
+    quotes { "Kaohsiung City" "Gaoxiong City" "Gaosyong City" }
+    sha256 = "6e352eaf6a6f2204975a5156d957f9b5803eb95dabce3aba137d53c8a9af4ba4"
+  }
+  new {
+    text = #"""
+      Ministry of the Interior (ROC), *標準地名譯寫準則* (rules for romanising standard place names),
+      https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060113 (retrieved 2026-12-17): names are
+      transliterated, generics translated (art. 2); exceptions for history, custom or
+      international usage when the central authority approves (art. 4); art. 6 lists 市 City, 縣
+      County, 鄉、鎮 Township, 區 District, 村（里） Village. The rules do not name the pinyin system.
+      """#
+    urls { "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060113" }
+    retrieved = "2026-12-17"
+    quotes {
+      "標準地名之譯寫，以音譯為原則。"
+      "標準地名含有屬性名稱時，該屬性名稱採英文意譯方式譯寫。"
+      "標準地名之譯寫，因當地歷史、語言、風俗習慣、宗教信仰、國際慣用或其他特殊原因，經中央主管機關核定者，不受第二條之限制。"
+    }
+  }
+  new {
+    text = #"""
+      Ministry of Education (ROC), *中文譯音使用原則* (principles for the romanisation of Chinese),
+      promulgated 2002-09-18, amended 2011-03-21, https://edu.law.moe.gov.tw/LawContent.aspx?id=GL000499
+      (retrieved 2026-12-17).
+      """#
+    urls { "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL000499" }
+    retrieved = "2026-12-17"
+    quotes {
+      "我國中文譯音除另有規定外，以漢語拼音為準。"
+      "標準地名及路、街名之譯寫，依內政部發布之標準地名譯寫準則辦理"
+      "其他中文譯音，除國際通用或特定詞、約定俗成者（如我國歷史朝代、地名、傳統習俗及文化名詞）外，以漢語拼音為準。"
+    }
+  }
+  new {
+    text = #"""
+      Taipei Times, *No aid for Tongyong, official says* (3 January 2009),
+      https://www.taipeitimes.com/News/front/archives/2009/01/03/2003432775 (retrieved 2026-12-17):
+      the new guidelines override the 2002 rule that Tongyong Pinyin prevailed. The effective date
+      of 1 January 2009 is from secondary sources (Wikipedia, *Tongyong Pinyin*); no gov.tw page
+      stating it was retrieved.
+      """#
+    urls { "https://www.taipeitimes.com/News/front/archives/2009/01/03/2003432775" "https://en.wikipedia.org/wiki/Tongyong_Pinyin" }
+    retrieved = "2026-12-17"
+    quotes {
+      "Hanyu Pinyin shall prevail unless otherwise specified"
+      "promoting Hanyu Pinyin step by step to replace Tongyong Pinyin"
+    }
+  }
+  new {
+    text = #"""
+      Wikisource, *地名譯寫原則* (MOI, December 2003, since repealed),
+      https://zh.wikisource.org/wiki/地名譯寫原則_(民國92年12月) (retrieved 2026-12-17): the
+      Tongyong-era principles already kept the customary forms of administrative names.
+      """#
+    urls { "https://zh.wikisource.org/wiki/%E5%9C%B0%E5%90%8D%E8%AD%AF%E5%AF%AB%E5%8E%9F%E5%89%87_(%E6%B0%91%E5%9C%8B92%E5%B9%B412%E6%9C%88)" }
+    retrieved = "2026-12-17"
+    quotes { "下列已為國際通用或慣用之行政區域專名，應依下列方式譯寫" }
+  }
+}
+
+rule = #"""
+  [0056](0056-english-fallback-names.pkl) applies. In Taiwan tiers 1 and 2 come first, and they
+  carry the customary forms: MOI's recommended form (`Suggestion`, kind `official` `en`, which
+  already counts as a real English name), then GeoNames' main name. For what is left, the computed
+  scheme `hanyu-pinyin-tw` writes the specific in Hanyu Pinyin without tone marks, syllables
+  joined, the apostrophe before a, o or e (MOI art. 5), and the generic translated by MOI's table
+  (art. 6-9: City, County, Township, District, Village, Mountain, River ...), separated by a space.
+  A computed form never replaces a customary one: "Kaohsiung", never "Gaoxiong".
+  """#
+
+rationale = #"""
+  The tension the coordinator raised is real, though its premise is only half right: officially
+  Taiwan has used Hanyu Pinyin since 2009, but unevenly, and its best-known names are not in
+  pinyin: an English reader in Taiwan sees "Taipei" and "Kaohsiung", not "Taibei" and "Gaoxiong". But those
+  are individual customary spellings, which MOI's dataset and GeoNames already supply, not a scheme
+  that could be applied to an unknown name. For the names left, the ROC's own rule is Hanyu Pinyin
+  (since 2009), MOI's file holds a Hanyu Pinyin column for every name, and MOI's recommended form
+  is that pinyin wherever the ministry has not kept a customary spelling (only 36 of its 9,673
+  administrative rows recommend anything else beside a filled pinyin column). Pinyin is also what an English speaker most likely knows how to
+  read. Tongyong is superseded; Wade-Giles applied mechanically gives forms nobody uses. The generic
+  follows MOI rather than China's standard, so computed names look like the ministry's own
+  ("Xinying District"), which tier 2 shows beside them.
+  """#
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = #"高雄市, languages=["en"]: "Kaohsiung City" (MOI recommended form); a name without one, e.g. 新營區: "Xinying District""#
+    name = "Kaohsiung City"
+  }
+}
+
+perView {}
+perViewNote = "Not applicable: romanised names are the same in every view; each view answers as `de_facto` (under CN, Taiwan's names stay Taiwan's romanisations: [0057](0057-romanisation-cn-hanyu-pinyin.pkl)'s generic rule does not apply to them)."
+
+openQuestions {
+  "Computed names: Hanyu Pinyin (proposed), Tongyong Pinyin, or Wade-Giles?"
+  "The generic: translated per MOI's rules, \"Xinying District\" (proposed), or in pinyin as in China, \"Xinying Qu\"?"
+  #"""
+    Customary forms (Taipei, Kaohsiung, Keelung, Hsinchu, Tamsui): confirmed to come only from tiers
+    1-2 (MOI's recommended forms, GeoNames), never computed (proposed)? Or should a short list of
+    customary specifics also be applied inside computed names (a village in Kaohsiung)?
+    """#
+  "Taiwanese Hokkien, Hakka and indigenous-language names: their official romanised forms (0046's open question) are out of this record's scope; confirm."
+}

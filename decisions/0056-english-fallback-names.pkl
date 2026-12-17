@@ -1,0 +1,236 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0056"
+title = "English fallback names: source and computed romanisations (the rule every romanisation entry applies)"
+heading = "English fallback names"
+status = "proposed"
+proposed = "2026-12-17"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn { "0001" }
+inputs {}
+datasets {}
+
+// ----- index -----
+
+group = "Rules"
+summary {
+  title = "English fallback names (rule)"
+  defaultAnswer = "Real English names first; else a source romanisation; else a computed one by the region's scheme; marked `transliteration`, never a display name or `name_en`"
+  differences = "None: names are the same in every view"
+  questions = "Tiers as proposed, or no fallback (today)? Tag `en` or `<lang>-Latn`? Latin-script local names left without an English entry?"
+}
+closerLook = null
+
+// ----- where the Sandbox looks -----
+
+focus { lat = 26.2342; lon = 105.426; zoom = 2 }
+points {
+  new { name = "Liuzhi, Guizhou (六枝, GeoNames \"Liuzhi\")"; lat = 26.2342; lon = 105.426 }
+  new { name = "Sansha, Hainan (三沙市)"; lat = 16.83912; lon = 112.34064 }
+  new { name = "Noşratābād, Iran (نصرت آباد)"; lat = 36.16271; lon = 50.10051 }
+  new { name = "Kharkiv, Ukraine"; lat = 49.98177; lon = 36.25475 }
+}
+
+// ----- the question -----
+
+question = #"""
+  When a caller asks for English and a place has no English name in any source, what does
+  placewise answer: the local-script name (today), a romanisation taken from a source, or one
+  computed at build time? How is a romanisation marked so it is never mistaken for an English or
+  official name, and does a place whose local name is already in Latin script (French, Portuguese)
+  need any English entry?
+  """#
+
+places {
+  new Places.Everywhere {}
+}
+
+placesNote = #"""
+  - `*`: every feature of the names tables (692,599 in 2026.11.1). The per-region schemes are
+    separate records: China ([0057](0057-romanisation-cn-hanyu-pinyin.pkl)), Taiwan
+    ([0058](0058-romanisation-tw.pkl)), Hong Kong and Macao ([0059](0059-romanisation-hk-mo.pkl)),
+    Cyrillic ([0060](0060-romanisation-cyrillic.pkl)), Arabic script
+    ([0061](0061-romanisation-arabic-script.pkl)), Japanese ([0062](0062-romanisation-japanese.pkl)),
+    Korean ([0063](0063-romanisation-korean.pkl)), Thai ([0064](0064-romanisation-thai.pkl)) and
+    the other scripts ([0065](0065-romanisation-other-scripts.pkl)). The points are worked
+    examples, no quick-link.
+  """#
+
+currentBehaviour = #"""
+  In the 2026.11.1 names tables (692,599 features), 90,789 features have no English display name
+  (counted by the coordinator of placewise's English-gap work, 2026-12-17). 78,289 of them have a
+  Latin-script local name (CA 35,444, BR 4,803, FR 4,567, MX 3,972 ...); about 12,500 have only a
+  non-Latin one. For those, a request with `languages=["en"]` answers the local script: Sansha
+  shows 三沙市, Liuzhi 六枝. The names prototype already stores some romanisations as search keys,
+  never displayed: GeoNames' `piny` rows as `zh-Latn-pinyin`, MOI's Hanyu Pinyin column as
+  `zh-Latn-pinyin`, Japan Post's romaji as `ja-Latn` (research/sources/geonames.md,
+  moi-place-name-romanization.md, japanpost-ken-all-rome.md). GeoNames' own main `name` is not
+  used as a fallback today.
+
+  Non-Latin features without an English display name, by region and script, with and without a
+  Latin-script GeoNames main name: CN Han 1,659 / 700; JP 778 + 251 with (kana-only 12); TH Thai
+  773 / 87; UA Cyrillic 455 / -; RU Cyrillic 203 / 226; IR Persian 449 / 147; YE 243, EG 113, SY
+  110, MA 90, JO 75, SA 57, IQ 46 (Arabic, nearly all with); KR Hangul 144 / 13; KP 41 / 12; KZ 59,
+  KG 35, BG 14 (Cyrillic); TJ 24 without; HK Han 31 with; SG Han 28 with; GR 40, IL Hebrew 29, MM 20,
+  IN Indic about 16.
+  """#
+
+options {
+  new {
+    heading = "The fallback"
+    number = "1"
+    title = "Tiers: real English, then source romanisation, then computed romanisation"
+    colon = false
+    text = #"""
+      (proposed): (1) real English names from sources (Wikidata `en` labels, CLDR, overrides ...),
+      recovered further by linking Wikidata on name, coordinates and country with distance and
+      type guards; (2) where none exists, a romanisation a source publishes: GeoNames' main `name`
+      when it is in Latin script (usually the BGN/PCGN or national romanisation: 六枝 "Liuzhi",
+      Салгани "Salgany", نصرت آباد "Noşratābād"), and the national romanisation datasets (Taiwan's
+      MOI place-name romanisation, Japan Post's romaji); (3) where neither exists, a romanisation
+      computed at build time by the region's scheme (the per-region records). Tiers 2 and 3 are
+      stored as tag `en`, kind `transliteration`; tier 2 with the source's own id as source, tier 3
+      with source `romanized:<scheme-id>`.
+      """#
+  }
+  new {
+    number = "2"
+    title = "No fallback: the local script"
+    text = #"""
+      today's answer. Honest (nothing is made up), but an English reader gets 三沙市 or نصرت آباد,
+      which they can neither read nor type back into a search.
+      """#
+  }
+  new {
+    number = "3"
+    title = "The fallback as a display name"
+    text = #"""
+      tiers 2 and 3 fill `name_en` and the label like a real English name. Simplest for callers,
+      but a computed "Sansha Shi" would then stand beside curated English names with nothing to
+      tell them apart, and would leak into everything that reads `name_en` as English (decision
+      [0001](0001-default-english-labels.pkl)'s labels among them).
+      """#
+  }
+  new {
+    heading = "Latin-script local names"
+    number = "4"
+    title = "No English entry"
+    colon = false
+    text = #"""
+      (proposed): "Trois-Rivières" or "São José dos Campos" is already readable and typeable by an
+      English reader; the local-language fallback answers it. The gap metric reports such
+      features separately, as "Latin-script, no English name", not as missing.
+      """#
+  }
+  new {
+    number = "5"
+    title = "Copy the local name as a transliteration"
+    text = #"""
+      an `en` transliteration identical to the local name. Adds 78,289 rows that carry no
+      information, and would make a later real English name look like a change of the
+      transliteration.
+      """#
+  }
+}
+
+sources {
+  new {
+    text = #"""
+      GeoNames, *readme for the GeoNames dump*, https://download.geonames.org/export/dump/readme.txt
+      (retrieved 2026-12-17): the main `name` field is "name of geographical point (utf8)"; the
+      readme does not say which romanisation it is in. The romanisation is observed, not
+      documented: in the archived `cities1000` of 2026-12-15 the main names are BGN/PCGN-like for
+      Iran and the Arab countries ("Ţūlā", "Sīdī Sālim"), McCune-Reischauer for North Korea
+      ("Hamhŭng", "Sinch'ŏn-ŭp"), mostly Revised Romanization but sometimes McCune-Reischauer for
+      South Korea ("Suncheon", "Chinju"), pinyin for China and most of Taiwan ("Banqiao", "Xinying")
+      with customary forms for the large Taiwanese cities ("Taipei", "Kaohsiung", "Hsinchu",
+      "Keelung"), Russian-based forms beside Ukrainian national ones for Ukraine ("Pyatikhatka",
+      "Velyka Danylivka"), and a mixture of Portuguese and pinyin for Macao ("Lai Chi Van", "Sé",
+      "Luhuan").
+      """#
+    urls { "https://download.geonames.org/export/dump/readme.txt" }
+    retrieved = "2026-12-17"
+    quotes { "name of geographical point (utf8)" }
+  }
+  new {
+    text = #"""
+      research/names-coverage.md, "Proposed ranking rule": "Aliases and transliterations are search
+      keys and never displayed."
+      """#
+    urls { "https://github.com/amolvenkataraman/placewise-data/blob/main/research/names-coverage.md" }
+    quotes { "Aliases and transliterations are search keys and never displayed." }
+  }
+}
+
+rule = #"""
+  - **Tiers.** A feature's English answer is, in order: a real English name from a source
+    ([0001](0001-default-english-labels.pkl)); else a source romanisation (GeoNames' main `name` in
+    Latin script, a national romanisation dataset); else a computed romanisation by the scheme the
+    region's record names. A region whose record names no computed scheme stops at tier 2.
+  - **Marking.** Tiers 2 and 3 are tag `en`, kind `transliteration`; tier 2's source is the
+    source's own id (`geonames`, `moi-place-name-romanization`, `japanpost-ken-all-rome`), tier 3's
+    is `romanized:<scheme-id>` with the scheme id from the region's record (`hanyu-pinyin`,
+    `bgn-pcgn-ru` ...). A transliteration is never kind `official` or a display name, never
+    `name_en`, and never a label under [0001](0001-default-english-labels.pkl).
+  - **Resolution.** For a request with languages L1 ... Ln, the first Li with a real display name
+    answers. Only when none has one, and English is among them, does an `en` transliteration
+    answer, before the local-language fallback; tier 2 before tier 3, unless a region's record
+    ranks its computed scheme first (proposed for Ukrainian and Belarusian names in
+    [0060](0060-romanisation-cyrillic.pkl), where the scheme is the national law and GeoNames'
+    forms often follow superseded systems).
+  - **Latin-script local names** get no English entry; they answer through the local-language
+    fallback, and the gap metric counts them as "Latin-script, no English name".
+  - **Schemes.** Each region's computed scheme, with its id, is approved in its own record; a new
+    scheme or a change of scheme is a new record. Tone marks and diacritics follow the scheme's
+    own place-name practice as each record states.
+  """#
+
+rationale = #"""
+  Options 2 and 3 both fail English readers in a different way: option 2 shows a script they cannot
+  read; option 3 presents a computed string as if it were the place's English name. The tiers keep
+  the honest ordering (a name someone published beats one placewise computes), and the marking
+  lets callers, the Sandbox and the release gate tell the three apart. GeoNames' main names are
+  not documented as any one system and are mixed within a country (the source above), but they
+  are a romanisation someone chose for the place, often the BGN/PCGN or national form, and cover
+  most of the non-Latin gap; a computed scheme only fills what is left (about 2,600 features by
+  the counts above, most of them in China, Russia and Iran). A Latin-script name needs no
+  romanisation: copying it under `en` would add rows that say nothing.
+  """#
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = #"Sansha, languages=["en"]: "Sansha" (GeoNames, transliteration), not 三沙市"#
+    name = "Sansha"
+  }
+}
+
+perView {}
+perViewNote = "Not applicable: romanised names are the same in every view; each view answers as `de_facto`."
+
+openQuestions {
+  "The tiers (option 1, proposed), no fallback (option 2, today) or the fallback as a display name (option 3)?"
+  #"""
+    Tag: `en` with kind `transliteration` (proposed, the implementation's design), or a BCP 47
+    romanisation tag (`zh-Latn-pinyin`, `ru-Latn-bgn`, as the names prototype stores GeoNames'
+    `piny` rows and Japan Post's romaji today)? `en` makes the fallback easy to find for an English
+    request; a `-Latn` tag says what it is (a romanisation of Chinese, not English) without
+    relying on `kind`.
+    """#
+  #"""
+    GeoNames' main `name` as tier 2: it documents no system, and mixes systems within one country
+    (Ukraine's Russian-based "Pyatikhatka", South Korea's "Chinju", Macao's pinyin "Luhuan"). Take
+    it as it is (proposed), or prefer a computed scheme where a region's record says the scheme is
+    more reliable?
+    """#
+  "Latin-script local names: no English entry, reported as \"Latin-script, no English name\" (proposed)?"
+  "Should a tier-3 (computed) romanisation be searchable as well as shown, or shown only?"
+}

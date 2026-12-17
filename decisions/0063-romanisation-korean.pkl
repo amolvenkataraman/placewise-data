@@ -1,0 +1,201 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0063"
+title = "Romanisation of Korean names: Revised Romanization in South Korea, McCune-Reischauer in North Korea"
+heading = "English fallback names in Korea"
+status = "proposed"
+proposed = "2026-12-17"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn { "0001" "0056" }
+inputs {}
+datasets {}
+
+// ----- index -----
+
+group = "Rules"
+summary {
+  title = "Korea: romanisation"
+  defaultAnswer = "KR: Revised Romanization (2000), generics hyphenated (\"Inwang-ri\"), scheme `rr-2000`; KP: McCune-Reischauer as BGN/PCGN apply it, scheme `mr-bgn-pcgn`"
+  differences = "None"
+  questions = "KP: McCune-Reischauer (proposed), RR, or the DPRK's own system? Breves kept?"
+}
+closerLook = null
+
+// ----- where the Sandbox looks -----
+
+focus { lat = 37.5; lon = 127.5; zoom = 5 }
+points {
+  new { name = "Suncheon, South Korea (순천시)"; lat = 34.9505; lon = 127.48784 }
+  new { name = "Hamhŭng, North Korea (함흥시)"; lat = 39.91833; lon = 127.53639 }
+}
+
+// ----- the question -----
+
+question = #"""
+  Under [0056](0056-english-fallback-names.pkl), which romanisation computes the English fallback
+  for a Hangul name in South Korea, and which in North Korea, where the two states use different
+  systems?
+  """#
+
+places {
+  new Places.Country { code = "KR"; name = "South Korea" }
+  new Places.Country { code = "KP"; name = "North Korea" }
+}
+
+placesNote = "- `iso:KR`, `iso:KP`. Points: worked examples, no quick-link."
+
+currentBehaviour = #"""
+  2026.11.1 names tables: South Korea, 144 Hangul features without an English display name have a
+  Latin-script GeoNames main name and 13 have none; North Korea, 41 and 12. A request with
+  `languages=["en"]` answers the Hangul today. GeoNames' main names are mostly Revised
+  Romanization in the South, with some McCune-Reischauer left ("Suncheon", "Yeongdeok", but
+  "Chinju"), and McCune-Reischauer with breves and apostrophes in the North ("Hamhŭng",
+  "P’yŏngsŏng", "Sinch’ŏn-ŭp"). MOLIT's legal-dong list, the national gazetteer the names
+  prototype reads for South Korea, has Korean names only, no romanisation
+  (research/sources/molit-legal-dong.md); no national romanisation dataset is archived for Korea.
+  """#
+
+options {
+  new {
+    heading = "South Korea"
+    number = "1"
+    title = "Revised Romanization of Korean (2000)"
+    colon = false
+    text = #"""
+      (proposed), id `rr-2000`: the Ministry of Culture and Tourism's notice 2000-8 of 7 July 2000,
+      used on every South Korean sign and map, adopted by BGN/PCGN for South Korea in 2011. ASCII.
+      Administrative generics (도, 시, 군, 구, 읍, 면, 리, 동) are written after a hyphen, with no
+      sound change across it ("Samjuk-myeon", "Inwang-ri"); natural features are written joined.
+      """#
+  }
+  new {
+    number = "2"
+    title = "McCune-Reischauer"
+    text = "South Korea's system from 1984 to 2000; superseded there."
+  }
+  new {
+    heading = "North Korea"
+    number = "3"
+    title = "McCune-Reischauer, as BGN/PCGN apply it"
+    colon = false
+    text = #"""
+      (proposed), id `mr-bgn-pcgn`: what BGN/PCGN use for North Korea since 2011, and what GeoNames'
+      North Korean names are in. Breves and apostrophes
+      ("Hamhŭng", "P'yŏngyang").
+      """#
+  }
+  new {
+    number = "4"
+    title = "Revised Romanization for the whole peninsula"
+    text = #"""
+      one scheme for one language ("Hamheung"); simpler, but it is the South's system, which the
+      North does not use, and it would disagree with every source romanisation of North Korean
+      names.
+      """#
+  }
+  new {
+    number = "5"
+    title = "The DPRK's own system"
+    text = #"""
+      adopted in 1992, presented to UNGEGN in 1994, updated in 2002 and 2012 (WGRS report). It is
+      often described as a McCune-Reischauer variant without diacritics; that description and its
+      tables were not verified here, and no source in the archive uses it.
+      """#
+  }
+}
+
+sources {
+  new {
+    text = #"""
+      National Institute of Korean Language, history of the romanisation rules,
+      https://korean.go.kr/niklintro2/20years05_01_03.jsp (retrieved 2026-12-17). The current
+      amendment is reported to be notice 2014-42 (not verified).
+      """#
+    urls { "https://korean.go.kr/niklintro2/20years05_01_03.jsp" }
+    retrieved = "2026-12-17"
+    quotes { "문화관광부는 2000년 7월 7일 문화예술진흥법 제7조 2항에 의해 '문화관광부 고시 제2000-8호'로 국어의 로마자 표기법을 고시하였다." }
+  }
+  new {
+    text = #"""
+      *국어의 로마자 표기법* (the rules' text), Wikisource,
+      https://ko.wikisource.org/wiki/국어의_로마자_표기법 (retrieved 2026-12-17), section 3, article
+      5: administrative units after a hyphen, sound changes across it not written (examples 삼죽면
+      Samjuk-myeon, 인왕리 Inwang-ri); 시, 군, 읍 may be omitted.
+      """#
+    urls { "https://ko.wikisource.org/wiki/%EA%B5%AD%EC%96%B4%EC%9D%98_%EB%A1%9C%EB%A7%88%EC%9E%90_%ED%91%9C%EA%B8%B0%EB%B2%95" }
+    retrieved = "2026-12-17"
+    quotes {
+      "‘도, 시, 군, 구, 읍, 면, 리, 동’의 행정 구역 단위와 ‘가’는 각각 ‘do, si, gun, gu, eup, myeon, ri, dong, ga’로 적고, 그 앞에는 붙임표(-)를 넣는다. 붙임표(-) 앞뒤에서 일어나는 음운 변화는 표기에 반영하지 않는다."
+      "‘시, 군, 읍’의 행정 구역 단위는 생략할 수 있다."
+    }
+  }
+  new {
+    text = "UNGEGN WGRS report, Korean, https://arhiiv.eki.ee/wgrs/rom2_ko.htm (retrieved 2026-12-17)."
+    urls { "https://arhiiv.eki.ee/wgrs/rom2_ko.htm" }
+    retrieved = "2026-12-17"
+    quotes {
+      "No romanization system for Korean has been approved at the United Nations conferences"
+      "In the Democratic People's Republic of Korea there is a national system adopted in 1992 and presented to the 17th session of UNGEGN in 1994, updated version was published in 2002 and 2012."
+    }
+  }
+  new {
+    text = #"""
+      BGN/PCGN, *Romanization of Korean* for the Republic of Korea, and for the DPRK
+      (McCune-Reischauer, 1945 agreement), both checked September 2022, via
+      https://www.gov.uk/government/publications/romanisation-systems (retrieved 2026-12-17).
+      """#
+    urls {
+      "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/693724/ROMANIZATION_OF_KOREAN-__MOCT_for_ROK.pdf"
+      "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1105126/ROMANIZATION_OF_KOREAN-_MR_for_DPRK.pdf"
+    }
+    retrieved = "2026-12-17"
+    quotes {
+      "In 2011 BGN and PCGN agreed to adopt this system for the romanization of Korean geographical names in the Republic of Korea."
+      "As of 2011, therefore, this McCune-Reischauer system is used by BGN and PCGN only for the romanization of geographical names in the Democratic People's Republic of Korea."
+    }
+  }
+}
+
+rule = #"""
+  [0056](0056-english-fallback-names.pkl) applies, with the scheme chosen by the country the
+  feature is in (the state whose naming practice it follows), not by the language: South Korea
+  `rr-2000` (Revised Romanization, administrative generics after a hyphen, no sound change across
+  it, natural features joined); North Korea `mr-bgn-pcgn` (McCune-Reischauer as BGN/PCGN apply it,
+  breves and apostrophes kept).
+  """#
+
+rationale = #"""
+  Each half of the peninsula has its own practice, and the English-language authority (BGN/PCGN)
+  follows both: RR for the South since 2011, McCune-Reischauer for the North. Using each keeps
+  computed names consistent with the source romanisations beside them, which are already split the
+  same way. RR for the North would be simpler but describes no practice there. The DPRK's own
+  system is the strongest claim on paper, but its tables were not verified and no source in the
+  archive uses it; McCune-Reischauer is proposed on that evidence, and the choice is contested.
+  Both systems romanise pronunciation, not spelling (신라 "Silla"), but by published rules, so a
+  computed form is deterministic.
+  """#
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = #"인왕리, languages=["en"]: "Inwang-ri" (rr-2000) where no source has one; 함흥시: "Hamhŭng" (GeoNames, McCune-Reischauer)"#
+  }
+}
+
+perView {}
+perViewNote = "Not applicable: romanised names are the same in every view; each view answers as `de_facto` (the KO view's assignments do not change a place's romanisation)."
+
+openQuestions {
+  "South Korea: Revised Romanization (proposed)?"
+  "North Korea: McCune-Reischauer as BGN/PCGN apply it (proposed; contested), Revised Romanization for the whole peninsula, or the DPRK's own system once its tables are verified?"
+  "McCune-Reischauer's breves and apostrophes (\"Hamhŭng\", \"P'yŏngyang\"): keep them (proposed, as BGN/PCGN and GeoNames), or drop them?"
+  "RR permits omitting the 시, 군, 읍 generics: keep them (proposed, as in the computed form of every other unit) or drop them?"
+}
