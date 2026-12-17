@@ -66,6 +66,7 @@ The entries the register is least sure of; each is also in its section below.
 | [0063](0063-romanisation-korean.pkl) | Korea: romanisation | proposed | KR: Revised Romanization (2000), generics hyphenated ("Inwang-ri"), scheme `rr-2000`; KP: McCune-Reischauer as BGN/PCGN apply it, scheme `mr-bgn-pcgn` | None | KP: McCune-Reischauer (proposed), RR, or the DPRK's own system? Breves kept? | [Sandbox](http://127.0.0.1:8771/#decision=0063) |
 | [0064](0064-romanisation-thai.pkl) | Thailand: romanisation | proposed | RTGS is the scheme (`rtgs`); source romanisations only for now, no computed fallback | None | Leave the 87 features without a source romanisation in Thai (proposed), or compute with PyThaiNLP (rule-based royin, or the thai2rom model)? | [Sandbox](http://127.0.0.1:8771/#decision=0064) |
 | [0065](0065-romanisation-other-scripts.pkl) | Other scripts' romanisation | proposed | Source romanisations only; the national or UN scheme named for a future computed fallback | None | Tier 2 only for now (proposed)? The future scheme per script? | [Sandbox](http://127.0.0.1:8771/#decision=0065) |
+| [0066](0066-country-table-aliases.pkl) | Country-table aliases of contested countries | proposed | Unchanged until decided: the ISO and common forms stay aliases (option 1) | None | Keep, drop the position-taking forms, or keep them for matching only? | [Sandbox](http://127.0.0.1:8771/#decision=0066) |
 
 ## South Asia
 

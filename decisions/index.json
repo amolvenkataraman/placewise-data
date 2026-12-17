@@ -12866,6 +12866,170 @@
         }
       ],
       "markdown": "# 0065: English fallback names in the other scripts\n\n## Question\n\nUnder [0056](0056-english-fallback-names.pkl), which scheme computes an English fallback for the\nscripts with small gaps (Greek, Hebrew, the Indic scripts, Myanmar, Armenian, Georgian), and\nshould placewise compute one now?\n\n## Places affected\n\n- The countries whose features in these scripts lack an English name (Cyprus for Greek, with\n  no count of its own). Points: worked examples, no quick-link.\n\n## Current behaviour\n\n2026.11.1 names tables, features without an English display name: GR 40, IL Hebrew 29, MM 20,\nIN Indic about 16; AM and GE none counted. A request with `languages=[\"en\"]` answers the local\nscript for them today. GeoNames' main names exist for most: Greek in ELOT 743 form with accents\n(\"Andravída\", \"Áno Kómi\"), Hebrew in the UN form (\"Tifraẖ\", \"Yif‘at\"), Indian names in\nHunterian form with macrons (\"Yavatmāl\", \"Sūjāngarh\"), Burmese in local romanised spellings\n(\"Kyaung Kone\", \"Pya Tha Taik\").\n\n## Options considered\n\n1. **Tier 2 only; the future scheme named** (proposed): source romanisations answer; no computed fallback until a gap is worth it. The scheme a computed fallback would use is named per script below.\n2. **Compute now where a scheme is deterministic**: Greek (ELOT 743) and Georgian (the national system) are letter-for-letter from the written\n   form and could be computed now (scheme ids `elot-743`, `ge-national-2002`); Armenian\n   (BGN/PCGN 1981) nearly so. Hebrew, the Indic scripts and Burmese cannot be: Hebrew is written\n   without vowels, Hunterian is a transcription needing pronunciation, and Burmese spelling is\n   far from pronunciation.\n\nThe scheme named for each script (for option 2 now, or later):\n\n- **Greek**: ELOT 743, the UN system (1987, resolution V/19), official in Greece and Cyprus. Id `elot-743`.\n- **Hebrew**: the UN system (1977, resolution III/13, amended 2007, IX/9), used on Israeli maps and road signs; needs the vowelled text. Id `ungegn-he-2007`.\n- **Indic**: Hunterian, India's (and Pakistan's) practice, not the UN's Hindi system (1972, II/11), which India never implemented; ISO 15919 is a transliteration standard nobody uses for names. Id `hunterian`.\n- **Burmese**: no UN or official system; BGN/PCGN 1970, which PCGN itself does not apply, preferring Roman-script sources. Id: none proposed.\n- **Armenian**: no UN system; BGN/PCGN 1981. Id `bgn-pcgn-hy`.\n- **Georgian**: the national system (2002, decree of 2011), adopted by BGN/PCGN in 2009; no UN system. Id `ge-national-2002`.\n\n## Sources\n\n- UNGEGN WGRS report, Greek, https://arhiiv.eki.ee/wgrs/rom1_el.htm (retrieved 2026-12-17).\n- UNGEGN WGRS report, Hebrew (version 4.0, February 2013), https://arhiiv.eki.ee/wgrs/rom1_he.htm (retrieved 2026-12-17); resolution IX/9, https://arhiiv.eki.ee/wgrs/res/res_9_9.htm.\n- UNGEGN WGRS report, Hindi, https://arhiiv.eki.ee/wgrs/rom1_hi.htm (retrieved 2026-12-17).\n- UNGEGN WGRS report, Burmese (version 4.0, September 2013), https://arhiiv.eki.ee/wgrs/rom2_my.htm,\n  and PCGN, *Myanmar (Burma) factfile* (2025),\n  https://assets.publishing.service.gov.uk/media/68aee1c63a052c9c504c8e7e/Myanmar__Burma__factfile.pdf\n  (retrieved 2026-12-17).\n- UNGEGN WGRS report, Armenian (version 4.0, March 2016), https://arhiiv.eki.ee/wgrs/rom2_hy.htm (retrieved 2026-12-17).\n- UNGEGN WGRS report, Georgian (version 4.1, December 2018), https://arhiiv.eki.ee/wgrs/rom2_ka.htm,\n  and BGN/PCGN, *Romanization of Georgian* (January 2025),\n  https://assets.publishing.service.gov.uk/media/67990616636f8db3c2707143/ROMANIZATION_OF_GEORGIAN_Jan_25.pdf\n  (retrieved 2026-12-17).\n\n## Rule chosen\n\n[0056](0056-english-fallback-names.pkl) applies, without tier 3, for Greek, Hebrew, the Indic\nscripts, Myanmar, Armenian and Georgian: source romanisations answer, else the local script. A\ncomputed fallback, when one is added, uses the scheme named here (the UN-adopted system where\nthe country uses it, else the national system in use, else BGN/PCGN), in a new record.\n\n## Rationale\n\nThe gaps are small (about 105 features) and GeoNames' main names cover most of them in the\nscheme each country actually uses. Hebrew, Indic and Burmese cannot be computed from the written\nform alone (the WGRS report says Hebrew needs the vowels; PCGN says Burmese needs knowledge of\nthe language). Greek and Georgian could be, cheaply (option 2): left to the maintainer.\n\n## Per-view answers\n\nNot applicable: romanised names are the same in every view; each view answers as `de_facto`.\n\n## Open questions\n\n- Tier 2 only (proposed), or compute Greek (ELOT 743) and Georgian (national system) now (option 2)?\n- India: Hunterian (proposed for a future scheme) rather than ISO 15919 or the UN's Hindi system?\n- Burmese: accept that no computed scheme exists (no UN or official system; PCGN itself prefers Roman-script sources)?\n"
+    },
+    {
+      "id": "0066",
+      "title": "Names and aliases of contested countries in placewise's country table",
+      "heading": "Contested countries' names and aliases in placewise's country table",
+      "status": "proposed",
+      "recorded_status": "proposed",
+      "file": "decisions/0066-country-table-aliases.pkl",
+      "sandbox": "http://127.0.0.1:8771/#decision=0066",
+      "group": "Rules",
+      "summary": {
+        "title": "Country-table aliases of contested countries",
+        "differences": "None",
+        "questions": "Keep, drop the position-taking forms, or keep them for matching only?",
+        "default": "Unchanged until decided: the ISO and common forms stay aliases (option 1)"
+      },
+      "closer_look": null,
+      "focus": {
+        "lat": 25.0,
+        "lon": 110.0,
+        "zoom": 3
+      },
+      "points": [],
+      "views": [
+        "de_facto"
+      ],
+      "label": "Aliases unchanged until decided",
+      "view_labels": {},
+      "answers": {
+        "de_facto": {
+          "label": "Aliases unchanged until decided",
+          "country": null,
+          "admin1": null,
+          "name": null,
+          "disputed": null
+        }
+      },
+      "places": [
+        {
+          "id": "iso:CN",
+          "kind": "country",
+          "name": "China"
+        },
+        {
+          "id": "iso:FK",
+          "kind": "country",
+          "name": "Falkland Islands"
+        },
+        {
+          "id": "iso:HK",
+          "kind": "country",
+          "name": "Hong Kong"
+        },
+        {
+          "id": "iso:IL",
+          "kind": "country",
+          "name": "Israel"
+        },
+        {
+          "id": "iso:MO",
+          "kind": "country",
+          "name": "Macao"
+        },
+        {
+          "id": "iso:TW",
+          "kind": "country",
+          "name": "Taiwan"
+        }
+      ],
+      "proposed": "2026-12-17",
+      "approval": null,
+      "expiry": {
+        "expired": false,
+        "reasons": []
+      },
+      "depends_on": [
+        "0001",
+        "0004",
+        "0005",
+        "0006",
+        "0024",
+        "0054"
+      ],
+      "supersedes": [],
+      "superseded_by": null,
+      "dependencies": [
+        {
+          "kind": "decision",
+          "key": "decision 0001",
+          "ref": "0001",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        },
+        {
+          "kind": "decision",
+          "key": "decision 0004",
+          "ref": "0004",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        },
+        {
+          "kind": "decision",
+          "key": "decision 0005",
+          "ref": "0005",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        },
+        {
+          "kind": "decision",
+          "key": "decision 0006",
+          "ref": "0006",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        },
+        {
+          "kind": "decision",
+          "key": "decision 0024",
+          "ref": "0024",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        },
+        {
+          "kind": "decision",
+          "key": "decision 0054",
+          "ref": "0054",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        }
+      ],
+      "sources": [
+        {
+          "urls": [
+            "https://github.com/amolvenkataraman/placewise/blob/583ef69/src/placewise/constants/countries/countries.py"
+          ],
+          "retrieved": "2026-12-17",
+          "sha256": null,
+          "archived": null
+        }
+      ],
+      "markdown": "# 0066: Contested countries' names and aliases in placewise's country table\n\n## Question\n\nplacewise's own country table (`placewise.constants.countries`, what `placewise.world.country`\nanswers and what location text is matched against) gives each country a name and aliases: ISO\n3166's short and formal names where they differ, and common English forms. For the countries the\nworldview dataset contests, eleven of those strings cite no decision: may they stay aliases, and\nwhich ones?\n\n## Places affected\n\n- The strings placewise's traceability check (`python -m packbuild.worldviews trace`) found\n  citing no decision, all in `src/placewise/constants/countries/countries.py`:\n  - `iso:CN`: aliases \"PRC\", \"Mainland China\";\n  - `iso:FK`: alias \"Falkland Islands (Malvinas)\";\n  - `iso:HK`: aliases \"Hong Kong SAR\", \"Hong Kong Special Administrative Region of China\";\n  - `iso:IL`: name \"Israel\", alias \"State of Israel\";\n  - `iso:MO`: aliases \"Macao SAR\", \"Macao Special Administrative Region of China\", \"Macau\";\n  - `iso:TW`: alias \"Taiwan, Province of China\".\n- The other names and aliases of these countries in the table already say what a record or a\n  dataset entry says (\"Taiwan\" 0004, \"Hong Kong\" 0005, \"Macao\" 0006, \"Falkland Islands\" 0024,\n  \"People's Republic of China\" 0051, \"Hong Kong SAR China\" and \"Macao SAR China\", the labels\n  0005 and 0006 replace). No quick-link.\n\n## Current behaviour\n\nEvery string is an alias: `placewise.world.country(\"TW\").aliases` is `(\"Taiwan, Province of\nChina\",)`, and location text saying any of them reads as that country. No answer's label or\nname uses them; the packs' labels come from CLDR with the overrides of\n`datasets/names/overrides.json`.\n\n## Options considered\n\n1. **Keep them all as aliases**: as today: ISO 3166's short and formal names and the common forms people write are what location text says, whatever position a form takes; 0001 rule 8 already makes every view's name and the replaced labels searchable.\n2. **Drop the position-taking forms**: \"Taiwan, Province of China\" (ISO 3166-1's short name, the People's Republic of China's\n   position) and \"Falkland Islands (Malvinas)\" (ISO's dual form) leave the aliases, as 0054 drops\n   characterising terms; the status forms of Hong Kong and Macao, \"PRC\", \"Mainland China\", \"State\n   of Israel\" and \"Macau\" stay.\n3. **Keep them for matching only**: location text saying them still reads as the country, but `placewise.world.country` no longer returns them as aliases, so nothing placewise shows carries them.\n\n## Sources\n\n- placewise, `src/placewise/constants/countries/countries.py` (commit 583ef69, retrieved\n  2026-12-17): the table's sources (\"Aliases: the ISO short and formal names where they differ\n  from `name`, plus the common English forms location strings use\") and its rows for the six\n  countries.\n\n## Rule chosen\n\nTo be decided. [0001](0001-default-english-labels.pkl) rule 7 keeps characterising terms out of\nlabels and [0054](0054-characterising-aliases.pkl) out of aliases; neither says whether an\nofficial name that takes one side's position (ISO 3166's \"Taiwan, Province of China\") may be an\nalias.\n\n## Rationale\n\nDrafted by placewise's traceability check (G3): these strings ship in every install and cite no\nrecord. Nothing changes until the maintainer chooses.\n\n## Per-view answers\n\nNot applicable: the country table is the same in every view.\n\n## Open questions\n\n- Option 1 (keep), 2 (drop the position-taking forms) or 3 (matching only)?\n- Is \"Mainland China\" a name of the People's Republic of China, or a characterising term (0054)?\n"
     }
   ]
 }

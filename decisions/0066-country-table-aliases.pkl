@@ -1,0 +1,148 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0066"
+title = "Names and aliases of contested countries in placewise's country table"
+heading = "Contested countries' names and aliases in placewise's country table"
+status = "proposed"
+proposed = "2026-12-17"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn { "0001"; "0004"; "0005"; "0006"; "0024"; "0054" }
+inputs {}
+datasets {}
+
+// ----- index -----
+
+group = "Rules"
+summary {
+  title = "Country-table aliases of contested countries"
+  defaultAnswer = "Unchanged until decided: the ISO and common forms stay aliases (option 1)"
+  differences = "None"
+  questions = "Keep, drop the position-taking forms, or keep them for matching only?"
+}
+closerLook = null
+
+// ----- where the Sandbox looks -----
+
+focus { lat = 25.0; lon = 110.0; zoom = 3 }
+points {}
+
+// ----- the question -----
+
+question = #"""
+  placewise's own country table (`placewise.constants.countries`, what `placewise.world.country`
+  answers and what location text is matched against) gives each country a name and aliases: ISO
+  3166's short and formal names where they differ, and common English forms. For the countries the
+  worldview dataset contests, eleven of those strings cite no decision: may they stay aliases, and
+  which ones?
+  """#
+
+places {
+  new Places.Country { code = "CN"; name = "China" }
+  new Places.Country { code = "FK"; name = "Falkland Islands" }
+  new Places.Country { code = "HK"; name = "Hong Kong" }
+  new Places.Country { code = "IL"; name = "Israel" }
+  new Places.Country { code = "MO"; name = "Macao" }
+  new Places.Country { code = "TW"; name = "Taiwan" }
+}
+
+placesNote = #"""
+  - The strings placewise's traceability check (`python -m packbuild.worldviews trace`) found
+    citing no decision, all in `src/placewise/constants/countries/countries.py`:
+    - `iso:CN`: aliases "PRC", "Mainland China";
+    - `iso:FK`: alias "Falkland Islands (Malvinas)";
+    - `iso:HK`: aliases "Hong Kong SAR", "Hong Kong Special Administrative Region of China";
+    - `iso:IL`: name "Israel", alias "State of Israel";
+    - `iso:MO`: aliases "Macao SAR", "Macao Special Administrative Region of China", "Macau";
+    - `iso:TW`: alias "Taiwan, Province of China".
+  - The other names and aliases of these countries in the table already say what a record or a
+    dataset entry says ("Taiwan" 0004, "Hong Kong" 0005, "Macao" 0006, "Falkland Islands" 0024,
+    "People's Republic of China" 0051, "Hong Kong SAR China" and "Macao SAR China", the labels
+    0005 and 0006 replace). No quick-link.
+  """#
+
+currentBehaviour = #"""
+  Every string is an alias: `placewise.world.country("TW").aliases` is `("Taiwan, Province of
+  China",)`, and location text saying any of them reads as that country. No answer's label or
+  name uses them; the packs' labels come from CLDR with the overrides of
+  `datasets/names/overrides.json`.
+  """#
+
+options {
+  new {
+    number = "1"
+    title = "Keep them all as aliases"
+    text = "as today: ISO 3166's short and formal names and the common forms people write are what location text says, whatever position a form takes; 0001 rule 8 already makes every view's name and the replaced labels searchable."
+  }
+  new {
+    number = "2"
+    title = "Drop the position-taking forms"
+    text = #"""
+      "Taiwan, Province of China" (ISO 3166-1's short name, the People's Republic of China's
+      position) and "Falkland Islands (Malvinas)" (ISO's dual form) leave the aliases, as 0054 drops
+      characterising terms; the status forms of Hong Kong and Macao, "PRC", "Mainland China", "State
+      of Israel" and "Macau" stay.
+      """#
+  }
+  new {
+    number = "3"
+    title = "Keep them for matching only"
+    text = "location text saying them still reads as the country, but `placewise.world.country` no longer returns them as aliases, so nothing placewise shows carries them."
+  }
+}
+
+sources {
+  new {
+    text = #"""
+      placewise, `src/placewise/constants/countries/countries.py` (commit 583ef69, retrieved
+      2026-12-17): the table's sources ("Aliases: the ISO short and formal names where they differ
+      from `name`, plus the common English forms location strings use") and its rows for the six
+      countries.
+      """#
+    urls {
+      "https://github.com/amolvenkataraman/placewise/blob/583ef69/src/placewise/constants/countries/countries.py"
+    }
+    retrieved = "2026-12-17"
+    quotes {
+      "Aliases: the ISO short and formal names where they differ from `name`, plus the common English forms location strings use"
+      #"Country("TW", "TWN", "158", "Taiwan", ('Taiwan, Province of China',)),"#
+      #"Country("FK", "FLK", "238", "Falkland Islands", ('Falkland Islands (Malvinas)',)),"#
+    }
+  }
+}
+
+rule = #"""
+  To be decided. [0001](0001-default-english-labels.pkl) rule 7 keeps characterising terms out of
+  labels and [0054](0054-characterising-aliases.pkl) out of aliases; neither says whether an
+  official name that takes one side's position (ISO 3166's "Taiwan, Province of China") may be an
+  alias.
+  """#
+
+rationale = #"""
+  Drafted by placewise's traceability check (G3): these strings ship in every install and cite no
+  record. Nothing changes until the maintainer chooses.
+  """#
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = "Aliases unchanged until decided"
+  }
+}
+
+perView {}
+perViewNote = "Not applicable: the country table is the same in every view."
+
+openQuestions {
+  "Option 1 (keep), 2 (drop the position-taking forms) or 3 (matching only)?"
+  #"Is "Mainland China" a name of the People's Republic of China, or a characterising term (0054)?"#
+}
+
+history {}
