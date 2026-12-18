@@ -1,0 +1,173 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0068"
+title = "A point's languages: every part of a label is named in the languages of the point, except on disputed ground"
+heading = "A point's languages, and disputed ground"
+status = "proposed"
+proposed = "2026-12-18"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn { "0001" "0014" }
+inputs {}
+datasets {}
+
+// ----- index -----
+
+group = "Rules"
+summary {
+  title = "A point's languages; disputed ground keeps each place's own"
+  defaultAnswer = #""Bengaluru, ಕರ್ನಾಟಕ, ಭಾರತ" under `local`; Stanley under AR stays "Stanley""#
+  differences = "On disputed ground (what `Result.disputed` reports) each place keeps its own languages"
+  questions = "Approve point-level languages, with disputed ground left out?"
+}
+closerLook = null
+
+// ----- where the Sandbox looks -----
+
+focus { lat = 20.0; lon = 30.0; zoom = 2 }
+points {
+  new { name = "Bengaluru"; lat = 12.9716; lon = 77.5946 }
+  new { name = "Brussels"; lat = 50.8467; lon = 4.3525 }
+  new { name = "Stanley, Falkland Islands"; lat = -51.6938; lon = -57.8570 }
+  new { name = "Simferopol, Crimea"; lat = 44.9521; lon = 34.1024 }
+}
+
+// ----- the question -----
+
+question = #"""
+  When a label is asked for in the place's own (`local`) languages, whose languages name each part
+  of it: the point's (one set of languages for the city, its admin 1 and its country), or each
+  part's own (India's languages for "India", Karnataka's for "Karnataka")? And on disputed ground,
+  where the point's admin 1 or country is a claimant's, which languages apply?
+  """#
+
+places {
+  new Places.Everywhere {}
+}
+
+placesNote = #"""
+  - `*`: every lookup with `local` names. The parts of a label are Places (city, admin 1, country, water, near); the point is the lookup's
+    anchor: its admin-1 row, else its country row (placewise `results::Point::at`).
+  """#
+
+currentBehaviour = #"""
+  0.3.0 before this record named each part in its own region's languages, so one label mixed
+  scripts: Bengaluru "ಬೆಂಗಳೂರು, ಕರ್ನಾಟಕ, India" (the country's own region has no single local
+  language), Brussels "Bruxelles, Région de Bruxelles-Capitale, België" (Belgium's first
+  language). Release 2026.11.1 had no local names.
+  """#
+
+options {
+  new {
+    number = "1"
+    title = "The point's languages for every part, except on disputed ground (chosen)"
+    text = #"""
+      The languages are resolved once, at the point (its admin 1, else its country), and every
+      part is named in that order, each part falling back to its own languages: "ಬೆಂಗಳೂರು,
+      ಕರ್ನಾಟಕ, ಭಾರತ"; "Bruxelles, Région de Bruxelles-Capitale, Belgique". Where `Result.disputed`
+      reports an entry, each place keeps its own languages, so a claimant's admin 1 renames
+      nothing.
+      """#
+  }
+  new {
+    number = "2"
+    title = "Each part in its own region's languages"
+    text = #"""
+      The behaviour before this record: one label in several scripts ("ಕರ್ನಾಟಕ, India"),
+      and a country named in a language that is not the point's. Rejected.
+      """#
+  }
+  new {
+    number = "3"
+    title = "The point's languages everywhere, disputed ground included"
+    text = #"""
+      Consistent, but a claimant's admin 1 then renames the place: Stanley under the AR view
+      becomes "Puerto Argentino" (AR's Tierra del Fuego answers the point), and Ukraine is named
+      "Украина" in Crimea under UA (Crimea's Russian-first languages). A contested name would
+      change without a decision ([0014](0014-crimea.pkl)). Rejected.
+      """#
+  }
+}
+
+sources {
+  new {
+    text = "The maintainer's direction, relayed by the coordinator of placewise's 2026.12 dry run, 2026-12-17 (point-level languages) and 2026-12-18 (keep the disputed-ground exception, recorded here)."
+    urls {}
+    quotes {}
+  }
+  new {
+    text = #"""
+      The 2026.12 dry run's golden review, the final corpus against this rule on the same packs:
+      75,653 labels change (67,919 country names, 2,761 city names); with option 3, 35,000
+      records on disputed ground changed, with option 1 7,232 (those from the point's languages
+      off disputed ground only). placewise docs/naming.md "A point's languages".
+      """#
+    urls {}
+    quotes {}
+  }
+}
+
+rule = #"""
+  A lookup resolves the `local` languages once, at the point: the point's admin-1 row, else its
+  country row. Every Place of the answer (city, locality, admin 1, country, water, near) is named
+  by that order first, then by its own languages. On disputed ground, wherever `Result.disputed`
+  reports an entry, no point languages apply: each Place keeps its own, so a claimant's admin 1 or
+  country renames nothing, and a contested name changes only by a decision. Explicit languages
+  (`names=["fr"]`) are unaffected.
+  """#
+
+rationale = #"""
+  A label is read as one phrase, in one language: "ಬೆಂಗಳೂರು, ಕರ್ನಾಟಕ, ಭಾರತ", not three scripts.
+  The point is the only place every part shares. On disputed ground the point's languages would be
+  those of whichever claimant's admin 1 the view answers, which renames places through the back
+  door (Stanley, Crimea); contested names are each settled by their own decision, so there the
+  rule steps aside.
+  """#
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = "Bengaluru, ಕರ್ನಾಟಕ, ಭಾರತ (names=local)"
+    country = "IN"
+    admin1 = "IN-KA"
+    name = "ಬೆಂಗಳೂರು"
+    disputed = "not set"
+  }
+}
+
+perView {
+  new {
+    rows {
+      new {
+        view = "`AR` (Stanley)"
+        views { "AR" }
+        country = "AR"
+        admin1 = "AR-V"
+        name = "Stanley (its own languages: disputed ground)"
+        disputed = "Falkland Islands"
+      }
+      new {
+        view = "`UA` (Simferopol)"
+        views { "UA" }
+        country = "UA"
+        admin1 = "UA-43"
+        name = "Україна for the country (its own languages: disputed ground)"
+        disputed = "Crimea"
+      }
+    }
+  }
+}
+perViewNote = "Views not listed answer as `de_facto`, off disputed ground."
+
+openQuestions {
+  "Approve point-level languages, with disputed ground left out."
+}
+
+history {}

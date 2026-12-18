@@ -68,6 +68,7 @@ The entries the register is least sure of; each is also in its section below.
 | [0065](0065-romanisation-other-scripts.pkl) | Other scripts' romanisation | proposed | Source romanisations only; the national or UN scheme named for a future computed fallback | None | Tier 2 only for now (proposed)? The future scheme per script? | [Sandbox](http://127.0.0.1:8771/#decision=0065) |
 | [0066](0066-country-table-aliases.pkl) | Country-table aliases of contested countries | proposed | Unchanged until decided: the ISO and common forms stay aliases (option 1) | None | Keep, drop the position-taking forms, or keep them for matching only? | [Sandbox](http://127.0.0.1:8771/#decision=0066) |
 | [0067](0067-ocean-halves.pkl) | Open-ocean names (IHO S-23) | proposed | "On the South Pacific Ocean": the Atlantic and Pacific split at the equator, as IHO S-23 and Natural Earth have them | None | Approve the S-23 halves (unchanged from 2026.11.1), with each half's own names in other languages? | [Sandbox](http://127.0.0.1:8771/#decision=0067) |
+| [0068](0068-point-languages.pkl) | A point's languages; disputed ground keeps each place's own | proposed | "Bengaluru, ಕರ್ನಾಟಕ, ಭಾರತ" under `local`; Stanley under AR stays "Stanley" | On disputed ground (what `Result.disputed` reports) each place keeps its own languages | Approve point-level languages, with disputed ground left out? | [Sandbox](http://127.0.0.1:8771/#decision=0068) |
 
 ## South Asia
 
