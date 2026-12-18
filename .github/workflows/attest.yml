@@ -116,11 +116,13 @@ jobs:
       - name: Attest the published files
         uses: actions/attest-build-provenance@v4
         with:
-          # *.json: index-v3.json, index.json, build-manifest.json and, from 2026.12, plan.json (the
-          # release plan; placewise's packbuild.release --plan); the check above leaves no other file
+          # plan.json: the release plan (placewise's packbuild.release --plan), from 2026.12
           subject-path: |
             assets/*.pw
-            assets/*.json
+            assets/index-v3.json
+            assets/index.json
+            assets/build-manifest.json
+            assets/plan.json
             assets/SHA256SUMS
             assets/ATTRIBUTION.md
             assets/DISCLAIMER.md
