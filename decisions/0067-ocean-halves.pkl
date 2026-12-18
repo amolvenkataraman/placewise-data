@@ -1,0 +1,219 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0067"
+title = "Open-ocean names: the North and South Atlantic and Pacific (IHO S-23)"
+heading = "Open-ocean names: the North and South Atlantic and Pacific"
+status = "proposed"
+proposed = "2026-12-17"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn { "0001" }
+inputs {
+  new {
+    source = "naturalearth-physical"
+    download = "marine"
+    file = "marine/ne_10m_geography_marine_polys.zip"
+    sha256 = "a2d3395904c41e718e02c3ec5bc988712164c524c236fad32d95d282ca303b2a"
+  }
+}
+datasets {}
+
+// ----- index -----
+
+group = "Rules"
+summary {
+  title = "Open-ocean names (IHO S-23)"
+  defaultAnswer = #""On the South Pacific Ocean": the Atlantic and Pacific split at the equator, as IHO S-23 and Natural Earth have them"#
+  differences = "None"
+  questions = "Approve the S-23 halves (unchanged from 2026.11.1), with each half's own names in other languages?"
+}
+closerLook = null
+
+// ----- where the Sandbox looks -----
+
+focus { lat = 0.0; lon = -140.0; zoom = 2 }
+points {
+  new { name = "South Pacific, far from land"; lat = -30.0; lon = -120.0 }
+  new { name = "North Pacific, far from land"; lat = 30.0; lon = -150.0 }
+  new { name = "North Atlantic, far from land"; lat = 30.0; lon = -40.0 }
+  new { name = "South Atlantic, far from land"; lat = -30.0; lon = -15.0 }
+}
+
+// ----- the question -----
+
+question = #"""
+  What is a point in the open ocean called: the half of the ocean it is in ("South Pacific Ocean"),
+  or the whole ocean ("Pacific Ocean")?
+  """#
+
+places {
+  new Places.WaterBody { name = "North Atlantic Ocean" }
+  new Places.WaterBody { name = "South Atlantic Ocean" }
+  new Places.WaterBody { name = "North Pacific Ocean" }
+  new Places.WaterBody { name = "South Pacific Ocean" }
+}
+
+placesNote = #"""
+  - `ne:1159115057`, `ne:1159115149`, `ne:1159115079`, `ne:1159115099`: Natural Earth's marine
+    polygons of the North and South Atlantic and the North and South Pacific (world-water `marine`).
+    Natural Earth's `wikidataid` links both halves of each ocean to the whole ocean's item (Q97
+    Atlantic Ocean, Q98 Pacific Ocean); each half has its own item (Q350134, Q1482804, Q12353254,
+    Q12355425). The Indian (Q1239), Arctic (Q788) and Southern (Q7354) Oceans are one polygon
+    each.
+  """#
+
+currentBehaviour = #"""
+  Release 2026.11.1 answers the half in English: "On the South Pacific Ocean" at 30° S 120° W, "On
+  the North Atlantic Ocean" at 30° N 40° W (the stored name; placewise keeps Natural Earth's `name`
+  for oceans, `constants.water.NE_KEEP_NAME_TYPES`). 0.3.0's names tables, built before this record,
+  took the whole ocean's Wikidata labels for the halves ("Pacific Ocean", 太平洋), because of
+  Natural Earth's links; four overrides of [0001](0001-default-english-labels.pkl) (rule 2c, audit of
+  2026-12-17) restored the halves in English only. The 2026.12 dry run, compared with 2026.11.1 plus
+  those names tables, listed the halves as 414,929 changed answers.
+  """#
+
+options {
+  new {
+    number = "1"
+    title = "The halves, as IHO S-23 divides the oceans (chosen)"
+    text = #"""
+      "On the South Pacific Ocean", and the half's own names in every language (南太平洋,
+      océan Pacifique sud). Unchanged from 2026.11.1 in English. Supported by: IHO S-23
+      (1953), Natural Earth.
+      """#
+  }
+  new {
+    number = "2"
+    title = "The whole ocean everywhere"
+    text = #"""
+      "On the Pacific Ocean" in every language. Shorter and familiar, but less precise, a change
+      from 2026.11.1, and not the international hydrographic limits. Rejected.
+      """#
+  }
+  new {
+    number = "3"
+    title = "The whole ocean in English only"
+    text = #"""
+      "On the Pacific Ocean" in English, the half elsewhere (or the reverse, as 0.3.0's names
+      tables first had it): one place named two ways depending on the language. Rejected.
+      """#
+  }
+}
+
+sources {
+  new {
+    text = #"""
+      International Hydrographic Organization, *Limits of Oceans and Seas* (Special Publication
+      No. 23, S-23), 3rd edition, 1953, the IHO's scan
+      https://iho.int/uploads/user/pubs/standards/s-23/S-23_Ed3_1953_EN.pdf (retrieved 2026-12-17),
+      "The Oceans" (p. 4): "The boundary line between the North and South Atlantic and Pacific
+      Oceans is the Equator." The areas are numbered separately: North Atlantic (23), South
+      Atlantic (32), North Pacific (57), South Pacific (61); the Indian (45) and Arctic (17)
+      Oceans are one area each. The same page: "The Antarctic or Southern Ocean has been omitted
+      from this publication", its waters given to the Atlantic, Pacific and Indian Oceans. The
+      preface's Note: "The boundary line between the North and South Atlantic Ocean (23 and 32) has
+      been altered to the Equator." The PDF is archived locally only (raw data is never uploaded:
+      placewise-raw `iho-s23/2026-12-17/S-23_Ed3_1953_EN.pdf`) and cited here by its sha256.
+      """#
+    urls { "https://iho.int/uploads/user/pubs/standards/s-23/S-23_Ed3_1953_EN.pdf" }
+    retrieved = "2026-12-17"
+    quotes {
+      "The boundary line between the North and South Atlantic and Pacific Oceans is the Equator."
+      "The Antarctic or Southern Ocean has been omitted from this publication"
+      "The boundary line between the North and South Atlantic Ocean (23 and 32) has been altered to the Equator."
+    }
+    sha256 = "ff838517a57c725a721647256cee08cf3054a1a5f14e58ee5b2a45c36e764645"
+  }
+  new {
+    text = #"""
+      Natural Earth 1:10m `geography_marine_polys` (the locked input above): the oceans as S-23
+      divides them, "North Pacific Ocean" and "South Pacific Ocean" as separate polygons split at
+      the equator, plus a "Southern Ocean" polygon, which S-23's 3rd edition does not have (the
+      IHO's draft 4th edition of 2002, never approved, defines one).
+      """#
+    urls {}
+    quotes {}
+  }
+  new {
+    text = #"""
+      Wikidata: Q350134 "North Atlantic Ocean", Q1482804 "South Atlantic Ocean", Q12353254 "North
+      Pacific Ocean", Q12355425 "South Pacific Ocean", each with labels in many languages
+      (北太平洋, Nordpazifik, océan Pacifique nord ...), fetched through QLever into placewise-data's
+      locked `wikidata/names_labels/labels-more` (retrieved 2026-12-18 UTC).
+      """#
+    urls {
+      "https://www.wikidata.org/wiki/Q350134"
+      "https://www.wikidata.org/wiki/Q1482804"
+      "https://www.wikidata.org/wiki/Q12353254"
+      "https://www.wikidata.org/wiki/Q12355425"
+    }
+    retrieved = "2026-12-17"
+    quotes {}
+  }
+  new {
+    text = "The maintainer's direction, relayed by the coordinator of placewise's 2026.12 dry run, 2026-12-17: option 1."
+    urls {}
+    quotes {}
+  }
+}
+
+rule = #"""
+  Open-ocean names follow IHO S-23's subdivisions: the Atlantic and the Pacific are named by the
+  half a point is in, north or south of the equator ("North Atlantic Ocean", "South Pacific
+  Ocean"); the Indian and Arctic Oceans are whole, as S-23 and Natural Earth have them; the Southern
+  Ocean stays as Natural Earth has it (unchanged from 2026.11.1; S-23's 3rd edition omits it). Each
+  half is linked to its own Wikidata item (placewise `constants.water.NE_OCEAN_HALVES`, by Natural
+  Earth's `ne_id`; the feature ids stay `ne:<ne_id>`), so its names in every language are the half's.
+  Where a half has no label in a language, it falls back as any other name does
+  ([0001](0001-default-english-labels.pkl), naming.md's resolution order); no "North"/"South" plus
+  ocean name is composed, as no source gives such forms. The whole ocean's English name ("Pacific
+  Ocean") stays an alias of each half, for search.
+  """#
+
+rationale = #"""
+  S-23 is the international authority for the limits of oceans and seas, and divides the Atlantic and
+  Pacific at the equator; Natural Earth, placewise's marine source, follows it. The half is more
+  precise than the whole ocean (a point at 30° S is in the South Pacific), and it is what release
+  2026.11.1 answered, so English labels do not change. Naming the half in English but the whole
+  ocean in other languages, as 0.3.0's names tables first did, would make one place two places.
+  """#
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = "On the South Pacific Ocean (30° S 120° W)"
+    country = "n/a (water)"
+    admin1 = "n/a"
+    name = "South Pacific Ocean"
+    disputed = "not set"
+  }
+}
+
+perView {
+  new {
+    rows {
+      new {
+        view = "`de_facto`"
+        views { "de_facto" }
+        country = "n/a (water)"
+        admin1 = "n/a"
+        name = "North/South Atlantic Ocean, North/South Pacific Ocean"
+        disputed = "not set"
+      }
+    }
+  }
+}
+perViewNote = "Views not listed answer as `de_facto`: no view names the oceans differently."
+
+openQuestions {
+  "Approve the S-23 halves, with each half's own names in other languages."
+}
+
+history {}

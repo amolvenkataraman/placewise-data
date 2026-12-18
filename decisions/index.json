@@ -335,8 +335,8 @@
           "kind": "dataset",
           "key": "dataset datasets/names/overrides.json",
           "ref": "datasets/names/overrides.json",
-          "pinned": "5dfea7f440526ee8c8afb582ee8ead75803600e47514693984a55a761cd78a65",
-          "current": "5dfea7f440526ee8c8afb582ee8ead75803600e47514693984a55a761cd78a65",
+          "pinned": "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02",
+          "current": "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -396,7 +396,7 @@
           "archived": null
         }
       ],
-      "markdown": "# 0001: Default English labels\n\n## Question\n\nWhere do the default English names of countries, territories, subdivisions, disputed areas and\nwater bodies come from, when may they be overridden, and how does a view change them? Every other\nnaming entry in this register applies this rule.\n\n## Places affected\n\n- `*`: every country, territory and admin-1 placewise names in English, every Natural Earth\n  disputed area, and every named sea, gulf or lake placewise answers.\n\n## Current behaviour\n\n- **Countries** (`packbuild/sources/naturalearth.py`, `src/placewise/engine/_layers.py`): the\n  world pack stores Natural Earth's `NAME_EN` (else `NAME`); at lookup, when that name is a name of\n  the same ISO code, the engine shows the short name from `src/placewise/constants/countries/countries.py`\n  instead (ISO 3166-1 via Debian iso-codes, put in natural order). So today China is \"China\" (NE\n  says \"People's Republic of China\"), Türkiye is \"Türkiye\" (NE: \"Turkey\"), Czechia \"Czechia\" (NE:\n  \"Czech Republic\"). Units without an ISO code keep NE's `NAME_EN`: \"Turkish Republic of Northern\n  Cyprus\", \"Somaliland\", and, for the Spratly Islands unit (`ne:PGA`), **\"Wake Island\"**, an error\n  in Natural Earth's `NAME_EN` (see [0032](0032-south-china-sea-islands.pkl)).\n- **Admin-1**: Natural Earth's `name_en`, unless `datasets/names/admin1.json` overrides it.\n- **Disputed areas** (`Disputed.name`): Natural Earth's `BRK_NAME` (\"W. Sahara\", \"N. Cyprus\",\n  \"Pinnacle Is.\"), with `AREA_NAMES` spelling fixes and `VIEW_AREA_NAMES` per view.\n- **Water bodies**: Natural Earth's marine and lake names (`packbuild/sources/water/naturalearth.py`);\n  one name under every view.\n\nMeasured against CLDR 49 `en` (`territories.json`), 28 of the 249 ISO 3166-1 names placewise shows\ntoday differ from CLDR's default value:\n\n| Kind | Codes | placewise today → CLDR `en` |\n|---|---|---|\n| `&` for \"and\" | AG BA GS HM SJ ST TC TT WF | \"Antigua and Barbuda\" → \"Antigua & Barbuda\" |\n| `St.` for \"Saint\" | BL KN LC MF PM SH VC | \"Saint Lucia\" → \"St. Lucia\" |\n| Both Congos | CD CG | \"Democratic Republic of the Congo\" → \"Congo - Kinshasa\" (variant \"Congo (DRC)\") |\n| Status in the name | HK MO PS | \"Hong Kong\" → \"Hong Kong SAR China\" (short \"Hong Kong\"); \"Palestine\" → \"Palestinian Territories\" (short \"Palestine\") |\n| Other name | BQ CV MM PN TF UM | \"Cabo Verde\" → \"Cape Verde\"; \"Myanmar\" → \"Myanmar (Burma)\"; \"Pitcairn\" → \"Pitcairn Islands\" |\n| Apostrophe | CI | \"Côte d'Ivoire\" → \"Côte d’Ivoire\" (U+2019) |\n\n## Options considered\n\n1. **CLDR `en` verbatim**: the locked policy's source, applied with no change. Gives \"St. Lucia\",\n   \"Antigua & Barbuda\", \"Congo - Kinshasa\": CLDR's display-name style for menus, not the names\n   map labels and addresses use.\n2. **CLDR `en`, normalised, plus a small override file** (chosen at G1): CLDR's default value, with two\n   mechanical normalisations (\" & \" → \" and \", a leading \"St. \" → \"Saint \"), and a curated override\n   only where CLDR's default is a status descriptor or a disambiguator rather than a name, where the\n   unit has no CLDR code, or where CLDR is wrong. Every override cites an entry here.\n3. **Keep today's ISO-derived names** (`countries.py`): stable, but not the locked policy, and ISO\n   3166-1 short names are themselves political in places (\"Taiwan, Province of China\").\n4. **UN M49 / UNTERM names**: formal and member-state centred (\"Republic of Korea\", \"China, Hong\n   Kong Special Administrative Region\"); no entry for Taiwan or Kosovo.\n\n## Sources\n\n- Unicode CLDR 49, `en` territory names:\n  https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-localenames-full/main/en/territories.json\n  (retrieved 2026-12-15, SHA-256 `1326fb3bcdf8b8cf63df73ea02ea7f8bf7a8362cbb60bd12bcdb53f3ad22bf04`).\n  Default values plus `-alt-short` and `-alt-variant` forms (quoted in each entry).\n- Unicode CLDR 49, `en` subdivision names:\n  https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-subdivisions-full/subdivisions/en/en.json\n  (retrieved 2026-12-15, SHA-256 `5e0245bee8bc8b845ddc6c9f7e03f21ddd9d9c486326a90372fd99a8a76268b2`).\n  Has no `cntw`, `cnhk` or `cnmo`: CLDR treats Taiwan, Hong Kong and Macao only as territories.\n- Unicode CLDR 49, `en_GB` territory names (same path, `main/en-GB/`, retrieved 2026-12-15,\n  SHA-256 `67964e025acffe2106c9315b68365dbf25da72e6a594e43383f0e0cae8623575`): differs from `en`\n  only in dropping the full stop of \"St.\" and \"U.S.\" and in \"St Vincent & the Grenadines\".\n- UN Statistics Division, *Standard country or area codes for statistical use (M49)*,\n  https://unstats.un.org/unsd/methodology/m49/ (retrieved 2026-12-15).\n- Natural Earth 1:10m admin-0 countries and disputed areas, archived\n  `naturalearth/2026-12-15/countries/ne_10m_admin_0_countries.zip` (SHA-256\n  `ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6`) and\n  `naturalearth/2026-12-15/disputed_areas/ne_10m_admin_0_disputed_areas.zip` (SHA-256\n  `a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438`); `VERSION.txt` in both\n  zips reads `5.1.1`.\n- UNGEGN, *Resolutions adopted at the eleven United Nations Conferences on the Standardization of\n  Geographical Names 1967-2017*, resolution III/20 (1977), *Names of features beyond a single\n  sovereignty*, p. 109,\n  https://unstats.un.org/unsd/ungegn/documents/RES_UN_E_updated_1-11_CONF.pdf (retrieved\n  2026-12-15): where countries sharing a feature do not agree on a common name, \"it should be a\n  general rule of international cartography that the name used by each of the countries concerned\n  will be accepted\".\n- IHO, *Historic Outcomes at 2026 Assembly* (4 May 2026),\n  https://iho.int/en/historic-outcomes-at-2026-assembly-new-leadership-new-structures-and-global-standards\n  (retrieved 2026-12-15): S-130 gives \"a system of unique numerical identifiers for oceans and seas,\n  instead of names\", which \"will enable countries to then use their name of choice in their\n  national products and services\". The international standard no longer names seas.\n\n## Rule chosen\n\n1. **Countries and territories with an ISO 3166-1 code**: CLDR `en`'s default value for the code\n   (from the CLDR release pinned in `sources.lock.json`), normalised mechanically: \" & \" becomes\n   \" and \", a leading \"St. \" becomes \"Saint \", and (if [0042](0042-cote-d-ivoire.pkl) is approved)\n   U+2019 becomes an ASCII apostrophe. No other change.\n2. **Overrides** (one file in `datasets/names/`, each row citing an entry here) only when:\n   a. CLDR's default carries a status descriptor or a disambiguator that is not part of the name\n      (HK, MO, PS, MM, CD, CG), in which case CLDR's own `-alt-short` form is preferred when it\n      exists;\n   b. the unit has no CLDR code (Natural Earth's de facto and pseudo-units: Northern Cyprus,\n      Somaliland, the Spratly Islands ...);\n   c. CLDR is wrong or out of date (in this batch: subdivision `npp7` \"Province 7\", now\n      Sudurpashchim, [0013](0013-kalapani-lipulekh.pkl)).\n3. **Admin-1**: CLDR `en` subdivision names where CLDR has the code, else today's pipeline (Natural\n   Earth `name_en` plus `datasets/names/admin1.json`). A difference between the two goes in\n   `admin1.json` with a note (see [0008](0008-gilgit-baltistan.pkl)).\n4. **Disputed areas**: the area's common English name, unless that name is one claimant's state\n   name or status term (then a geographic descriptor). Natural Earth's abbreviations (\"W. Sahara\",\n   \"Is.\") and cartographic descriptors (\"Near Om Parvat\") are replaced.\n5. **Contested islands** take the de facto administrator's name by default (\"Dokdo\", \"Senkaku\n   Islands\", \"Southern Kuril Islands\", \"Falkland Islands\") and each claimant's name under its view\n   ([0029](0029-senkaku-diaoyu.pkl), [0030](0030-dokdo-takeshima.pkl), [0031](0031-kuril-islands.pkl),\n   [0024](0024-falklands-malvinas.pkl)); they do not get dual names.\n6. **Water bodies whose coastal states have long disagreed on the name** get a dual name:\n   `\"<A> (<B>)\"`, where `<A>` is the name in the most widely used English reference (the name IHO\n   S-23 (1953) used, which the UN, the US BGN and most atlases still use) and `<B>` the name of the\n   other coastal states: \"Sea of Japan (East Sea)\" ([0033](0033-sea-of-japan.pkl)), \"Persian Gulf\n   (Arabian Gulf)\" ([0034](0034-persian-gulf.pkl)). A view whose government uses one name gets that\n   name alone. A water body that one government has **renamed** keeps its established name alone\n   by default, and the new name only under that government's view: \"Gulf of Mexico\" (US: \"Gulf of\n   America\", [0035](0035-gulf-of-mexico.pkl)), \"Lake Ontario\" (US: \"Lake America\",\n   [0036](0036-lake-ontario.pkl)).\n7. **View-specific names**: a view may use its government's **official geographic name** for a\n   place that government contests or has renamed (\"Gulf of America\" and \"Lake America\" under US,\n   \"Malvinas Islands\" under AR, \"Zangnan\" under CN), only under that view, each recorded in an\n   entry here. A view **never** shows a characterising term, a word that qualifies the other\n   side's presence or legitimacy rather than naming the place (\"occupied\", \"illegally occupied\",\n   \"so-called\"): where a government's term is one, the view shows the default name\n   ([0007](0007-jammu-and-kashmir.pkl), [0009](0009-azad-kashmir.pkl)). A view never changes a label\n   for a place it does not contest.\n8. **Search** finds every name: CLDR's `-alt-short` and `-alt-variant` forms, every view's name and\n   the previous default label become aliases of the place, whatever view is applied.\n\nWho an area belongs to by default (as distinct from what it is called) is\n[0043](0043-default-assignment-of-disputed-areas.pkl)'s rule.\n\n## Rationale\n\nCLDR is maintained by a standards body with a documented, cross-vendor process, is used by every\nmajor OS and browser, and is neutral by construction (it offers alternative forms rather than\ntaking sides). Two of its conventions, \"&\" and \"St.\", are display-space choices for pickers and\nlists; normalising them mechanically keeps the source and the rule (one sentence, no judgement per\ncountry) while giving labels that read like names. The override file stays small (under twenty rows after\nthis batch, most of them units CLDR has no code for) and each row is argued here.\n\nDual names for water bodies follow UNGEGN III/20's principle that no one country's name excludes\nanother's; with S-130 the IHO no longer names seas at all, so no international standard settles\nthem. Where the disagreement is long-standing between coastal states (Sea of Japan, Persian Gulf),\nboth names belong in the default; where one government has recently renamed a shared feature\n(Gulf of Mexico, Lake Ontario), the established name stays the default and the new one is that\ngovernment's view. View names follow the locked policy (the US view gives \"Gulf of America\"); a\ngovernment's official geographic name is a name, a characterising term is a claim, and only names\nare labels.\n\nMaintainer's answers at gate G1 (2026-12-15) settled: the two normalisations (answer 1); the\nper-view naming rule, with characterising terms excluded (answer 3); islands by administrator's\nname and the four water bodies (answer 4).\n\n## Per-view answers\n\nNot applicable: this entry is the rule; each place's entry gives its per-view answers.\n\n## Open questions\n\n- **Normalisation** (rule 1): settled at G1 (accepted); recorded here for the label diff. 15\n  labels still differ from today: the six overridden here (HK, MO, PS, MM, CD, CG, which keep\n  today's form or CLDR's short form), CI's apostrophe, and eight that would change: BQ \"Caribbean Netherlands\", CV \"Cape Verde\",\n  GS \"South Georgia and South Sandwich Islands\", PN \"Pitcairn Islands\", ST \"São Tomé and\n  Príncipe\", TF \"French Southern and Antarctic Lands\", UM \"U.S. Outlying Islands\", VC \"Saint\n  Vincent and Grenadines\" (measured with placewise's `COUNTRIES` against CLDR 49).\n- **Both Congos** (rule 2a): CLDR's default (\"Congo - Kinshasa\") is a disambiguator. Proposed\n  override: \"Democratic Republic of the Congo\" and \"Republic of the Congo\" (today's labels, the\n  countries' own short forms and UN M49's \"Democratic Republic of the Congo\" / \"Congo\"); CLDR's\n  variants \"Congo (DRC)\" / \"Congo (Republic)\" are the alternative. Not a quick-link; to confirm.\n- **Cabo Verde**: CLDR `en` says \"Cape Verde\" (variant \"Cabo Verde\"); the country asked the UN in\n  2013 to use \"Cabo Verde\", and UN M49 does. Override to \"Cabo Verde\" under rule 2c? Not proposed\n  here (not a Sandbox quick-link), flagged for a later batch.\n- **Typography**: CLDR uses U+2019 in \"Côte d’Ivoire\"; see [0042](0042-cote-d-ivoire.pkl).\n\n## History\n\n- **2026-12-17** (audit): The English names of the 0.3.0 names build checked against release 2026.11.1, feature by\n  feature (placewise `python -m packbuild.localnames english-diff`; placewise\n  `docs/deviations.md`, \"English names in 0.3.0\"). Fixed where the build broke this rule:\n  Natural Earth's pseudo-units with their sovereign's ISO code (Clipperton Island, Baikonur,\n  Brazilian Island, the Coral Sea Islands, Ashmore and Cartier Islands, the Australian Indian\n  Ocean Territories) keep Natural Earth's names (rule 2b), not the sovereign's; admin-1 English\n  names are CLDR's, else Natural Earth's `name_en` as the world pack takes it, before Wikidata's\n  label (rule 3); `datasets/names/admin1.json` gains Astana (Natural Earth: \"Nur-Sultan\"),\n  Saint George's (Bermuda), Saint Georges (Montserrat), Gaza Strip, Eastern and Western Tobago and Central Darfur; four overrides (rule 2c)\n  keep the North and South Atlantic and Pacific Oceans, which Natural Earth links to the whole\n  ocean's Wikidata item. CLDR's names of a subdivision code are not taken where the unit\n  carrying the code is another (Natural Earth codes Central Darfur SD-DE, Posavina BA-SRP and\n  shifts some 30 Ugandan districts' codes by one; CLDR's UA-26 \"Prykarpattia\" and UA-68\n  \"Khmelnychchyna\" name regions, not the oblasts), and a Wikidata item another source links a\n  feature to must name it (166 features of 2026.11.1, Blagoveshchensk to Nizhnekamsk among\n  them); Natural Earth's names stand. Status unchanged (proposed).\n  - The coordinator's instruction for placewise's 0.3.0 English names, 2026-12-17.\n"
+      "markdown": "# 0001: Default English labels\n\n## Question\n\nWhere do the default English names of countries, territories, subdivisions, disputed areas and\nwater bodies come from, when may they be overridden, and how does a view change them? Every other\nnaming entry in this register applies this rule.\n\n## Places affected\n\n- `*`: every country, territory and admin-1 placewise names in English, every Natural Earth\n  disputed area, and every named sea, gulf or lake placewise answers.\n\n## Current behaviour\n\n- **Countries** (`packbuild/sources/naturalearth.py`, `src/placewise/engine/_layers.py`): the\n  world pack stores Natural Earth's `NAME_EN` (else `NAME`); at lookup, when that name is a name of\n  the same ISO code, the engine shows the short name from `src/placewise/constants/countries/countries.py`\n  instead (ISO 3166-1 via Debian iso-codes, put in natural order). So today China is \"China\" (NE\n  says \"People's Republic of China\"), Türkiye is \"Türkiye\" (NE: \"Turkey\"), Czechia \"Czechia\" (NE:\n  \"Czech Republic\"). Units without an ISO code keep NE's `NAME_EN`: \"Turkish Republic of Northern\n  Cyprus\", \"Somaliland\", and, for the Spratly Islands unit (`ne:PGA`), **\"Wake Island\"**, an error\n  in Natural Earth's `NAME_EN` (see [0032](0032-south-china-sea-islands.pkl)).\n- **Admin-1**: Natural Earth's `name_en`, unless `datasets/names/admin1.json` overrides it.\n- **Disputed areas** (`Disputed.name`): Natural Earth's `BRK_NAME` (\"W. Sahara\", \"N. Cyprus\",\n  \"Pinnacle Is.\"), with `AREA_NAMES` spelling fixes and `VIEW_AREA_NAMES` per view.\n- **Water bodies**: Natural Earth's marine and lake names (`packbuild/sources/water/naturalearth.py`);\n  one name under every view.\n\nMeasured against CLDR 49 `en` (`territories.json`), 28 of the 249 ISO 3166-1 names placewise shows\ntoday differ from CLDR's default value:\n\n| Kind | Codes | placewise today → CLDR `en` |\n|---|---|---|\n| `&` for \"and\" | AG BA GS HM SJ ST TC TT WF | \"Antigua and Barbuda\" → \"Antigua & Barbuda\" |\n| `St.` for \"Saint\" | BL KN LC MF PM SH VC | \"Saint Lucia\" → \"St. Lucia\" |\n| Both Congos | CD CG | \"Democratic Republic of the Congo\" → \"Congo - Kinshasa\" (variant \"Congo (DRC)\") |\n| Status in the name | HK MO PS | \"Hong Kong\" → \"Hong Kong SAR China\" (short \"Hong Kong\"); \"Palestine\" → \"Palestinian Territories\" (short \"Palestine\") |\n| Other name | BQ CV MM PN TF UM | \"Cabo Verde\" → \"Cape Verde\"; \"Myanmar\" → \"Myanmar (Burma)\"; \"Pitcairn\" → \"Pitcairn Islands\" |\n| Apostrophe | CI | \"Côte d'Ivoire\" → \"Côte d’Ivoire\" (U+2019) |\n\n## Options considered\n\n1. **CLDR `en` verbatim**: the locked policy's source, applied with no change. Gives \"St. Lucia\",\n   \"Antigua & Barbuda\", \"Congo - Kinshasa\": CLDR's display-name style for menus, not the names\n   map labels and addresses use.\n2. **CLDR `en`, normalised, plus a small override file** (chosen at G1): CLDR's default value, with two\n   mechanical normalisations (\" & \" → \" and \", a leading \"St. \" → \"Saint \"), and a curated override\n   only where CLDR's default is a status descriptor or a disambiguator rather than a name, where the\n   unit has no CLDR code, or where CLDR is wrong. Every override cites an entry here.\n3. **Keep today's ISO-derived names** (`countries.py`): stable, but not the locked policy, and ISO\n   3166-1 short names are themselves political in places (\"Taiwan, Province of China\").\n4. **UN M49 / UNTERM names**: formal and member-state centred (\"Republic of Korea\", \"China, Hong\n   Kong Special Administrative Region\"); no entry for Taiwan or Kosovo.\n\n## Sources\n\n- Unicode CLDR 49, `en` territory names:\n  https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-localenames-full/main/en/territories.json\n  (retrieved 2026-12-15, SHA-256 `1326fb3bcdf8b8cf63df73ea02ea7f8bf7a8362cbb60bd12bcdb53f3ad22bf04`).\n  Default values plus `-alt-short` and `-alt-variant` forms (quoted in each entry).\n- Unicode CLDR 49, `en` subdivision names:\n  https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json/cldr-subdivisions-full/subdivisions/en/en.json\n  (retrieved 2026-12-15, SHA-256 `5e0245bee8bc8b845ddc6c9f7e03f21ddd9d9c486326a90372fd99a8a76268b2`).\n  Has no `cntw`, `cnhk` or `cnmo`: CLDR treats Taiwan, Hong Kong and Macao only as territories.\n- Unicode CLDR 49, `en_GB` territory names (same path, `main/en-GB/`, retrieved 2026-12-15,\n  SHA-256 `67964e025acffe2106c9315b68365dbf25da72e6a594e43383f0e0cae8623575`): differs from `en`\n  only in dropping the full stop of \"St.\" and \"U.S.\" and in \"St Vincent & the Grenadines\".\n- UN Statistics Division, *Standard country or area codes for statistical use (M49)*,\n  https://unstats.un.org/unsd/methodology/m49/ (retrieved 2026-12-15).\n- Natural Earth 1:10m admin-0 countries and disputed areas, archived\n  `naturalearth/2026-12-15/countries/ne_10m_admin_0_countries.zip` (SHA-256\n  `ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6`) and\n  `naturalearth/2026-12-15/disputed_areas/ne_10m_admin_0_disputed_areas.zip` (SHA-256\n  `a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438`); `VERSION.txt` in both\n  zips reads `5.1.1`.\n- UNGEGN, *Resolutions adopted at the eleven United Nations Conferences on the Standardization of\n  Geographical Names 1967-2017*, resolution III/20 (1977), *Names of features beyond a single\n  sovereignty*, p. 109,\n  https://unstats.un.org/unsd/ungegn/documents/RES_UN_E_updated_1-11_CONF.pdf (retrieved\n  2026-12-15): where countries sharing a feature do not agree on a common name, \"it should be a\n  general rule of international cartography that the name used by each of the countries concerned\n  will be accepted\".\n- IHO, *Historic Outcomes at 2026 Assembly* (4 May 2026),\n  https://iho.int/en/historic-outcomes-at-2026-assembly-new-leadership-new-structures-and-global-standards\n  (retrieved 2026-12-15): S-130 gives \"a system of unique numerical identifiers for oceans and seas,\n  instead of names\", which \"will enable countries to then use their name of choice in their\n  national products and services\". The international standard no longer names seas.\n\n## Rule chosen\n\n1. **Countries and territories with an ISO 3166-1 code**: CLDR `en`'s default value for the code\n   (from the CLDR release pinned in `sources.lock.json`), normalised mechanically: \" & \" becomes\n   \" and \", a leading \"St. \" becomes \"Saint \", and (if [0042](0042-cote-d-ivoire.pkl) is approved)\n   U+2019 becomes an ASCII apostrophe. No other change.\n2. **Overrides** (one file in `datasets/names/`, each row citing an entry here) only when:\n   a. CLDR's default carries a status descriptor or a disambiguator that is not part of the name\n      (HK, MO, PS, MM, CD, CG), in which case CLDR's own `-alt-short` form is preferred when it\n      exists;\n   b. the unit has no CLDR code (Natural Earth's de facto and pseudo-units: Northern Cyprus,\n      Somaliland, the Spratly Islands ...);\n   c. CLDR is wrong or out of date (in this batch: subdivision `npp7` \"Province 7\", now\n      Sudurpashchim, [0013](0013-kalapani-lipulekh.pkl)).\n3. **Admin-1**: CLDR `en` subdivision names where CLDR has the code, else today's pipeline (Natural\n   Earth `name_en` plus `datasets/names/admin1.json`). A difference between the two goes in\n   `admin1.json` with a note (see [0008](0008-gilgit-baltistan.pkl)).\n4. **Disputed areas**: the area's common English name, unless that name is one claimant's state\n   name or status term (then a geographic descriptor). Natural Earth's abbreviations (\"W. Sahara\",\n   \"Is.\") and cartographic descriptors (\"Near Om Parvat\") are replaced.\n5. **Contested islands** take the de facto administrator's name by default (\"Dokdo\", \"Senkaku\n   Islands\", \"Southern Kuril Islands\", \"Falkland Islands\") and each claimant's name under its view\n   ([0029](0029-senkaku-diaoyu.pkl), [0030](0030-dokdo-takeshima.pkl), [0031](0031-kuril-islands.pkl),\n   [0024](0024-falklands-malvinas.pkl)); they do not get dual names.\n6. **Water bodies whose coastal states have long disagreed on the name** get a dual name:\n   `\"<A> (<B>)\"`, where `<A>` is the name in the most widely used English reference (the name IHO\n   S-23 (1953) used, which the UN, the US BGN and most atlases still use) and `<B>` the name of the\n   other coastal states: \"Sea of Japan (East Sea)\" ([0033](0033-sea-of-japan.pkl)), \"Persian Gulf\n   (Arabian Gulf)\" ([0034](0034-persian-gulf.pkl)). A view whose government uses one name gets that\n   name alone. A water body that one government has **renamed** keeps its established name alone\n   by default, and the new name only under that government's view: \"Gulf of Mexico\" (US: \"Gulf of\n   America\", [0035](0035-gulf-of-mexico.pkl)), \"Lake Ontario\" (US: \"Lake America\",\n   [0036](0036-lake-ontario.pkl)).\n7. **View-specific names**: a view may use its government's **official geographic name** for a\n   place that government contests or has renamed (\"Gulf of America\" and \"Lake America\" under US,\n   \"Malvinas Islands\" under AR, \"Zangnan\" under CN), only under that view, each recorded in an\n   entry here. A view **never** shows a characterising term, a word that qualifies the other\n   side's presence or legitimacy rather than naming the place (\"occupied\", \"illegally occupied\",\n   \"so-called\"): where a government's term is one, the view shows the default name\n   ([0007](0007-jammu-and-kashmir.pkl), [0009](0009-azad-kashmir.pkl)). A view never changes a label\n   for a place it does not contest.\n8. **Search** finds every name: CLDR's `-alt-short` and `-alt-variant` forms, every view's name and\n   the previous default label become aliases of the place, whatever view is applied.\n\nWho an area belongs to by default (as distinct from what it is called) is\n[0043](0043-default-assignment-of-disputed-areas.pkl)'s rule.\n\n## Rationale\n\nCLDR is maintained by a standards body with a documented, cross-vendor process, is used by every\nmajor OS and browser, and is neutral by construction (it offers alternative forms rather than\ntaking sides). Two of its conventions, \"&\" and \"St.\", are display-space choices for pickers and\nlists; normalising them mechanically keeps the source and the rule (one sentence, no judgement per\ncountry) while giving labels that read like names. The override file stays small (under twenty rows after\nthis batch, most of them units CLDR has no code for) and each row is argued here.\n\nDual names for water bodies follow UNGEGN III/20's principle that no one country's name excludes\nanother's; with S-130 the IHO no longer names seas at all, so no international standard settles\nthem. Where the disagreement is long-standing between coastal states (Sea of Japan, Persian Gulf),\nboth names belong in the default; where one government has recently renamed a shared feature\n(Gulf of Mexico, Lake Ontario), the established name stays the default and the new one is that\ngovernment's view. View names follow the locked policy (the US view gives \"Gulf of America\"); a\ngovernment's official geographic name is a name, a characterising term is a claim, and only names\nare labels.\n\nMaintainer's answers at gate G1 (2026-12-15) settled: the two normalisations (answer 1); the\nper-view naming rule, with characterising terms excluded (answer 3); islands by administrator's\nname and the four water bodies (answer 4).\n\n## Per-view answers\n\nNot applicable: this entry is the rule; each place's entry gives its per-view answers.\n\n## Open questions\n\n- **Normalisation** (rule 1): settled at G1 (accepted); recorded here for the label diff. 15\n  labels still differ from today: the six overridden here (HK, MO, PS, MM, CD, CG, which keep\n  today's form or CLDR's short form), CI's apostrophe, and eight that would change: BQ \"Caribbean Netherlands\", CV \"Cape Verde\",\n  GS \"South Georgia and South Sandwich Islands\", PN \"Pitcairn Islands\", ST \"São Tomé and\n  Príncipe\", TF \"French Southern and Antarctic Lands\", UM \"U.S. Outlying Islands\", VC \"Saint\n  Vincent and Grenadines\" (measured with placewise's `COUNTRIES` against CLDR 49).\n- **Both Congos** (rule 2a): CLDR's default (\"Congo - Kinshasa\") is a disambiguator. Proposed\n  override: \"Democratic Republic of the Congo\" and \"Republic of the Congo\" (today's labels, the\n  countries' own short forms and UN M49's \"Democratic Republic of the Congo\" / \"Congo\"); CLDR's\n  variants \"Congo (DRC)\" / \"Congo (Republic)\" are the alternative. Not a quick-link; to confirm.\n- **Cabo Verde**: CLDR `en` says \"Cape Verde\" (variant \"Cabo Verde\"); the country asked the UN in\n  2013 to use \"Cabo Verde\", and UN M49 does. Override to \"Cabo Verde\" under rule 2c? Not proposed\n  here (not a Sandbox quick-link), flagged for a later batch.\n- **Typography**: CLDR uses U+2019 in \"Côte d’Ivoire\"; see [0042](0042-cote-d-ivoire.pkl).\n\n## History\n\n- **2026-12-17** (audit): The English names of the 0.3.0 names build checked against release 2026.11.1, feature by\n  feature (placewise `python -m packbuild.localnames english-diff`; placewise\n  `docs/deviations.md`, \"English names in 0.3.0\"). Fixed where the build broke this rule:\n  Natural Earth's pseudo-units with their sovereign's ISO code (Clipperton Island, Baikonur,\n  Brazilian Island, the Coral Sea Islands, Ashmore and Cartier Islands, the Australian Indian\n  Ocean Territories) keep Natural Earth's names (rule 2b), not the sovereign's; admin-1 English\n  names are CLDR's, else Natural Earth's `name_en` as the world pack takes it, before Wikidata's\n  label (rule 3); `datasets/names/admin1.json` gains Astana (Natural Earth: \"Nur-Sultan\"),\n  Saint George's (Bermuda), Saint Georges (Montserrat), Gaza Strip, Eastern and Western Tobago and Central Darfur; four overrides (rule 2c)\n  keep the North and South Atlantic and Pacific Oceans, which Natural Earth links to the whole\n  ocean's Wikidata item. CLDR's names of a subdivision code are not taken where the unit\n  carrying the code is another (Natural Earth codes Central Darfur SD-DE, Posavina BA-SRP and\n  shifts some 30 Ugandan districts' codes by one; CLDR's UA-26 \"Prykarpattia\" and UA-68\n  \"Khmelnychchyna\" name regions, not the oblasts), and a Wikidata item another source links a\n  feature to must name it (166 features of 2026.11.1, Blagoveshchensk to Nizhnekamsk among\n  them); Natural Earth's names stand. Status unchanged (proposed).\n  - The coordinator's instruction for placewise's 0.3.0 English names, 2026-12-17.\n- **2026-12-17** (revision): The four ocean-half overrides of the audit above are withdrawn: [0067](0067-ocean-halves.pkl)\n  links each half of the Atlantic and Pacific to its own Wikidata item, so its English label is\n  the half's (\"North Pacific Ocean\", as release 2026.11.1 answered) without an override, and its\n  names in other languages are the half's too (北太平洋, not the whole ocean's 太平洋). Status\n  unchanged (proposed).\n  - The maintainer's direction, relayed by the coordinator of placewise's 2026.12 dry run, 2026-12-17 (0067, option 1).\n"
     },
     {
       "id": "0002",
@@ -1137,8 +1137,8 @@
           "kind": "dataset",
           "key": "dataset datasets/names/overrides.json",
           "ref": "datasets/names/overrides.json",
-          "pinned": "5dfea7f440526ee8c8afb582ee8ead75803600e47514693984a55a761cd78a65",
-          "current": "5dfea7f440526ee8c8afb582ee8ead75803600e47514693984a55a761cd78a65",
+          "pinned": "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02",
+          "current": "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -1328,8 +1328,8 @@
           "kind": "dataset",
           "key": "dataset datasets/names/overrides.json",
           "ref": "datasets/names/overrides.json",
-          "pinned": "5dfea7f440526ee8c8afb582ee8ead75803600e47514693984a55a761cd78a65",
-          "current": "5dfea7f440526ee8c8afb582ee8ead75803600e47514693984a55a761cd78a65",
+          "pinned": "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02",
+          "current": "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -2814,8 +2814,8 @@
           "kind": "dataset",
           "key": "dataset datasets/names/overrides.json",
           "ref": "datasets/names/overrides.json",
-          "pinned": "5dfea7f440526ee8c8afb582ee8ead75803600e47514693984a55a761cd78a65",
-          "current": "5dfea7f440526ee8c8afb582ee8ead75803600e47514693984a55a761cd78a65",
+          "pinned": "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02",
+          "current": "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -3080,8 +3080,8 @@
           "kind": "dataset",
           "key": "dataset datasets/names/overrides.json",
           "ref": "datasets/names/overrides.json",
-          "pinned": "5dfea7f440526ee8c8afb582ee8ead75803600e47514693984a55a761cd78a65",
-          "current": "5dfea7f440526ee8c8afb582ee8ead75803600e47514693984a55a761cd78a65",
+          "pinned": "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02",
+          "current": "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -3553,8 +3553,8 @@
           "kind": "dataset",
           "key": "dataset datasets/names/overrides.json",
           "ref": "datasets/names/overrides.json",
-          "pinned": "5dfea7f440526ee8c8afb582ee8ead75803600e47514693984a55a761cd78a65",
-          "current": "5dfea7f440526ee8c8afb582ee8ead75803600e47514693984a55a761cd78a65",
+          "pinned": "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02",
+          "current": "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -3802,8 +3802,8 @@
           "kind": "dataset",
           "key": "dataset datasets/names/overrides.json",
           "ref": "datasets/names/overrides.json",
-          "pinned": "5dfea7f440526ee8c8afb582ee8ead75803600e47514693984a55a761cd78a65",
-          "current": "5dfea7f440526ee8c8afb582ee8ead75803600e47514693984a55a761cd78a65",
+          "pinned": "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02",
+          "current": "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -4481,8 +4481,8 @@
           "kind": "dataset",
           "key": "dataset datasets/names/overrides.json",
           "ref": "datasets/names/overrides.json",
-          "pinned": "5dfea7f440526ee8c8afb582ee8ead75803600e47514693984a55a761cd78a65",
-          "current": "5dfea7f440526ee8c8afb582ee8ead75803600e47514693984a55a761cd78a65",
+          "pinned": "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02",
+          "current": "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -5232,8 +5232,8 @@
           "kind": "dataset",
           "key": "dataset datasets/names/overrides.json",
           "ref": "datasets/names/overrides.json",
-          "pinned": "5dfea7f440526ee8c8afb582ee8ead75803600e47514693984a55a761cd78a65",
-          "current": "5dfea7f440526ee8c8afb582ee8ead75803600e47514693984a55a761cd78a65",
+          "pinned": "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02",
+          "current": "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -5427,8 +5427,8 @@
           "kind": "dataset",
           "key": "dataset datasets/names/overrides.json",
           "ref": "datasets/names/overrides.json",
-          "pinned": "5dfea7f440526ee8c8afb582ee8ead75803600e47514693984a55a761cd78a65",
-          "current": "5dfea7f440526ee8c8afb582ee8ead75803600e47514693984a55a761cd78a65",
+          "pinned": "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02",
+          "current": "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -5629,8 +5629,8 @@
           "kind": "dataset",
           "key": "dataset datasets/names/overrides.json",
           "ref": "datasets/names/overrides.json",
-          "pinned": "5dfea7f440526ee8c8afb582ee8ead75803600e47514693984a55a761cd78a65",
-          "current": "5dfea7f440526ee8c8afb582ee8ead75803600e47514693984a55a761cd78a65",
+          "pinned": "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02",
+          "current": "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -6265,8 +6265,8 @@
           "kind": "dataset",
           "key": "dataset datasets/names/overrides.json",
           "ref": "datasets/names/overrides.json",
-          "pinned": "5dfea7f440526ee8c8afb582ee8ead75803600e47514693984a55a761cd78a65",
-          "current": "5dfea7f440526ee8c8afb582ee8ead75803600e47514693984a55a761cd78a65",
+          "pinned": "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02",
+          "current": "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -6709,8 +6709,8 @@
           "kind": "dataset",
           "key": "dataset datasets/names/overrides.json",
           "ref": "datasets/names/overrides.json",
-          "pinned": "5dfea7f440526ee8c8afb582ee8ead75803600e47514693984a55a761cd78a65",
-          "current": "5dfea7f440526ee8c8afb582ee8ead75803600e47514693984a55a761cd78a65",
+          "pinned": "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02",
+          "current": "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -6999,8 +6999,8 @@
           "kind": "dataset",
           "key": "dataset datasets/names/overrides.json",
           "ref": "datasets/names/overrides.json",
-          "pinned": "5dfea7f440526ee8c8afb582ee8ead75803600e47514693984a55a761cd78a65",
-          "current": "5dfea7f440526ee8c8afb582ee8ead75803600e47514693984a55a761cd78a65",
+          "pinned": "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02",
+          "current": "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -7192,8 +7192,8 @@
           "kind": "dataset",
           "key": "dataset datasets/names/overrides.json",
           "ref": "datasets/names/overrides.json",
-          "pinned": "5dfea7f440526ee8c8afb582ee8ead75803600e47514693984a55a761cd78a65",
-          "current": "5dfea7f440526ee8c8afb582ee8ead75803600e47514693984a55a761cd78a65",
+          "pinned": "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02",
+          "current": "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -7341,8 +7341,8 @@
           "kind": "dataset",
           "key": "dataset datasets/names/overrides.json",
           "ref": "datasets/names/overrides.json",
-          "pinned": "5dfea7f440526ee8c8afb582ee8ead75803600e47514693984a55a761cd78a65",
-          "current": "5dfea7f440526ee8c8afb582ee8ead75803600e47514693984a55a761cd78a65",
+          "pinned": "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02",
+          "current": "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -8285,8 +8285,8 @@
           "kind": "dataset",
           "key": "dataset datasets/names/overrides.json",
           "ref": "datasets/names/overrides.json",
-          "pinned": "5dfea7f440526ee8c8afb582ee8ead75803600e47514693984a55a761cd78a65",
-          "current": "5dfea7f440526ee8c8afb582ee8ead75803600e47514693984a55a761cd78a65",
+          "pinned": "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02",
+          "current": "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -10061,8 +10061,8 @@
           "kind": "dataset",
           "key": "dataset datasets/names/overrides.json",
           "ref": "datasets/names/overrides.json",
-          "pinned": "5dfea7f440526ee8c8afb582ee8ead75803600e47514693984a55a761cd78a65",
-          "current": "5dfea7f440526ee8c8afb582ee8ead75803600e47514693984a55a761cd78a65",
+          "pinned": "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02",
+          "current": "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -10944,8 +10944,8 @@
           "kind": "dataset",
           "key": "dataset datasets/names/overrides.json",
           "ref": "datasets/names/overrides.json",
-          "pinned": "5dfea7f440526ee8c8afb582ee8ead75803600e47514693984a55a761cd78a65",
-          "current": "5dfea7f440526ee8c8afb582ee8ead75803600e47514693984a55a761cd78a65",
+          "pinned": "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02",
+          "current": "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -11075,8 +11075,8 @@
           "kind": "dataset",
           "key": "dataset datasets/names/overrides.json",
           "ref": "datasets/names/overrides.json",
-          "pinned": "5dfea7f440526ee8c8afb582ee8ead75803600e47514693984a55a761cd78a65",
-          "current": "5dfea7f440526ee8c8afb582ee8ead75803600e47514693984a55a761cd78a65",
+          "pinned": "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02",
+          "current": "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02",
           "approved": null,
           "changed": false,
           "changed_since_approval": false
@@ -13030,6 +13030,154 @@
         }
       ],
       "markdown": "# 0066: Contested countries' names and aliases in placewise's country table\n\n## Question\n\nplacewise's own country table (`placewise.constants.countries`, what `placewise.world.country`\nanswers and what location text is matched against) gives each country a name and aliases: ISO\n3166's short and formal names where they differ, and common English forms. For the countries the\nworldview dataset contests, eleven of those strings cite no decision: may they stay aliases, and\nwhich ones?\n\n## Places affected\n\n- The strings placewise's traceability check (`python -m packbuild.worldviews trace`) found\n  citing no decision, all in `src/placewise/constants/countries/countries.py`:\n  - `iso:CN`: aliases \"PRC\", \"Mainland China\";\n  - `iso:FK`: alias \"Falkland Islands (Malvinas)\";\n  - `iso:HK`: aliases \"Hong Kong SAR\", \"Hong Kong Special Administrative Region of China\";\n  - `iso:IL`: name \"Israel\", alias \"State of Israel\";\n  - `iso:MO`: aliases \"Macao SAR\", \"Macao Special Administrative Region of China\", \"Macau\";\n  - `iso:TW`: alias \"Taiwan, Province of China\".\n- The other names and aliases of these countries in the table already say what a record or a\n  dataset entry says (\"Taiwan\" 0004, \"Hong Kong\" 0005, \"Macao\" 0006, \"Falkland Islands\" 0024,\n  \"People's Republic of China\" 0051, \"Hong Kong SAR China\" and \"Macao SAR China\", the labels\n  0005 and 0006 replace). No quick-link.\n\n## Current behaviour\n\nEvery string is an alias: `placewise.world.country(\"TW\").aliases` is `(\"Taiwan, Province of\nChina\",)`, and location text saying any of them reads as that country. No answer's label or\nname uses them; the packs' labels come from CLDR with the overrides of\n`datasets/names/overrides.json`.\n\n## Options considered\n\n1. **Keep them all as aliases**: as today: ISO 3166's short and formal names and the common forms people write are what location text says, whatever position a form takes; 0001 rule 8 already makes every view's name and the replaced labels searchable.\n2. **Drop the position-taking forms**: \"Taiwan, Province of China\" (ISO 3166-1's short name, the People's Republic of China's\n   position) and \"Falkland Islands (Malvinas)\" (ISO's dual form) leave the aliases, as 0054 drops\n   characterising terms; the status forms of Hong Kong and Macao, \"PRC\", \"Mainland China\", \"State\n   of Israel\" and \"Macau\" stay.\n3. **Keep them for matching only**: location text saying them still reads as the country, but `placewise.world.country` no longer returns them as aliases, so nothing placewise shows carries them.\n\n## Sources\n\n- placewise, `src/placewise/constants/countries/countries.py` (commit 583ef69, retrieved\n  2026-12-17): the table's sources (\"Aliases: the ISO short and formal names where they differ\n  from `name`, plus the common English forms location strings use\") and its rows for the six\n  countries.\n\n## Rule chosen\n\nTo be decided. [0001](0001-default-english-labels.pkl) rule 7 keeps characterising terms out of\nlabels and [0054](0054-characterising-aliases.pkl) out of aliases; neither says whether an\nofficial name that takes one side's position (ISO 3166's \"Taiwan, Province of China\") may be an\nalias.\n\n## Rationale\n\nDrafted by placewise's traceability check (G3): these strings ship in every install and cite no\nrecord. Nothing changes until the maintainer chooses.\n\n## Per-view answers\n\nNot applicable: the country table is the same in every view.\n\n## Open questions\n\n- Option 1 (keep), 2 (drop the position-taking forms) or 3 (matching only)?\n- Is \"Mainland China\" a name of the People's Republic of China, or a characterising term (0054)?\n"
+    },
+    {
+      "id": "0067",
+      "title": "Open-ocean names: the North and South Atlantic and Pacific (IHO S-23)",
+      "heading": "Open-ocean names: the North and South Atlantic and Pacific",
+      "status": "proposed",
+      "recorded_status": "proposed",
+      "file": "decisions/0067-ocean-halves.pkl",
+      "sandbox": "http://127.0.0.1:8771/#decision=0067",
+      "group": "Rules",
+      "summary": {
+        "title": "Open-ocean names (IHO S-23)",
+        "differences": "None",
+        "questions": "Approve the S-23 halves (unchanged from 2026.11.1), with each half's own names in other languages?",
+        "default": "\"On the South Pacific Ocean\": the Atlantic and Pacific split at the equator, as IHO S-23 and Natural Earth have them"
+      },
+      "closer_look": null,
+      "focus": {
+        "lat": 0.0,
+        "lon": -140.0,
+        "zoom": 2
+      },
+      "points": [
+        {
+          "name": "South Pacific, far from land",
+          "lat": -30.0,
+          "lon": -120.0
+        },
+        {
+          "name": "North Pacific, far from land",
+          "lat": 30.0,
+          "lon": -150.0
+        },
+        {
+          "name": "North Atlantic, far from land",
+          "lat": 30.0,
+          "lon": -40.0
+        },
+        {
+          "name": "South Atlantic, far from land",
+          "lat": -30.0,
+          "lon": -15.0
+        }
+      ],
+      "views": [
+        "de_facto"
+      ],
+      "label": "On the South Pacific Ocean (30° S 120° W)",
+      "view_labels": {},
+      "answers": {
+        "de_facto": {
+          "label": "On the South Pacific Ocean (30° S 120° W)",
+          "country": "n/a (water)",
+          "admin1": "n/a",
+          "name": "South Pacific Ocean",
+          "disputed": "not set"
+        }
+      },
+      "places": [
+        {
+          "id": "water:North Atlantic Ocean",
+          "kind": "water",
+          "name": "North Atlantic Ocean"
+        },
+        {
+          "id": "water:South Atlantic Ocean",
+          "kind": "water",
+          "name": "South Atlantic Ocean"
+        },
+        {
+          "id": "water:North Pacific Ocean",
+          "kind": "water",
+          "name": "North Pacific Ocean"
+        },
+        {
+          "id": "water:South Pacific Ocean",
+          "kind": "water",
+          "name": "South Pacific Ocean"
+        }
+      ],
+      "proposed": "2026-12-17",
+      "approval": null,
+      "expiry": {
+        "expired": false,
+        "reasons": []
+      },
+      "depends_on": [
+        "0001"
+      ],
+      "supersedes": [],
+      "superseded_by": null,
+      "dependencies": [
+        {
+          "kind": "input",
+          "key": "input naturalearth-physical/marine/ne_10m_geography_marine_polys.zip",
+          "ref": "naturalearth-physical/marine/ne_10m_geography_marine_polys.zip",
+          "pinned": "a2d3395904c41e718e02c3ec5bc988712164c524c236fad32d95d282ca303b2a",
+          "current": "a2d3395904c41e718e02c3ec5bc988712164c524c236fad32d95d282ca303b2a",
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        },
+        {
+          "kind": "decision",
+          "key": "decision 0001",
+          "ref": "0001",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        }
+      ],
+      "sources": [
+        {
+          "urls": [
+            "https://iho.int/uploads/user/pubs/standards/s-23/S-23_Ed3_1953_EN.pdf"
+          ],
+          "retrieved": "2026-12-17",
+          "sha256": "ff838517a57c725a721647256cee08cf3054a1a5f14e58ee5b2a45c36e764645",
+          "archived": null
+        },
+        {
+          "urls": [],
+          "retrieved": null,
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://www.wikidata.org/wiki/Q350134",
+            "https://www.wikidata.org/wiki/Q1482804",
+            "https://www.wikidata.org/wiki/Q12353254",
+            "https://www.wikidata.org/wiki/Q12355425"
+          ],
+          "retrieved": "2026-12-17",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [],
+          "retrieved": null,
+          "sha256": null,
+          "archived": null
+        }
+      ],
+      "markdown": "# 0067: Open-ocean names: the North and South Atlantic and Pacific\n\n## Question\n\nWhat is a point in the open ocean called: the half of the ocean it is in (\"South Pacific Ocean\"),\nor the whole ocean (\"Pacific Ocean\")?\n\n## Places affected\n\n- `ne:1159115057`, `ne:1159115149`, `ne:1159115079`, `ne:1159115099`: Natural Earth's marine\n  polygons of the North and South Atlantic and the North and South Pacific (world-water `marine`).\n  Natural Earth's `wikidataid` links both halves of each ocean to the whole ocean's item (Q97\n  Atlantic Ocean, Q98 Pacific Ocean); each half has its own item (Q350134, Q1482804, Q12353254,\n  Q12355425). The Indian (Q1239), Arctic (Q788) and Southern (Q7354) Oceans are one polygon\n  each.\n\n## Current behaviour\n\nRelease 2026.11.1 answers the half in English: \"On the South Pacific Ocean\" at 30° S 120° W, \"On\nthe North Atlantic Ocean\" at 30° N 40° W (the stored name; placewise keeps Natural Earth's `name`\nfor oceans, `constants.water.NE_KEEP_NAME_TYPES`). 0.3.0's names tables, built before this record,\ntook the whole ocean's Wikidata labels for the halves (\"Pacific Ocean\", 太平洋), because of\nNatural Earth's links; four overrides of [0001](0001-default-english-labels.pkl) (rule 2c, audit of\n2026-12-17) restored the halves in English only. The 2026.12 dry run, compared with 2026.11.1 plus\nthose names tables, listed the halves as 414,929 changed answers.\n\n## Options considered\n\n1. **The halves, as IHO S-23 divides the oceans (chosen)**: \"On the South Pacific Ocean\", and the half's own names in every language (南太平洋,\n   océan Pacifique sud). Unchanged from 2026.11.1 in English. Supported by: IHO S-23\n   (1953), Natural Earth.\n2. **The whole ocean everywhere**: \"On the Pacific Ocean\" in every language. Shorter and familiar, but less precise, a change\n   from 2026.11.1, and not the international hydrographic limits. Rejected.\n3. **The whole ocean in English only**: \"On the Pacific Ocean\" in English, the half elsewhere (or the reverse, as 0.3.0's names\n   tables first had it): one place named two ways depending on the language. Rejected.\n\n## Sources\n\n- International Hydrographic Organization, *Limits of Oceans and Seas* (Special Publication\n  No. 23, S-23), 3rd edition, 1953, the IHO's scan\n  https://iho.int/uploads/user/pubs/standards/s-23/S-23_Ed3_1953_EN.pdf (retrieved 2026-12-17),\n  \"The Oceans\" (p. 4): \"The boundary line between the North and South Atlantic and Pacific\n  Oceans is the Equator.\" The areas are numbered separately: North Atlantic (23), South\n  Atlantic (32), North Pacific (57), South Pacific (61); the Indian (45) and Arctic (17)\n  Oceans are one area each. The same page: \"The Antarctic or Southern Ocean has been omitted\n  from this publication\", its waters given to the Atlantic, Pacific and Indian Oceans. The\n  preface's Note: \"The boundary line between the North and South Atlantic Ocean (23 and 32) has\n  been altered to the Equator.\" The PDF is archived locally only (raw data is never uploaded:\n  placewise-raw `iho-s23/2026-12-17/S-23_Ed3_1953_EN.pdf`) and cited here by its sha256.\n- Natural Earth 1:10m `geography_marine_polys` (the locked input above): the oceans as S-23\n  divides them, \"North Pacific Ocean\" and \"South Pacific Ocean\" as separate polygons split at\n  the equator, plus a \"Southern Ocean\" polygon, which S-23's 3rd edition does not have (the\n  IHO's draft 4th edition of 2002, never approved, defines one).\n- Wikidata: Q350134 \"North Atlantic Ocean\", Q1482804 \"South Atlantic Ocean\", Q12353254 \"North\n  Pacific Ocean\", Q12355425 \"South Pacific Ocean\", each with labels in many languages\n  (北太平洋, Nordpazifik, océan Pacifique nord ...), fetched through QLever into placewise-data's\n  locked `wikidata/names_labels/labels-more` (retrieved 2026-12-18 UTC).\n- The maintainer's direction, relayed by the coordinator of placewise's 2026.12 dry run, 2026-12-17: option 1.\n\n## Rule chosen\n\nOpen-ocean names follow IHO S-23's subdivisions: the Atlantic and the Pacific are named by the\nhalf a point is in, north or south of the equator (\"North Atlantic Ocean\", \"South Pacific\nOcean\"); the Indian and Arctic Oceans are whole, as S-23 and Natural Earth have them; the Southern\nOcean stays as Natural Earth has it (unchanged from 2026.11.1; S-23's 3rd edition omits it). Each\nhalf is linked to its own Wikidata item (placewise `constants.water.NE_OCEAN_HALVES`, by Natural\nEarth's `ne_id`; the feature ids stay `ne:<ne_id>`), so its names in every language are the half's.\nWhere a half has no label in a language, it falls back as any other name does\n([0001](0001-default-english-labels.pkl), naming.md's resolution order); no \"North\"/\"South\" plus\nocean name is composed, as no source gives such forms. The whole ocean's English name (\"Pacific\nOcean\") stays an alias of each half, for search.\n\n## Rationale\n\nS-23 is the international authority for the limits of oceans and seas, and divides the Atlantic and\nPacific at the equator; Natural Earth, placewise's marine source, follows it. The half is more\nprecise than the whole ocean (a point at 30° S is in the South Pacific), and it is what release\n2026.11.1 answered, so English labels do not change. Naming the half in English but the whole\nocean in other languages, as 0.3.0's names tables first did, would make one place two places.\n\n## Per-view answers\n\n| View | Country | Admin-1 | Name shown | `disputed` |\n|---|---|---|---|---|\n| `de_facto` | n/a (water) | n/a | North/South Atlantic Ocean, North/South Pacific Ocean | not set |\n\nViews not listed answer as `de_facto`: no view names the oceans differently.\n\n## Open questions\n\n- Approve the S-23 halves, with each half's own names in other languages.\n"
     }
   ]
 }

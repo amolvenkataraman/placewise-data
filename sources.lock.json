@@ -4887,6 +4887,25 @@
     },
     {
       "source": "wikidata",
+      "download": "names_labels",
+      "file": "names_labels/labels-more",
+      "kind": "pages",
+      "url": "https://qlever.dev/api/wikidata",
+      "sha256": "c225950eaca1e1386ffd6253c95389a2f8dcf1af46b739a8a8f7f3ea12840332",
+      "size": 1136594,
+      "retrieved": "2026-12-18",
+      "licence": "CC0-1.0",
+      "archived": true,
+      "fetch": {
+        "method": "wikidata-values",
+        "folder": "labels-more",
+        "batch": 2000,
+        "keys": "ids.txt"
+      },
+      "note": "A live query result (QLever, items named one by one): the names of the items linked since names_labels/labels was archived (2,821 for the 2026.12 packs: the ocean halves' own items, decision 0067, and the features of packs new in 2026.12); packbuild.localnames reads it after labels. It changes every time it is asked, so this hash records the answer accepted."
+    },
+    {
+      "source": "wikidata",
       "download": "notable_airport",
       "file": "notable_airport/wikidata",
       "kind": "file",
