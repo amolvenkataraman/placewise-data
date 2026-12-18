@@ -13178,6 +13178,122 @@
         }
       ],
       "markdown": "# 0067: Open-ocean names: the North and South Atlantic and Pacific\n\n## Question\n\nWhat is a point in the open ocean called: the half of the ocean it is in (\"South Pacific Ocean\"),\nor the whole ocean (\"Pacific Ocean\")?\n\n## Places affected\n\n- `ne:1159115057`, `ne:1159115149`, `ne:1159115079`, `ne:1159115099`: Natural Earth's marine\n  polygons of the North and South Atlantic and the North and South Pacific (world-water `marine`).\n  Natural Earth's `wikidataid` links both halves of each ocean to the whole ocean's item (Q97\n  Atlantic Ocean, Q98 Pacific Ocean); each half has its own item (Q350134, Q1482804, Q12353254,\n  Q12355425). The Indian (Q1239), Arctic (Q788) and Southern (Q7354) Oceans are one polygon\n  each.\n\n## Current behaviour\n\nRelease 2026.11.1 answers the half in English: \"On the South Pacific Ocean\" at 30° S 120° W, \"On\nthe North Atlantic Ocean\" at 30° N 40° W (the stored name; placewise keeps Natural Earth's `name`\nfor oceans, `constants.water.NE_KEEP_NAME_TYPES`). 0.3.0's names tables, built before this record,\ntook the whole ocean's Wikidata labels for the halves (\"Pacific Ocean\", 太平洋), because of\nNatural Earth's links; four overrides of [0001](0001-default-english-labels.pkl) (rule 2c, audit of\n2026-12-17) restored the halves in English only. The 2026.12 dry run, compared with 2026.11.1 plus\nthose names tables, listed the halves as 414,929 changed answers.\n\n## Options considered\n\n1. **The halves, as IHO S-23 divides the oceans (chosen)**: \"On the South Pacific Ocean\", and the half's own names in every language (南太平洋,\n   océan Pacifique sud). Unchanged from 2026.11.1 in English. Supported by: IHO S-23\n   (1953), Natural Earth.\n2. **The whole ocean everywhere**: \"On the Pacific Ocean\" in every language. Shorter and familiar, but less precise, a change\n   from 2026.11.1, and not the international hydrographic limits. Rejected.\n3. **The whole ocean in English only**: \"On the Pacific Ocean\" in English, the half elsewhere (or the reverse, as 0.3.0's names\n   tables first had it): one place named two ways depending on the language. Rejected.\n\n## Sources\n\n- International Hydrographic Organization, *Limits of Oceans and Seas* (Special Publication\n  No. 23, S-23), 3rd edition, 1953, the IHO's scan\n  https://iho.int/uploads/user/pubs/standards/s-23/S-23_Ed3_1953_EN.pdf (retrieved 2026-12-17),\n  \"The Oceans\" (p. 4): \"The boundary line between the North and South Atlantic and Pacific\n  Oceans is the Equator.\" The areas are numbered separately: North Atlantic (23), South\n  Atlantic (32), North Pacific (57), South Pacific (61); the Indian (45) and Arctic (17)\n  Oceans are one area each. The same page: \"The Antarctic or Southern Ocean has been omitted\n  from this publication\", its waters given to the Atlantic, Pacific and Indian Oceans. The\n  preface's Note: \"The boundary line between the North and South Atlantic Ocean (23 and 32) has\n  been altered to the Equator.\" The PDF is archived locally only (raw data is never uploaded:\n  placewise-raw `iho-s23/2026-12-17/S-23_Ed3_1953_EN.pdf`) and cited here by its sha256.\n- Natural Earth 1:10m `geography_marine_polys` (the locked input above): the oceans as S-23\n  divides them, \"North Pacific Ocean\" and \"South Pacific Ocean\" as separate polygons split at\n  the equator, plus a \"Southern Ocean\" polygon, which S-23's 3rd edition does not have (the\n  IHO's draft 4th edition of 2002, never approved, defines one).\n- Wikidata: Q350134 \"North Atlantic Ocean\", Q1482804 \"South Atlantic Ocean\", Q12353254 \"North\n  Pacific Ocean\", Q12355425 \"South Pacific Ocean\", each with labels in many languages\n  (北太平洋, Nordpazifik, océan Pacifique nord ...), fetched through QLever into placewise-data's\n  locked `wikidata/names_labels/labels-more` (retrieved 2026-12-18 UTC).\n- The maintainer's direction, relayed by the coordinator of placewise's 2026.12 dry run, 2026-12-17: option 1.\n\n## Rule chosen\n\nOpen-ocean names follow IHO S-23's subdivisions: the Atlantic and the Pacific are named by the\nhalf a point is in, north or south of the equator (\"North Atlantic Ocean\", \"South Pacific\nOcean\"); the Indian and Arctic Oceans are whole, as S-23 and Natural Earth have them; the Southern\nOcean stays as Natural Earth has it (unchanged from 2026.11.1; S-23's 3rd edition omits it). Each\nhalf is linked to its own Wikidata item (placewise `constants.water.NE_OCEAN_HALVES`, by Natural\nEarth's `ne_id`; the feature ids stay `ne:<ne_id>`), so its names in every language are the half's.\nWhere a half has no label in a language, it falls back as any other name does\n([0001](0001-default-english-labels.pkl), naming.md's resolution order); no \"North\"/\"South\" plus\nocean name is composed, as no source gives such forms. The whole ocean's English name (\"Pacific\nOcean\") stays an alias of each half, for search.\n\n## Rationale\n\nS-23 is the international authority for the limits of oceans and seas, and divides the Atlantic and\nPacific at the equator; Natural Earth, placewise's marine source, follows it. The half is more\nprecise than the whole ocean (a point at 30° S is in the South Pacific), and it is what release\n2026.11.1 answered, so English labels do not change. Naming the half in English but the whole\nocean in other languages, as 0.3.0's names tables first did, would make one place two places.\n\n## Per-view answers\n\n| View | Country | Admin-1 | Name shown | `disputed` |\n|---|---|---|---|---|\n| `de_facto` | n/a (water) | n/a | North/South Atlantic Ocean, North/South Pacific Ocean | not set |\n\nViews not listed answer as `de_facto`: no view names the oceans differently.\n\n## Open questions\n\n- Approve the S-23 halves, with each half's own names in other languages.\n"
+    },
+    {
+      "id": "0068",
+      "title": "A point's languages: every part of a label is named in the languages of the point, except on disputed ground",
+      "heading": "A point's languages, and disputed ground",
+      "status": "proposed",
+      "recorded_status": "proposed",
+      "file": "decisions/0068-point-languages.pkl",
+      "sandbox": "http://127.0.0.1:8771/#decision=0068",
+      "group": "Rules",
+      "summary": {
+        "title": "A point's languages; disputed ground keeps each place's own",
+        "differences": "On disputed ground (what `Result.disputed` reports) each place keeps its own languages",
+        "questions": "Approve point-level languages, with disputed ground left out?",
+        "default": "\"Bengaluru, ಕರ್ನಾಟಕ, ಭಾರತ\" under `local`; Stanley under AR stays \"Stanley\""
+      },
+      "closer_look": null,
+      "focus": {
+        "lat": 20.0,
+        "lon": 30.0,
+        "zoom": 2
+      },
+      "points": [
+        {
+          "name": "Bengaluru",
+          "lat": 12.9716,
+          "lon": 77.5946
+        },
+        {
+          "name": "Brussels",
+          "lat": 50.8467,
+          "lon": 4.3525
+        },
+        {
+          "name": "Stanley, Falkland Islands",
+          "lat": -51.6938,
+          "lon": -57.857
+        },
+        {
+          "name": "Simferopol, Crimea",
+          "lat": 44.9521,
+          "lon": 34.1024
+        }
+      ],
+      "views": [
+        "de_facto"
+      ],
+      "label": "Bengaluru, ಕರ್ನಾಟಕ, ಭಾರತ (names=local)",
+      "view_labels": {},
+      "answers": {
+        "de_facto": {
+          "label": "Bengaluru, ಕರ್ನಾಟಕ, ಭಾರತ (names=local)",
+          "country": "IN",
+          "admin1": "IN-KA",
+          "name": "ಬೆಂಗಳೂರು",
+          "disputed": "not set"
+        }
+      },
+      "places": [
+        {
+          "id": "*",
+          "kind": "everywhere",
+          "name": "Every place the rule covers"
+        }
+      ],
+      "proposed": "2026-12-18",
+      "approval": null,
+      "expiry": {
+        "expired": false,
+        "reasons": []
+      },
+      "depends_on": [
+        "0001",
+        "0014"
+      ],
+      "supersedes": [],
+      "superseded_by": null,
+      "dependencies": [
+        {
+          "kind": "decision",
+          "key": "decision 0001",
+          "ref": "0001",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        },
+        {
+          "kind": "decision",
+          "key": "decision 0014",
+          "ref": "0014",
+          "status": "proposed",
+          "pinned": null,
+          "current": null,
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        }
+      ],
+      "sources": [
+        {
+          "urls": [],
+          "retrieved": null,
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [],
+          "retrieved": null,
+          "sha256": null,
+          "archived": null
+        }
+      ],
+      "markdown": "# 0068: A point's languages, and disputed ground\n\n## Question\n\nWhen a label is asked for in the place's own (`local`) languages, whose languages name each part\nof it: the point's (one set of languages for the city, its admin 1 and its country), or each\npart's own (India's languages for \"India\", Karnataka's for \"Karnataka\")? And on disputed ground,\nwhere the point's admin 1 or country is a claimant's, which languages apply?\n\n## Places affected\n\n- `*`: every lookup with `local` names. The parts of a label are Places (city, admin 1, country, water, near); the point is the lookup's\n  anchor: its admin-1 row, else its country row (placewise `results::Point::at`).\n\n## Current behaviour\n\n0.3.0 before this record named each part in its own region's languages, so one label mixed\nscripts: Bengaluru \"ಬೆಂಗಳೂರು, ಕರ್ನಾಟಕ, India\" (the country's own region has no single local\nlanguage), Brussels \"Bruxelles, Région de Bruxelles-Capitale, België\" (Belgium's first\nlanguage). Release 2026.11.1 had no local names.\n\n## Options considered\n\n1. **The point's languages for every part, except on disputed ground (chosen)**: The languages are resolved once, at the point (its admin 1, else its country), and every\n   part is named in that order, each part falling back to its own languages: \"ಬೆಂಗಳೂರು,\n   ಕರ್ನಾಟಕ, ಭಾರತ\"; \"Bruxelles, Région de Bruxelles-Capitale, Belgique\". Where `Result.disputed`\n   reports an entry, each place keeps its own languages, so a claimant's admin 1 renames\n   nothing.\n2. **Each part in its own region's languages**: The behaviour before this record: one label in several scripts (\"ಕರ್ನಾಟಕ, India\"),\n   and a country named in a language that is not the point's. Rejected.\n3. **The point's languages everywhere, disputed ground included**: Consistent, but a claimant's admin 1 then renames the place: Stanley under the AR view\n   becomes \"Puerto Argentino\" (AR's Tierra del Fuego answers the point), and Ukraine is named\n   \"Украина\" in Crimea under UA (Crimea's Russian-first languages). A contested name would\n   change without a decision ([0014](0014-crimea.pkl)). Rejected.\n\n## Sources\n\n- The maintainer's direction, relayed by the coordinator of placewise's 2026.12 dry run, 2026-12-17 (point-level languages) and 2026-12-18 (keep the disputed-ground exception, recorded here).\n- The 2026.12 dry run's golden review, the final corpus against this rule on the same packs:\n  75,653 labels change (67,919 country names, 2,761 city names); with option 3, 35,000\n  records on disputed ground changed, with option 1 7,232 (those from the point's languages\n  off disputed ground only). placewise docs/naming.md \"A point's languages\".\n\n## Rule chosen\n\nA lookup resolves the `local` languages once, at the point: the point's admin-1 row, else its\ncountry row. Every Place of the answer (city, locality, admin 1, country, water, near) is named\nby that order first, then by its own languages. On disputed ground, wherever `Result.disputed`\nreports an entry, no point languages apply: each Place keeps its own, so a claimant's admin 1 or\ncountry renames nothing, and a contested name changes only by a decision. Explicit languages\n(`names=[\"fr\"]`) are unaffected.\n\n## Rationale\n\nA label is read as one phrase, in one language: \"ಬೆಂಗಳೂರು, ಕರ್ನಾಟಕ, ಭಾರತ\", not three scripts.\nThe point is the only place every part shares. On disputed ground the point's languages would be\nthose of whichever claimant's admin 1 the view answers, which renames places through the back\ndoor (Stanley, Crimea); contested names are each settled by their own decision, so there the\nrule steps aside.\n\n## Per-view answers\n\n| View | Country | Admin-1 | Name shown | `disputed` |\n|---|---|---|---|---|\n| `AR` (Stanley) | AR | AR-V | Stanley (its own languages: disputed ground) | Falkland Islands |\n| `UA` (Simferopol) | UA | UA-43 | Україна for the country (its own languages: disputed ground) | Crimea |\n\nViews not listed answer as `de_facto`, off disputed ground.\n\n## Open questions\n\n- Approve point-level languages, with disputed ground left out.\n"
     }
   ]
 }
