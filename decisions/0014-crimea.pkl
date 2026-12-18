@@ -353,4 +353,22 @@ history {
       }
     }
   }
+  new {
+    date = "2026-12-17"
+    kind = "correction"
+    change = #"""
+      Natural Earth's newer `name_en` would have renamed the four units in English ("Autonomous
+      Republic of Crimea", "Luhansk", "Donetsk", "Zaporizhzhia"). The oblast names are among this
+      record's open questions and a contested name changes only by a decision, so
+      `datasets/names/admin1.json` keeps the names release 2026.11.1 shipped (Crimea, Luhans'k,
+      Donets'k, Zaporizhzhya), each row citing this record. Status unchanged (proposed).
+      """#
+    sources {
+      new {
+        text = "The coordinator of placewise's 2026.12 dry run, 2026-12-17."
+        urls {}
+        quotes { "For Crimea (UA-43), keep what 2026.11.1 shipped, citing 0014; contested names don't change without a decision." }
+      }
+    }
+  }
 }
