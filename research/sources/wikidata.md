@@ -125,6 +125,9 @@ verbatim TSV answer per batch of 2,000 keys, the sidecar's SHA-256 covering the 
 - `names_labels/labels`: for every linked item (about 242,000), its labels (`rdfs:label`),
   aliases (`skos:altLabel`), official names (P1448), native labels (P1705) and short names
   (P1813) in every language.
+- `names_labels/labels-more`: the same, for the items linked after `labels` was archived (2,821
+  for the 2026.12 packs: features of packs new in 2026.12, and the ocean halves' own items,
+  decision 0067); the build reads it after `labels`.
 
 Each request names its keys one by one (a VALUES list), so the answers hold only the packs' items;
 requests go one at a time with a 1 s pause, a descriptive User-Agent and Retry-After honoured. The
@@ -145,6 +148,7 @@ Generated from `sources.lock.json` by `python -m packbuild.sources lock`; do not
 | `names_labels/codes` | 2026-12-15 | 103,455 | `5a3d0f5580d84f0409b95a1774ae8c76868650d2e37769cdf9fa710e563e6bd3` | yes |
 | `names_labels/geonames` | 2026-12-15 | 1,693,195 | `76d7baab5ba7099b9b544c00e40fcc861bb95da98ced27e9e7a4678dd9bbf6ec` | yes |
 | `names_labels/labels` | 2026-12-15 | 310,560,518 | `f06ecb58a2e28f9f00da9e425684d0147d3e1a4509ddf66c795e34e85f8f9974` | yes |
+| `names_labels/labels-more` | 2026-12-18 | 1,136,594 | `c225950eaca1e1386ffd6253c95389a2f8dcf1af46b739a8a8f7f3ea12840332` | yes |
 | `notable_airport/wikidata` | 2026-12-15 | 1,115,842 | `eedb0cde2694db955f78e854f5480460af33fc02a83a2f99f8191b831c9a3455` | yes |
 | `notable_beach/wikidata` | 2026-12-15 | 1,435,499 | `4047d3fbd37890ddbad201681e589b31aa49ec628bf89f12e5bdbee97f772440` | yes |
 | `notable_bridge/wikidata` | 2026-12-15 | 3,783,998 | `c33441544d2dd4ffbca638271c0d5d6116ac8b91a49c98430862b1bbf857eb10` | yes |

@@ -66,7 +66,7 @@ inputs {
 }
 datasets {
   new { path = "datasets/names/admin1.json"; sha256 = "620c333cee465e0af66c96ddfdbde76353494a9479cce92dfebeea458c5cea84" }
-  new { path = "datasets/names/overrides.json"; sha256 = "5dfea7f440526ee8c8afb582ee8ead75803600e47514693984a55a761cd78a65" }
+  new { path = "datasets/names/overrides.json"; sha256 = "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02" }
 }
 
 // ----- index -----
@@ -409,6 +409,24 @@ history {
         text = "The coordinator's instruction for placewise's 0.3.0 English names, 2026-12-17."
         urls {}
         quotes { "Classify each as following the CLDR-en-plus-overrides policy, or as a regression." }
+      }
+    }
+  }
+  new {
+    date = "2026-12-17"
+    kind = "revision"
+    change = #"""
+      The four ocean-half overrides of the audit above are withdrawn: [0067](0067-ocean-halves.pkl)
+      links each half of the Atlantic and Pacific to its own Wikidata item, so its English label is
+      the half's ("North Pacific Ocean", as release 2026.11.1 answered) without an override, and its
+      names in other languages are the half's too (北太平洋, not the whole ocean's 太平洋). Status
+      unchanged (proposed).
+      """#
+    sources {
+      new {
+        text = "The maintainer's direction, relayed by the coordinator of placewise's 2026.12 dry run, 2026-12-17 (0067, option 1)."
+        urls {}
+        quotes {}
       }
     }
   }

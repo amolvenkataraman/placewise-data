@@ -4384,7 +4384,7 @@
         "recipe": "statcan"
       },
       "manual": true,
-      "note": "Downloaded by hand in a browser by the maintainer on 2026-12-15 from Canada (www12.statcan.gc.ca shows scripts and the headless browser Cloudflare Turnstile's 'Verify you are human' box), then archived with python -m packbuild.sources add. Not read by the current build (--via service reads the map service)."
+      "note": "Downloaded by hand in a browser by the maintainer on 2026-12-15 from Canada (www12.statcan.gc.ca shows scripts and the headless browser Cloudflare Turnstile's 'Verify you are human' box), then archived with python -m packbuild.sources add. Not read by default: packbuild.ca reads the map service (service/*000b21s_e); these zips are read only with --via files. Their exact lines end at the shoreline (the 2026.12 dry run built from them lost 2,533 coastal points' FSAs; research/sources/statcan-boundaries-2021.md)."
     },
     {
       "source": "statcan-boundaries-2021",
@@ -4402,7 +4402,7 @@
         "recipe": "statcan"
       },
       "manual": true,
-      "note": "www12.statcan.gc.ca answers scripts with a browser check (HTTP 403), so this copy came from the Internet Archive's snapshot of the same URL (web.archive.org/web/20240705000312id_/https://www12.statcan.gc.ca/census-recensement/2021/geo/sip-pis/boundary-limites/files-fichiers/lcma000b21a_e.zip). Not yet compared with StatCan's own copy: the headless browser (packbuild.browser, recipe statcan) met Cloudflare Turnstile's 'Verify you are human' box on 2026-12-15 and stops there by design. The build reads the service pages instead (--via service)."
+      "note": "www12.statcan.gc.ca answers scripts with a browser check (HTTP 403), so this copy came from the Internet Archive's snapshot of the same URL (web.archive.org/web/20240705000312id_/https://www12.statcan.gc.ca/census-recensement/2021/geo/sip-pis/boundary-limites/files-fichiers/lcma000b21a_e.zip). Not yet compared with StatCan's own copy: the headless browser (packbuild.browser, recipe statcan) met Cloudflare Turnstile's 'Verify you are human' box on 2026-12-15 and stops there by design. Not read by default: packbuild.ca reads the map service (service/*000b21s_e); these zips are read only with --via files. Their exact lines end at the shoreline (the 2026.12 dry run built from them lost 2,533 coastal points' FSAs; research/sources/statcan-boundaries-2021.md)."
     },
     {
       "source": "statcan-boundaries-2021",
@@ -4420,7 +4420,7 @@
         "recipe": "statcan"
       },
       "manual": true,
-      "note": "Downloaded by hand in a browser by the maintainer on 2026-12-15 from Canada (www12.statcan.gc.ca shows scripts and the headless browser Cloudflare Turnstile's 'Verify you are human' box), then archived with python -m packbuild.sources add. Not read by the current build (--via service reads the map service)."
+      "note": "Downloaded by hand in a browser by the maintainer on 2026-12-15 from Canada (www12.statcan.gc.ca shows scripts and the headless browser Cloudflare Turnstile's 'Verify you are human' box), then archived with python -m packbuild.sources add. Not read by default: packbuild.ca reads the map service (service/*000b21s_e); these zips are read only with --via files. Their exact lines end at the shoreline (the 2026.12 dry run built from them lost 2,533 coastal points' FSAs; research/sources/statcan-boundaries-2021.md)."
     },
     {
       "source": "statcan-boundaries-2021",
@@ -4438,7 +4438,7 @@
         "recipe": "statcan"
       },
       "manual": true,
-      "note": "www12.statcan.gc.ca answers scripts with a browser check (HTTP 403), so this copy came from the Internet Archive's snapshot of the same URL (web.archive.org/web/20251103224008id_/https://www12.statcan.gc.ca/census-recensement/2021/geo/sip-pis/boundary-limites/files-fichiers/lpr_000b21a_e.zip). Not yet compared with StatCan's own copy: the headless browser (packbuild.browser, recipe statcan) met Cloudflare Turnstile's 'Verify you are human' box on 2026-12-15 and stops there by design. The build reads the service pages instead (--via service)."
+      "note": "www12.statcan.gc.ca answers scripts with a browser check (HTTP 403), so this copy came from the Internet Archive's snapshot of the same URL (web.archive.org/web/20251103224008id_/https://www12.statcan.gc.ca/census-recensement/2021/geo/sip-pis/boundary-limites/files-fichiers/lpr_000b21a_e.zip). Not yet compared with StatCan's own copy: the headless browser (packbuild.browser, recipe statcan) met Cloudflare Turnstile's 'Verify you are human' box on 2026-12-15 and stops there by design. Not read by default: packbuild.ca reads the map service (service/*000b21s_e); these zips are read only with --via files. Their exact lines end at the shoreline (the 2026.12 dry run built from them lost 2,533 coastal points' FSAs; research/sources/statcan-boundaries-2021.md)."
     },
     {
       "source": "statcan-boundaries-2021",
@@ -4461,7 +4461,7 @@
         "full_km": 15000,
         "page_size": 500
       },
-      "note": "The build's input (packbuild.ca --via service): StatCan's own ArcGIS REST service of the same 2021 cartographic files, as Esri JSON pages; the SHA-256 covers the pages in order. A re-fetch can split pages differently (gateway retries), so compare feature counts when the hash differs."
+      "note": "The build's input (packbuild.ca reads the map service by default, as for release 2026.11.1; the service generalises the long coastal units by 25-400 m, so their edges reach just past the shoreline): StatCan's own ArcGIS REST service of the same 2021 cartographic files, as Esri JSON pages; the SHA-256 covers the pages in order. A re-fetch can split pages differently (gateway retries), so compare feature counts when the hash differs."
     },
     {
       "source": "statcan-boundaries-2021",
@@ -4484,7 +4484,7 @@
         "full_km": 15000,
         "page_size": 500
       },
-      "note": "The build's input (packbuild.ca --via service): StatCan's own ArcGIS REST service of the same 2021 cartographic files, as Esri JSON pages; the SHA-256 covers the pages in order. A re-fetch can split pages differently (gateway retries), so compare feature counts when the hash differs."
+      "note": "The build's input (packbuild.ca reads the map service by default, as for release 2026.11.1; the service generalises the long coastal units by 25-400 m, so their edges reach just past the shoreline): StatCan's own ArcGIS REST service of the same 2021 cartographic files, as Esri JSON pages; the SHA-256 covers the pages in order. A re-fetch can split pages differently (gateway retries), so compare feature counts when the hash differs."
     },
     {
       "source": "statcan-boundaries-2021",
@@ -4507,7 +4507,7 @@
         "full_km": 15000,
         "page_size": 500
       },
-      "note": "The build's input (packbuild.ca --via service): StatCan's own ArcGIS REST service of the same 2021 cartographic files, as Esri JSON pages; the SHA-256 covers the pages in order. A re-fetch can split pages differently (gateway retries), so compare feature counts when the hash differs."
+      "note": "The build's input (packbuild.ca reads the map service by default, as for release 2026.11.1; the service generalises the long coastal units by 25-400 m, so their edges reach just past the shoreline): StatCan's own ArcGIS REST service of the same 2021 cartographic files, as Esri JSON pages; the SHA-256 covers the pages in order. A re-fetch can split pages differently (gateway retries), so compare feature counts when the hash differs."
     },
     {
       "source": "statcan-boundaries-2021",
@@ -4530,7 +4530,7 @@
         "full_km": 15000,
         "page_size": 500
       },
-      "note": "The build's input (packbuild.ca --via service): StatCan's own ArcGIS REST service of the same 2021 cartographic files, as Esri JSON pages; the SHA-256 covers the pages in order. A re-fetch can split pages differently (gateway retries), so compare feature counts when the hash differs."
+      "note": "The build's input (packbuild.ca reads the map service by default, as for release 2026.11.1; the service generalises the long coastal units by 25-400 m, so their edges reach just past the shoreline): StatCan's own ArcGIS REST service of the same 2021 cartographic files, as Esri JSON pages; the SHA-256 covers the pages in order. A re-fetch can split pages differently (gateway retries), so compare feature counts when the hash differs."
     },
     {
       "source": "statcan-fsa-2021",
@@ -4548,7 +4548,7 @@
         "recipe": "statcan"
       },
       "manual": true,
-      "note": "Downloaded by hand in a browser by the maintainer on 2026-12-15 from Canada (www12.statcan.gc.ca shows scripts and the headless browser Cloudflare Turnstile's 'Verify you are human' box), then archived with python -m packbuild.sources add. Not read by the current build (--via service reads the map service)."
+      "note": "Downloaded by hand in a browser by the maintainer on 2026-12-15 from Canada (www12.statcan.gc.ca shows scripts and the headless browser Cloudflare Turnstile's 'Verify you are human' box), then archived with python -m packbuild.sources add. Not read by default: packbuild.ca reads the map service (service/*000b21s_e); these zips are read only with --via files. Their exact lines end at the shoreline (the 2026.12 dry run built from them lost 2,533 coastal points' FSAs; research/sources/statcan-boundaries-2021.md)."
     },
     {
       "source": "statcan-fsa-2021",
@@ -4571,7 +4571,7 @@
         "full_km": 15000,
         "page_size": 500
       },
-      "note": "The build's input (packbuild.ca --via service): StatCan's own ArcGIS REST service of the same 2021 cartographic files, as Esri JSON pages; the SHA-256 covers the pages in order. A re-fetch can split pages differently (gateway retries), so compare feature counts when the hash differs."
+      "note": "The build's input (packbuild.ca reads the map service by default, as for release 2026.11.1; the service generalises the long coastal units by 25-400 m, so their edges reach just past the shoreline): StatCan's own ArcGIS REST service of the same 2021 cartographic files, as Esri JSON pages; the SHA-256 covers the pages in order. A re-fetch can split pages differently (gateway retries), so compare feature counts when the hash differs."
     },
     {
       "source": "statcan-population-2021",
@@ -4884,6 +4884,25 @@
         "keys": "ids.txt"
       },
       "note": "A live query result (QLever, items named one by one): it changes every time it is asked, so this hash records the answer accepted; fetch reports a new answer as changed."
+    },
+    {
+      "source": "wikidata",
+      "download": "names_labels",
+      "file": "names_labels/labels-more",
+      "kind": "pages",
+      "url": "https://qlever.dev/api/wikidata",
+      "sha256": "c225950eaca1e1386ffd6253c95389a2f8dcf1af46b739a8a8f7f3ea12840332",
+      "size": 1136594,
+      "retrieved": "2026-12-18",
+      "licence": "CC0-1.0",
+      "archived": true,
+      "fetch": {
+        "method": "wikidata-values",
+        "folder": "labels-more",
+        "batch": 2000,
+        "keys": "ids.txt"
+      },
+      "note": "A live query result (QLever, items named one by one): the names of the items linked since names_labels/labels was archived (2,821 for the 2026.12 packs: the ocean halves' own items, decision 0067, and the features of packs new in 2026.12); packbuild.localnames reads it after labels. It changes every time it is asked, so this hash records the answer accepted."
     },
     {
       "source": "wikidata",
