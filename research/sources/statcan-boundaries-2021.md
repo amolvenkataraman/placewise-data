@@ -108,12 +108,45 @@ equivalents), CMAs and CAs. Names are Statistics Canada's official forms, some b
   per feature).
 - Published only in Statistics Canada Lambert (EPSG:3347, NAD83); the build unprojects to
   longitude/latitude and uses NAD83 as WGS84 (1-2 m apart in Canada).
-- The zips (Shapefile) sit behind www12's browser check; the build can read StatCan's own ArcGIS
-  REST service of the same 2021 cartographic files instead (`--via service`; layers
-  `lpr_000b21s_e`, `lcd_000b21s_e`, `lcsd000b21s_e`, `lcma000b21s_e`).
+- The zips (Shapefile) sit behind www12's browser check; the build reads StatCan's own ArcGIS
+  REST service of the same 2021 cartographic files by default (`--via service`; layers
+  `lpr_000b21s_e`, `lcd_000b21s_e`, `lcsd000b21s_e`, `lcma000b21s_e`, and statcan-fsa-2021's
+  `lfsa000b21s_e`), as release 2026.11.1 did; `--via files` reads zips downloaded by hand.
 - Population and dwelling counts come from statcan-population-2021, joined on DGUID.
 - Feeds `can/provinces`, `can/cd`, `can/csd`, `can/cma`, `can/regions`; CSDs also feed the
   time zone layer.
+
+## Coastal points: which boundary files (2026-12-17)
+
+The 2026.12 dry run read the hand-downloaded cartographic zips (`--via files`, then packbuild.ca's
+default) and lost Canada's coast against release 2026.11.1: "On the Davis Strait, 42 km SE of
+Canada" for a point Nunavut's coast held in 2026.11.1, and the FSA of 2,533 points of the golden
+corpus (2,526 of the `borders` set, 34 of `e2e`, 7 of `uniform`). 2026.11.1 was cartographic too,
+read through the map service, which generalises the long coastal units (Nunavut, the NWT,
+Labrador, the BC coast, the Hudson Bay shore) by 25 to 400 m (`maxAllowableOffset`, the page
+sidecars' `generalised_m`), so their edges reach just past the shoreline; the zips' exact lines
+end at it. Three ways were weighed:
+
+- **A, chosen for 2026.12: the cartographic map service**, as 2026.11.1. packbuild.ca's default is
+  `--via service` again. Answers on the coast and in open water are 2026.11.1's. The coast is
+  covered only as far as the service's generalisation happens to reach (0 m on units it returns at
+  full resolution).
+- **B: the digital boundary files** (`000a`: StatCan's `Digital_boundary_files` map service,
+  layers `lpr_000a21s_e`, `lcd_000a21s_e`, `lcsd000a21s_e`, `lcma000a21s_e`, `lfsa000a21s_e`;
+  the zips are behind the same browser check), whose areas extend into the water around them.
+  Fetched 2026-12-17 into the local archive (`2026-12-17/service/`, kept, not locked: no build
+  reads them). As they are, they give 2,528 of the 2,533 points their FSA back (the other 5 are
+  Quebec-Maine border points), but they cover open water far from land: of the 12,700 golden
+  points around Canada that 2026.11.1 answers as open water, 4,842 became land (Hudson Bay at
+  60 N 85 W "Nunavut", the Strait of Georgia "Vancouver", the St Lawrence estuary off Matane
+  "Matane", the Gulf of Maine off Argyle "Argyle"), because the engine takes a point inside a
+  Canadian unit where Natural Earth has no country to be on land. Usable only clipped to a band
+  along the land (say 1 km of the cartographic lines), which needs polygon clipping packbuild
+  doesn't have (no geometry library): worth revisiting for the next data release.
+- **C: the cartographic files plus an engine rule**: a point within `SHORE_KM` (1 km) of a
+  Canadian unit takes it for country, admin1 and postal (the rule already names localities so).
+  An engine change in the country correction and the postal lookup that reaches the US units too;
+  its golden effect is not measured.
 
 ## Archived inputs
 

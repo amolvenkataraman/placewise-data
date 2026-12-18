@@ -109,6 +109,13 @@ language-neutral).
 - FSA populations come from table 98-10-0019-01 (statcan-population-2021).
 - Feeds `can/fsa`.
 
+## Coastal points (2026-12-17)
+
+The build reads `lfsa000b21s_e` from the map service by default, as 2026.11.1 did; the exact
+cartographic zip lost 2,533 coastal points' FSAs in the 2026.12 dry run. The digital boundary file
+(`lfsa000a21s_e`, archived locally, not locked) and the other ways weighed:
+statcan-boundaries-2021.md, "Coastal points: which boundary files".
+
 ## Archived inputs
 
 <!-- lock:begin -->
