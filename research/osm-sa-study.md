@@ -441,7 +441,7 @@ which an app cannot rely on, and adds 51 MB.
 ```
 # placewise, on the commit of this study
 uv sync --group osm
-export PACKBUILD_ARCHIVE=/var/mnt/scratch/dev/placewise-raw PACKBUILD_CACHE=<on the archive's file system>
+export PACKBUILD_ARCHIVE=/var/mnt/scratch/dev/placewise-work/raw PACKBUILD_CACHE=<on the archive's file system>
 uv run python -m packbuild.sources fetch openstreetmap
 uv run --group osm python -m packbuild.osm <packs>/{world,world-towns,usa,can,ind}-2026.11.1 --data <placewise-data>
 ```

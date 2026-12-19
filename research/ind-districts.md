@@ -177,7 +177,7 @@ digits; parentheses dropped), against the archived copies.
    them as a recorded gap: each answers as its parent district, as now.
 2. **Ask the maintainer for one manual download**: the current All India Pincode Directory from
    data.gov.in (https://www.data.gov.in/catalog/all-india-pincode-directory, CSV, GODL) into
-   `/var/mnt/scratch/dev/placewise-raw/_inbox/`. If India Post has updated its `District` column
+   `/var/mnt/scratch/dev/placewise-work/raw/_inbox/`. If India Post has updated its `District` column
    since the May 2024 copy, the build picks up whichever of the 56 it now files offices under, with
    no new source.
 3. **A curated fallback, if (2) does not close the gap**: a placewise-data table (CC BY 4.0) giving,

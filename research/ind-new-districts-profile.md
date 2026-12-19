@@ -290,7 +290,7 @@ start with Andhra Pradesh, whose 15 gazettes are fetchable and hold half the peo
 ## Reproduce
 
 ```
-export UV_CACHE_DIR=/var/mnt/scratch/dev/placewise-cache/uv PACKBUILD_ARCHIVE=/var/mnt/scratch/dev/placewise-raw
+export UV_CACHE_DIR=/var/mnt/scratch/dev/placewise-work/cache/uv PACKBUILD_ARCHIVE=/var/mnt/scratch/dev/placewise-work/raw
 cd <placewise>; export PYTHONPATH=$PWD PACKBUILD_DATASETS=<placewise-data>/datasets
 S=<placewise-data>/scripts/ind_new_districts; mkdir -p /tmp/indprof
 uv run --group osm python $S/osm_dump.py <osm-cut>/ind-7938e8205c75.osm.pbf /tmp/indprof/osm_ind.pkl

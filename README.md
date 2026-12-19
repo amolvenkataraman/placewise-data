@@ -157,7 +157,7 @@ commit pins them.
 
 **Raw data is never uploaded.** Not as release assets, not in this repository's history, not to a
 mirror. The bytes live only in the maintainer's local archive (placewise's `$PACKBUILD_ARCHIVE`;
-the maintainer's is `/var/mnt/scratch/dev/placewise-raw`), laid out as
+the maintainer's is `/var/mnt/scratch/dev/placewise-work/raw`), laid out as
 `<source-id>/<retrieved>/<download>/<file>` with a JSON sidecar per file; the lockfile says which
 bytes were accepted. Any maintainer can fill an archive of their own from it and keep it in case an
 upstream disappears. Inputs that are live query results (Wikidata) or that change at the same URL
@@ -200,7 +200,7 @@ repository at `../placewise-data`; otherwise set `$PACKBUILD_LOCKFILE`).
 ### Refreshing a source (maintainer)
 
 ```
-export PACKBUILD_ARCHIVE=/var/mnt/scratch/dev/placewise-raw
+export PACKBUILD_ARCHIVE=/var/mnt/scratch/dev/placewise-work/raw
 uv run python -m packbuild.<builder> --version <v> --refresh      # or: python -m packbuild.sources fetch <source-id>
 uv run python -m packbuild.sources lock --refresh <source-id>     # move its entries to the newest copies
 uv run python -m packbuild.sources check                          # research records and licences agree

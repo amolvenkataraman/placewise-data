@@ -8,7 +8,7 @@ from packbuild.sources.ind import indiapost
 from packbuild.ind import districts as ind_districts, names as ind_names
 from packbuild.regions_layer import feature_rings
 
-A = "/var/mnt/scratch/dev/placewise-raw"
+A = "/var/mnt/scratch/dev/placewise-work/raw"
 t = time.time()
 pins = indiapost.pincodes(f"{A}/indiapost-pincode-boundary/2026-12-15/boundary_mirror/All_India_pincode_Boundary-19312.geojson",
                           f"{A}/indiapost-pincode-directory/2026-12-15/directory_mirror/pincode.csv")
