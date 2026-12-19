@@ -130,6 +130,12 @@ on the real dataset against the world pack and pins the cases of placewise#14's 
   | `cmr.json`, `nor.json` | 2 each | English-speaking regions; Sami areas |
   | `fin.json`, `pak.json`, `usa.json`, `mda.json` | 1 each | Ostrobothnia; Sindh; Hawaii; Gagauzia |
 
+- **Canada** (maintainer's direction, 2026-12-17, amolvenkataraman/placewise#33): the local language is
+  French in Quebec and English in the other provinces; New Brunswick and the territories keep their
+  lists. An official name (Statistics Canada, CGNDB, GeoNames' main name) counts in every language
+  that has no form of its own. Where English has one it is the English display name (Montreal,
+  Quebec City), and the official name (Montréal, Québec) the local one; both are searchable.
+
 - **Areas**: 116 (every area of the world pack's `worldviews` layer and every `ne:` unit), 56 of
   them under an assignment decision of their own; 39 with `views`.
 

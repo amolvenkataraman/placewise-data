@@ -1,6 +1,6 @@
 # Coverage by country: details behind the map
 
-The map in the README colours each country by what a placewise lookup answers there, for at least 90% of its people (data 2026.12, computed 2026-12-17, from [`computed/2026.12.json`](computed/2026.12.json)). This file holds what the map leaves out: how each level is decided, admin depth, names in local languages, and every country's row.
+The map in the README colours each country by what a placewise lookup answers there, for at least 90% of its people (data 2026.12, computed 2026-12-19, from [`computed/2026.12.json`](computed/2026.12.json)). This file holds what the map leaves out: how each level is decided, admin depth, names in local languages, and every country's row.
 
 ## The seven levels
 
@@ -58,8 +58,8 @@ A level counts when 90% of the country's people get its name in a language of th
 | Level named locally | Countries | People |
 |---|---|---|
 | admin 1 | 83 | 37.3% |
-| admin 2 | 114 | 60.5% |
-| city | 63 | 33.6% |
+| admin 2 | 115 | 61.0% |
+| city | 64 | 34.1% |
 
 ## Every country
 
@@ -67,7 +67,7 @@ Best first. Local names: the share of people whose admin 1, admin 2 and city com
 
 | Country | Code | Level | Admin depth | City answered | Local names (admin 1 / admin 2 / city) | Extras |
 |---|---|---|---|---|---|---|
-| Canada | CA | Most extras | admin 3 | 98% | 99% / 80% / 78% | counties and districts, postcode areas, metro areas, curated regions, park outlines, city and county parks |
+| Canada | CA | Most extras | admin 3 | 98% | 99% / 97% / 98% | counties and districts, postcode areas, metro areas, curated regions, park outlines, city and county parks |
 | United States of America | US | Most extras | admin 2 | 100% | 100% / 99% / 100% | counties and districts, postcode areas, metro areas, curated regions, park outlines, city and county parks |
 | Australia | AU | Mostly accurate | admin 2 | 99% | 100% / 97% / 99% | counties and districts |
 | Brazil | BR | Mostly accurate | admin 2 | 99% | 0% / 99% / 0% | counties and districts |
