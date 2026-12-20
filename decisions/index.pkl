@@ -130,7 +130,7 @@ local function entry(r: Decision): Dynamic =
         differences = r.summary.differences
         questions = r.summary.questions
       }
-      closer_look = if (r.closerLook == null) null else new Dynamic { order = r.closerLook.order; title = r.closerLook.title; why = r.closerLook.why }
+      closer_look = if (r.closerLook == null || r.status == "approved") null else new Dynamic { order = r.closerLook.order; title = r.closerLook.title; why = r.closerLook.why }
       focus { lat = r.focus.lat; lon = r.focus.lon; zoom = r.focus.zoom }
       points = new Listing { for (p in r.points) { new Dynamic { name = p.name; lat = p.lat; lon = p.lon } } }
       views = r.answers.keys.toListing()

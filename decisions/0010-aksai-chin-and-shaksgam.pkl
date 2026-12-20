@@ -35,7 +35,7 @@ inputs {
   }
 }
 datasets {
-  new { path = "datasets/worldviews/areas.json"; sha256 = "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc" }
+  new { path = "datasets/worldviews/areas.json"; sha256 = "7edb4990e30f333c90c43c8eccf8adc91ac9acf8c4e6cc8bcf495cb9312cf31d" }
   new { path = "datasets/worldviews/names.json"; sha256 = "9c26761cb25f9ad933e65ea33ab08474a1f7201e90bb72c8e02adbe98bb2d5bc" }
 }
 
@@ -224,6 +224,27 @@ history {
         text = "The maintainer's direction, 2026-12-16, as [0051](0051-whole-country-view-claims.pkl) quotes it."
         urls {}
         quotes { "TW view = de facto outside Taiwan" }
+      }
+    }
+  }
+  new {
+    date = "2026-12-20"
+    kind = "audit"
+    change = #"""
+      Xinjiang's He'an County, set up in December 2024, is administered by Hotan Prefecture; secondary
+      sources place it in Aksai Chin. No primary source was found for the statement that parts are administered
+      from Tibet's Ngari prefecture: read it as unsourced.
+      """#
+    sources {
+      new {
+        text = #"""
+          Government of Xinjiang, notice of 27 December 2024,
+          https://www.xinjiang.gov.cn/xinjiang/tzgg/202412/a0b3b3ac363546589618dd9d49cc7fd7.shtml
+          (retrieved 2026-12-20): "和安县由和田地区管辖".
+          """#
+        urls { "https://www.xinjiang.gov.cn/xinjiang/tzgg/202412/a0b3b3ac363546589618dd9d49cc7fd7.shtml" }
+        retrieved = "2026-12-20"
+        quotes { #"和安县由和田地区管辖"# }
       }
     }
   }

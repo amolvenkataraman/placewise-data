@@ -35,8 +35,8 @@ inputs {
   }
 }
 datasets {
-  new { path = "datasets/worldviews/areas.json"; sha256 = "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc" }
-  new { path = "datasets/worldviews/units.json"; sha256 = "e4a53d32b64bd2a6a56990f4e64759bc73f766246e9a13c5bb580eecf75fa311" }
+  new { path = "datasets/worldviews/areas.json"; sha256 = "7edb4990e30f333c90c43c8eccf8adc91ac9acf8c4e6cc8bcf495cb9312cf31d" }
+  new { path = "datasets/worldviews/units.json"; sha256 = "c7a8846c37caa9c98889a301ddbe3345a179aec4abdcc6271781cefda629fd0a" }
 }
 
 // ----- index -----
@@ -220,4 +220,35 @@ openQuestions {
     or Israel MFA statement is cited (gov.il blocks scripts: a browser fetch is needed)?
     """#
   "Natural Earth's `TW` column keeps Somaliland separate (not researched here); keep, as Natural Earth has it (proposed)?"
+}
+
+history {
+  new {
+    date = "2026-12-20"
+    kind = "audit"
+    change = #"""
+      Israel's recognition of Somaliland is now cited from its Prime Minister's own statement.
+      """#
+    sources {
+      new {
+        text = #"""
+          Prime Minister of Israel, official account, 26 December 2025, https://x.com/IsraeliPM/status/2004550707530076582
+          (retrieved 2026-12-20): "The Prime Minister announced today the official recognition of the Republic of Somaliland as an
+          independent and sovereign state."
+          """#
+        urls { "https://x.com/IsraeliPM/status/2004550707530076582" }
+        retrieved = "2026-12-20"
+        quotes { #"official recognition of the Republic of Somaliland"# }
+      }
+      new {
+        text = #"""
+          UN press release SC/16270, Security Council meeting of 29 December 2025, https://press.un.org/en/2025/sc16270.doc.htm
+          (retrieved 2026-12-20).
+          """#
+        urls { "https://press.un.org/en/2025/sc16270.doc.htm" }
+        retrieved = "2026-12-20"
+        quotes {}
+      }
+    }
+  }
 }

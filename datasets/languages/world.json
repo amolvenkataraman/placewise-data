@@ -1386,11 +1386,11 @@
       "notes": "Administered by Iran, claimed by the United Arab Emirates."
     },
     "area:Abyei": {
-      "holder": "SD",
+      "holder": null,
       "languages": ["ar", "en"],
       "sources": ["natural-earth-areas", "cldr", "decisions"],
       "decision": "0048",
-      "notes": "Sudan de facto (0043); Arabic and English, the official languages of both claimants. Assignment: decision 0027."
+      "notes": "No country (0027); Arabic and English, the official languages of both claimants. Assignment: decision 0027."
     },
     "area:Aksai Chin": {
       "holder": "CN",
@@ -1989,14 +1989,15 @@
       "notes": "Administered by Belize."
     },
     "area:Scarborough Reef": {
-      "holder": "CN",
-      "languages": ["zh-Hans"],
+      "holder": null,
+      "languages": ["zh-Hans", "fil", "zh-Hant-TW"],
       "sources": ["natural-earth-areas", "cldr", "decisions"],
       "views": {
+        "CN": ["zh-Hans"],
         "TW": ["zh-Hant-TW"]
       },
       "decision": "0048",
-      "notes": "Controlled by China since 2012 (0043). The Philippines has no Natural Earth view; Taiwan's names it in Chinese too. Assignment: decision 0032."
+      "notes": "No country (0032), nobody lives there: the claimants' languages, by country code. The Philippines has no Natural Earth view. Assignment: decision 0032."
     },
     "area:Serranilla Bank": {
       "holder": null,
@@ -2262,10 +2263,11 @@
       "notes": "Natural Earth's Spratly Islands unit; as area:Spratly Is. Assignment: decision 0032."
     },
     "ne:SCR": {
-      "holder": "CN",
-      "languages": ["zh-Hans"],
+      "holder": null,
+      "languages": ["zh-Hans", "fil", "zh-Hant-TW"],
       "sources": ["natural-earth-areas", "cldr", "decisions"],
       "views": {
+        "CN": ["zh-Hans"],
         "TW": ["zh-Hant-TW"]
       },
       "decision": "0048",

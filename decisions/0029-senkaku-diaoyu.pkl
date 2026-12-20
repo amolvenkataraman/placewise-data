@@ -36,8 +36,8 @@ inputs {
 }
 datasets {
   new { path = "datasets/names/overrides.json"; sha256 = "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02" }
-  new { path = "datasets/worldviews/areas.json"; sha256 = "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc" }
-  new { path = "datasets/worldviews/maritime.json"; sha256 = "5966afb9dd2fe10f1119a066f90b21fb8b99e546da55ec7af25c79b540f5aa73" }
+  new { path = "datasets/worldviews/areas.json"; sha256 = "7edb4990e30f333c90c43c8eccf8adc91ac9acf8c4e6cc8bcf495cb9312cf31d" }
+  new { path = "datasets/worldviews/maritime.json"; sha256 = "97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f" }
   new { path = "datasets/worldviews/names.json"; sha256 = "9c26761cb25f9ad933e65ea33ab08474a1f7201e90bb72c8e02adbe98bb2d5bc" }
 }
 
@@ -288,6 +288,35 @@ history {
         urls { "https://www.mofa.gov.tw/cp.aspx?n=1580" }
         retrieved = "2026-12-17"
         quotes { #"釣魚臺列嶼之主權聲明"# }
+      }
+    }
+  }
+  new {
+    date = "2026-12-20"
+    kind = "audit"
+    change = #"""
+      Both governments' statements are now cited: Yilan County for TW; for CN, "affiliated to China's Taiwan
+      Island", from which the CN view's admin-1 Taiwan is inferred.
+      """#
+    sources {
+      new {
+        text = #"""
+          ROC (Taiwan) Ministry of Foreign Affairs, https://en.mofa.gov.tw/cp.aspx?n=2921 (retrieved 2026-12-20): "under the
+          administrative jurisdiction of Daxi Village" in Toucheng Township, Yilan County.
+          """#
+        urls { "https://en.mofa.gov.tw/cp.aspx?n=2921" }
+        retrieved = "2026-12-20"
+        quotes {}
+      }
+      new {
+        text = #"""
+          PRC State Council Information Office, white paper (2012), English text,
+          https://www.mfa.gov.cn/eng/zy/jj/diaodao_665718/pl/202406/t20240606_11378063.html (retrieved 2026-12-20):
+          "Diaoyu Dao has always been affiliated to China's Taiwan Island".
+          """#
+        urls { "https://www.mfa.gov.cn/eng/zy/jj/diaodao_665718/pl/202406/t20240606_11378063.html" }
+        retrieved = "2026-12-20"
+        quotes { #"Diaoyu Dao has always been affiliated to China's Taiwan Island"# }
       }
     }
   }

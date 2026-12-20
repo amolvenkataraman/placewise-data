@@ -42,10 +42,10 @@ inputs {
 }
 datasets {
   new { path = "datasets/names/overrides.json"; sha256 = "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02" }
-  new { path = "datasets/worldviews/areas.json"; sha256 = "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc" }
-  new { path = "datasets/worldviews/maritime.json"; sha256 = "5966afb9dd2fe10f1119a066f90b21fb8b99e546da55ec7af25c79b540f5aa73" }
+  new { path = "datasets/worldviews/areas.json"; sha256 = "7edb4990e30f333c90c43c8eccf8adc91ac9acf8c4e6cc8bcf495cb9312cf31d" }
+  new { path = "datasets/worldviews/maritime.json"; sha256 = "97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f" }
   new { path = "datasets/worldviews/names.json"; sha256 = "9c26761cb25f9ad933e65ea33ab08474a1f7201e90bb72c8e02adbe98bb2d5bc" }
-  new { path = "datasets/worldviews/units.json"; sha256 = "e4a53d32b64bd2a6a56990f4e64759bc73f766246e9a13c5bb580eecf75fa311" }
+  new { path = "datasets/worldviews/units.json"; sha256 = "c7a8846c37caa9c98889a301ddbe3345a179aec4abdcc6271781cefda629fd0a" }
 }
 
 // ----- index -----
@@ -53,15 +53,11 @@ datasets {
 group = "China, SARs, Taiwan and seas"
 summary {
   title = "Spratly, Paracel, Scarborough"
-  defaultAnswer = #"Spratlys: no country (today "Wake Island", an NE error); Paracels: China / Hainan; Scarborough: **China / Hainan** (was: no country; changed by 0043)"#
+  defaultAnswer = #"Spratlys: no country (today "Wake Island", an NE error); Paracels: China / Hainan; Scarborough: **no country**, flagged"#
   differences = #"CN: China / Hainan, "Nansha", "Xisha", "Huangyan Island"; VN: Vietnam / Khánh Hòa, Da Nang, "Truong Sa", "Hoang Sa"; TW: Taiwan / Kaohsiung"#
-  questions = "Scarborough China (proposed) or no country? Paracels vs NE's `PFA`? A PH view later?"
+  questions = "Paracels vs NE's `PFA`? A PH view later?"
 }
-closerLook {
-  order = 4
-  title = "Scarborough Shoal"
-  why = "Changed by 0043: no country → **China / Hainan** (stable control since 2012); TW then answers China too"
-}
+closerLook = null
 
 // ----- where the Sandbox looks -----
 
@@ -112,16 +108,16 @@ options {
     number = "1"
     title = "Spratlys and Scarborough: no country, flagged; Paracels: China (administrator), flagged; claimant views as Natural Earth; English exonyms by default, each claimant's name under its view"
     colon = false
-    text = "(the first G1 draft)."
+    text = "(the first G1 draft, and chosen)."
   }
   new {
     number = "1a"
     title = "As option 1, but Scarborough: China / Hainan, flagged"
     colon = false
     text = #"""
-      (proposed under
-      [0043](0043-default-assignment-of-disputed-areas.pkl)): China has controlled the shoal since 2012
-      without change, so the dispute is stable and de facto answers the controller.
+      (proposed between 2026-12-15 and 2026-12-20): China has controlled access to the shoal since
+      2012. Rejected: control of the water is not control of the land
+      ([0043](0043-default-assignment-of-disputed-areas.pkl) point 1).
       """#
   }
   new {
@@ -204,9 +200,9 @@ sources {
 rule = #"""
   [0001](0001-default-english-labels.pkl) rule 2b (Natural Earth pseudo-units get a curated answer)
   and 2c (fix the "Wake Island" error); [0043](0043-default-assignment-of-disputed-areas.pkl): stable
-  de facto control where one state holds the whole group (Paracels, China since 1974; Scarborough,
-  China since 2012), and no country where control is divided and the claims cannot be ordered
-  (Spratlys); the
+  de facto control where one state holds the whole group (Paracels, China since 1974), and no country
+  where control is divided and the claims cannot be ordered (Spratlys) or where nobody controls the
+  land (Scarborough Shoal); the
   administrator's or the international English name by default and the claimant's under its view,
   as [0029](0029-senkaku-diaoyu.pkl).
   In the view's own language (its government's first, `datasets/languages/world.json`), the view's
@@ -216,15 +212,13 @@ rule = #"""
 rationale = #"""
   No single state holds the Spratlys (features are held by several claimants), so the honest
   country answer at this resolution is none, with every claimant listed; the Paracels are held
-  entirely by China, so de facto is China. Scarborough Shoal is controlled by China in practice but
-  claimed by the Philippines and Taiwan, and the 2016 arbitral award found against China's claim to
-  historic rights. The first G1 draft answered no country for it; under 0043's rule (G1 answer 5) a
-  stable de facto control is answered whoever's title is contested, as for Crimea, so de facto is
-  China / Hainan (the PRC administers its claim through Sansha, a prefecture-level city of Hainan),
-  flagged with all three claimants. Were the dispute judged fragile instead (the Philippines contests
-  access at sea), the longer claim would not clearly differ: the PRC's and ROC's claims date from
-  1947 or earlier, the Philippines' formal claim from later, though it cites older Spanish-era
-  maps. "Spratly Islands", "Paracel Islands" and "Scarborough Shoal" are the
+  entirely by China, so de facto is China. Scarborough Shoal is a reef with a few rocks above high
+  tide, the two measured ones about 10 square metres each. Nobody lives or is stationed on them and no
+  claimant keeps an installation there. China has controlled access and the surrounding water since
+  2012, which is not control of the land (0043 point 1), and the 2016 award made no finding on who
+  owns it. De facto therefore answers no country, flagged with its three claimants. The CN view answers
+  China / Hainan, China's own position; Natural Earth has no view that says so, so the register adds it.
+  "Spratly Islands", "Paracel Islands" and "Scarborough Shoal" are the
   international English names, not any claimant's; under the CN, VN and TW views each government's
   own name is shown, with the admin-1 each places the group in.
   """#
@@ -233,7 +227,7 @@ rationale = #"""
 
 answers {
   ["de_facto"] {
-    label = "Spratlys: no country; Paracels: China / Hainan; Scarborough: China / Hainan"
+    label = "Spratlys: no country; Paracels: China / Hainan; Scarborough: no country"
   }
   ["CN"] {
     label = "China / Hainan: Nansha Islands, Xisha Islands, Huangyan Island"
@@ -280,8 +274,8 @@ perView {
       new {
         view = "`de_facto`, Scarborough"
         views { "de_facto" }
-        country = "China"
-        admin1 = "Hainan (`iso:CN-HI`)"
+        country = "none"
+        admin1 = "none"
         name = "Scarborough Shoal"
         disputed = "set"
       }
@@ -313,24 +307,14 @@ perView {
   }
 }
 perViewNote = #"""
-  Scarborough under VN and TW: as `de_facto` (China / Hainan) except that TW lists itself as
-  claimant.
+  Scarborough under VN and TW: as `de_facto`, no country.
   """#
 
 openQuestions {
   #"Paracels de facto China (proposed) vs Natural Earth's 28 views' "indeterminate" `PFA`?"#
   #"""
-    Scarborough: changed by [0043](0043-default-assignment-of-disputed-areas.pkl)'s rule (no country
-    → China / Hainan), so listed under "Needs a closer look". China (proposed) or no country?
-    """#
-  "Scarborough under TW: Natural Earth moves nothing, so TW answers China; acceptable, or none?"
-  #"""
     A `PH` names-and-assignment view (curated, no Natural Earth column) for the Kalayaan Island Group
     and Bajo de Masinloc? Not proposed for 0.3.0.
-    """#
-  #"""
-    CN view Scarborough as China: now the same as de facto, so no addition by the register is needed
-    (only the name "Huangyan Island" differs).
     """#
 }
 
@@ -377,6 +361,36 @@ history {
         urls { "https://www.mfa.gov.cn/fyrbt_673021/202608/t20260814_12004509.shtml" }
         retrieved = "2026-12-17"
         quotes { #"黄岩岛是中国固有领土。"# }
+      }
+    }
+  }
+  new {
+    date = "2026-12-20"
+    kind = "revision"
+    change = #"""
+      Scarborough Shoal answers no country, flagged (was China / Hainan since 2026-12-15): re-checked
+      at the maintainer's request, no source shows anybody on the rocks or any installation there. CN
+      answers China / Hainan explicitly; TW and VN answer as de facto.
+      """#
+    sources {
+      new {
+        text = #"""
+          The maintainer's approval of the register, 2026-12-20, with Scarborough Shoal and Abyei re-checked against
+          primary sources at the maintainer's request.
+          """#
+        urls {}
+        quotes {}
+      }
+      new {
+        text = #"""
+          Permanent Court of Arbitration, *The South China Sea Arbitration*, Award of 12 July 2016, https://docs.pca-cpa.org/2016/07/PH-CN-20160712-Award.pdf
+          (retrieved 2026-12-20): paragraph 333 quotes sailing directions giving two rocks a "surface area of approximately 10 sq.
+          meters"; paragraph 334 calls the shoal "encumbered by a number of rocks that remain exposed at high tide"; paragraph
+          1108: the findings on fishing "do not involve any finding of sovereignty over Scarborough Shoal".
+          """#
+        urls { "https://docs.pca-cpa.org/2016/07/PH-CN-20160712-Award.pdf" }
+        retrieved = "2026-12-20"
+        quotes { #"do not involve any finding of sovereignty over Scarborough Shoal"# #"encumbered by a number of rocks that remain exposed at high tide"# }
       }
     }
   }

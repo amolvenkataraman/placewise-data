@@ -189,7 +189,7 @@ fixed markdown: String =
     rationale,
     "## Per-view answers",
     renderPerView(),
-    "## Open questions",
+    if (status == "approved") "## Questions the approval settled\n\nThe proposed answers stand." else "## Open questions",
     openQuestions.toList().map((it) -> item("- ", it)).join("\n"),
   ).join("\n\n")
   + (if (history.isEmpty) "" else "\n\n## History\n\n" + renderHistory())

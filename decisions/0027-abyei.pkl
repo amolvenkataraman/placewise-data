@@ -29,7 +29,7 @@ inputs {
   }
 }
 datasets {
-  new { path = "datasets/worldviews/areas.json"; sha256 = "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc" }
+  new { path = "datasets/worldviews/areas.json"; sha256 = "7edb4990e30f333c90c43c8eccf8adc91ac9acf8c4e6cc8bcf495cb9312cf31d" }
 }
 
 // ----- index -----
@@ -37,15 +37,11 @@ datasets {
 group = "Europe, Middle East, Africa"
 summary {
   title = "Abyei"
-  defaultAnswer = "**Sudan**, no admin-1, flagged (was: no country; changed by 0043)"
-  differences = "None (`B13` views fall back to de facto)"
-  questions = "Sudan (proposed) or no country? (see Needs a closer look)"
+  defaultAnswer = "**No country**, flagged"
+  differences = "RU, CN: Sudan (Natural Earth); `B13` views fall back to de facto"
+  questions = "None"
 }
-closerLook {
-  order = 3
-  title = "Abyei"
-  why = "Changed by 0043: no country → **Sudan** (longer claim, since 1956); the pre-1905 Bahr el Ghazal link argues the other way; `B13` views fall back to de facto"
-}
+closerLook = null
 
 // ----- where the Sandbox looks -----
 
@@ -77,8 +73,9 @@ options {
     title = "Sudan, flagged"
     colon = false
     text = #"""
-      (current country, with the flag added by [0003](0003-disputed-flag.pkl);
-      chosen under [0043](0043-default-assignment-of-disputed-areas.pkl)'s rule).
+      (current country, with the flag added by [0003](0003-disputed-flag.pkl)): proposed until
+      2026-12-20 as the longer claim. Rejected: Sudan does not administer the area, and the two
+      claimants agreed to leave its status open.
       """#
   }
   new {
@@ -86,9 +83,8 @@ options {
     title = "No country, flagged"
     colon = false
     text = #"""
-      (the first G1 draft): Natural Earth's own answer in 29 of 31 views is
+      (the first G1 draft, and chosen): Natural Earth's own answer in 29 of 31 views is
       "neither" (`B13`), the area has a special status and is under a UN interim force (UNISFA).
-      Superseded by 0043: no country is for claims that cannot be ordered, and these can.
       """#
   }
   new {
@@ -141,6 +137,34 @@ sources {
     sha256 = "c807206a68443e17d65cfc95fc997873d044a097a0e33901e98e3967bbcfc7b9"
   }
   new {
+    text = #"""
+      Agreement on temporary arrangements for the administration and security of the Abyei Area, 20 June 2011
+      (S/2011/384), https://documents.un.org/api/symbol/access?s=S/2011/384&l=en&t=pdf (retrieved 2026-12-20): the arrangements "shall not prejudge the final status of the Abyei Area".
+      """#
+    urls { "https://documents.un.org/api/symbol/access?s=S/2011/384&l=en&t=pdf" }
+    retrieved = "2026-12-20"
+    quotes { #"shall not prejudge the final status of the Abyei Area"# }
+  }
+  new {
+    text = #"""
+      UN Secretary-General, report on Abyei, 15 October 2025 (S/2025/649), https://documents.un.org/doc/undoc/gen/n25/256/88/pdf/n2525688.pdf
+      (retrieved 2026-12-20): a "Juba-appointed administration of Abyei" works in the south; in the north, the "arrest of
+      Khartoum-appointed officials by the Rapid Support Forces".
+      """#
+    urls { "https://documents.un.org/doc/undoc/gen/n25/256/88/pdf/n2525688.pdf" }
+    retrieved = "2026-12-20"
+    quotes { #"Juba-appointed administration of Abyei"# }
+  }
+  new {
+    text = #"""
+      UN Secretary-General, report on Abyei, October 2026 (S/2026/821), https://documents.un.org/api/symbol/access?s=S/2026/821&l=en&t=pdf
+      (retrieved 2026-12-20): the "absence of formal governance arrangements".
+      """#
+    urls { "https://documents.un.org/api/symbol/access?s=S/2026/821&l=en&t=pdf" }
+    retrieved = "2026-12-20"
+    quotes { #"absence of formal governance arrangements"# }
+  }
+  new {
     text = "Maintainer's answers to gate G1 (2026-12-15), answer 5."
     urls {}
     quotes {}
@@ -148,39 +172,49 @@ sources {
 }
 
 rule = #"""
-  [0043](0043-default-assignment-of-disputed-areas.pkl): the dispute is fragile (an interim status
-  under a UN force, no agreed administration), so de facto leans to the longer claim, Sudan's.
+  [0043](0043-default-assignment-of-disputed-areas.pkl) point 3: the claimants agreed an interim status
+  that leaves sovereignty open, and neither administers the whole area, so de facto answers no country.
   Natural Earth's `B13` views fall back to de facto, as the Golan's `B16` does
-  ([0018](0018-golan-heights.pkl)); [0003](0003-disputed-flag.pkl) flags the area.
+  ([0018](0018-golan-heights.pkl)); RU and CN answer Sudan, as Natural Earth's columns say
+  ([0002](0002-views-and-admin1-under-a-view.pkl)); [0003](0003-disputed-flag.pkl) flags the area.
   """#
 
 rationale = #"""
-  Abyei's administration is itself the dispute: the Abyei Protocol's joint administration was never
-  formed, UNISFA has kept the area since 2011, and the facts on the ground since 2022 are not in any
-  source cited here. That makes it a fragile dispute under 0043, which leans to the longer claim and
-  not to who is present. Sudan has claimed the area as part of the state since independence in 1956
-  (it was attached to Kordofan in 1905); South Sudan's claim is a state's
-  claim from its independence on 9 July 2011 (admitted to the UN on 14 July 2011). The first G1
-  draft answered no country; under 0043 no country is reserved for claims the sources cannot order,
-  and here they can. Natural Earth's de facto column (`SDN`) agrees; its `B13` views fall back to de
-  facto, as `B16` does for the Golan. The flag lists both claimants.
+  Natural Earth's "Admin. by Sudan" is out of date. The 2011 agreement between the two governments
+  set up temporary arrangements that do not prejudge the final status; the joint administration was
+  never formed. The Secretary-General's reports of 2025 and 2026 describe an administration appointed
+  by Juba in the south, the Rapid Support Forces in the north, where they arrested officials appointed
+  by Khartoum, and no formal governance arrangements. South Sudan is not the answer either: the UN asks
+  its troops to leave. Ranking the claims by age would answer a question both claimants reserved. The
+  flag lists both.
   """#
 
 // ----- the answer -----
 
 answers {
   ["de_facto"] {
-    label = "Sudan: Abyei"
-    country = "Sudan"
-    admin1 = "none (South Kordufan is not Abyei's unit: the area has a special administrative status)"
+    label = "No country: Abyei"
+    country = "none"
+    admin1 = "none"
     name = "Abyei"
     disputed = "set (claimants Sudan, South Sudan)"
   }
   ["RU"] {
     label = "Sudan: Abyei"
+    country = "Sudan"
+    admin1 = "none"
+    name = "Abyei"
+    disputed = "set"
+  }
+  ["CN"] {
+    label = "Sudan: Abyei"
+    country = "Sudan"
+    admin1 = "none"
+    name = "Abyei"
+    disputed = "set"
   }
   ["US"] {
-    label = "Sudan: Abyei (B13 falls back to de facto)"
+    label = "No country: Abyei (B13 falls back to de facto)"
   }
 }
 
@@ -188,12 +222,20 @@ perView {
   new {
     rows {
       new {
-        view = "`de_facto`, every view"
+        view = "`de_facto`, every view but RU and CN"
         views { "de_facto" }
-        country = "Sudan"
-        admin1 = "none (South Kordufan is not Abyei's unit: the area has a special administrative status)"
+        country = "none"
+        admin1 = "none"
         name = "Abyei"
         disputed = "set (claimants Sudan, South Sudan)"
+      }
+      new {
+        view = "`RU`, `CN`"
+        views { "RU" "CN" }
+        country = "Sudan"
+        admin1 = "none"
+        name = "Abyei"
+        disputed = "set"
       }
     }
   }
@@ -211,4 +253,25 @@ openQuestions {
     The `B13` views: fall back to de facto (proposed, as the Golan's `B16`), or answer no country as
     Natural Earth's column literally says?
     """#
+}
+
+history {
+  new {
+    date = "2026-12-20"
+    kind = "revision"
+    change = #"""
+      Abyei answers no country, flagged (was Sudan since 2026-12-15): re-checked at the maintainer's
+      request against the 2011 agreement and the Secretary-General's latest reports.
+      """#
+    sources {
+      new {
+        text = #"""
+          The maintainer's approval of the register, 2026-12-20, with Scarborough Shoal and Abyei re-checked against
+          primary sources at the maintainer's request.
+          """#
+        urls {}
+        quotes {}
+      }
+    }
+  }
 }

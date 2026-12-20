@@ -496,12 +496,16 @@
       "ne_name": "Abyei",
       "ne_type": "Disputed",
       "ne_note": "Admin. by Sudan; Claimed by South Sudan",
-      "holder": "SD",
+      "holder": null,
       "admin1": null,
-      "views": {},
+      "views": {
+        "CN": {"country": "SD", "admin1": null},
+        "RU": {"country": "SD", "admin1": null}
+      },
       "claimants": ["SD", "SS"],
       "decision": "0027",
-      "sources": ["naturalearth-disputed"]
+      "sources": ["naturalearth-disputed"],
+      "notes": "No country: an agreed interim status leaves sovereignty open and neither claimant administers the whole area (0043 point 3, 0027)."
     },
     "ne:1159320865": {
       "ne_name": "Demchok",
@@ -1372,14 +1376,16 @@
     "ne:1159321227": {
       "ne_name": "Scarborough Reef",
       "ne_type": "Indeterminate",
-      "holder": "CN",
+      "holder": null,
       "ne_holder": "SCR",
-      "admin1": "iso:CN-HI",
-      "views": {},
+      "admin1": null,
+      "views": {
+        "CN": {"country": "CN", "admin1": "iso:CN-HI"}
+      },
       "claimants": ["CN", "PH", "TW"],
       "decision": "0032",
       "sources": ["naturalearth-disputed"],
-      "notes": "Natural Earth's pseudo-unit SCR; China / Hainan by 0043's stable-control rule (0032, in INDEX.md's closer look)."
+      "notes": "Natural Earth's pseudo-unit SCR; no country, uninhabited rocks whose land nobody controls (0043 point 3, 0032); China / Hainan under CN."
     },
     "ne:1159320583": {
       "ne_name": "Doumera Island",

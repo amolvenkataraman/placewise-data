@@ -37,7 +37,7 @@ inputs {
 datasets {
   new { path = "datasets/names/admin1.json"; sha256 = "4133f7e759f595bf802c62be03220e6b4d30f8a1c1d60e642856d860505e490e" }
   new { path = "datasets/names/overrides.json"; sha256 = "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02" }
-  new { path = "datasets/worldviews/areas.json"; sha256 = "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc" }
+  new { path = "datasets/worldviews/areas.json"; sha256 = "7edb4990e30f333c90c43c8eccf8adc91ac9acf8c4e6cc8bcf495cb9312cf31d" }
   new { path = "datasets/worldviews/subdivisions.json"; sha256 = "e13ce543f32f59f42fdfde292864dd229e0e02b10355866aaaf19e9a44fd2d83" }
 }
 
@@ -48,7 +48,7 @@ summary {
   title = "Kalapani, Lipulekh, Limpiyadhura"
   defaultAnswer = #"India / Uttarakhand; "Kalapani" (NE: "Near Om Parvat"); flag (new)"#
   differences = #"NP: Nepal / Sudurpashchim (CLDR still "Province 7")"#
-  questions = "NE polygon may not cover all of Nepal's claim; Sudurpashchim rename needs a source"
+  questions = "NE polygon may not cover all of Nepal's claim; the rename is sourced (History)"
 }
 closerLook = null
 
@@ -106,7 +106,7 @@ options {
     colon = false
     text = #"""
       (proposed): Nepal's 2020 map places the area in Darchula district of
-      that province. CLDR 49 still calls `NP-P7` "Province 7", its pre-2022 placeholder name.
+      that province. CLDR 49 still calls `NP-P7` "Province 7", its placeholder name until September 2018.
       """#
   }
 }
@@ -237,8 +237,25 @@ openQuestions {
     Natural Earth's polygon "Near Om Parvat" may not cover all of what Nepal's 2020 map claims
     (Limpiyadhura lies further west); the geometry is Natural Earth's at 1:10m. Accept for 0.3.0?
     """#
-  #"""
-    The Sudurpashchim rename (2022) is not sourced in this batch; cite Nepal's provincial assembly
-    decision before approval.
-    """#
+}
+
+history {
+  new {
+    date = "2026-12-20"
+    kind = "correction"
+    change = #"""
+      The province was renamed Sudurpashchim in September 2018, not 2022.
+      """#
+    sources {
+      new {
+        text = #"""
+          Sudurpashchim Provincial Assembly Secretariat, https://assembly.sudurpashchim.gov.np/pages/1 (retrieved 2026-12-20): the name was
+          passed at the 45th sitting of the second session, 2075/06/11 in the Nepali calendar (late September 2018).
+          """#
+        urls { "https://assembly.sudurpashchim.gov.np/pages/1" }
+        retrieved = "2026-12-20"
+        quotes {}
+      }
+    }
+  }
 }

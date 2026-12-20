@@ -15,8 +15,7 @@ title: String = "Decision register: index"
 
 intro: String = #"""
   All entries, with the default label proposed, the views whose answer differs from `de_facto`, and
-  the questions the maintainer must settle. Status of every entry in this first batch (proposed
-  2026-12-15, for gate G1, revised the same day to the maintainer's G1 answers): **proposed**.
+  the questions each one settled or leaves open. The maintainer approved the register on 2026-12-20.
   Format: [README.md](README.md). Each row's Sandbox link opens the entry's place and views
   (`http://127.0.0.1:8771/#decision=<id>`, from [index.json](index.json)).
 
@@ -35,9 +34,9 @@ settled: String = #"""
      Japan (East Sea) and Persian Gulf (Arabian Gulf) are dual; Gulf of Mexico and Lake Ontario
      single, US names under US.
   5. **Stable de facto control; the longer claim for fragile disputes**
-     ([0043](0043-default-assignment-of-disputed-areas.pkl)). It changed three outcomes: 0014 (post-2022
-     Ukraine), 0027 (Abyei), 0032 (Scarborough Shoal); every other assignment entry was checked and
-     keeps its answer.
+     ([0043](0043-default-assignment-of-disputed-areas.pkl)). It changed 0014 (post-2022
+     Ukraine). Control means control of the land itself, so Scarborough Shoal (0032) and Abyei (0027)
+     answer no country (settled 2026-12-20).
   """#
 
 /// The text above the "Needs a closer look" table (records with a `closerLook`).
@@ -64,7 +63,7 @@ groups: Mapping<Decision.Group, Section> = new {
     heading = "Country names"
   }
   ["Language policy"] {
-    heading = "Language policy (proposed 2026-12-15, placewise-data#1)"
+    heading = "Language policy (placewise-data#1)"
     intro = #"""
       The local-use lists of `datasets/languages/` ([research/languages.md](../research/languages.md)).
       Nothing here changes a label today: placewise names places in English until #14 lands; the lists
@@ -77,9 +76,9 @@ changesHeading: String = "Labels that change from today if this batch is approve
 
 /// The labels that change from today if the proposed batch is approved.
 changes: String = #"""
-  - Countries: Spratly Islands unit no longer "Wake Island" (no country); Scarborough no longer a
-    pseudo-country (China); Bir Tawil no longer a pseudo-country (no country); Abyei stays Sudan,
-    now with no admin-1 (was South Kordufan) and flagged; "Turkish Republic of Northern Cyprus" →
+  - Countries: Spratly Islands unit no longer "Wake Island" (no country); Scarborough and
+    Bir Tawil no longer pseudo-countries (no country); Abyei answers no country (was Sudan / South
+    Kordufan), flagged; "Turkish Republic of Northern Cyprus" →
     "Northern Cyprus"; with 0001's normalisation, eight ISO names (BQ, CV, GS, PN, ST, TF, UM, VC).
   - Admin-1: "Northern Areas" → "Gilgit-Baltistan"; Macao's "Macau" → "Macao"; Israel's "HaZafon" →
     "Northern District"; under views that move an area, no more admin-1 of another country.

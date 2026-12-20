@@ -239,10 +239,12 @@
     },
     "ne:SCR": {
       "ne_name": "Scarborough Shoal",
-      "holder": "CN",
+      "holder": null,
       "ne_holder": "SCR",
-      "admin1": "iso:CN-HI",
-      "views": {},
+      "admin1": null,
+      "views": {
+        "CN": {"country": "CN", "admin1": "iso:CN-HI"}
+      },
       "decision": "0032",
       "sources": ["naturalearth-countries"]
     },

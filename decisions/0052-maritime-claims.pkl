@@ -29,7 +29,7 @@ inputs {
   }
 }
 datasets {
-  new { path = "datasets/worldviews/maritime.json"; sha256 = "5966afb9dd2fe10f1119a066f90b21fb8b99e546da55ec7af25c79b540f5aa73" }
+  new { path = "datasets/worldviews/maritime.json"; sha256 = "97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f" }
 }
 
 // ----- index -----
@@ -39,12 +39,12 @@ summary {
   title = "Disputed sea areas"
   defaultAnswer = "A Marine Regions overlapping-claim zone answers what its islands or coast answer (the holder de facto, each view's country under it); a zone shared by several island groups (South China Sea) answers no single country"
   differences = "As the islands: CN, TW, VN (South China Sea); JP (Senkaku, Dokdo, Kurils); AR (Falklands, South Georgia); MA (Ceuta, Melilla); RU/UA (Crimea's waters) ..."
-  questions = "Scarborough's waters Philippine in Marine Regions, the shoal China's (0032); Aegean and Essequibo's waters: record only; a VN \"East Sea\" for the South China Sea?"
+  questions = "Aegean and Essequibo's waters: record only; a VN \"East Sea\" for the South China Sea?"
 }
 closerLook {
   order = 11
   title = "Disputed sea areas"
-  why = "Marine Regions draws Scarborough Shoal inside the Philippines' 200 NM zone while 0032 gives the shoal to China; the South China Sea zone answers no country"
+  why = "The South China Sea zone answers no country"
 }
 
 // ----- where the Sandbox looks -----
@@ -163,9 +163,8 @@ rationale = #"""
   Marine Regions is licensable and names the states of each overlap; it does not draw each
   claimant's line, so it can say where a dispute is and who disputes it, not where each claim ends.
   Tying the waters to the islands keeps one decision per dispute: a view that gives Dokdo to Japan
-  gives its waters to Japan too. Where Marine Regions and an island's entry disagree (Scarborough
-  Shoal sits in the Philippines' 200 NM zone, while 0032 gives the shoal to China) both are kept and
-  the conflict is put to the maintainer rather than resolved silently.
+  gives its waters to Japan too. Marine Regions draws Scarborough Shoal inside the Philippines' 200 NM
+  zone; the shoal itself answers no country (0032), so its waters answer as Marine Regions draws them.
   """#
 
 // ----- the answer -----
@@ -218,11 +217,6 @@ perViewNote = "Every dispute's views are in `datasets/worldviews/maritime.json`.
 
 openQuestions {
   #"""
-    Scarborough Shoal: Marine Regions draws its waters inside the Philippines' 200 NM zone, 0032
-    gives the shoal to China de facto. Keep both (proposed: the waters answer as Marine Regions
-    draws them, the shoal as 0032), or make the waters follow the shoal?
-    """#
-  #"""
     The Paracels' waters are inside China's 200 NM zone in Marine Regions, with no overlapping claim:
     under VN and TW the islands move but the waters do not. Acceptable?
     """#
@@ -230,4 +224,25 @@ openQuestions {
     A VN view name "East Sea" for the South China Sea (Vietnam's official English usage) under
     0001 rule 7? Not proposed here: it would need its own record.
     """#
+}
+
+history {
+  new {
+    date = "2026-12-20"
+    kind = "revision"
+    change = #"""
+      Scarborough Shoal no longer answers China de facto (0032), so its waters and the shoal no longer
+      conflict. The waters' answer does not change.
+      """#
+    sources {
+      new {
+        text = #"""
+          The maintainer's approval of the register, 2026-12-20, with Scarborough Shoal and Abyei re-checked against
+          primary sources at the maintainer's request.
+          """#
+        urls {}
+        quotes {}
+      }
+    }
+  }
 }

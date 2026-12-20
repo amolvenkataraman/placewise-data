@@ -47,10 +47,10 @@ inputs {
   }
 }
 datasets {
-  new { path = "datasets/worldviews/areas.json"; sha256 = "06527e0dbf53810e6f8ceb9f63731dff5a1b2cec7e188d70fb77933fe67eebfc" }
-  new { path = "datasets/worldviews/maritime.json"; sha256 = "5966afb9dd2fe10f1119a066f90b21fb8b99e546da55ec7af25c79b540f5aa73" }
+  new { path = "datasets/worldviews/areas.json"; sha256 = "7edb4990e30f333c90c43c8eccf8adc91ac9acf8c4e6cc8bcf495cb9312cf31d" }
+  new { path = "datasets/worldviews/maritime.json"; sha256 = "97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f" }
   new { path = "datasets/worldviews/subdivisions.json"; sha256 = "e13ce543f32f59f42fdfde292864dd229e0e02b10355866aaaf19e9a44fd2d83" }
-  new { path = "datasets/worldviews/units.json"; sha256 = "e4a53d32b64bd2a6a56990f4e64759bc73f766246e9a13c5bb580eecf75fa311" }
+  new { path = "datasets/worldviews/units.json"; sha256 = "c7a8846c37caa9c98889a301ddbe3345a179aec4abdcc6271781cefda629fd0a" }
 }
 
 // ----- index -----
@@ -372,6 +372,35 @@ history {
         urls {}
         quotes { "09007" "連江縣" "Lienchiang County" "Kinmen County" }
         sha256 = "9ff4d337e03a711d7e17caaf4d0c46a0fe2c6bd3660b321a2e35123030d8491c"
+      }
+    }
+  }
+  new {
+    date = "2026-12-20"
+    kind = "audit"
+    change = #"""
+      The PRC's listings for Kinmen and Matsu are now cited. Jinmen is a county of Quanzhou; Matsu is a
+      township (马祖乡) of Lianjiang County, Fuzhou, not a county. Both are in Fujian, as the CN view answers.
+      ISO's own page for 3166-2:CN could not be read, so `CN-TW` still rests on secondary sources.
+      """#
+    sources {
+      new {
+        text = #"""
+          Fujian Department of Civil Affairs, administrative division codes to 30 June 2026,
+          https://mzt.fujian.gov.cn/gk/tzgg/202607/t20260710_7176497.htm (retrieved 2026-12-20): "金门县 350527"; "马祖乡 350122206".
+          """#
+        urls { "https://mzt.fujian.gov.cn/gk/tzgg/202607/t20260710_7176497.htm" }
+        retrieved = "2026-12-20"
+        quotes {}
+      }
+      new {
+        text = #"""
+          Quanzhou municipal government, https://www.quanzhou.gov.cn/zfb/zjqz/xsqgk/201709/t20170906_527728.htm
+          (retrieved 2026-12-20): Jinmen County belongs to Quanzhou, Fujian.
+          """#
+        urls { "https://www.quanzhou.gov.cn/zfb/zjqz/xsqgk/201709/t20170906_527728.htm" }
+        retrieved = "2026-12-20"
+        quotes {}
       }
     }
   }

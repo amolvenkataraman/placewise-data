@@ -100,7 +100,7 @@ def index_md(doc: dict) -> str:
         out.append(f"| {_link(e)} | {c['title']} | {_status(e)} | {c['why']} | {_sandbox(e)} |")
     out.append("")
     head = [
-        "| Id | Title | Status | Default | Notable per-view differences | Open questions for the maintainer | Sandbox |",
+        "| Id | Title | Status | Default | Notable per-view differences | Questions | Sandbox |",
         "|---|---|---|---|---|---|---|",
     ]
     for group in reg["groups"]:

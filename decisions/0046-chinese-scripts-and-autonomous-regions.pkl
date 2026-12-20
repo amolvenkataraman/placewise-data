@@ -24,7 +24,7 @@ inputs {
 }
 datasets {
   new { path = "datasets/languages/chn.json"; sha256 = "75595fad6c30772ee19831b3391ff4a1050a741d723fd1430e244b35ed63813a" }
-  new { path = "datasets/languages/world.json"; sha256 = "ea1630269b105f1668ba3d3f170e38583a97572834121d80f64f4451b2dce736" }
+  new { path = "datasets/languages/world.json"; sha256 = "dd303516ccf7225284adf1b1cb4ea6f9bc76ae2f5a302021adb3cbcabda7d548" }
 }
 
 // ----- index -----

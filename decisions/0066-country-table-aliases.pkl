@@ -22,9 +22,9 @@ datasets {}
 group = "Rules"
 summary {
   title = "Country-table aliases of contested countries"
-  defaultAnswer = "Unchanged until decided: the ISO and common forms stay aliases (option 1)"
+  defaultAnswer = "ISO's contested forms match when typed and are never returned or shown (option 3)"
   differences = "None"
-  questions = "Keep, drop the position-taking forms, or keep them for matching only?"
+  questions = "None"
 }
 closerLook = null
 
@@ -118,22 +118,22 @@ sources {
 }
 
 rule = #"""
-  To be decided. [0001](0001-default-english-labels.pkl) rule 7 keeps characterising terms out of
-  labels and [0054](0054-characterising-aliases.pkl) out of aliases; neither says whether an
-  official name that takes one side's position (ISO 3166's "Taiwan, Province of China") may be an
-  alias.
+  Option 3. The forms that take one side's position ("Taiwan, Province of China", "Falkland Islands
+  (Malvinas)") read as the country when location text or a lookup says them, and are never returned as
+  aliases nor shown. The other forms listed above stay aliases.
   """#
 
 rationale = #"""
-  Drafted by placewise's traceability check (G3): these strings ship in every install and cite no
-  record. Nothing changes until the maintainer chooses.
+  ISO 3166 prints these forms, so addresses and forms carry them and placewise must read them.
+  Showing one would take a side that [0001](0001-default-english-labels.pkl) rule 7 keeps out of
+  labels and [0054](0054-characterising-aliases.pkl) out of aliases.
   """#
 
 // ----- the answer -----
 
 answers {
   ["de_facto"] {
-    label = "Aliases unchanged until decided"
+    label = "ISO's contested forms match when typed and are never shown"
   }
 }
 

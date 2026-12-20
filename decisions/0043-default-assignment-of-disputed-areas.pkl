@@ -36,14 +36,14 @@ datasets {
 group = "Rules"
 summary {
   title = "Default assignment of disputed areas"
-  defaultAnswer = "Stable de facto control; the longer claim for fragile disputes (G1); no country where claims cannot be ordered"
+  defaultAnswer = "Stable control of the land; the longer claim for fragile disputes (G1); no country where nobody holds the land or the claimants left its status open"
   differences = "Views per Natural Earth; worked examples Crimea (RU Russia, UA Ukraine) and post-2022 Ukraine"
   questions = "Stable/fragile line (see Needs a closer look)"
 }
 closerLook {
   order = 1
   title = "Default assignment rule"
-  why = "New rule text: is the stable/fragile line where the maintainer wants it (Scarborough, Western Sahara are the nearest cases)?"
+  why = "New rule text: is the stable/fragile line where the maintainer wants it (Western Sahara is the nearest case)?"
 }
 
 // ----- where the Sandbox looks -----
@@ -173,21 +173,6 @@ sources {
   }
   new {
     text = #"""
-      UN General Assembly resolution 65/308, *Admission of the Republic of South Sudan to membership in
-      the United Nations* (14 July 2011),
-      https://documents.un.org/api/symbol/access?s=A/RES/65/308&l=en&t=pdf (retrieved 2026-12-15,
-      SHA-256 `c807206a68443e17d65cfc95fc997873d044a097a0e33901e98e3967bbcfc7b9`): the date from
-      which South Sudan's claim to Abyei is a state's claim ([0027](0027-abyei.pkl)).
-      """#
-    urls {
-      "https://documents.un.org/api/symbol/access?s=A/RES/65/308&l=en&t=pdf"
-    }
-    retrieved = "2026-12-15"
-    quotes {}
-    sha256 = "c807206a68443e17d65cfc95fc997873d044a097a0e33901e98e3967bbcfc7b9"
-  }
-  new {
-    text = #"""
       Natural Earth 1:10m disputed areas, archived (SHA-256 in
       [0001](0001-default-english-labels.pkl#sources)): Crimea `ADM0_A3` RUS, "Admin. by Russia; Claimed
       by Ukraine"; "Donetsk People's Republic", "Luhansk People's Republic" `ADM0_A3` UKR.
@@ -207,14 +192,21 @@ rule = #"""
   1. **Stable dispute**: one claimant has administered the area continuously and the line of control
      around it is not moving. De facto answers that claimant, however recent or contested its title
      (Crimea, administered by Russia since 2014; Northern Cyprus since 1974; Kosovo since 1999).
+     Control means control of the land itself: people stationed or living there, an installation the
+     claimant maintains there, or a binding judgment awarding it title. Patrolling or closing the
+     surrounding water, and laws or declarations about the area, are not enough on their own.
   2. **Fragile dispute**: the line of control is still moving (an active front), or no claimant
      administers the area in an ordinary, continuous way (an interim or contested administration,
      an international force). De facto answers the claimant with the **longer claim**: the state
      that claimed the area first and has kept claiming it, usually the one that held it before the
      current dispute began. Who is fighting, who holds most of it this month, and who is in the right
      do not enter.
-  3. **No answer**: where the claims cannot be ordered from the sources (competing historical claims
-     of comparable age) or nobody claims the area, de facto answers no country.
+  3. **No answer**: de facto answers no country where nobody claims the area; where the claims cannot
+     be ordered from the sources; where the area is uninhabited and no claimant controls the land
+     itself; or where the claimants have agreed an interim status that leaves sovereignty open and
+     none of them administers the whole area. This point applies before point 2. The uninhabited
+     places of [0049](0049-other-disputed-areas.pkl) keep Natural Earth's holder until each has
+     been checked against it (the list is in this record's questions).
   4. **In every case** the area is flagged ([0003](0003-disputed-flag.pkl)) with its claimants and its
      administrator(s), and the views answer as Natural Earth's columns say
      ([0002](0002-views-and-admin1-under-a-view.pkl)), except where an entry here corrects a column;
@@ -242,14 +234,15 @@ rationale = #"""
   until the dispute settles, without judging the merits. Once control is stable, the de facto view
   does what its name says, as it always has (Crimea, Northern Cyprus, Kashmir).
 
-  The rule changes three outcomes in the G1 batch; the other assignment entries were checked against
-  it and keep their answers:
+  The rule changes one outcome in the G1 batch (0014); points 1 and 3, sharpened on 2026-12-20, give
+  Abyei and Scarborough Shoal the answers of the first draft again. The other assignment entries keep
+  their answers:
 
   | Entry | Branch | Outcome |
   |---|---|---|
   | [0014](0014-crimea.pkl) Crimea and occupied Ukraine | Crimea stable; post-2022 areas fragile | **Changed**: post-2022 areas Ukraine de facto, flagged; RU view Russia (was an open question) |
-  | [0027](0027-abyei.pkl) Abyei | fragile (interim status, UNISFA, no joint administration) | **Changed**: no country → Sudan, flagged (Sudan's claim since 1956; South Sudan's as a state since 2011) |
-  | [0032](0032-south-china-sea-islands.pkl) Scarborough Shoal | stable (China has controlled it since 2012) | **Changed**: no country → China / Hainan, flagged |
+  | [0027](0027-abyei.pkl) Abyei | agreed interim status that leaves sovereignty open; nobody administers the whole area (point 3) | No country, flagged |
+  | [0032](0032-south-china-sea-islands.pkl) Scarborough Shoal | uninhabited rocks; China controls the water, nobody the land (point 3) | No country, flagged |
   | 0032 Spratly Islands | control divided feature by feature; claims not orderable | Unchanged: no country (point 3) |
   | 0032 Paracel Islands | stable (China since 1974) | Unchanged: China |
   | [0019](0019-west-bank-east-jerusalem-gaza.pkl) Gaza | fragile since 2023; Palestine the only sovereignty claimant | Unchanged: Palestine |
@@ -318,9 +311,57 @@ perViewNote = null
 
 openQuestions {
   #"""
-    Is the line between "stable" and "fragile" drawn where the maintainer wants it? The cases nearest
-    it are Scarborough Shoal (stable here: China's control has not changed since 2012, though the
-    Philippines contests it at sea) and Western Sahara (stable here: the berm has not moved since the
-    1991 ceasefire, though the Polisario Front declared it over in 2020).
+    Is the line between "stable" and "fragile" drawn where the maintainer wants it? The nearest case is
+    Western Sahara (stable here: the berm has not moved since the 1991 ceasefire, though the Polisario
+    Front declared it over in 2020).
     """#
+  #"""
+    Uninhabited places of [0049](0049-other-disputed-areas.pkl) that might answer no country under
+    point 3 and have not been checked one by one: Rockall, Bassas da India, Navassa, Swains, Matthew
+    and Hunter, Perejil, Bird Island, Brazilian Island and Hans Island. They keep Natural Earth's
+    holder, flagged, until a record settles each.
+    """#
+}
+
+history {
+  new {
+    date = "2026-12-20"
+    kind = "revision"
+    change = #"""
+      Points 1 and 3 now say what control is: control of the land, not of the water around it, and no
+      country where nobody controls the land or the claimants agreed to leave the status open. Scarborough
+      Shoal ([0032](0032-south-china-sea-islands.pkl)) and Abyei ([0027](0027-abyei.pkl)) answer no country
+      again. Dokdo, the Senkakus, the Paracels, Serranilla and Bajo Nuevo keep their answers.
+      """#
+    sources {
+      new {
+        text = #"""
+          The maintainer's approval of the register, 2026-12-20, with Scarborough Shoal and Abyei re-checked against
+          primary sources at the maintainer's request.
+          """#
+        urls {}
+        quotes {}
+      }
+      new {
+        text = #"""
+          Permanent Court of Arbitration, *The South China Sea Arbitration*, Award of 12 July 2016, https://docs.pca-cpa.org/2016/07/PH-CN-20160712-Award.pdf
+          (retrieved 2026-12-20): paragraph 333 quotes sailing directions giving two rocks a "surface area of approximately 10 sq.
+          meters"; paragraph 334 calls the shoal "encumbered by a number of rocks that remain exposed at high tide"; paragraph
+          1108: the findings on fishing "do not involve any finding of sovereignty over Scarborough Shoal".
+          """#
+        urls { "https://docs.pca-cpa.org/2016/07/PH-CN-20160712-Award.pdf" }
+        retrieved = "2026-12-20"
+        quotes { #"do not involve any finding of sovereignty over Scarborough Shoal"# #"encumbered by a number of rocks that remain exposed at high tide"# }
+      }
+      new {
+        text = #"""
+          Agreement on temporary arrangements for the administration and security of the Abyei Area, 20 June 2011
+          (S/2011/384), https://documents.un.org/api/symbol/access?s=S/2011/384&l=en&t=pdf (retrieved 2026-12-20): the arrangements "shall not prejudge the final status of the Abyei Area".
+          """#
+        urls { "https://documents.un.org/api/symbol/access?s=S/2011/384&l=en&t=pdf" }
+        retrieved = "2026-12-20"
+        quotes { #"shall not prejudge the final status of the Abyei Area"# }
+      }
+    }
+  }
 }

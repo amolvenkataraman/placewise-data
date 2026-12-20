@@ -59,9 +59,9 @@
     "scarborough-shoal": {
       "name": "Scarborough Shoal",
       "areas": ["ne:1159321227"],
-      "holder": "CN",
+      "holder": null,
       "claimants": ["CN", "PH", "TW"],
-      "views": {},
+      "views": {"CN": "CN"},
       "eez": [
         {
           "mrgid": 8322,
@@ -73,7 +73,7 @@
       ],
       "decision": "0032",
       "sources": ["naturalearth-disputed", "marineregions-eez"],
-      "notes": "Marine Regions draws the shoal inside the Philippines' 200 NM zone (8322), while 0032 gives the shoal itself to China de facto: the waters and the feature answer differently until 0052 is settled."
+      "notes": "Marine Regions draws the shoal inside the Philippines' 200 NM zone (8322), which its waters answer (0052); the shoal itself answers no country, and China under CN (0032)."
     },
     "south-china-sea": {
       "name": "South China Sea overlapping claims",

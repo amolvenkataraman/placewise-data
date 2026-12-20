@@ -310,4 +310,23 @@ history {
       }
     }
   }
+  new {
+    date = "2026-12-20"
+    kind = "audit"
+    change = #"""
+      An English text of the Moroccan government using "Arabian Gulf" was found; it names the region.
+      """#
+    sources {
+      new {
+        text = #"""
+          Moroccan Ministry of Foreign Affairs, 5 December 2020, archived copy,
+          http://web.archive.org/web/20250211083616/https://diplomatie.ma/en/morocco-notes-immense-optimism-great-satisfaction-positive-developments-underway-overcome-disagreements-between-brothers-gcc
+          (retrieved 2026-12-20): "all the countries of the Arabian Gulf".
+          """#
+        urls { "http://web.archive.org/web/20250211083616/https://diplomatie.ma/en/morocco-notes-immense-optimism-great-satisfaction-positive-developments-underway-overcome-disagreements-between-brothers-gcc" }
+        retrieved = "2026-12-20"
+        quotes { #"all the countries of the Arabian Gulf"# }
+      }
+    }
+  }
 }
