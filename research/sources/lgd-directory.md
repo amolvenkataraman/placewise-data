@@ -261,9 +261,9 @@ How packs up to 2026.11.1 used it (no build reads it since 2026.12, above):
   the daily CSVs (one CSV per day; the newest day is read). The mirror adds nothing to the
   reports.
 - Codes become ids: `lgd:state:<code>`, `lgd:district:<code>`, `lgd:ulb:<code>`.
-- LGD's PIN tables are noisy (a PIN code listed for every ULB of a state is an office address,
-  not membership), so the India pack's states, districts and cities are postal approximations:
-  unions of the PIN areas LGD's tables put in each unit (packbuild/README.md, India pack).
+- LGD's PIN tables are noisy (a PIN code listed for every ULB of a state is an office address, not
+  membership), so the India pack's states, districts and cities are postal approximations: unions of
+  the PIN areas LGD's tables put in each unit (placewise `packbuild/docs/packs.md`, "India pack").
 - Also decides which city each neighbourhood point belongs to (its PIN area's city in the
   crosswalk).
 - Fed `ind/states`, `ind/districts`, `ind/cities`, `ind/pincodes`, `ind/neighbourhoods`.
@@ -274,7 +274,7 @@ How packs up to 2026.11.1 used it (no build reads it since 2026.12, above):
 
 Read from the placewise code (packbuild/ind/lgd.py, packbuild/india.py, packbuild/ind/layers.py,
 packbuild/ind/crosswalk.py, packbuild/ind/names.py; registry entries `lgd-directory` in
-src/placewise/sources/boundaries.json and places.json; packbuild/README.md, "India pack").
+src/placewise/sources/boundaries.json and places.json; packbuild/docs/packs.md, "India pack").
 
 Inputs, six reports (newest daily CSV of the October 2026 archive; row counts of the 31 October
 2026 files):
@@ -306,7 +306,7 @@ What ends up in the pack:
 - **`pincodes`**: per PIN area, `lgd_district`, `lgd_subdistrict` and `city` (`lgd:ulb:<code>`).
   These come from the crosswalk. Its first district rule is "the district (then sub-district) most
   of the PIN code's LGD villages are in", which answered for 17,143 areas against 2,039 for the
-  India Post fallback (packbuild/README.md).
+  India Post fallback (packbuild/docs/packs.md).
 - **`neighbourhoods`**: a post office point is a neighbourhood only if its PIN area is in a city.
   It takes that city's id and names (`city_of_pin`, `city_names`), all from LGD.
 - **`regions`**: datasets/regions/ind.json's `lgd_units` (`district:<code>`,
@@ -337,7 +337,7 @@ What removing LGD breaks:
 | B. Census of India 2011 (Village/Town-wise Primary Census Abstract on data.gov.in, one resource per district, for example https://www.data.gov.in/resource/villagetown-wise-primary-census-abstract-2011-thane-district-maharashtra) | GODL (data.gov.in footer). Not checked per resource | 2011 states, districts, sub-districts, villages and towns with Census 2011 codes. No PIN mapping, no ULB codes, 2011 units (about 640 districts; no Telangana or Ladakh; many districts created since) | High. About 640 resource downloads, a 2011-to-current concordance, and no city to PIN link |
 | C. India Post directory (`indiapost-pincode-directory`, already in the pack) | GODL, accepted | State and district names per office. No codes, no sub-districts, no ULBs | Low for states and districts (the code path exists as crosswalk rule 2). Cities and neighbourhoods are lost |
 | D. Natural Earth admin1 (`naturalearth`) | Public domain, accepted | States as de facto surveyed-ish polygons, ISO codes. No districts, no codes beyond ISO, no PINs | Low for states. The world pack already answers admin1 from it |
-| E. Survey of India / Bhuvan | No licence (Bhuvan). SoI: account and order, "consultative, research and education" use (packbuild/README.md, "Not here") | Official boundaries | Refused |
+| E. Survey of India / Bhuvan | No licence (Bhuvan). SoI: account and order, "consultative, research and education" use (placewise `packbuild/docs/packs.md`, "India pack") | Official boundaries | Refused |
 | F. OCHA COD-AB IND (`ocha-cod-ab`; FAO GAUL from Survey of India, 2023-10-23) | CC-BY-3.0-IGO, accepted | Admin 1 38, admin 2 701 polygons, English names, GAUL `srcid` codes. Not India's view (GAUL's Kashmir split and disputed units, `research/sources/ocha-cod-ab.md`). No LGD codes, no ULBs, no PINs | Moderate. Districts would be 701 against LGD's 790, and polygons, not PIN unions |
 | G. geoBoundaries IND (`geoboundaries`) | ADM1 `LicenseRef-CC-BY-2.5-IN` (accepted); ADM2 ODbL (`-sa` packs only) | States in India's view (DataMeet); districts (2021) only under share-alike. No ULBs, no PINs | Moderate (ADM1). ADM2 is not usable in attribution packs |
 | H. Wikidata (`wikidata`) | CC0, accepted | LGD codes as properties: P12747 LGD State or UT Code (36 items), P12746 LGD District Code (791), P12748 LGD Subdistrict Code (7,227), P12745 LGD Village Code (78,705, of which 20,925 also have a postal code P281), P6425 LGD local body code (7,720, mostly gram panchayats: 6,124; urban types only about 250: 90 municipal councils, 87 municipalities, 59 cantonment boards, 14 municipal corporations ...). Counts from the Wikidata Query Service, 2026-12-15 | Moderate for states, districts and sub-districts: it keeps the `lgd:` ids and names, with India Post or Wikidata village PINs as the crosswalk. Cities are mostly missing (about 250 of LGD's 5,050 ULBs) and village PIN coverage is about a quarter |

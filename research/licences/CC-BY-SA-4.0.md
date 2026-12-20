@@ -113,6 +113,6 @@ allowed, but adaptations must stay under CC BY-SA 4.0, so it cannot enter attrib
 
 None yet in the source registry. Candidates: Wikidata-adjacent and Wikipedia-derived text is CC
 BY-SA (Wikidata itself is CC0); some national and community gazetteers and boundary sets are
-published under CC BY-SA 4.0. packbuild/README.md mentions "the share-alike
+published under CC BY-SA 4.0. packbuild/docs/packs.md mentions "the share-alike
 timezone-boundary-builder data" (which placewise avoids); that project's releases are ODbL, not CC
 BY-SA, so it would belong under `ODbL-1.0`.

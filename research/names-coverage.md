@@ -1,9 +1,9 @@
 # Names in local languages: sources, conflicts, coverage and sizes (placewise#14)
 
-A prototype, `python -m packbuild.localnames` (placewise `packbuild/README.md`, "Names prototype"),
-collects every name that the registry's names sources give to each feature of the 14 packs of
-2026.11.1. It compares those names and measures what a names layer would cover and weigh. No pack
-reads anything from it. The numbers below come from
+The study behind the names build, `python -m packbuild.localnames` (placewise
+`packbuild/docs/names.md`). It collects every name that the registry's names sources give to each
+feature of the 14 packs of 2026.11.1. It compares those names and measures what a names layer would
+cover and weigh. The numbers below come from
 [`coverage/names/2026.11.1.json`](../coverage/names/2026.11.1.json), which the tool writes.
 `candidates.tsv.gz` (12 million rows, 96 MB) stays in the build's output folder because it is
 derived from the raw data.
@@ -356,13 +356,12 @@ script) costs about 100 assets and keeps each pack under about 2 MB.
 
 The location packs grow by 11.2 MB, or 17.8 MB with aliases.
 
-## Open questions
+## Questions
 
-- The Korean licence basis (`licences/LicenseRef-public-domain.md`, proposed basis 3) and Japan
-  Post's no-copyright statement need the maintainer's confirmation.
+- The Korean licence basis (`licences/LicenseRef-public-domain.md`, basis 3) and Japan Post's
+  no-copyright statement: accepted as public domain by the maintainer, 2026-12-20.
 - CLDR 49's release zip carries "Copyright © 2001–2026 Unicode, Inc."; placewise's
   `UNICODE_NOTICE` has cldr-json's 2015-2024. If names ship from the zip, the notice changes.
-- GNS: the archive needs a copy downloaded by hand from a network that NGA serves.
-- Should P1448 rank last (as proposed) or be kept as a per-view "official name"?
-- Where do overrides live: `datasets/names/` or decisions? The proposal is a CSV citing decision
-  ids.
+- GNS is not used: the archive has no copy.
+- P1448 (official names) are aliases only, never display names (decision 0001).
+- Overrides live in `datasets/names/overrides.json`, each citing its decision.

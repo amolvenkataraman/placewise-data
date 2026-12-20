@@ -28,3 +28,7 @@ jobs:
       - name: map and banner are current
         working-directory: placewise
         run: python3 -m packbuild.coverage map --check --data "$GITHUB_WORKSPACE/placewise-data"
+      # the docs' links and anchors, and the placewise headings they cite
+      - name: links and cited headings
+        working-directory: placewise
+        run: python3 scripts/check_docs.py "$GITHUB_WORKSPACE/placewise-data" --with .

@@ -1,7 +1,7 @@
 name: attest
 
-# Sigstore provenance for a published data release (placewise#15; placewise's docs/determinism.md,
-# "Checking a release"). It lives here because data releases are published here: placewise's
+# Sigstore provenance for a published data release (placewise's docs/determinism.md,
+# "Attestations"). It lives here because data releases are published here: placewise's
 # packbuild.release runs `gh release create --repo amolvenkataraman/placewise-data`, which fires
 # `release: published` in this repository only, and the attestations are then stored with the
 # files they describe. Verify one with

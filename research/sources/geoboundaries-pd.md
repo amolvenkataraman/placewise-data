@@ -22,7 +22,7 @@ Registry licence id: `LicenseRef-public-domain` (`licences/LicenseRef-public-dom
 The US territories' files are US Census Bureau works, outside copyright under 17 U.S.C. 105
 (geoBoundaries `licenseSource`: https://www.census.gov/about/policies/open-gov/open-data.html).
 Benin's file is stated public domain by geoBoundaries from the Stanford EarthWorks record; the
-weakest of the four, noted for the maintainer.
+weakest of the four, kept with this caveat (maintainer, 2026-12-20).
 
 Not registered, with the reason: public-domain or CC0 claims whose upstream is Wikipedia, Wikimedia
 Commons, Pixabay or geoBoundaries itself (El Salvador's ADM2 is traced from

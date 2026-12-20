@@ -7,7 +7,7 @@ was built from.
 - Each release includes an `ATTRIBUTION.md` listing the sources used by the packs in that release,
   with each source's licence, website and required credit line. That file is the authoritative
   list for the release it is attached to.
-- Each pack also records its source ids in its own `pack.json` and in the release's `index.json`.
+- Each pack also records its source ids in its own manifest and in the release's index.
 - The licence of the placewise code does not apply to the data in the packs.
 - Reuse of the data is governed by each source's own licence terms. Read them for your own
   obligations (for example, giving credit), particularly before redistributing a pack or data

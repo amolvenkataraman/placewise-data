@@ -151,6 +151,8 @@ the dataset. To reopen:
 If either gives CC BY 4.0 or attribution-only terms, register the source under that id (CC-BY-4.0
 if so) rather than this LicenseRef.
 
+IBGE's own files are not used (maintainer, 2026-12-20): an optional upgrade over COD-AB for later.
+
 ## Sources using it
 
 None. Candidates:

@@ -1,14 +1,14 @@
 # Research: sources and licences
 
-The written record behind every raw input of the packs. Nothing raw is kept in this repository:
-the raw files live only in the maintainer's local archive (see the README's "Sources lockfile"
-section), and this folder holds citations, quoted terms and hashes.
+The written record behind every raw input of the packs. Nothing raw is kept in this repository: the
+raw files live only in the maintainer's local archive (see [docs/sources.md](../docs/sources.md)),
+and this folder holds citations, quoted terms and hashes.
 
 | Folder | One file per | Read by |
 |---|---|---|
 | `sources/<source-id>.md` | source id of placewise's registry (`src/placewise/sources/*.json`) | reviewers; `packbuild sources check` (every `sources.lock.json` entry needs its source's doc, and the doc lists the entry's SHA-256) |
 | `licences/<licence-id>.md` | licence id used in the registry (SPDX, or `LicenseRef-...`) | placewise's licence gate (`packbuild sources check` reads the front matter) |
-| `<topic>.md` | question spanning sources: `china-family.md`, `admin2-sources.md` (per-country table and coverage estimate), `maritime-and-official-views.md`, `languages.md` (the language policy dataset's method), `names-coverage.md` (names sources, conflicts, coverage and sizes, placewise#14), `ind-districts.md` (India Post's districts against LGD's: outdated names, spellings, districts it lacks), `osm-sa-study.md` (what OpenStreetMap adds, data#10), `ind-new-districts-profile.md` (the 56 districts India Post lacks: people, PIN areas, gazettes, Wikidata, options) | reviewers; the coverage matrix (#6) and decisions (#7) cite them |
+| `<topic>.md` | question spanning sources: `china-family.md`, `admin2-sources.md` (per-country table and coverage estimate), `maritime-and-official-views.md`, `languages.md` (the language policy dataset's method), `names-coverage.md` (names sources, conflicts, coverage and sizes), `ind-districts.md` (India Post's districts against LGD's: outdated names, spellings, districts it lacks), `osm-sa-study.md` (what OpenStreetMap adds), `ind-new-districts-profile.md` (the 56 districts India Post lacks: people, PIN areas, gazettes, Wikidata, options) | reviewers; the coverage matrix and decisions cite them |
 | `english-names-0.3.0.tsv` | feature whose English name (`languages=["en"]`) in placewise 0.3.0's names tables differs from release 2026.11.1's: pack, layer, id, both names, the new name's tag, kind and source, and its class (`python -m packbuild.localnames english-diff`; placewise `docs/deviations.md`, "English names in 0.3.0") | reviewers; decision 0001's audit of 2026-12-17 |
 
 ## A licence analysis (`licences/<licence-id>.md`)
@@ -31,7 +31,7 @@ verdict: accepted
   - `non-commercial`, `no-derivatives`: as in the Creative Commons licences;
   - `restricted`: any other condition (no redistribution, registration, field-of-use limits);
   - `none`: no licence found.
-- `verdict` is `accepted` or `refused`. placewise's rule (placewise#28): `public-domain` and
+- `verdict` is `accepted` or `refused`. placewise's rule: `public-domain` and
   `attribution` are accepted once this analysis exists; `share-alike` is accepted for `-sa` packs
   only; `non-commercial`, `no-derivatives`, `restricted` and `none` are always refused.
 

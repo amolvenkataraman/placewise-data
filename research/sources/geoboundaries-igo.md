@@ -28,8 +28,8 @@ licence and the URI, as CC BY 3.0 IGO asks.
 
 Caveat for Egypt: the 2020 HDX dataset names CAPMAS as source. OCHA's later switch of COD-AB EGY to
 "CAPMAS; SALB" suggests SALB was involved in a later revision, not in the 2020 one; the 2020
-geometry is used on HDX's licence statement of the time. Flag it for the maintainer with the COD-AB
-provenance questions.
+geometry is used on HDX's licence statement of the time. Kept on that statement (maintainer,
+2026-12-20).
 
 ## Coverage
 

@@ -355,6 +355,9 @@ Not fetched: the other COD-AB country files, since the global admin 2 already ho
 ## Open items
 
 - **SALB terms**: read on 2026-12-15 (`licences/LicenseRef-UN-SALB-Terms-of-Use.md`): non-commercial use only and no changes to the geometry without the contributor's consent, so refused. COD-AB's CC BY 3.0 IGO label can't add rights SALB did not give: EGY, GEO, JOR, NZL, TKM, BRN and the other SALB countries stay without a COD-AB admin 2.
-- **Licences not yet analysed** that would open better national sources: KOGL Type 1 (KOR, plus registration), IBGE terms (BRA), INEGI Términos de Libre Uso (MEX), CC BY 3.0 unported and CC BY 2.5 generic (geoBoundaries ALB and others), Singapore ODL, swisstopo.
+- **Licences not analysed**, whose national sources are not used for now (maintainer, 2026-12-20):
+  KOGL Type 1 (KOR, plus registration), IBGE terms (BRA), INEGI Términos de Libre Uso (MEX), CC BY
+  3.0 unported and CC BY 2.5 generic (geoBoundaries ALB and others), Singapore ODL, swisstopo.
 - **RUS**: no licensable admin 2. Rosstat's municipal boundaries are not published as open geodata; COD-AB RUS is GADM and geoBoundaries RUS is OSM. Only a `-sa` pack can have it.
-- **COD-AB provenance** for CHN, CUB, MAR and TJK (FAO contributions): ask OCHA FISS.
+- **COD-AB provenance** for CHN, CUB, MAR and TJK (FAO contributions): shipped with a caveat
+  (`sources/ocha-cod-ab.md`).

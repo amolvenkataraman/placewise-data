@@ -280,9 +280,8 @@ be marked unverified.
 ## Licensing mechanics of a `-sa` pack
 
 What the ODbL 1.0 asks of placewise (`licences/ODbL-1.0.md` quotes each clause), and how a `-sa`
-pack would be built so that it never reaches the attribution-only packs. None of it is built yet:
-what exists today is the registry's share-alike flag, the `-sa` name rule `packbuild.release`
-enforces, and the planner's separate share-alike pools; the rest is proposed.
+pack is kept from ever reaching the attribution-only packs. This is the proposal as written before
+the decision; what was built is in placewise's `docs/share-alike.md`.
 
 ### What the ODbL requires of us
 
@@ -377,7 +376,7 @@ Per setting, over `attr` (the JSON's `proposals` lists each country's levels, pe
   admin 3 of KR (65.6%), BR (districts, 88.6%) and the US (incorporated places, 62.5%): 142.7 MB in
   10 assets.
 
-## Proposed rule
+## The rule
 
 **Moderate, over the attribution-only sources as planned**:
 
@@ -408,7 +407,9 @@ Why moderate: strict differs only by Macao (0.7 million people, under its floor)
 levels OSM covers only partly (US incorporated places, Korean dong, Brazilian districts, the UAE),
 which an app cannot rely on, and adds 51 MB.
 
-### Questions for the maintainer
+### Questions, answered 2026-12-16
+
+The answers are under "Decision" at the top.
 
 1. **The rule** (moderate, strict or permissive), or other numbers.
 2. **Stand-in levels.** China's admin 2 (97.8%) and Russia's (99.6%) pass only with the units of a

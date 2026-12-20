@@ -1,24 +1,31 @@
 # Contributing to placewise-data
 
-Changes are ordinary pull requests. What each part of the repository needs is in the
-[README](README.md): curated `datasets/` (CC BY 4.0), the `research/` record of every source and
-licence, the `decisions/` register (`python3 scripts/decisions.py build` after a change to a
-dataset or the lockfile a decision depends on), and `sources.lock.json` (refreshing and checking a
-source). Raw data is never committed or uploaded.
+Changes are ordinary pull requests. A wrong name or boundary is worth an issue: give the place, what
+it says and what it should say, with a source.
 
-## The targeted release and the README map
+| To change | Do |
+|---|---|
+| a dataset in `datasets/` | edit the JSON and cite a source; the folder's README or `schema.json` gives the format |
+| a contested name or boundary | write or amend a record in `decisions/` ([how](decisions/README.md)); only the maintainer approves it |
+| a raw source | follow [docs/sources.md](docs/sources.md); a new one also needs a record and a licence analysis in [`research/`](research/README.md) |
+| the release being worked on | edit `release.json` and redraw the map ([how](docs/coverage.md#the-map-and-the-targeted-release)) |
 
-[`release.json`](release.json) names the release this repository is being updated for (data
-version, the placewise version it is for, and its status: `in progress`, `frozen`, `published`).
-The banner at the top of the README and the map under it (`coverage/map.svg`) are generated from it
-and the newest `coverage/computed/<data version>.json`. Never edit them by hand; after changing
-`release.json` or adding a coverage report, run from a placewise checkout beside this one:
+Never commit or upload raw data, and never edit generated files: `decisions/INDEX.md`,
+`decisions/index.json`, the README's blocks, and everything in `coverage/` but `manual.csv`.
+
+Before you push:
 
 ```
-uv run python -m packbuild.coverage map            # or plain python3: it needs no dependency
-uv run python -m packbuild.coverage map --check    # what CI runs: exit 1 if stale
+python3 scripts/decisions.py build      # after changing a record, or a file one depends on
+python3 scripts/decisions.py check
 ```
 
-and commit `coverage/map.svg` and `README.md` with the change. A new coverage report comes from
-`python -m packbuild.coverage PACK_DIR ...` (placewise's `packbuild/README.md`, "Coverage"). The
-grades are explained in the README under the map.
+and, from a [placewise](https://github.com/amolvenkataraman/placewise) checkout beside this one:
+
+```
+uv run python -m packbuild.sources check                        # sources and licences have records
+python3 -m packbuild.coverage map --check                       # the map and banner are current
+python3 scripts/check_docs.py ../placewise-data --with .        # links and cited headings
+```
+
+Data you contribute to `datasets/` is licensed CC BY 4.0, as the folder is.
