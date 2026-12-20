@@ -5,9 +5,17 @@ import "schema/Places.pkl"
 id = "0002"
 title = "Which views exist, and the admin-1 a view answers when it moves an area"
 heading = "Views, and the admin-1 a view answers when it moves an area"
-status = "proposed"
+status = "approved"
 proposed = "2026-12-15"
-approval = null
+approval {
+  by = "justin13888"
+  date = "2026-12-20"
+  snapshot {
+    ["input naturalearth/admin1/ne_10m_admin_1_states_provinces.zip"] = "efc59726337323058f9446210adc96673179cd344e053666ee3d28cb58ba2b05"
+    ["input naturalearth/countries/ne_10m_admin_0_countries.zip"] = "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6"
+    ["input naturalearth/disputed_areas/ne_10m_admin_0_disputed_areas.zip"] = "a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438"
+  }
+}
 supersedes {}
 supersededBy = null
 

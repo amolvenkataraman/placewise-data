@@ -5,9 +5,22 @@ import "schema/Places.pkl"
 id = "0028"
 title = "Ilemi Triangle"
 heading = "Ilemi Triangle"
-status = "proposed"
+status = "approved"
 proposed = "2026-12-15"
-approval = null
+approval {
+  by = "justin13888"
+  date = "2026-12-20"
+  snapshot {
+    ["dataset datasets/worldviews/areas.json"] = "7edb4990e30f333c90c43c8eccf8adc91ac9acf8c4e6cc8bcf495cb9312cf31d"
+    ["decision 0001"] = "e7d32f36b705430de573ec23eb7c9741705d033a1f5338dc68a3d689b4dcc94a"
+    ["decision 0002"] = "47a25a1043fee3e19a83189d1e347157a8e5ddad22408172814765a471d71a92"
+    ["decision 0043"] = "8da9b5a38574c1081cee0699c2acf09aa46894a4b547423f640e6bf844460898"
+    ["decision 0051"] = "1260e352fc34674dcc79e1f276827140aff8698e3ca2e7167c9a95f8116789a6"
+    ["input cldr/common/cldr-common-49.zip"] = "78403d8d6fb1fed6e208bf9001bf5be00bb5abfd9f8110dae062bf49309d6a89"
+    ["input naturalearth/admin1/ne_10m_admin_1_states_provinces.zip"] = "efc59726337323058f9446210adc96673179cd344e053666ee3d28cb58ba2b05"
+    ["input naturalearth/disputed_areas/ne_10m_admin_0_disputed_areas.zip"] = "a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438"
+  }
+}
 supersedes {}
 supersededBy = null
 

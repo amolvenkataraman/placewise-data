@@ -5,9 +5,20 @@ import "schema/Places.pkl"
 id = "0027"
 title = "Abyei"
 heading = "Abyei"
-status = "proposed"
+status = "approved"
 proposed = "2026-12-15"
-approval = null
+approval {
+  by = "justin13888"
+  date = "2026-12-20"
+  snapshot {
+    ["dataset datasets/worldviews/areas.json"] = "7edb4990e30f333c90c43c8eccf8adc91ac9acf8c4e6cc8bcf495cb9312cf31d"
+    ["decision 0003"] = "21f21b2082990d7b36f24308ac8d4a577a748a4fba0e50e49273a5471f62e06b"
+    ["decision 0018"] = "be45fc8c00d2966f6f7ec5a4f0437d3c09159b542aaf07202d1a92ff12822e21"
+    ["decision 0043"] = "8da9b5a38574c1081cee0699c2acf09aa46894a4b547423f640e6bf844460898"
+    ["input naturalearth/countries/ne_10m_admin_0_countries.zip"] = "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6"
+    ["input naturalearth/disputed_areas/ne_10m_admin_0_disputed_areas.zip"] = "a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438"
+  }
+}
 supersedes {}
 supersededBy = null
 

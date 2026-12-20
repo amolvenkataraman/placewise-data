@@ -5,9 +5,17 @@ import "schema/Places.pkl"
 id = "0058"
 title = "Romanisation of names in Taiwan: Hanyu Pinyin with MOI's English generics, after the customary forms"
 heading = "English fallback names in Taiwan"
-status = "proposed"
+status = "approved"
 proposed = "2026-12-17"
-approval = null
+approval {
+  by = "justin13888"
+  date = "2026-12-20"
+  snapshot {
+    ["decision 0001"] = "e7d32f36b705430de573ec23eb7c9741705d033a1f5338dc68a3d689b4dcc94a"
+    ["decision 0056"] = "2aa86e3f3a287feedf4c1d188419e49d3ed20f3c9180e9f2b9056d3e7d5d9d35"
+    ["input moi-place-name-romanization/place_names/download"] = "6e352eaf6a6f2204975a5156d957f9b5803eb95dabce3aba137d53c8a9af4ba4"
+  }
+}
 supersedes {}
 supersededBy = null
 

@@ -5,9 +5,17 @@ import "schema/Places.pkl"
 id = "0055"
 title = "The city of a Hong Kong or Macao point under CN"
 heading = "The city of a Hong Kong or Macao point under the CN view"
-status = "proposed"
+status = "approved"
 proposed = "2026-12-17"
-approval = null
+approval {
+  by = "justin13888"
+  date = "2026-12-20"
+  snapshot {
+    ["decision 0002"] = "47a25a1043fee3e19a83189d1e347157a8e5ddad22408172814765a471d71a92"
+    ["decision 0005"] = "c710c0bf54773e92bdd04b0413f6f29b7431005cd843f927f773316fc8e74884"
+    ["decision 0006"] = "9dec2f7904c662855d3e61a7e2d78b8bad21eecc596cd2751d72c0fa9cbdc992"
+  }
+}
 supersedes {}
 supersededBy = null
 

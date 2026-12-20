@@ -5,9 +5,18 @@ import "schema/Places.pkl"
 id = "0048"
 title = "Local languages of disputed areas, and the views that change them"
 heading = "Local languages of disputed areas, and the views that change them"
-status = "proposed"
+status = "approved"
 proposed = "2026-12-15"
-approval = null
+approval {
+  by = "justin13888"
+  date = "2026-12-20"
+  snapshot {
+    ["dataset datasets/languages/world.json"] = "dd303516ccf7225284adf1b1cb4ea6f9bc76ae2f5a302021adb3cbcabda7d548"
+    ["decision 0044"] = "4f990ad91a7eb78b6b2e4941e39d6b749e5853d2a257b1f49d28360134cbef9e"
+    ["input cldr/territory_info/territoryInfo.json"] = "c8aa7654c87de234118f14ada0e1466eb09467bed4048da7eab3e7e63ffe335d"
+    ["input naturalearth/disputed_areas/ne_10m_admin_0_disputed_areas.zip"] = "a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438"
+  }
+}
 supersedes {}
 supersededBy = null
 

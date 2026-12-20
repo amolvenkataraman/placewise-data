@@ -5,9 +5,16 @@ import "schema/Places.pkl"
 id = "0044"
 title = "Local languages for place names (the rule every language-policy entry applies)"
 heading = "Local languages for place names"
-status = "proposed"
+status = "approved"
 proposed = "2026-12-15"
-approval = null
+approval {
+  by = "justin13888"
+  date = "2026-12-20"
+  snapshot {
+    ["dataset datasets/languages/schema.json"] = "19dbc505b364f6dacffa2b7d630b265657426e3e6becf41490377b80750b5488"
+    ["input cldr/territory_info/territoryInfo.json"] = "c8aa7654c87de234118f14ada0e1466eb09467bed4048da7eab3e7e63ffe335d"
+  }
+}
 supersedes {}
 supersededBy = null
 

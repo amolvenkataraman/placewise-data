@@ -93,12 +93,13 @@ def index_md(doc: dict) -> str:
     reg, entries = doc["register"], doc["decisions"]
     out = [f"# {reg['title']}", "", reg["intro"], "", "## Settled by the G1 answers", "", reg["settled"], ""]
     closer = sorted((e for e in entries if e["closer_look"]), key=lambda e: e["closer_look"]["order"])
-    out += ["## Needs a closer look", "", reg["closer_look"], ""]
-    out += ["| Id | Title | Status | Why | Sandbox |", "|---|---|---|---|---|"]
-    for e in closer:
-        c = e["closer_look"]
-        out.append(f"| {_link(e)} | {c['title']} | {_status(e)} | {c['why']} | {_sandbox(e)} |")
-    out.append("")
+    if closer:  # approved records are settled: index.pkl leaves their closer look out
+        out += ["## Needs a closer look", "", reg["closer_look"], ""]
+        out += ["| Id | Title | Status | Why | Sandbox |", "|---|---|---|---|---|"]
+        for e in closer:
+            c = e["closer_look"]
+            out.append(f"| {_link(e)} | {c['title']} | {_status(e)} | {c['why']} | {_sandbox(e)} |")
+        out.append("")
     head = [
         "| Id | Title | Status | Default | Notable per-view differences | Questions | Sandbox |",
         "|---|---|---|---|---|---|---|",
@@ -115,7 +116,7 @@ def index_md(doc: dict) -> str:
             s = e["summary"]
             out.append(
                 f"| {_link(e)} | {s['title']} | {_status(e)} | {s['default']} | {s['differences']} "
-                f"| {s['questions']} | {_sandbox(e)} |"
+                f"| {'settled' if e['status'] == 'approved' else s['questions']} | {_sandbox(e)} |"
             )
         out.append("")
     expired = [e for e in entries if e["status"] == "expired"]

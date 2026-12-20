@@ -5,9 +5,17 @@ import "schema/Places.pkl"
 id = "0040"
 title = "Eswatini"
 heading = "Eswatini"
-status = "proposed"
+status = "approved"
 proposed = "2026-12-15"
-approval = null
+approval {
+  by = "justin13888"
+  date = "2026-12-20"
+  snapshot {
+    ["decision 0001"] = "e7d32f36b705430de573ec23eb7c9741705d033a1f5338dc68a3d689b4dcc94a"
+    ["input cldr/common/cldr-common-49.zip"] = "78403d8d6fb1fed6e208bf9001bf5be00bb5abfd9f8110dae062bf49309d6a89"
+    ["input naturalearth/countries/ne_10m_admin_0_countries.zip"] = "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6"
+  }
+}
 supersedes {}
 supersededBy = null
 

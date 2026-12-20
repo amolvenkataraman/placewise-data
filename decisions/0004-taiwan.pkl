@@ -5,9 +5,25 @@ import "schema/Places.pkl"
 id = "0004"
 title = "Taiwan, Kinmen and Matsu"
 heading = "Taiwan, Kinmen and Matsu"
-status = "proposed"
+status = "approved"
 proposed = "2026-12-15"
-approval = null
+approval {
+  by = "justin13888"
+  date = "2026-12-20"
+  snapshot {
+    ["dataset datasets/worldviews/areas.json"] = "7edb4990e30f333c90c43c8eccf8adc91ac9acf8c4e6cc8bcf495cb9312cf31d"
+    ["dataset datasets/worldviews/maritime.json"] = "97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f"
+    ["dataset datasets/worldviews/subdivisions.json"] = "e13ce543f32f59f42fdfde292864dd229e0e02b10355866aaaf19e9a44fd2d83"
+    ["dataset datasets/worldviews/units.json"] = "c7a8846c37caa9c98889a301ddbe3345a179aec4abdcc6271781cefda629fd0a"
+    ["decision 0001"] = "e7d32f36b705430de573ec23eb7c9741705d033a1f5338dc68a3d689b4dcc94a"
+    ["decision 0043"] = "8da9b5a38574c1081cee0699c2acf09aa46894a4b547423f640e6bf844460898"
+    ["input cldr/common/cldr-common-49.zip"] = "78403d8d6fb1fed6e208bf9001bf5be00bb5abfd9f8110dae062bf49309d6a89"
+    ["input naturalearth/admin1/ne_10m_admin_1_states_provinces.zip"] = "efc59726337323058f9446210adc96673179cd344e053666ee3d28cb58ba2b05"
+    ["input naturalearth/countries/ne_10m_admin_0_countries.zip"] = "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6"
+    ["input naturalearth/disputed_areas/ne_10m_admin_0_disputed_areas.zip"] = "a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438"
+    ["input nlsc-taiwan-boundaries/county/直轄市、縣(市)界線1140318.zip"] = "9ff4d337e03a711d7e17caaf4d0c46a0fe2c6bd3660b321a2e35123030d8491c"
+  }
+}
 supersedes {}
 supersededBy = null
 

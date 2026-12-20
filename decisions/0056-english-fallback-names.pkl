@@ -5,9 +5,15 @@ import "schema/Places.pkl"
 id = "0056"
 title = "English fallback names: source and computed romanisations (the rule every romanisation entry applies)"
 heading = "English fallback names"
-status = "proposed"
+status = "approved"
 proposed = "2026-12-17"
-approval = null
+approval {
+  by = "justin13888"
+  date = "2026-12-20"
+  snapshot {
+    ["decision 0001"] = "e7d32f36b705430de573ec23eb7c9741705d033a1f5338dc68a3d689b4dcc94a"
+  }
+}
 supersedes {}
 supersededBy = null
 

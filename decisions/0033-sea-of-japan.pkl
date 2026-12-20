@@ -5,9 +5,18 @@ import "schema/Places.pkl"
 id = "0033"
 title = "Sea of Japan / East Sea"
 heading = "Sea of Japan / East Sea"
-status = "proposed"
+status = "approved"
 proposed = "2026-12-15"
-approval = null
+approval {
+  by = "justin13888"
+  date = "2026-12-20"
+  snapshot {
+    ["dataset datasets/names/overrides.json"] = "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02"
+    ["dataset datasets/worldviews/names.json"] = "9c26761cb25f9ad933e65ea33ab08474a1f7201e90bb72c8e02adbe98bb2d5bc"
+    ["decision 0001"] = "e7d32f36b705430de573ec23eb7c9741705d033a1f5338dc68a3d689b4dcc94a"
+    ["input naturalearth-physical/marine/ne_10m_geography_marine_polys.zip"] = "a2d3395904c41e718e02c3ec5bc988712164c524c236fad32d95d282ca303b2a"
+  }
+}
 supersedes {}
 supersededBy = null
 

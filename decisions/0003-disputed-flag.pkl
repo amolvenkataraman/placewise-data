@@ -5,9 +5,15 @@ import "schema/Places.pkl"
 id = "0003"
 title = "When `disputed` is set (India's unflagged holdings, and areas no view moves)"
 heading = "When `disputed` is set"
-status = "proposed"
+status = "approved"
 proposed = "2026-12-15"
-approval = null
+approval {
+  by = "justin13888"
+  date = "2026-12-20"
+  snapshot {
+    ["input naturalearth/disputed_areas/ne_10m_admin_0_disputed_areas.zip"] = "a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438"
+  }
+}
 supersedes {}
 supersededBy = null
 

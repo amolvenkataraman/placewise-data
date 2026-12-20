@@ -5,9 +5,20 @@ import "schema/Places.pkl"
 id = "0066"
 title = "Names and aliases of contested countries in placewise's country table"
 heading = "Contested countries' names and aliases in placewise's country table"
-status = "proposed"
+status = "approved"
 proposed = "2026-12-17"
-approval = null
+approval {
+  by = "justin13888"
+  date = "2026-12-20"
+  snapshot {
+    ["decision 0001"] = "e7d32f36b705430de573ec23eb7c9741705d033a1f5338dc68a3d689b4dcc94a"
+    ["decision 0004"] = "074597f01545991f3475935ede6d8a93959b5e1b6035fb06db35129926899599"
+    ["decision 0005"] = "c710c0bf54773e92bdd04b0413f6f29b7431005cd843f927f773316fc8e74884"
+    ["decision 0006"] = "9dec2f7904c662855d3e61a7e2d78b8bad21eecc596cd2751d72c0fa9cbdc992"
+    ["decision 0024"] = "826b873e830a99f78e29e59552a033c1199ede7d747fbbbbbeb84bc53826c494"
+    ["decision 0054"] = "ad77830b6a6a630facf76cf7daebcfbdbedcf07e4371271fbbd0c33674537433"
+  }
+}
 supersedes {}
 supersededBy = null
 

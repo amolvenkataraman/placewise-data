@@ -5,9 +5,19 @@ import "schema/Places.pkl"
 id = "0052"
 title = "Disputed sea areas: which waters answer which country per view (Marine Regions EEZ)"
 heading = "Disputed sea areas and the waters of disputed islands"
-status = "proposed"
+status = "approved"
 proposed = "2026-12-15"
-approval = null
+approval {
+  by = "justin13888"
+  date = "2026-12-20"
+  snapshot {
+    ["dataset datasets/worldviews/maritime.json"] = "97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f"
+    ["decision 0002"] = "47a25a1043fee3e19a83189d1e347157a8e5ddad22408172814765a471d71a92"
+    ["decision 0043"] = "8da9b5a38574c1081cee0699c2acf09aa46894a4b547423f640e6bf844460898"
+    ["input marineregions-eez/eez/wfs"] = "4f9ed28d05b6b7b137f84170c57d145659858a09904b3455f5f8a89b71883266"
+    ["input naturalearth/disputed_areas/ne_10m_admin_0_disputed_areas.zip"] = "a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438"
+  }
+}
 supersedes {}
 supersededBy = null
 

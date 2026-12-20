@@ -5,9 +5,21 @@ import "schema/Places.pkl"
 id = "0005"
 title = "Hong Kong"
 heading = "Hong Kong"
-status = "proposed"
+status = "approved"
 proposed = "2026-12-15"
-approval = null
+approval {
+  by = "justin13888"
+  date = "2026-12-20"
+  snapshot {
+    ["dataset datasets/names/overrides.json"] = "6ea749338b335ba5b9a9d2c41474371b5996b9d94659d6ed955289ec7b94ff02"
+    ["dataset datasets/worldviews/subdivisions.json"] = "e13ce543f32f59f42fdfde292864dd229e0e02b10355866aaaf19e9a44fd2d83"
+    ["dataset datasets/worldviews/units.json"] = "c7a8846c37caa9c98889a301ddbe3345a179aec4abdcc6271781cefda629fd0a"
+    ["decision 0001"] = "e7d32f36b705430de573ec23eb7c9741705d033a1f5338dc68a3d689b4dcc94a"
+    ["input cldr/common/cldr-common-49.zip"] = "78403d8d6fb1fed6e208bf9001bf5be00bb5abfd9f8110dae062bf49309d6a89"
+    ["input naturalearth/admin1/ne_10m_admin_1_states_provinces.zip"] = "efc59726337323058f9446210adc96673179cd344e053666ee3d28cb58ba2b05"
+    ["input naturalearth/countries/ne_10m_admin_0_countries.zip"] = "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6"
+  }
+}
 supersedes {}
 supersededBy = null
 

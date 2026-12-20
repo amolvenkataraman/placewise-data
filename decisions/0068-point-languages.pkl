@@ -5,9 +5,16 @@ import "schema/Places.pkl"
 id = "0068"
 title = "A point's languages: every part of a label is named in the languages of the point, except on disputed ground"
 heading = "A point's languages, and disputed ground"
-status = "proposed"
+status = "approved"
 proposed = "2026-12-18"
-approval = null
+approval {
+  by = "justin13888"
+  date = "2026-12-20"
+  snapshot {
+    ["decision 0001"] = "e7d32f36b705430de573ec23eb7c9741705d033a1f5338dc68a3d689b4dcc94a"
+    ["decision 0014"] = "c9bcc725e09826d3a7348062bcfce2033883453f8c510a419af48ec0b9ed9259"
+  }
+}
 supersedes {}
 supersededBy = null
 

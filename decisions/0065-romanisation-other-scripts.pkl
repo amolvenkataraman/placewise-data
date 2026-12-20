@@ -5,9 +5,16 @@ import "schema/Places.pkl"
 id = "0065"
 title = "Romanisation of Greek, Hebrew, Indic, Myanmar, Armenian and Georgian names: source romanisations only"
 heading = "English fallback names in the other scripts"
-status = "proposed"
+status = "approved"
 proposed = "2026-12-17"
-approval = null
+approval {
+  by = "justin13888"
+  date = "2026-12-20"
+  snapshot {
+    ["decision 0001"] = "e7d32f36b705430de573ec23eb7c9741705d033a1f5338dc68a3d689b4dcc94a"
+    ["decision 0056"] = "2aa86e3f3a287feedf4c1d188419e49d3ed20f3c9180e9f2b9056d3e7d5d9d35"
+  }
+}
 supersedes {}
 supersededBy = null
 

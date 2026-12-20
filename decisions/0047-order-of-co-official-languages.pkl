@@ -5,9 +5,26 @@ import "schema/Places.pkl"
 id = "0047"
 title = "The order of co-official languages within a region"
 heading = "The order of co-official languages within a region"
-status = "proposed"
+status = "approved"
 proposed = "2026-12-15"
-approval = null
+approval {
+  by = "justin13888"
+  date = "2026-12-20"
+  snapshot {
+    ["dataset datasets/languages/bel.json"] = "e25c051ac8e9ce3b5aa3c9cf9315a8f8852b0b297ebc19a2afe0dcdf1ce04974"
+    ["dataset datasets/languages/can.json"] = "dbf6d53d0fa50c720935fa18fd502dda2a8a7ac29838c2ef93f5e57de1769cad"
+    ["dataset datasets/languages/che.json"] = "e7abfbb30591993b86b1cc76f7ab33cb05619c2139c115d399e77092fb7278d7"
+    ["dataset datasets/languages/esp.json"] = "98f9539e7580d2d9a1520f4b521eb10e54b1c312806097afc16dc6a47926c832"
+    ["dataset datasets/languages/fin.json"] = "04a446985742ae30357de150a606cda109653f5cfca106af972d29904b212c25"
+    ["dataset datasets/languages/gbr.json"] = "de4e860feec7585b9a94d0656ed2f6d93a78463ff0ffff00cab22605b72856d3"
+    ["dataset datasets/languages/ita.json"] = "a2a33ffcfdd7fc7bd247e0d28e460d8568a1076798298db7e4142c0e7774881a"
+    ["dataset datasets/languages/rou.json"] = "67387a70c93b5d3ca9c2361a3a5628d75639b65dae58369051bd9b72661a0957"
+    ["dataset datasets/languages/rus.json"] = "dc4b255c98d32607047af07e281f715f114e2c0ff658d385b4ff8e2aa94d0abb"
+    ["dataset datasets/languages/world.json"] = "dd303516ccf7225284adf1b1cb4ea6f9bc76ae2f5a302021adb3cbcabda7d548"
+    ["decision 0044"] = "4f990ad91a7eb78b6b2e4941e39d6b749e5853d2a257b1f49d28360134cbef9e"
+    ["input cldr/territory_info/territoryInfo.json"] = "c8aa7654c87de234118f14ada0e1466eb09467bed4048da7eab3e7e63ffe335d"
+  }
+}
 supersedes {}
 supersededBy = null
 
