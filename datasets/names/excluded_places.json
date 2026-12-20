@@ -1,0 +1,12 @@
+{
+  "_comment": "Source records that are no place people mean today, and so are left out of the packs: a curated dataset (CC BY 4.0, see datasets/LICENSE.md). One entry per record: id (as the pack has it), name, reason, source (title and url). Add one only when the place people do mean is in the pack already; a wrong name is corrected in overrides.json instead.",
+  "schema": 1,
+  "places": [
+    {
+      "id": "geonames:1931681",
+      "name": "Victoria",
+      "reason": "The colonial name of Hong Kong's urban core, with the whole island's population (956,800), so it outranked the places that are there now: the city at Central's main street was \"Victoria\", in English in every language. Central (geonames:8223932, 中環), Sheung Wan and Sai Ying Pun are in the pack.",
+      "source": { "title": "GeoNames 1931681, Victoria", "url": "https://www.geonames.org/1931681" }
+    }
+  ]
+}
