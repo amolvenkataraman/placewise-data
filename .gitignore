@@ -1,4 +1,5 @@
-# Packs are release assets, never committed
-*.tar.xz
-packs/
 out/
+packs/
+# Packs are release assets, never committed
+__pycache__/
+*.tar.xz

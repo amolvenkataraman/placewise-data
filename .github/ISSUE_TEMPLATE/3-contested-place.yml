@@ -1,0 +1,51 @@
+name: Contested place
+description: Who a disputed place belongs to, or what it is called
+labels: ["data:contested", needs-check]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Contested places follow a written decision each ([register](https://github.com/amolvenkataraman/placewise-data/blob/main/decisions/INDEX.md)). The default answers who controls the land now; a government's own view is a *worldview*. An issue can change a decision by showing that its facts or sources are wrong or out of date, not by arguing who is right.
+  - type: input
+    id: place
+    attributes:
+      label: Place
+      description: Its name and a point in it.
+    validations:
+      required: true
+  - type: input
+    id: decision
+    attributes:
+      label: Decision
+      description: "Its number in the register, or `sources[\"worldview\"]` of the answer. \"None\" if there is none."
+      placeholder: "0026"
+    validations:
+      required: true
+  - type: input
+    id: view
+    attributes:
+      label: Worldview
+      description: "`de_facto` is the default."
+      value: de_facto
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What it answers, and what it should
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Primary sources
+      description: A government's own page, a treaty, a court's ruling, a UN document. With dates.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Data version
+      placeholder: "2026.12"
+    validations:
+      required: true

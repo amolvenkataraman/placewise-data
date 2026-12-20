@@ -1,0 +1,48 @@
+name: Missing coverage
+description: A country, region or kind of place has no data, or only coarse data
+labels: ["data:coverage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        See first whether it is a [known gap](https://github.com/amolvenkataraman/placewise-data/blob/main/docs/known-gaps.md). For one missing place, use *Wrong answer*.
+  - type: input
+    id: area
+    attributes:
+      label: Country or region
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is missing
+      multiple: true
+      options:
+        - States or provinces
+        - Counties or districts
+        - Cities and towns
+        - Postcodes
+        - Parks
+        - Water
+        - Names in a language
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: need
+    attributes:
+      label: What you get now, and what you need it for
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: A source that has it, if you know one
+      description: With its licence. Optional.
+  - type: input
+    id: version
+    attributes:
+      label: Data version
+      placeholder: "2026.12"
+    validations:
+      required: true

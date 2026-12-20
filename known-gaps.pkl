@@ -1,0 +1,556 @@
+/// What the published data is missing or leaves open, on purpose, and why.
+///
+/// `python3 scripts/known_gaps.py build` writes known-gaps.json, which placewise's release check reads
+/// (`packbuild/quality.py`), and docs/known-gaps.md, for people. docs/data-bugs.md says when a gap
+/// belongs here. Limits of the software are in placewise's docs/limits.md.
+module placewise.known_gaps
+
+typealias Id = String(matches(Regex("[a-z0-9]+(-[a-z0-9]+)*")))
+typealias Topic = "Missing data" | "Names" | "Disputed places" | "Boundaries"
+
+/// The checks of packbuild/quality.py.
+typealias Check = "names" | "local-name" | "uninhabited" | "label" | "missing" | "fewer"
+
+class Gap {
+  id: Id
+  topic: Topic
+  title: String(!isEmpty)
+  /// What an answer looks like because of it.
+  effect: String(!isEmpty)
+  /// Why it stays for now.
+  reason: String(!isEmpty)
+  /// What would close it.
+  closes: String(!isEmpty)
+  /// The placewise-data issue that follows it, if any.
+  issue: Int(isPositive)?
+  /// The findings it accounts for: a check -> what the check names (place ids, packs, layers; `*` and
+  /// `?` are wildcards). A key that finds nothing any more refuses the release, so delete it then.
+  excuses: Mapping<Check, Listing<String>(!isEmpty)>
+}
+
+gaps: Listing<Gap>(isDistinctBy((g) -> g.id)) = new {
+  new {
+    id = "eur-parks"
+    topic = "Missing data"
+    title = "European parks"
+    effect = "No park outlines in about 37 European countries; the largest parks are still points."
+    reason = """
+      The European Environment Agency's server, sdi.eea.europa.eu, has answered 503 since 2026-12-15, \
+      from Germany too (checked 2026-12-20), and the file was never archived. Left out of 2026.12.x.
+      """
+    closes = "The server's return, or the 2026.11.1 pack carried over."
+    issue = 13
+    excuses { ["missing"] { "eur-parks" } }
+  }
+  new {
+    id = "uk-parks"
+    topic = "Missing data"
+    title = "United Kingdom park outlines"
+    effect = "The Lake District, the Peak District and the others are points, not areas."
+    reason = "The European file no longer covers the UK, and the UK agencies' files aren't read yet."
+    closes = "Reading the UK agencies' files (Open Government Licence)."
+    issue = 18
+  }
+  new {
+    id = "city-parks-canada"
+    topic = "Missing data"
+    title = "Canada's city parks"
+    effect = "Queen Victoria Park in Niagara Falls, and almost every city park, is missing."
+    reason = "Canada's protected areas database (CPCAD) doesn't list them."
+    closes = "A national source of city parks under an open licence."
+  }
+  new {
+    id = "local-names-of-cities"
+    topic = "Names"
+    title = "Large cities without a name in their own script"
+    effect = "298 places of 100,000 people or more, or capitals of a first-level division, answer in Latin letters where people write another script. Many are districts of a larger city, such as Shanghai's Minhang."
+    reason = """
+      The sources have no name marked as the local one: only Latin spellings, or a name in the right script \
+      that is untagged or a search alias. Such a name may be an old one or another place's, so it is used \
+      for search and not shown.
+      """
+    closes = "A name with its language at the source (GeoNames or Wikidata), or a rule that tells good aliases from bad."
+    excuses {
+      ["local-name"] {
+        // AE
+        "geonames:13118432" // Business Bay
+        "geonames:11048853" // Dubai Investments Park
+        "geonames:8469668" // International City
+        "geonames:8476509" // Al Majaz
+        // AM
+        "geonames:13156582" // Arabkir
+        // BD
+        "geonames:7696679" // Pallabi
+        "geonames:11395976" // Mirpur Model Thana
+        "geonames:1194041" // Mohammadpur
+        "geonames:1462674" // Hāthazāri
+        "geonames:1185107" // Shibganj
+        "geonames:1199503" // Kafrul
+        "geonames:1209106" // Bhatara
+        "geonames:7733115" // Demra
+        "geonames:1193745" // Nagar Naluākot
+        "geonames:8430420" // Srīpur
+        "geonames:9171969" // Kaliakair
+        "geonames:8299875" // Karnaphuli
+        "geonames:13589478" // Motijheel
+        "geonames:1192366" // Pār Naogaon
+        "geonames:7483743" // Puthia
+        "geonames:1185240" // Ramna Maidan
+        "geonames:1198237" // Kāsipur
+        "geonames:1195434" // Maijdi
+        "geonames:1187530" // Sonārgaon
+        "geonames:1203344" // Farīdpur
+        "geonames:11876505" // Gulshan
+        // BT
+        "geonames:1252608" // Tsirang
+        "geonames:1252460" // Sarpang
+        "geonames:1337301" // Jakar
+        "geonames:1252422" // Trashi Yangtse
+        "geonames:1252514" // Mongar
+        "geonames:1252610" // Tsimasham
+        "geonames:1252526" // Lhuentse
+        "geonames:1252451" // Shemgang
+        "geonames:1252578" // Gasa
+        "geonames:10172752" // Lungtenzampa
+        // CN
+        "geonames:13308620" // Bao'an
+        "geonames:1800480" // Minhang
+        "geonames:1816917" // Baoshan
+        "geonames:7283386" // Changshu
+        "geonames:1797798" // Qingpu
+        "geonames:1798439" // Putuo
+        "geonames:1787375" // Yangpu
+        "geonames:13405906" // Luohu District
+        "geonames:13608002" // Fengxiang
+        "geonames:1787957" // Xuhui
+        "geonames:1805701" // Jing’an
+        "geonames:1813206" // Daye
+        "geonames:1785412" // Zhabei
+        "geonames:13608000" // Jinshan
+        "geonames:1815463" // Changzhi
+        "geonames:1815611" // Changning
+        "geonames:1808090" // Hongkou
+        "geonames:1800519" // Mingguang
+        "geonames:13608003" // Chongming
+        "geonames:2035513" // Panshan
+        "geonames:12492662" // Mianzhu, Deyang, Sichuan
+        "geonames:1808747" // Hecun
+        "geonames:13527052" // Chéngguān Qū
+        "geonames:2036106" // Liaozhong
+        "geonames:1814544" // Dachang
+        "geonames:7304020" // Fenghuang
+        "geonames:1817990" // Anqiu
+        "geonames:1799823" // Nanqiao
+        "geonames:8054802" // Xilinhot
+        "geonames:12277239" // Yunlong
+        "geonames:1803364" // Linqu
+        "geonames:12492660" // Longling County
+        "geonames:1815669" // Changle
+        "geonames:10942183" // Rugao
+        "geonames:1809571" // Gucun
+        "geonames:12358616" // Yintai
+        "geonames:1805298" // Jinzhou
+        "geonames:1783700" // Zitong
+        "geonames:1817848" // Bachuan
+        "geonames:1816329" // Bishan
+        "geonames:1787592" // Yanghang
+        "geonames:1803551" // Beiliu
+        "geonames:1808950" // Hanfeng
+        "geonames:1809467" // Guixi
+        "geonames:1815477" // Changyuan
+        "geonames:8417605" // Yangcheng
+        "geonames:1784617" // Zhenping
+        "geonames:12492669" // Pingwu County
+        "geonames:8416626" // Fengcheng
+        "geonames:2037620" // Dongling
+        "geonames:1811200" // Fengcheng
+        "geonames:8416218" // Lizhi
+        "geonames:1798919" // Pengpu
+        "geonames:2034638" // Sujiatun
+        "geonames:1786676" // Yima
+        "geonames:8406214" // Sanhe
+        "geonames:1785916" // Yuepu
+        "geonames:7303248" // Jiashan
+        "geonames:1805962" // Jiawang
+        "geonames:1813344" // Dawukou
+        "geonames:13527315" // Santo António
+        "geonames:1793999" // Songnan
+        "geonames:1885823" // Jiangyou
+        "geonames:1805543" // Jingzhi
+        "geonames:13527308" // Nossa Senhora de Fátima
+        "geonames:1789703" // Xiazhen
+        "geonames:1796421" // Shahecheng
+        "geonames:2036403" // Jiupu
+        "geonames:1807112" // Huangzhou
+        "geonames:1784178" // Zhoucun
+        "geonames:1803782" // Lichuan
+        "geonames:13308659" // Bao'an Centre
+        "geonames:1800175" // Nanbin
+        "geonames:1801969" // Luodian
+        "geonames:1815276" // Chenggu
+        "geonames:1817441" // Baisha
+        "geonames:1791706" // Wayaobu
+        "geonames:1814915" // Chengqiao
+        "geonames:2036337" // Kaiyuan
+        "geonames:1813425" // Datun
+        "geonames:1803352" // Linshui
+        "geonames:1808916" // Hanjia
+        "geonames:1784820" // Xinghua
+        "geonames:12324302" // Yidu
+        "geonames:1784393" // Zhonghe
+        "geonames:2036418" // Jishu
+        "geonames:1816865" // Bashan
+        "geonames:1805270" // Jishou
+        "geonames:1997228" // Hedong
+        "geonames:1788492" // Xinzhai
+        "geonames:11185299" // Sino-Singapore Tianjin Eco-city
+        // EG
+        "geonames:360890" // Al Khuşūş
+        "geonames:361179" // Al Ḩawāmidīyah
+        "geonames:347907" // Sinnūris
+        // HK
+        "geonames:1818506" // Tseung Kwan O
+        "geonames:1819595" // Kwai Chung
+        "geonames:1819400" // Ma On Shan
+        "geonames:13308632" // Kowloon City Centre
+        "geonames:1819283" // San Tung Chung Hang
+        "geonames:1819577" // Kwun Tong
+        // IN
+        "geonames:1258393" // Rasapūdipalem
+        "geonames:12165956" // Kallakurichi
+        "geonames:6943660" // Shivaji Nagar
+        "geonames:12069922" // Rohini
+        "geonames:12501153" // Kanayannur
+        "geonames:1261809" // narela
+        "geonames:8440756" // Modīnagar
+        "geonames:1256515" // Shivamogga
+        "geonames:11679708" // Gundupālaiyam
+        "geonames:12165955" // Mulugu
+        "geonames:1267755" // Karimnagar
+        "geonames:10263153" // Kirāri Sulemānnagar
+        "geonames:12032137" // Kushinagar
+        "geonames:10265057" // Karāwalnagar
+        "geonames:13353441" // Mango
+        "geonames:10524295" // Rāniganj
+        "geonames:13308246" // Raurkela Industrial Township
+        "geonames:10263167" // Bhālswa Jahangirpur
+        "geonames:11127930" // Phusro
+        "geonames:13156932" // Dinapur Nizamat
+        "geonames:13157013" // Sultan Pur Majra
+        "geonames:12501195" // Shahuwadi
+        "geonames:10263066" // Hashtsāl
+        "geonames:1275984" // Bhetia
+        "geonames:1271850" // Gadag
+        "geonames:10265162" // Dalūpura
+        "geonames:1275947" // Bhimavaram
+        "geonames:10261509" // Burāri
+        "geonames:10834495" // Madhurampur Dehri
+        "geonames:8441115" // Nimach
+        "geonames:1252770" // Yavatmal
+        "geonames:10265061" // Mustafābād
+        "geonames:11500546" // Kurichchi
+        "geonames:1272243" // Dum Dum
+        "geonames:10265070" // Gokalpur
+        "geonames:10265071" // Mandoli
+        "geonames:13645699" // Kanpur Cantonment
+        "geonames:1266489" // Kishanganj Vidhan Sabha constituency
+        "geonames:13157160" // Ambala Sadar
+        "geonames:12495083" // Chirmiri
+        "geonames:12465603" // Amarāvati
+        // IQ
+        "geonames:13631407" // Abū al-Kahṣīb
+        "geonames:90532" // Sumayl
+        "geonames:446208" // Khasnahzān
+        "geonames:98156" // Baḥarkah
+        "geonames:387345" // Abu Gharaq
+        // IR
+        "geonames:13405749" // Nasimshahr
+        "geonames:400771" // Moḩammad Shahr
+        "geonames:10865375" // Andīsheh
+        // JO
+        "geonames:248583" // Ḩayy Khildā
+        // JP
+        "geonames:1861321" // Itabashi
+        "geonames:11209896" // Kotō
+        "geonames:6822137" // Misato, Saitama
+        "geonames:1859913" // Kashiwara
+        "geonames:1857470" // Matsutō
+        "geonames:1861091" // Izumisano
+        // KH
+        "geonames:1822029" // Stung Treng
+        "geonames:1830098" // Tbêng Méanchey
+        "geonames:1821993" // Svay Rieng
+        // KP
+        "geonames:1869012" // Sunch’ŏn
+        "geonames:1868144" // Tŏkch’ŏn
+        "geonames:2045220" // Changam-ch’on
+        "geonames:1879490" // Chaeryŏng-ni
+        "geonames:1876124" // Kangnyŏng
+        "geonames:1876105" // Kangsŏn
+        // KR
+        "geonames:1840898" // Paju
+        "geonames:11523293" // Sejong
+        "geonames:1897118" // Hwado
+        "geonames:1840982" // Muan
+        // LA
+        "geonames:1655078" // Muang Xay
+        "geonames:1655124" // Muang Phôn-Hông
+        // LK
+        "geonames:1230089" // Pita Kotte
+        // MA
+        "geonames:10920963" // Salé Al Jadida
+        "geonames:10374934" // Ait Melloul
+        "geonames:2552615" // Dar Bouazza
+        "geonames:2556272" // Berrechid
+        "geonames:2554006" // Bouskoura
+        "geonames:2548830" // Al Fqih Ben Çalah
+        "geonames:10374906" // Dchira El Jihadia
+        "geonames:2549979" // El Kelaa des Srarhna
+        // MM
+        "geonames:1321937" // Insein
+        "geonames:1319364" // Kēng Tung
+        "geonames:1308318" // Mu-se
+        "geonames:1316574" // Kyauktan
+        "geonames:13589383" // Mingala Tangnyunt
+        "geonames:1319389" // Kyimyindine
+        "geonames:1481927" // Set Ka Lay
+        // MN
+        "geonames:2032533" // Bayanhongor
+        // MV
+        "geonames:1337605" // Mahibadhoo
+        "geonames:7874641" // Fonadhoo
+        "geonames:1337619" // Un’goofaaru
+        "geonames:1337617" // Muli
+        "geonames:12494177" // Nilandhoo
+        // NP
+        "geonames:13653221" // Deukhurī
+        // OM
+        "geonames:287832" // Ibrā’
+        // PK
+        "geonames:11785389" // Wah Cantt
+        "geonames:1182092" // Būrewāla
+        "geonames:1332083" // Bahawalnagar
+        "geonames:1180752" // Dajal
+        "geonames:12524485" // Hub
+        "geonames:11250625" // Arif Wala
+        "geonames:1176241" // Jampur
+        "geonames:1164970" // Shujāābād
+        "geonames:1177073" // Harunabad
+        "geonames:13732115" // Kabal
+        "geonames:1176997" // Haveli Lakha
+        "geonames:1166146" // Sangla Hill
+        "geonames:1170157" // Model Town
+        // QA
+        "geonames:13512674" // Lusail
+        "geonames:289847" // Az̧ Z̧a‘āyin
+        // SA
+        "geonames:101732" // Unaizah
+        // SD
+        "geonames:379302" // El Geneina Fort
+        "geonames:363533" // Zalinjay
+        // TH
+        "geonames:11071484" // Latkrabang
+        "geonames:13494069" // Khlong Sam Wa
+        "geonames:1618177" // Ban Khlong Prawet
+        // TN
+        "geonames:2473164" // Sīdī Ḥusayn
+        "geonames:2467243" // Sakiet ed Daier
+        "geonames:11204413" // El Mourouj
+        "geonames:2467242" // Sakiet ez Zit
+        // TW
+        "geonames:1665196" // Douliu
+        // UA
+        "geonames:6722148" // Saltivka
+        "geonames:13580095" // Darnytsya
+        "geonames:13680598" // Saltivskyi
+        "geonames:13680601" // Shevchenkivskyi
+        "geonames:13546521" // Shevchenkivskyi
+        "geonames:13607660" // Verhunskyi
+        "geonames:13680589" // Kyivskyi
+        "geonames:11778464" // Borshchahivka
+        "geonames:13608465" // Desnyanskyi
+        "geonames:13608468" // Novozavodskyi
+        "geonames:13607722" // Tsentralnyi
+        "geonames:13561146" // Rutchenkivskyi
+        "geonames:13546531" // Fortechnyi
+        "geonames:700022" // Nyzhnodniprovsk
+        "geonames:13680588" // Industrialnyi
+        "geonames:13607718" // Zarichnyi
+        "geonames:13561779" // Shevchenko
+        "geonames:711874" // Bohuniya
+        "geonames:13680599" // Slobidskyi
+        "geonames:13680590" // Nemyshlyanskyi
+        "geonames:13607717" // Kovpakivskyi
+        "geonames:13561145" // Kyivskyi
+        "geonames:13561808" // Rayon KhTZ
+        "geonames:13580316" // Mykilska Borshchahivka
+        "geonames:13607661" // Vilkhivskyi
+        "geonames:13607724" // Livoberezhnyi
+        "geonames:9983718" // Cheremushky
+        "geonames:13607719" // Tsentralno-Miskyi
+        "geonames:13607653" // Smolyanskyi
+        "geonames:13609094" // Korolyov
+        "geonames:13561778" // Kyivskyi
+        "geonames:13680594" // Novobavarskyi
+        "geonames:13607657" // Hirnytskyi
+        "geonames:13580094" // Pozniaky
+        "geonames:13561144" // Kalynivskyi
+        "geonames:13561150" // Chumakivskyi
+        "geonames:13645605" // Skhidni Kvartaly
+        "geonames:13607720" // Kindrativskyi
+        "geonames:13607723" // Kalmiuskyi
+        "geonames:13535745" // Pechersk
+        "geonames:13561149" // Oleksandrivskyi
+      }
+    }
+  }
+  new {
+    id = "english-names-linked"
+    topic = "Names"
+    title = "English names still to be linked"
+    effect = "Some places outside the largest show the local spelling where Wikidata has an English name."
+    reason = "Linking them takes thousands of queries to a shared public server, at its pace."
+    closes = "The rest of the lookup, and a check of its results by country."
+    issue = 11
+  }
+  new {
+    id = "disputed-area-names"
+    topic = "Names"
+    title = "Disputed areas are named in English"
+    effect = "`disputed.name` is English in every language, unless the view has its own name."
+    reason = "Natural Earth names its disputed areas in English only, and a translation can take a side."
+    closes = "Names with a source, language by language, each in a decision record."
+  }
+  new {
+    id = "uninhabited-settled"
+    topic = "Disputed places"
+    title = "Disputed places settled inside record 0049"
+    effect = "None: they answer as 0049 says."
+    reason = """
+      0049 takes whatever no other record covers, but it decides these three by name: Bajo Nuevo and \
+      Serranilla are Colombian by the judgment of 2012, and the undrawn section of the Southern Patagonian \
+      Ice Field has no country.
+      """
+    closes = "Nothing to close."
+    excuses {
+      ["uninhabited"] {
+        "ne:1159320425" // Bajo Nuevo Bank (Petrel Is.)
+        "ne:1159321245" // Serranilla Bank
+        "ne:1729635141" // Southern Patagonian Ice Field
+      }
+    }
+  }
+  new {
+    id = "uninhabited-unchecked"
+    topic = "Disputed places"
+    title = "Disputed places without a city, not checked one by one"
+    effect = "They answer the holder Natural Earth gives, and are marked disputed."
+    reason = """
+      No record examines who controls the land (0043). Some have a garrison or staff but no town, as on \
+      Diego Garcia; others are strips of river or border.
+      """
+    closes = "A sourced answer for each in a decision record."
+    issue = 11
+    excuses {
+      ["uninhabited"] {
+        "ne:1159320435" // Sapodilla Cayes
+        "ne:1159320443" // Corner of Artigas
+        "ne:1159320577" // Tiran and Sanafir Is.
+        "ne:1159320583" // Doumera Island
+        "ne:1159320603" // Peñón de Vélez de la Gomera
+        "ne:1159320605" // Penon de Alhucemas
+        "ne:1159320607" // Islas Chafarinas
+        "ne:1159320667" // Europa Island
+        "ne:1159320675" // Glorioso Is.
+        "ne:1159320677" // Juan De Nova I.
+        "ne:1159320679" // Tromelin I.
+        "ne:1159320683" // Lawa Headwaters
+        "ne:1159320695" // Mbane Island
+        "ne:1159320723" // Br. Indian Ocean Ter.
+        "ne:1159320763" // Diego Garcia NSF
+        "ne:1159320819" // Courantyne Headwaters
+        "ne:1159320835" // Dragonja River
+        "ne:1159320989" // Korean islands under UN jurisdiction
+        "ne:1159321183" // Korean Demilitarized Zone (north)
+        "ne:1159321391" // Wake Atoll
+        "ne:1729635103" // Šarengrad Island
+        "ne:1729635105" // Vukovar Island
+      }
+    }
+  }
+  new {
+    id = "maritime-areas"
+    topic = "Disputed places"
+    title = "Disputed waters"
+    effect = "A point at sea answers its water and the nearest country, not whose waters are disputed."
+    reason = "The 29 disputes are recorded (0052), but their outlines are not in a pack."
+    closes = "A pack layer made from the Marine Regions outlines."
+  }
+  new {
+    id = "admin1-level"
+    topic = "Boundaries"
+    title = "First-level divisions that aren't the first level"
+    effect = "France answers the department, Italy the province, and the UK and Ireland the county or borough."
+    reason = "Natural Earth draws these. World packs since 2026.12 also carry each one's region."
+    closes = "A placewise version that answers the region first. It would change every such answer."
+  }
+  new {
+    id = "us-towns"
+    topic = "Boundaries"
+    title = "New England towns"
+    effect = "A point in a town with no census place has no locality."
+    reason = "County subdivisions aren't in the pack yet."
+    closes = "Adding the census's county subdivisions."
+  }
+  new {
+    id = "india-city-areas"
+    topic = "Boundaries"
+    title = "India's cities are made from PIN areas"
+    effect = "A large PIN area at a city's edge stays outside it, and a satellite city keeps its own name."
+    reason = "No open national source draws the cities' limits."
+    closes = "Official municipal boundaries under an open licence."
+    issue = 12
+  }
+}
+
+/// known-gaps.json.
+local machine = new Dynamic {
+  _comment = "Generated by scripts/known_gaps.py from known-gaps.pkl; do not edit."
+  schema = 1
+  gaps = module.gaps
+}
+
+local function cell(text: String): String = text.trim().replaceAll("\n", " ").replaceAll("|", "\\|")
+
+local function row(g: Gap): String =
+  let (issue = if (g.issue == null) "" else " ([#\(g.issue)](https://github.com/amolvenkataraman/placewise-data/issues/\(g.issue)))")
+    "| \(cell(g.title)) | \(cell(g.effect)) | \(cell(g.reason)) | \(cell(g.closes))\(issue) |"
+
+local function section(topic: String): String = """
+  ## \(topic)
+
+  | Gap | What you see | Why it stays | What would close it |
+  |---|---|---|---|
+  \(gaps.toList().filter((g) -> g.topic == topic).map((g) -> row(g)).join("\n"))
+  """
+
+local page = """
+  # Known gaps
+
+  <!-- Generated by scripts/known_gaps.py from known-gaps.pkl; do not edit. -->
+
+  What the published data is missing or leaves open, and why. Countries covered less closely than others
+  are on the [coverage map](coverage.md). Limits of the software are in placewise's
+  [limits.md](https://github.com/amolvenkataraman/placewise/blob/master/docs/limits.md). Something else is
+  wrong? [Report it](data-bugs.md).
+
+  \(List("Missing data", "Names", "Disputed places", "Boundaries").map((t) -> section(t)).join("\n\n"))
+
+  """
+
+output {
+  files {
+    ["known-gaps.json"] { value = machine; renderer = new JsonRenderer { omitNullProperties = true } }
+    ["docs/known-gaps.md"] { text = page }
+  }
+}

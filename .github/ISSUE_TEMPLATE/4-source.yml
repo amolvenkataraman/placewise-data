@@ -1,0 +1,31 @@
+name: New or changed source
+description: A dataset to build from, or one whose address, content or licence changed
+labels: ["data:source"]
+body:
+  - type: input
+    id: source
+    attributes:
+      label: Source and publisher
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Address
+      description: The publisher's own page, not a mirror.
+    validations:
+      required: true
+  - type: textarea
+    id: licence
+    attributes:
+      label: Licence
+      description: A link to the licence's text, and the sentence that applies it to this dataset. A source without one can't be used.
+    validations:
+      required: true
+  - type: textarea
+    id: gives
+    attributes:
+      label: What it gives, or what changed
+      description: Places covered, level of detail, how often it is updated; or what is different from the file in `sources.lock.json`.
+    validations:
+      required: true

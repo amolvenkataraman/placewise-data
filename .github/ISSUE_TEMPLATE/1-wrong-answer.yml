@@ -1,0 +1,44 @@
+name: Wrong answer
+description: A name, boundary, country, postcode or time zone is wrong
+labels: [needs-check]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Issues are public.** Give a public place near the point, never a home or another private address.
+  - type: input
+    id: where
+    attributes:
+      label: Point or search text
+      description: Latitude and longitude, or the text you searched for.
+      placeholder: 22.2855, 114.1577
+    validations:
+      required: true
+  - type: textarea
+    id: got
+    attributes:
+      label: What placewise answers
+      description: The label, or the output of `placewise lookup`. Say which worldview and languages you asked for, if any.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What it should answer
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: A source for that
+      description: A link someone else can check, best of all a government or statistics office page. Not Google Maps, whose terms don't allow its use here.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Data version
+      description: "`Result.data_version`, or `placewise data list`."
+      placeholder: "2026.12"
+    validations:
+      required: true

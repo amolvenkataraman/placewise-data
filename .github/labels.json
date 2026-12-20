@@ -1,0 +1,8 @@
+[
+  {"name": "needs-check", "color": "fbca04", "description": "No quality check catches this yet (docs/data-bugs.md, stage 4)"},
+  {"name": "data:source", "color": "c5def5", "description": "The source is wrong, missing or changed"},
+  {"name": "data:names", "color": "c5def5", "description": "A name, or a place linked to the wrong name"},
+  {"name": "data:curated", "color": "c5def5", "description": "One of the datasets in datasets/ is wrong"},
+  {"name": "data:contested", "color": "c5def5", "description": "A contested place; needs a decision record"},
+  {"name": "data:coverage", "color": "c5def5", "description": "Data is missing for an area or a kind of place"}
+]

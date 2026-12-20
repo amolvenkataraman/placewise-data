@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: An error, a crash, or two clients that disagree
+    url: https://github.com/amolvenkataraman/placewise/issues/new/choose
+    about: Faults in the software go to placewise. Can't tell? File it here as a wrong answer.
+  - name: What is known to be missing
+    url: https://github.com/amolvenkataraman/placewise-data/blob/main/docs/known-gaps.md
+    about: Gaps already looked at, and why each is open.
