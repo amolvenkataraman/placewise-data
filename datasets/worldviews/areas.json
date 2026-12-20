@@ -497,10 +497,11 @@
       "ne_type": "Disputed",
       "ne_note": "Admin. by Sudan; Claimed by South Sudan",
       "holder": null,
+      "ne_holder": "SDN",
       "admin1": null,
       "views": {
-        "CN": {"country": "SD", "admin1": null},
-        "RU": {"country": "SD", "admin1": null}
+        "CN": {"country": "SD", "admin1": null, "ne": "SDN"},
+        "RU": {"country": "SD", "admin1": null, "ne": "SDN"}
       },
       "claimants": ["SD", "SS"],
       "decision": "0027",
@@ -1380,7 +1381,7 @@
       "ne_holder": "SCR",
       "admin1": null,
       "views": {
-        "CN": {"country": "CN", "admin1": "iso:CN-HI"}
+        "CN": {"country": "CN", "admin1": "iso:CN-HI", "ne": "SCR"}
       },
       "claimants": ["CN", "PH", "TW"],
       "decision": "0032",

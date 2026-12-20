@@ -11,7 +11,7 @@ approval {
   by = "justin13888"
   date = "2026-12-20"
   snapshot {
-    ["decision 0001"] = "e7d32f36b705430de573ec23eb7c9741705d033a1f5338dc68a3d689b4dcc94a"
+    ["decision 0001"] = "ae9162534dce3186e077daa94bac0757077fcbb38eb8fad80f2cfc2764b7b7e2"
     ["input naturalearth-physical/marine/ne_10m_geography_marine_polys.zip"] = "a2d3395904c41e718e02c3ec5bc988712164c524c236fad32d95d282ca303b2a"
   }
 }

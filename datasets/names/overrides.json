@@ -489,6 +489,26 @@
       "rule": "6",
       "decision": "0034",
       "rationale": "As the Sea of Japan (G1 answer 4)."
+    },
+    {
+      "id": "geonames:1812101",
+      "lang": "en",
+      "name": "Dongying",
+      "replaces": "Shengli Subdistrict",
+      "source": "wikidata",
+      "rule": "2c",
+      "decision": "0001",
+      "rationale": "The linked Wikidata item is a subdistrict of Dongying, not the city: a data error."
+    },
+    {
+      "id": "geonames:1909733",
+      "lang": "en",
+      "name": "Banan",
+      "replaces": "Longzhouwan Subdistrict",
+      "source": "wikidata",
+      "rule": "2c",
+      "decision": "0001",
+      "rationale": "The linked Wikidata item is a subdistrict of Banan, not the city: a data error."
     }
   ],
   "excluded_aliases": [
@@ -564,6 +584,42 @@
       "replacement": "Maida Island",
       "decision": "0054",
       "reason": "a historical name with an explanatory qualifier, not characterising: the qualifier is stripped (names-coverage's qualifier rule) and the former name kept"
+    },
+    {
+      "id": "iso:TW",
+      "lang": "en",
+      "name": "Taiwan Province, PRC",
+      "source": "geonames",
+      "action": "exclude",
+      "decision": "0054",
+      "reason": "takes one side's position on the place's status"
+    },
+    {
+      "id": "iso:TW",
+      "lang": "en",
+      "name": "Taiwan Province, People's Republic of China",
+      "source": "geonames",
+      "action": "exclude",
+      "decision": "0054",
+      "reason": "takes one side's position on the place's status"
+    },
+    {
+      "id": "iso:TW",
+      "lang": "und",
+      "name": "Taiwan, Province of China",
+      "source": "geonames",
+      "action": "exclude",
+      "decision": "0066",
+      "reason": "ISO 3166's contested form: read by the country table, never shown"
+    },
+    {
+      "id": "iso:FK",
+      "lang": "en",
+      "name": "Falkland Islands (Malvinas)",
+      "source": "geonames",
+      "action": "exclude",
+      "decision": "0066",
+      "reason": "ISO 3166's contested form: read by the country table, never shown"
     }
   ]
 }

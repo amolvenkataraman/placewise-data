@@ -673,7 +673,7 @@
       "properties": {
         "id": {
           "type": "string",
-          "pattern": "^(iso:[A-Z]{2}(-[A-Z0-9]{1,3})?|ne:.+|wikidata:Q[0-9]+|hydrolakes:[0-9]+)$"
+          "pattern": "^(iso:[A-Z]{2}(-[A-Z0-9]{1,3})?|ne:.+|wikidata:Q[0-9]+|hydrolakes:[0-9]+|geonames:[0-9]+)$"
         },
         "lang": {
           "type": "string",

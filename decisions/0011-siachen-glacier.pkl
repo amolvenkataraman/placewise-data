@@ -11,8 +11,8 @@ approval {
   by = "justin13888"
   date = "2026-12-20"
   snapshot {
-    ["dataset datasets/worldviews/areas.json"] = "7edb4990e30f333c90c43c8eccf8adc91ac9acf8c4e6cc8bcf495cb9312cf31d"
-    ["dataset datasets/worldviews/units.json"] = "c7a8846c37caa9c98889a301ddbe3345a179aec4abdcc6271781cefda629fd0a"
+    ["dataset datasets/worldviews/areas.json"] = "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080"
+    ["dataset datasets/worldviews/units.json"] = "33f52b9ccc94246c5d3c9a9e1771026ec3177d7208ff52642453a01894f9952f"
     ["decision 0002"] = "47a25a1043fee3e19a83189d1e347157a8e5ddad22408172814765a471d71a92"
     ["decision 0043"] = "8da9b5a38574c1081cee0699c2acf09aa46894a4b547423f640e6bf844460898"
     ["input cldr/common/cldr-common-49.zip"] = "78403d8d6fb1fed6e208bf9001bf5be00bb5abfd9f8110dae062bf49309d6a89"
@@ -54,8 +54,8 @@ inputs {
   }
 }
 datasets {
-  new { path = "datasets/worldviews/areas.json"; sha256 = "7edb4990e30f333c90c43c8eccf8adc91ac9acf8c4e6cc8bcf495cb9312cf31d" }
-  new { path = "datasets/worldviews/units.json"; sha256 = "c7a8846c37caa9c98889a301ddbe3345a179aec4abdcc6271781cefda629fd0a" }
+  new { path = "datasets/worldviews/areas.json"; sha256 = "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080" }
+  new { path = "datasets/worldviews/units.json"; sha256 = "33f52b9ccc94246c5d3c9a9e1771026ec3177d7208ff52642453a01894f9952f" }
 }
 
 // ----- index -----
