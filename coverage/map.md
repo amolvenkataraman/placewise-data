@@ -1,6 +1,6 @@
 # Coverage by country: details behind the map
 
-The map in the README colours each country by what a placewise lookup answers there, for at least 90% of its people (data 2026.12, computed 2026-12-19, from [`computed/2026.12.json`](computed/2026.12.json)). This file holds what the map leaves out: how each level is decided, admin depth, names in local languages, and every country's row.
+The map in the README colours each country by what a placewise lookup answers there, for at least 90% of its people (data 2026.12, computed 2026-12-20, from [`computed/2026.12.json`](computed/2026.12.json)). This file holds what the map leaves out: how each level is decided, admin depth, names in local languages, and every country's row.
 
 ## The seven levels
 
