@@ -5,18 +5,9 @@ import "schema/Places.pkl"
 id = "0033"
 title = "Sea of Japan / East Sea"
 heading = "Sea of Japan / East Sea"
-status = "approved"
+status = "proposed"
 proposed = "2026-12-15"
-approval {
-  by = "justin13888"
-  date = "2026-12-20"
-  snapshot {
-    ["dataset datasets/names/overrides.json"] = "d2b2bb6f0d2dcbef251d5ecc5692b5474d50fd3afcb35153eb2aadf7950405b8"
-    ["dataset datasets/worldviews/names.json"] = "9c26761cb25f9ad933e65ea33ab08474a1f7201e90bb72c8e02adbe98bb2d5bc"
-    ["decision 0001"] = "43241e067b75ab2cd9d8a41968c90dea6c56cee2c10b953bbf3bb823e9c3fe03"
-    ["input naturalearth-physical/marine/ne_10m_geography_marine_polys.zip"] = "a2d3395904c41e718e02c3ec5bc988712164c524c236fad32d95d282ca303b2a"
-  }
-}
+approval = null
 supersedes {}
 supersededBy = null
 
@@ -178,6 +169,9 @@ rule = #"""
   default.
   In the view's own language (its government's first, `datasets/languages/world.json`), the view's
   name is its government's: JP "日本海" (ja), KO "동해" (ko); in other languages the view's English name.
+
+  By default each language uses its own name for the water, as the names table has it: "日本海" in Japanese, "동해" in Korean, "mer du Japon" in French.
+  `Sea of Japan (East Sea)` is English's default only.
   """#
 
 rationale = #"""
@@ -254,6 +248,23 @@ openQuestions {
 }
 
 history {
+  new {
+    date = "2026-12-20"
+    kind = "revision"
+    change = #"""
+      The rule now says what a language other than English answers by default. Data 2026.12 gave every
+      language the English name, which was a fault in the engine and not a decision: the names were in
+      the packs. Fixed in placewise 0.3.0-rc.4.
+      """#
+    sources {
+      new {
+        text = "Wikidata, item Q27092: its labels, as data 2026.12's names table holds them."
+        urls { "https://www.wikidata.org/wiki/Q27092" }
+        retrieved = "2026-12-20"
+        quotes {}
+      }
+    }
+  }
   new {
     date = "2026-12-16"
     kind = "audit"

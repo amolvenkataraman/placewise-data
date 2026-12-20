@@ -5,20 +5,9 @@ import "schema/Places.pkl"
 id = "0036"
 title = "Lake Ontario / Lake America"
 heading = "Lake Ontario / Lake America"
-status = "approved"
+status = "proposed"
 proposed = "2026-12-15"
-approval {
-  by = "justin13888"
-  date = "2026-12-20"
-  snapshot {
-    ["dataset datasets/worldviews/names.json"] = "9c26761cb25f9ad933e65ea33ab08474a1f7201e90bb72c8e02adbe98bb2d5bc"
-    ["decision 0001"] = "43241e067b75ab2cd9d8a41968c90dea6c56cee2c10b953bbf3bb823e9c3fe03"
-    ["decision 0035"] = "133d00a40e2e95d0dd8d23fe5c6eebd7c8ca996d6af17618fc9b3cb10f724ef3"
-    ["input hydrolakes/polygons/HydroLAKES_polys_v10_shp.zip"] = "9ef63498569dd7ccd0b8d8852da026e009a75f42d293f00e483f3b9fcfe8e1f9"
-    ["input naturalearth-physical/lakes/ne_10m_lakes.zip"] = "0803a06f9c3cb4671d89b68c48b142aad9366ba40f665245e12a913fbc61722a"
-    ["input naturalearth-physical/lakes_north_america/ne_10m_lakes_north_america.zip"] = "96c824a2f2646ea8b16fe6711f7906ba690788a547f51e391654c8e94271ffba"
-  }
-}
+approval = null
 supersedes {}
 supersededBy = null
 
@@ -188,6 +177,9 @@ sources {
 rule = #"""
   [0001](0001-default-english-labels.pkl) rules 6 and 7, as in [0035](0035-gulf-of-mexico.pkl). G1
   answers 3 and 4: "Lake Ontario" is single by default, "Lake America" under the US view.
+
+  By default each language uses its own name for the water, as the names table has it: "lac Ontario" in French, "安大略湖" in Chinese.
+  Under the US view, "Lake America" in every language: no official name in another was found.
   """#
 
 rationale = #"""
@@ -244,6 +236,23 @@ openQuestions {
 }
 
 history {
+  new {
+    date = "2026-12-20"
+    kind = "revision"
+    change = #"""
+      The rule now says what a language other than English answers by default. Data 2026.12 gave every
+      language the English name, which was a fault in the engine and not a decision: the names were in
+      the packs. Fixed in placewise 0.3.0-rc.4.
+      """#
+    sources {
+      new {
+        text = "Wikidata, item Q1062: its labels, as data 2026.12's names table holds them."
+        urls { "https://www.wikidata.org/wiki/Q1062" }
+        retrieved = "2026-12-20"
+        quotes {}
+      }
+    }
+  }
   new {
     date = "2026-12-16"
     kind = "correction"

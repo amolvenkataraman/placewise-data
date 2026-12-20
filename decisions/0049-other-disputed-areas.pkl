@@ -62,7 +62,7 @@ summary {
 closerLook {
   order = 9
   title = "The other disputed areas"
-  why = "46 areas no entry covered: Natural Earth's data is stale on Hans Island, Artsakh, the Chagos and Tiran and Sanafir; Southern Patagonian Ice Field answers **no country** on land"
+  why = "37 areas no entry covered: Natural Earth's data is stale on Hans Island, Artsakh, the Chagos and Tiran and Sanafir; Southern Patagonian Ice Field answers **no country** on land"
 }
 
 // ----- where the Sandbox looks -----
@@ -101,7 +101,6 @@ places {
   new Places.NaturalEarthUnit { adm0a3 = "BJN"; name = "Bajo Nuevo Bank" }
   new Places.NaturalEarthUnit { adm0a3 = "SER"; name = "Serranilla Bank" }
   new Places.DisputedArea { name = "Artsakh" }
-  new Places.DisputedArea { name = "Hans Island" }
   new Places.DisputedArea { name = "Br. Indian Ocean Ter." }
   new Places.DisputedArea { name = "Diego Garcia NSF" }
   new Places.DisputedArea { name = "Tiran and Sanafir Is." }
@@ -112,15 +111,15 @@ places {
 }
 
 placesNote = #"""
-  - `*`: every area of `datasets/worldviews/areas.json` whose `decision` is 0049, 46 in all: the
+  - `*`: every area of `datasets/worldviews/areas.json` whose `decision` is 0049, 37 in all (nine uninhabited islands
+    moved to [0069](0069-nine-uninhabited-islands.pkl) on 2026-12-20): the
     Spanish towns and islands Morocco claims (Ceuta, Melilla, the Peñón de Vélez de la Gomera, the
-    Peñón de Alhucemas, the Chafarinas, Perejil), Olivenza, Gibraltar, Guantánamo, Brazilian Island,
+    Peñón de Alhucemas, the Chafarinas), Olivenza, Gibraltar, Guantánamo,
     the Corner of Artigas, Baikonur, the Southern Patagonian Ice Field, Bajo Nuevo and Serranilla,
-    Artsakh, Hans Island, the British Indian Ocean Territory and Diego Garcia, the French Scattered
+    Artsakh, the British Indian Ocean Territory and Diego Garcia, the French Scattered
     Islands, Mayotte, Tiran and Sanafir, Abu Musa, the Korean DMZ and Northern Limit Line islands,
     and the small border and island disputes Natural Earth draws (Dragonja, Vukovar and Šarengrad
-    islands, Lawa and Courantyne headwaters, Belize, Sapodilla Cayes, Rockall, Swains, Navassa,
-    Wake, Bird Island, Mbane, Matthew and Hunter, Doumeira, North Borneo).
+    islands, Lawa and Courantyne headwaters, Belize, Sapodilla Cayes, Wake, Mbane, Doumeira, North Borneo).
   - The six pseudo-units of the countries layer with a disputed area and no entry: `ne:USG`,
     `ne:BRI`, `ne:KAB`, `ne:SPI`, `ne:BJN`, `ne:SER` (`datasets/worldviews/units.json`).
   - Quick-links: none of their own (Americas and oddities for Guantánamo and the banks).

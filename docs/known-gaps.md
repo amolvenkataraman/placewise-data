@@ -29,7 +29,7 @@ wrong? [Report it](data-bugs.md).
 |---|---|---|---|
 | Disputed places settled inside record 0049 | None: they answer as 0049 says. | 0049 takes whatever no other record covers, but it decides these three by name: Bajo Nuevo and Serranilla are Colombian by the judgment of 2012, and the undrawn section of the Southern Patagonian Ice Field has no country. | Nothing to close. |
 | Disputed places without a city, not checked one by one | They answer the holder Natural Earth gives, and are marked disputed. | No record examines who controls the land (0043). Some have a garrison or staff but no town, as on Diego Garcia; others are strips of river or border. | A sourced answer for each in a decision record. ([#11](https://github.com/amolvenkataraman/placewise-data/issues/11)) |
-| Disputed waters | A point at sea answers its water and the nearest country, not whose waters are disputed. | The 29 disputes are recorded (0052), but their outlines are not in a pack. | A pack layer made from the Marine Regions outlines. |
+| Disputed waters | A point at sea answers its water and the nearest country, not whose waters are disputed. | The 30 disputes are recorded (0052), but their outlines are not in a pack. | A pack layer made from the Marine Regions outlines. |
 
 ## Boundaries
 

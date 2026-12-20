@@ -432,9 +432,9 @@
       "ne_holder": "BRI",
       "views": {},
       "claimants": ["BR", "UY"],
-      "decision": "0049",
+      "decision": "0069",
       "sources": ["naturalearth-disputed"],
-      "notes": "Natural Earth's pseudo-unit BRI; administered by Brazil, claimed by Uruguay (0049)."
+      "notes": "Natural Earth's pseudo-unit BRI; administered by Brazil, claimed by Uruguay (0069)."
     },
     "ne:1159320611": {
       "ne_name": "Olivenza",
@@ -1103,7 +1103,7 @@
       "holder": "AS",
       "views": {},
       "claimants": ["AS", "TK"],
-      "decision": "0049",
+      "decision": "0069",
       "sources": ["naturalearth-disputed"]
     },
     "ne:1159321165": {
@@ -1130,7 +1130,7 @@
       "holder": "VE",
       "views": {},
       "claimants": ["VE"],
-      "decision": "0049",
+      "decision": "0069",
       "sources": ["naturalearth-disputed"]
     },
     "ne:1159321391": {
@@ -1157,11 +1157,16 @@
       "ne_name": "Rockall I.",
       "ne_type": "Disputed",
       "ne_note": "Admin by U.K.; Claimed by Ireland, Denmark, and Iceland",
-      "holder": "GB",
-      "views": {},
+      "holder": null,
+      "ne_holder": "GBR",
+      "admin1": null,
+      "views": {
+        "GB": {"country": "GB", "admin1": null, "ne": "GBR"}
+      },
       "claimants": ["GB", "IE", "DK", "IS"],
-      "decision": "0049",
-      "sources": ["naturalearth-disputed"]
+      "decision": "0069",
+      "sources": ["naturalearth-disputed"],
+      "notes": "No country: an uninhabitable rock no claimant holds (0043 point 3, 0069); the United Kingdom under GB."
     },
     "ne:1159321373": {
       "ne_name": "Navassa I.",
@@ -1170,18 +1175,23 @@
       "holder": "UM",
       "views": {},
       "claimants": ["UM", "HT"],
-      "decision": "0049",
+      "decision": "0069",
       "sources": ["naturalearth-disputed"]
     },
     "ne:1159320665": {
       "ne_name": "Bassas da India",
       "ne_type": "Geo subunit",
       "ne_note": "Admin. by France; Claimed by Madagascar",
-      "holder": "TF",
-      "views": {},
+      "holder": null,
+      "ne_holder": "ATF",
+      "admin1": null,
+      "views": {
+        "FR": {"country": "TF", "admin1": null, "ne": "ATF"}
+      },
       "claimants": ["TF", "MG"],
-      "decision": "0049",
-      "sources": ["naturalearth-disputed"]
+      "decision": "0069",
+      "sources": ["naturalearth-disputed"],
+      "notes": "No country: covered at high tide, without a garrison (0043 point 3, 0069); the French Southern Territories under FR."
     },
     "ne:1159320679": {
       "ne_name": "Tromelin I.",
@@ -1286,12 +1296,14 @@
       "ne_name": "Hans Island",
       "ne_type": "Disputed",
       "ne_note": "Admin. by Denmark; Claimed by Canada",
-      "holder": "GL",
+      "holder": null,
+      "ne_holder": "GRL",
+      "admin1": null,
       "views": {},
       "claimants": ["GL", "CA"],
-      "decision": "0049",
+      "decision": "0069",
       "sources": ["naturalearth-disputed"],
-      "notes": "Canada, Denmark and Greenland agreed on 14 June 2022 to divide the island along a land boundary; Natural Earth still draws all of it as a disputed Greenlandic area. 0049 asks whether to split it (no licensed geometry yet) or stop flagging it."
+      "notes": "No country: uninhabited, and Canada, Denmark and Greenland agreed on 14 June 2022 to divide it (0043 point 3, 0069). The line is not drawn: no licensed outline of it yet."
     },
     "ne:1159320995": {
       "ne_name": "Dokdo",
@@ -1356,13 +1368,17 @@
       "ne_name": "Isla del Perejil",
       "ne_type": "Disputed",
       "ne_note": "Admin. by Spain; Claimed by Morocco",
-      "holder": "ES",
+      "holder": null,
+      "ne_holder": "ESP",
+      "admin1": null,
       "views": {
-        "MA": {"country": "MA", "admin1": null}
+        "MA": {"country": "MA", "admin1": null},
+        "ES": {"country": "ES", "admin1": null, "ne": "ESP"}
       },
       "claimants": ["ES", "MA"],
-      "decision": "0049",
-      "sources": ["naturalearth-disputed"]
+      "decision": "0069",
+      "sources": ["naturalearth-disputed"],
+      "notes": "No country: since 2002 neither Spain nor Morocco keeps anyone or any sign there (0043 point 3, 0069); Spain under ES, Morocco under MA."
     },
     "ne:1159320687": {
       "ne_name": "Matthew and Hunter Is.",
@@ -1371,7 +1387,7 @@
       "holder": "NC",
       "views": {},
       "claimants": ["NC", "VU"],
-      "decision": "0049",
+      "decision": "0069",
       "sources": ["naturalearth-disputed"]
     },
     "ne:1159321227": {

@@ -419,7 +419,7 @@
       "topic": "Disputed places",
       "title": "Disputed waters",
       "effect": "A point at sea answers its water and the nearest country, not whose waters are disputed.",
-      "reason": "The 29 disputes are recorded (0052), but their outlines are not in a pack.",
+      "reason": "The 30 disputes are recorded (0052), but their outlines are not in a pack.",
       "closes": "A pack layer made from the Marine Regions outlines.",
       "excuses": {}
     },

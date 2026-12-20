@@ -784,7 +784,7 @@
       "id": "0004",
       "title": "Taiwan, Kinmen and Matsu",
       "heading": "Taiwan, Kinmen and Matsu",
-      "status": "approved",
+      "status": "expired",
       "recorded_status": "approved",
       "file": "decisions/0004-taiwan.pkl",
       "sandbox": "http://127.0.0.1:8771/#decision=0004",
@@ -885,8 +885,11 @@
         "fingerprint": "92bb2a6ffa8c0c6fffa8938cc398e479d23a7c267940c8b9223f7863ff4955c0"
       },
       "expiry": {
-        "expired": false,
-        "reasons": []
+        "expired": true,
+        "reasons": [
+          "dataset datasets/worldviews/areas.json changed since approval (approved 4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080, now 04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf)",
+          "dataset datasets/worldviews/maritime.json changed since approval (approved 97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f, now 7f654899632f95867cb2098a8c62fb919743a47dc9d849075ef0bec90b399739)"
+        ]
       },
       "depends_on": [
         "0001",
@@ -950,20 +953,20 @@
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
           "pinned": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "current": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
+          "current": "04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf",
           "approved": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "changed": false,
-          "changed_since_approval": false
+          "changed": true,
+          "changed_since_approval": true
         },
         {
           "kind": "dataset",
           "key": "dataset datasets/worldviews/maritime.json",
           "ref": "datasets/worldviews/maritime.json",
           "pinned": "97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f",
-          "current": "97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f",
+          "current": "7f654899632f95867cb2098a8c62fb919743a47dc9d849075ef0bec90b399739",
           "approved": "97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f",
-          "changed": false,
-          "changed_since_approval": false
+          "changed": true,
+          "changed_since_approval": true
         },
         {
           "kind": "dataset",
@@ -1443,7 +1446,7 @@
       "id": "0007",
       "title": "Indian-administered Jammu and Kashmir and Ladakh (and Junagadh)",
       "heading": "Indian-administered Jammu and Kashmir and Ladakh",
-      "status": "approved",
+      "status": "expired",
       "recorded_status": "approved",
       "file": "decisions/0007-jammu-and-kashmir.pkl",
       "sandbox": "http://127.0.0.1:8771/#decision=0007",
@@ -1539,8 +1542,10 @@
         "fingerprint": "1e32f4359ccc7905f723462bc03e88e4c63d195f184a6f4c88634f811a6d96f3"
       },
       "expiry": {
-        "expired": false,
-        "reasons": []
+        "expired": true,
+        "reasons": [
+          "dataset datasets/worldviews/areas.json changed since approval (approved 4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080, now 04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf)"
+        ]
       },
       "depends_on": [
         "0001",
@@ -1584,10 +1589,10 @@
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
           "pinned": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "current": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
+          "current": "04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf",
           "approved": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "changed": false,
-          "changed_since_approval": false
+          "changed": true,
+          "changed_since_approval": true
         },
         {
           "kind": "dataset",
@@ -1656,7 +1661,7 @@
       "id": "0008",
       "title": "Gilgit-Baltistan",
       "heading": "Gilgit-Baltistan",
-      "status": "approved",
+      "status": "expired",
       "recorded_status": "approved",
       "file": "decisions/0008-gilgit-baltistan.pkl",
       "sandbox": "http://127.0.0.1:8771/#decision=0008",
@@ -1740,8 +1745,10 @@
         "fingerprint": "aabd80e212e8abdc24d8f3d76ce58b61136a0472bbfeec602405f02da4a27d7d"
       },
       "expiry": {
-        "expired": false,
-        "reasons": []
+        "expired": true,
+        "reasons": [
+          "dataset datasets/worldviews/areas.json changed since approval (approved 4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080, now 04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf)"
+        ]
       },
       "depends_on": [
         "0001",
@@ -1796,10 +1803,10 @@
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
           "pinned": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "current": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
+          "current": "04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf",
           "approved": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "changed": false,
-          "changed_since_approval": false
+          "changed": true,
+          "changed_since_approval": true
         },
         {
           "kind": "decision",
@@ -1869,7 +1876,7 @@
       "id": "0009",
       "title": "Azad Kashmir",
       "heading": "Azad Kashmir",
-      "status": "approved",
+      "status": "expired",
       "recorded_status": "approved",
       "file": "decisions/0009-azad-kashmir.pkl",
       "sandbox": "http://127.0.0.1:8771/#decision=0009",
@@ -1953,8 +1960,10 @@
         "fingerprint": "1e32f4359ccc7905f723462bc03e88e4c63d195f184a6f4c88634f811a6d96f3"
       },
       "expiry": {
-        "expired": false,
-        "reasons": []
+        "expired": true,
+        "reasons": [
+          "dataset datasets/worldviews/areas.json changed since approval (approved 4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080, now 04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf)"
+        ]
       },
       "depends_on": [
         "0001",
@@ -1998,10 +2007,10 @@
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
           "pinned": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "current": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
+          "current": "04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf",
           "approved": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "changed": false,
-          "changed_since_approval": false
+          "changed": true,
+          "changed_since_approval": true
         },
         {
           "kind": "dataset",
@@ -2068,7 +2077,7 @@
       "id": "0010",
       "title": "Aksai Chin and the Shaksgam Valley",
       "heading": "Aksai Chin and the Shaksgam Valley",
-      "status": "approved",
+      "status": "expired",
       "recorded_status": "approved",
       "file": "decisions/0010-aksai-chin-and-shaksgam.pkl",
       "sandbox": "http://127.0.0.1:8771/#decision=0010",
@@ -2150,8 +2159,11 @@
         "fingerprint": "796222d85fd2564416abdbfe334b8aef2c755ec7b5458ed9924647c097cbb239"
       },
       "expiry": {
-        "expired": false,
-        "reasons": []
+        "expired": true,
+        "reasons": [
+          "dataset datasets/worldviews/areas.json changed since approval (approved 4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080, now 04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf)",
+          "decision 0051 is expired"
+        ]
       },
       "depends_on": [
         "0001",
@@ -2197,10 +2209,10 @@
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
           "pinned": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "current": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
+          "current": "04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf",
           "approved": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "changed": false,
-          "changed_since_approval": false
+          "changed": true,
+          "changed_since_approval": true
         },
         {
           "kind": "dataset",
@@ -2249,12 +2261,12 @@
           "kind": "decision",
           "key": "decision 0051",
           "ref": "0051",
-          "status": "approved",
+          "status": "expired",
           "pinned": null,
           "current": "a3c6d561379de9a5e0a596f4f4dca4b7c6b35ac23d13caad768c71c3507a53c3",
           "approved": "a3c6d561379de9a5e0a596f4f4dca4b7c6b35ac23d13caad768c71c3507a53c3",
           "changed": false,
-          "changed_since_approval": false
+          "changed_since_approval": true
         }
       ],
       "sources": [
@@ -2283,7 +2295,7 @@
       "id": "0011",
       "title": "Siachen Glacier",
       "heading": "Siachen Glacier",
-      "status": "approved",
+      "status": "expired",
       "recorded_status": "approved",
       "file": "decisions/0011-siachen-glacier.pkl",
       "sandbox": "http://127.0.0.1:8771/#decision=0011",
@@ -2372,8 +2384,10 @@
         "fingerprint": "647a7c3ca7b6a8469326bcc18fbef0e30a3bd728f553bb34656f72e7de1b365b"
       },
       "expiry": {
-        "expired": false,
-        "reasons": []
+        "expired": true,
+        "reasons": [
+          "dataset datasets/worldviews/areas.json changed since approval (approved 4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080, now 04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf)"
+        ]
       },
       "depends_on": [
         "0002",
@@ -2427,10 +2441,10 @@
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
           "pinned": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "current": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
+          "current": "04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf",
           "approved": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "changed": false,
-          "changed_since_approval": false
+          "changed": true,
+          "changed_since_approval": true
         },
         {
           "kind": "dataset",
@@ -2491,7 +2505,7 @@
       "id": "0012",
       "title": "Arunachal Pradesh / Zangnan (and the other India-held areas China claims)",
       "heading": "Arunachal Pradesh / Zangnan",
-      "status": "approved",
+      "status": "expired",
       "recorded_status": "approved",
       "file": "decisions/0012-arunachal-pradesh.pkl",
       "sandbox": "http://127.0.0.1:8771/#decision=0012",
@@ -2603,8 +2617,11 @@
         "fingerprint": "796222d85fd2564416abdbfe334b8aef2c755ec7b5458ed9924647c097cbb239"
       },
       "expiry": {
-        "expired": false,
-        "reasons": []
+        "expired": true,
+        "reasons": [
+          "dataset datasets/worldviews/areas.json changed since approval (approved 4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080, now 04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf)",
+          "decision 0051 is expired"
+        ]
       },
       "depends_on": [
         "0001",
@@ -2650,10 +2667,10 @@
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
           "pinned": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "current": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
+          "current": "04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf",
           "approved": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "changed": false,
-          "changed_since_approval": false
+          "changed": true,
+          "changed_since_approval": true
         },
         {
           "kind": "dataset",
@@ -2702,12 +2719,12 @@
           "kind": "decision",
           "key": "decision 0051",
           "ref": "0051",
-          "status": "approved",
+          "status": "expired",
           "pinned": null,
           "current": "a3c6d561379de9a5e0a596f4f4dca4b7c6b35ac23d13caad768c71c3507a53c3",
           "approved": "a3c6d561379de9a5e0a596f4f4dca4b7c6b35ac23d13caad768c71c3507a53c3",
           "changed": false,
-          "changed_since_approval": false
+          "changed_since_approval": true
         }
       ],
       "sources": [
@@ -2746,7 +2763,7 @@
       "id": "0013",
       "title": "Kalapani, Lipulekh and Limpiyadhura",
       "heading": "Kalapani, Lipulekh and Limpiyadhura",
-      "status": "approved",
+      "status": "expired",
       "recorded_status": "approved",
       "file": "decisions/0013-kalapani-lipulekh.pkl",
       "sandbox": "http://127.0.0.1:8771/#decision=0013",
@@ -2812,8 +2829,10 @@
         "fingerprint": "7c21f09da4f755253c5d934dd087038e12579f0133c28d2dd5350924d466e343"
       },
       "expiry": {
-        "expired": false,
-        "reasons": []
+        "expired": true,
+        "reasons": [
+          "dataset datasets/worldviews/areas.json changed since approval (approved 4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080, now 04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf)"
+        ]
       },
       "depends_on": [
         "0001",
@@ -2877,10 +2896,10 @@
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
           "pinned": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "current": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
+          "current": "04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf",
           "approved": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "changed": false,
-          "changed_since_approval": false
+          "changed": true,
+          "changed_since_approval": true
         },
         {
           "kind": "dataset",
@@ -2951,7 +2970,7 @@
       "id": "0014",
       "title": "Crimea (and the other Russian-occupied areas of Ukraine)",
       "heading": "Crimea, and the other Russian-occupied areas of Ukraine",
-      "status": "approved",
+      "status": "expired",
       "recorded_status": "approved",
       "file": "decisions/0014-crimea.pkl",
       "sandbox": "http://127.0.0.1:8771/#decision=0014",
@@ -3087,8 +3106,12 @@
         "fingerprint": "03ce81532a2d9bca8e09d0f50ff8aa48e93dabe87a4de73fb3652b475043a698"
       },
       "expiry": {
-        "expired": false,
-        "reasons": []
+        "expired": true,
+        "reasons": [
+          "dataset datasets/worldviews/areas.json changed since approval (approved 4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080, now 04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf)",
+          "dataset datasets/worldviews/maritime.json changed since approval (approved 97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f, now 7f654899632f95867cb2098a8c62fb919743a47dc9d849075ef0bec90b399739)",
+          "decision 0051 is expired"
+        ]
       },
       "depends_on": [
         "0001",
@@ -3143,20 +3166,20 @@
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
           "pinned": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "current": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
+          "current": "04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf",
           "approved": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "changed": false,
-          "changed_since_approval": false
+          "changed": true,
+          "changed_since_approval": true
         },
         {
           "kind": "dataset",
           "key": "dataset datasets/worldviews/maritime.json",
           "ref": "datasets/worldviews/maritime.json",
           "pinned": "97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f",
-          "current": "97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f",
+          "current": "7f654899632f95867cb2098a8c62fb919743a47dc9d849075ef0bec90b399739",
           "approved": "97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f",
-          "changed": false,
-          "changed_since_approval": false
+          "changed": true,
+          "changed_since_approval": true
         },
         {
           "kind": "dataset",
@@ -3194,12 +3217,12 @@
           "kind": "decision",
           "key": "decision 0051",
           "ref": "0051",
-          "status": "approved",
+          "status": "expired",
           "pinned": null,
           "current": "a3c6d561379de9a5e0a596f4f4dca4b7c6b35ac23d13caad768c71c3507a53c3",
           "approved": "a3c6d561379de9a5e0a596f4f4dca4b7c6b35ac23d13caad768c71c3507a53c3",
           "changed": false,
-          "changed_since_approval": false
+          "changed_since_approval": true
         }
       ],
       "sources": [
@@ -3244,7 +3267,7 @@
       "id": "0015",
       "title": "Kosovo",
       "heading": "Kosovo",
-      "status": "approved",
+      "status": "expired",
       "recorded_status": "approved",
       "file": "decisions/0015-kosovo.pkl",
       "sandbox": "http://127.0.0.1:8771/#decision=0015",
@@ -3319,8 +3342,10 @@
         "fingerprint": "94bbedcddb4fa02627c9955a0763f8d70eaf38e534d14cf0d14e991c75d930da"
       },
       "expiry": {
-        "expired": false,
-        "reasons": []
+        "expired": true,
+        "reasons": [
+          "dataset datasets/worldviews/areas.json changed since approval (approved 4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080, now 04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf)"
+        ]
       },
       "depends_on": [
         "0001",
@@ -3384,10 +3409,10 @@
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
           "pinned": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "current": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
+          "current": "04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf",
           "approved": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "changed": false,
-          "changed_since_approval": false
+          "changed": true,
+          "changed_since_approval": true
         },
         {
           "kind": "dataset",
@@ -3468,7 +3493,7 @@
       "id": "0016",
       "title": "Northern Cyprus and the UN buffer zone",
       "heading": "Northern Cyprus and the UN buffer zone",
-      "status": "approved",
+      "status": "expired",
       "recorded_status": "approved",
       "file": "decisions/0016-northern-cyprus.pkl",
       "sandbox": "http://127.0.0.1:8771/#decision=0016",
@@ -3564,8 +3589,11 @@
         "fingerprint": "fadcc77f35d9443c0c01df1570e8e53aac2addb5d1181e416f704a84c8b26b86"
       },
       "expiry": {
-        "expired": false,
-        "reasons": []
+        "expired": true,
+        "reasons": [
+          "dataset datasets/worldviews/areas.json changed since approval (approved 4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080, now 04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf)",
+          "decision 0051 is expired"
+        ]
       },
       "depends_on": [
         "0001",
@@ -3620,10 +3648,10 @@
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
           "pinned": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "current": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
+          "current": "04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf",
           "approved": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "changed": false,
-          "changed_since_approval": false
+          "changed": true,
+          "changed_since_approval": true
         },
         {
           "kind": "dataset",
@@ -3661,12 +3689,12 @@
           "kind": "decision",
           "key": "decision 0051",
           "ref": "0051",
-          "status": "approved",
+          "status": "expired",
           "pinned": null,
           "current": "a3c6d561379de9a5e0a596f4f4dca4b7c6b35ac23d13caad768c71c3507a53c3",
           "approved": "a3c6d561379de9a5e0a596f4f4dca4b7c6b35ac23d13caad768c71c3507a53c3",
           "changed": false,
-          "changed_since_approval": false
+          "changed_since_approval": true
         }
       ],
       "sources": [
@@ -3697,7 +3725,7 @@
       "id": "0017",
       "title": "Western Sahara",
       "heading": "Western Sahara",
-      "status": "approved",
+      "status": "expired",
       "recorded_status": "approved",
       "file": "decisions/0017-western-sahara.pkl",
       "sandbox": "http://127.0.0.1:8771/#decision=0017",
@@ -3802,8 +3830,13 @@
         "fingerprint": "6999484f0f6a34ccb1c75994c6fa0177e6cc26e09fd65881a298e1e38f647b6d"
       },
       "expiry": {
-        "expired": false,
-        "reasons": []
+        "expired": true,
+        "reasons": [
+          "dataset datasets/worldviews/areas.json changed since approval (approved 4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080, now 04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf)",
+          "dataset datasets/worldviews/maritime.json changed since approval (approved 97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f, now 7f654899632f95867cb2098a8c62fb919743a47dc9d849075ef0bec90b399739)",
+          "decision 0015 is expired",
+          "decision 0051 is expired"
+        ]
       },
       "depends_on": [
         "0002",
@@ -3869,20 +3902,20 @@
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
           "pinned": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "current": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
+          "current": "04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf",
           "approved": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "changed": false,
-          "changed_since_approval": false
+          "changed": true,
+          "changed_since_approval": true
         },
         {
           "kind": "dataset",
           "key": "dataset datasets/worldviews/maritime.json",
           "ref": "datasets/worldviews/maritime.json",
           "pinned": "97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f",
-          "current": "97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f",
+          "current": "7f654899632f95867cb2098a8c62fb919743a47dc9d849075ef0bec90b399739",
           "approved": "97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f",
-          "changed": false,
-          "changed_since_approval": false
+          "changed": true,
+          "changed_since_approval": true
         },
         {
           "kind": "dataset",
@@ -3909,12 +3942,12 @@
           "kind": "decision",
           "key": "decision 0015",
           "ref": "0015",
-          "status": "approved",
+          "status": "expired",
           "pinned": null,
           "current": "94bbedcddb4fa02627c9955a0763f8d70eaf38e534d14cf0d14e991c75d930da",
           "approved": "94bbedcddb4fa02627c9955a0763f8d70eaf38e534d14cf0d14e991c75d930da",
           "changed": false,
-          "changed_since_approval": false
+          "changed_since_approval": true
         },
         {
           "kind": "decision",
@@ -3931,12 +3964,12 @@
           "kind": "decision",
           "key": "decision 0051",
           "ref": "0051",
-          "status": "approved",
+          "status": "expired",
           "pinned": null,
           "current": "a3c6d561379de9a5e0a596f4f4dca4b7c6b35ac23d13caad768c71c3507a53c3",
           "approved": "a3c6d561379de9a5e0a596f4f4dca4b7c6b35ac23d13caad768c71c3507a53c3",
           "changed": false,
-          "changed_since_approval": false
+          "changed_since_approval": true
         }
       ],
       "sources": [
@@ -3983,7 +4016,7 @@
       "id": "0018",
       "title": "Golan Heights (and Shebaa Farms)",
       "heading": "Golan Heights",
-      "status": "approved",
+      "status": "expired",
       "recorded_status": "approved",
       "file": "decisions/0018-golan-heights.pkl",
       "sandbox": "http://127.0.0.1:8771/#decision=0018",
@@ -4093,8 +4126,11 @@
         "fingerprint": "665a029c0d6eb972ef48c8b00a230206066b08b15827395a67513b24054c473a"
       },
       "expiry": {
-        "expired": false,
-        "reasons": []
+        "expired": true,
+        "reasons": [
+          "dataset datasets/worldviews/areas.json changed since approval (approved 4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080, now 04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf)",
+          "decision 0051 is expired"
+        ]
       },
       "depends_on": [
         "0001",
@@ -4140,10 +4176,10 @@
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
           "pinned": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "current": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
+          "current": "04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf",
           "approved": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "changed": false,
-          "changed_since_approval": false
+          "changed": true,
+          "changed_since_approval": true
         },
         {
           "kind": "decision",
@@ -4182,12 +4218,12 @@
           "kind": "decision",
           "key": "decision 0051",
           "ref": "0051",
-          "status": "approved",
+          "status": "expired",
           "pinned": null,
           "current": "a3c6d561379de9a5e0a596f4f4dca4b7c6b35ac23d13caad768c71c3507a53c3",
           "approved": "a3c6d561379de9a5e0a596f4f4dca4b7c6b35ac23d13caad768c71c3507a53c3",
           "changed": false,
-          "changed_since_approval": false
+          "changed_since_approval": true
         }
       ],
       "sources": [
@@ -4218,7 +4254,7 @@
       "id": "0019",
       "title": "West Bank, East Jerusalem and Gaza",
       "heading": "West Bank, East Jerusalem and Gaza",
-      "status": "approved",
+      "status": "expired",
       "recorded_status": "approved",
       "file": "decisions/0019-west-bank-east-jerusalem-gaza.pkl",
       "sandbox": "http://127.0.0.1:8771/#decision=0019",
@@ -4363,8 +4399,10 @@
         "fingerprint": "7b414785361517a5e3d48b470decdded36a2803ba634ca19d7508a2f08aee89b"
       },
       "expiry": {
-        "expired": false,
-        "reasons": []
+        "expired": true,
+        "reasons": [
+          "dataset datasets/worldviews/areas.json changed since approval (approved 4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080, now 04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf)"
+        ]
       },
       "depends_on": [
         "0002",
@@ -4399,10 +4437,10 @@
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
           "pinned": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "current": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
+          "current": "04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf",
           "approved": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "changed": false,
-          "changed_since_approval": false
+          "changed": true,
+          "changed_since_approval": true
         },
         {
           "kind": "dataset",
@@ -4603,7 +4641,7 @@
       "id": "0021",
       "title": "Somaliland",
       "heading": "Somaliland",
-      "status": "approved",
+      "status": "expired",
       "recorded_status": "approved",
       "file": "decisions/0021-somaliland.pkl",
       "sandbox": "http://127.0.0.1:8771/#decision=0021",
@@ -4678,8 +4716,10 @@
         "fingerprint": "dd15c0a7148e193851d66ea61c628821ee9f5a843447b3af1f88cd119175c46f"
       },
       "expiry": {
-        "expired": false,
-        "reasons": []
+        "expired": true,
+        "reasons": [
+          "dataset datasets/worldviews/areas.json changed since approval (approved 4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080, now 04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf)"
+        ]
       },
       "depends_on": [
         "0001",
@@ -4723,10 +4763,10 @@
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
           "pinned": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "current": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
+          "current": "04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf",
           "approved": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "changed": false,
-          "changed_since_approval": false
+          "changed": true,
+          "changed_since_approval": true
         },
         {
           "kind": "dataset",
@@ -4789,7 +4829,7 @@
       "id": "0022",
       "title": "Transnistria",
       "heading": "Transnistria",
-      "status": "approved",
+      "status": "expired",
       "recorded_status": "approved",
       "file": "decisions/0022-transnistria.pkl",
       "sandbox": "http://127.0.0.1:8771/#decision=0022",
@@ -4850,8 +4890,10 @@
         "fingerprint": "1484e24d8e199fb293df16d276c10dcba4e8982b63a37743fb70e59d659ac03f"
       },
       "expiry": {
-        "expired": false,
-        "reasons": []
+        "expired": true,
+        "reasons": [
+          "dataset datasets/worldviews/areas.json changed since approval (approved 4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080, now 04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf)"
+        ]
       },
       "depends_on": [
         "0001",
@@ -4896,10 +4938,10 @@
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
           "pinned": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "current": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
+          "current": "04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf",
           "approved": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "changed": false,
-          "changed_since_approval": false
+          "changed": true,
+          "changed_since_approval": true
         },
         {
           "kind": "decision",
@@ -4963,7 +5005,7 @@
       "id": "0023",
       "title": "Abkhazia and South Ossetia",
       "heading": "Abkhazia and South Ossetia",
-      "status": "approved",
+      "status": "expired",
       "recorded_status": "approved",
       "file": "decisions/0023-abkhazia-and-south-ossetia.pkl",
       "sandbox": "http://127.0.0.1:8771/#decision=0023",
@@ -5045,8 +5087,10 @@
         "fingerprint": "3ba076b288d2fd86acc4d2db5812adbbbceb50beb6fe4ffa51cffe563cfa23cf"
       },
       "expiry": {
-        "expired": false,
-        "reasons": []
+        "expired": true,
+        "reasons": [
+          "dataset datasets/worldviews/areas.json changed since approval (approved 4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080, now 04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf)"
+        ]
       },
       "depends_on": [
         "0003",
@@ -5090,10 +5134,10 @@
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
           "pinned": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "current": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
+          "current": "04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf",
           "approved": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "changed": false,
-          "changed_since_approval": false
+          "changed": true,
+          "changed_since_approval": true
         },
         {
           "kind": "decision",
@@ -5152,7 +5196,7 @@
       "id": "0024",
       "title": "Falkland Islands / Islas Malvinas (and South Georgia, South Sandwich Islands)",
       "heading": "Falkland Islands / Islas Malvinas",
-      "status": "approved",
+      "status": "expired",
       "recorded_status": "approved",
       "file": "decisions/0024-falklands-malvinas.pkl",
       "sandbox": "http://127.0.0.1:8771/#decision=0024",
@@ -5258,8 +5302,11 @@
         "fingerprint": "807bf51be817403c90aaa8e5f95955e1a0bc221631ab1f4db74d32d96e4f1bce"
       },
       "expiry": {
-        "expired": false,
-        "reasons": []
+        "expired": true,
+        "reasons": [
+          "dataset datasets/worldviews/areas.json changed since approval (approved 4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080, now 04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf)",
+          "dataset datasets/worldviews/maritime.json changed since approval (approved 97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f, now 7f654899632f95867cb2098a8c62fb919743a47dc9d849075ef0bec90b399739)"
+        ]
       },
       "depends_on": [
         "0001",
@@ -5323,20 +5370,20 @@
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
           "pinned": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "current": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
+          "current": "04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf",
           "approved": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "changed": false,
-          "changed_since_approval": false
+          "changed": true,
+          "changed_since_approval": true
         },
         {
           "kind": "dataset",
           "key": "dataset datasets/worldviews/maritime.json",
           "ref": "datasets/worldviews/maritime.json",
           "pinned": "97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f",
-          "current": "97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f",
+          "current": "7f654899632f95867cb2098a8c62fb919743a47dc9d849075ef0bec90b399739",
           "approved": "97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f",
-          "changed": false,
-          "changed_since_approval": false
+          "changed": true,
+          "changed_since_approval": true
         },
         {
           "kind": "dataset",
@@ -5425,7 +5472,7 @@
       "id": "0025",
       "title": "Essequibo / Guayana Esequiba",
       "heading": "Essequibo / Guayana Esequiba",
-      "status": "approved",
+      "status": "expired",
       "recorded_status": "approved",
       "file": "decisions/0025-essequibo.pkl",
       "sandbox": "http://127.0.0.1:8771/#decision=0025",
@@ -5476,8 +5523,10 @@
         "fingerprint": "2bdb075b4f1dcd3c85bc8eedf01dee94701a452447bfb4b618477052de183802"
       },
       "expiry": {
-        "expired": false,
-        "reasons": []
+        "expired": true,
+        "reasons": [
+          "dataset datasets/worldviews/areas.json changed since approval (approved 4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080, now 04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf)"
+        ]
       },
       "depends_on": [
         "0001",
@@ -5522,10 +5571,10 @@
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
           "pinned": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "current": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
+          "current": "04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf",
           "approved": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "changed": false,
-          "changed_since_approval": false
+          "changed": true,
+          "changed_since_approval": true
         },
         {
           "kind": "decision",
@@ -5591,7 +5640,7 @@
       "id": "0026",
       "title": "Hala'ib Triangle and Bir Tawil",
       "heading": "Hala'ib Triangle and Bir Tawil",
-      "status": "approved",
+      "status": "expired",
       "recorded_status": "approved",
       "file": "decisions/0026-halaib-and-bir-tawil.pkl",
       "sandbox": "http://127.0.0.1:8771/#decision=0026",
@@ -5668,8 +5717,11 @@
         "fingerprint": "89148955a5f01d273b6981c1c5471ebe154f8e1c924a0e722fda272f377f06fa"
       },
       "expiry": {
-        "expired": false,
-        "reasons": []
+        "expired": true,
+        "reasons": [
+          "dataset datasets/worldviews/areas.json changed since approval (approved 4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080, now 04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf)",
+          "dataset datasets/worldviews/maritime.json changed since approval (approved 97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f, now 7f654899632f95867cb2098a8c62fb919743a47dc9d849075ef0bec90b399739)"
+        ]
       },
       "depends_on": [
         "0001",
@@ -5724,20 +5776,20 @@
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
           "pinned": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "current": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
+          "current": "04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf",
           "approved": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "changed": false,
-          "changed_since_approval": false
+          "changed": true,
+          "changed_since_approval": true
         },
         {
           "kind": "dataset",
           "key": "dataset datasets/worldviews/maritime.json",
           "ref": "datasets/worldviews/maritime.json",
           "pinned": "97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f",
-          "current": "97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f",
+          "current": "7f654899632f95867cb2098a8c62fb919743a47dc9d849075ef0bec90b399739",
           "approved": "97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f",
-          "changed": false,
-          "changed_since_approval": false
+          "changed": true,
+          "changed_since_approval": true
         },
         {
           "kind": "dataset",
@@ -5811,7 +5863,7 @@
       "id": "0027",
       "title": "Abyei",
       "heading": "Abyei",
-      "status": "approved",
+      "status": "expired",
       "recorded_status": "approved",
       "file": "decisions/0027-abyei.pkl",
       "sandbox": "http://127.0.0.1:8771/#decision=0027",
@@ -5895,8 +5947,11 @@
         "fingerprint": "0c78a8d4a2c1f5081a2c2c41505797312c514c1e21dc6c82a0a1e15681a83e81"
       },
       "expiry": {
-        "expired": false,
-        "reasons": []
+        "expired": true,
+        "reasons": [
+          "dataset datasets/worldviews/areas.json changed since approval (approved 4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080, now 04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf)",
+          "decision 0018 is expired"
+        ]
       },
       "depends_on": [
         "0003",
@@ -5931,10 +5986,10 @@
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
           "pinned": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "current": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
+          "current": "04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf",
           "approved": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "changed": false,
-          "changed_since_approval": false
+          "changed": true,
+          "changed_since_approval": true
         },
         {
           "kind": "decision",
@@ -5951,12 +6006,12 @@
           "kind": "decision",
           "key": "decision 0018",
           "ref": "0018",
-          "status": "approved",
+          "status": "expired",
           "pinned": null,
           "current": "665a029c0d6eb972ef48c8b00a230206066b08b15827395a67513b24054c473a",
           "approved": "665a029c0d6eb972ef48c8b00a230206066b08b15827395a67513b24054c473a",
           "changed": false,
-          "changed_since_approval": false
+          "changed_since_approval": true
         },
         {
           "kind": "decision",
@@ -6030,7 +6085,7 @@
       "id": "0028",
       "title": "Ilemi Triangle",
       "heading": "Ilemi Triangle",
-      "status": "approved",
+      "status": "expired",
       "recorded_status": "approved",
       "file": "decisions/0028-ilemi-triangle.pkl",
       "sandbox": "http://127.0.0.1:8771/#decision=0028",
@@ -6120,8 +6175,11 @@
         "fingerprint": "665a029c0d6eb972ef48c8b00a230206066b08b15827395a67513b24054c473a"
       },
       "expiry": {
-        "expired": false,
-        "reasons": []
+        "expired": true,
+        "reasons": [
+          "dataset datasets/worldviews/areas.json changed since approval (approved 4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080, now 04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf)",
+          "decision 0051 is expired"
+        ]
       },
       "depends_on": [
         "0001",
@@ -6167,10 +6225,10 @@
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
           "pinned": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "current": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
+          "current": "04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf",
           "approved": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "changed": false,
-          "changed_since_approval": false
+          "changed": true,
+          "changed_since_approval": true
         },
         {
           "kind": "decision",
@@ -6209,12 +6267,12 @@
           "kind": "decision",
           "key": "decision 0051",
           "ref": "0051",
-          "status": "approved",
+          "status": "expired",
           "pinned": null,
           "current": "a3c6d561379de9a5e0a596f4f4dca4b7c6b35ac23d13caad768c71c3507a53c3",
           "approved": "a3c6d561379de9a5e0a596f4f4dca4b7c6b35ac23d13caad768c71c3507a53c3",
           "changed": false,
-          "changed_since_approval": false
+          "changed_since_approval": true
         }
       ],
       "sources": [
@@ -6245,7 +6303,7 @@
       "id": "0029",
       "title": "Senkaku Islands / Diaoyu Islands",
       "heading": "Senkaku Islands / Diaoyu Islands",
-      "status": "approved",
+      "status": "expired",
       "recorded_status": "approved",
       "file": "decisions/0029-senkaku-diaoyu.pkl",
       "sandbox": "http://127.0.0.1:8771/#decision=0029",
@@ -6345,8 +6403,12 @@
         "fingerprint": "2a1f6fdcab2d1dcc2255ab537e43899e2792333d42bd9c0929cc1a0cd2af1692"
       },
       "expiry": {
-        "expired": false,
-        "reasons": []
+        "expired": true,
+        "reasons": [
+          "dataset datasets/worldviews/areas.json changed since approval (approved 4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080, now 04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf)",
+          "dataset datasets/worldviews/maritime.json changed since approval (approved 97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f, now 7f654899632f95867cb2098a8c62fb919743a47dc9d849075ef0bec90b399739)",
+          "decision 0024 is expired"
+        ]
       },
       "depends_on": [
         "0001",
@@ -6401,20 +6463,20 @@
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
           "pinned": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "current": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
+          "current": "04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf",
           "approved": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "changed": false,
-          "changed_since_approval": false
+          "changed": true,
+          "changed_since_approval": true
         },
         {
           "kind": "dataset",
           "key": "dataset datasets/worldviews/maritime.json",
           "ref": "datasets/worldviews/maritime.json",
           "pinned": "97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f",
-          "current": "97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f",
+          "current": "7f654899632f95867cb2098a8c62fb919743a47dc9d849075ef0bec90b399739",
           "approved": "97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f",
-          "changed": false,
-          "changed_since_approval": false
+          "changed": true,
+          "changed_since_approval": true
         },
         {
           "kind": "dataset",
@@ -6441,12 +6503,12 @@
           "kind": "decision",
           "key": "decision 0024",
           "ref": "0024",
-          "status": "approved",
+          "status": "expired",
           "pinned": null,
           "current": "807bf51be817403c90aaa8e5f95955e1a0bc221631ab1f4db74d32d96e4f1bce",
           "approved": "807bf51be817403c90aaa8e5f95955e1a0bc221631ab1f4db74d32d96e4f1bce",
           "changed": false,
-          "changed_since_approval": false
+          "changed_since_approval": true
         },
         {
           "kind": "decision",
@@ -6496,7 +6558,7 @@
       "id": "0030",
       "title": "Dokdo / Takeshima",
       "heading": "Dokdo / Takeshima",
-      "status": "approved",
+      "status": "expired",
       "recorded_status": "approved",
       "file": "decisions/0030-dokdo-takeshima.pkl",
       "sandbox": "http://127.0.0.1:8771/#decision=0030",
@@ -6571,8 +6633,12 @@
         "fingerprint": "276955749bf5e8b88facc9b5e153ef3dfac1b40c7998e3bcb8792b6febea4034"
       },
       "expiry": {
-        "expired": false,
-        "reasons": []
+        "expired": true,
+        "reasons": [
+          "dataset datasets/worldviews/areas.json changed since approval (approved 4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080, now 04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf)",
+          "dataset datasets/worldviews/maritime.json changed since approval (approved 97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f, now 7f654899632f95867cb2098a8c62fb919743a47dc9d849075ef0bec90b399739)",
+          "decision 0029 is expired"
+        ]
       },
       "depends_on": [
         "0029",
@@ -6616,20 +6682,20 @@
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
           "pinned": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "current": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
+          "current": "04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf",
           "approved": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "changed": false,
-          "changed_since_approval": false
+          "changed": true,
+          "changed_since_approval": true
         },
         {
           "kind": "dataset",
           "key": "dataset datasets/worldviews/maritime.json",
           "ref": "datasets/worldviews/maritime.json",
           "pinned": "97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f",
-          "current": "97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f",
+          "current": "7f654899632f95867cb2098a8c62fb919743a47dc9d849075ef0bec90b399739",
           "approved": "97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f",
-          "changed": false,
-          "changed_since_approval": false
+          "changed": true,
+          "changed_since_approval": true
         },
         {
           "kind": "dataset",
@@ -6645,12 +6711,12 @@
           "kind": "decision",
           "key": "decision 0029",
           "ref": "0029",
-          "status": "approved",
+          "status": "expired",
           "pinned": null,
           "current": "2a1f6fdcab2d1dcc2255ab537e43899e2792333d42bd9c0929cc1a0cd2af1692",
           "approved": "2a1f6fdcab2d1dcc2255ab537e43899e2792333d42bd9c0929cc1a0cd2af1692",
           "changed": false,
-          "changed_since_approval": false
+          "changed_since_approval": true
         },
         {
           "kind": "decision",
@@ -6700,7 +6766,7 @@
       "id": "0031",
       "title": "Kuril Islands / Northern Territories",
       "heading": "Kuril Islands / Northern Territories",
-      "status": "approved",
+      "status": "expired",
       "recorded_status": "approved",
       "file": "decisions/0031-kuril-islands.pkl",
       "sandbox": "http://127.0.0.1:8771/#decision=0031",
@@ -6796,8 +6862,13 @@
         "fingerprint": "90531f97acb81d0b5329376c307a56c6f237cfaa1ef920972922ee1dc7caa056"
       },
       "expiry": {
-        "expired": false,
-        "reasons": []
+        "expired": true,
+        "reasons": [
+          "dataset datasets/worldviews/areas.json changed since approval (approved 4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080, now 04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf)",
+          "dataset datasets/worldviews/maritime.json changed since approval (approved 97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f, now 7f654899632f95867cb2098a8c62fb919743a47dc9d849075ef0bec90b399739)",
+          "decision 0029 is expired",
+          "decision 0051 is expired"
+        ]
       },
       "depends_on": [
         "0002",
@@ -6853,20 +6924,20 @@
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
           "pinned": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "current": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
+          "current": "04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf",
           "approved": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "changed": false,
-          "changed_since_approval": false
+          "changed": true,
+          "changed_since_approval": true
         },
         {
           "kind": "dataset",
           "key": "dataset datasets/worldviews/maritime.json",
           "ref": "datasets/worldviews/maritime.json",
           "pinned": "97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f",
-          "current": "97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f",
+          "current": "7f654899632f95867cb2098a8c62fb919743a47dc9d849075ef0bec90b399739",
           "approved": "97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f",
-          "changed": false,
-          "changed_since_approval": false
+          "changed": true,
+          "changed_since_approval": true
         },
         {
           "kind": "dataset",
@@ -6893,12 +6964,12 @@
           "kind": "decision",
           "key": "decision 0029",
           "ref": "0029",
-          "status": "approved",
+          "status": "expired",
           "pinned": null,
           "current": "2a1f6fdcab2d1dcc2255ab537e43899e2792333d42bd9c0929cc1a0cd2af1692",
           "approved": "2a1f6fdcab2d1dcc2255ab537e43899e2792333d42bd9c0929cc1a0cd2af1692",
           "changed": false,
-          "changed_since_approval": false
+          "changed_since_approval": true
         },
         {
           "kind": "decision",
@@ -6915,12 +6986,12 @@
           "kind": "decision",
           "key": "decision 0051",
           "ref": "0051",
-          "status": "approved",
+          "status": "expired",
           "pinned": null,
           "current": "a3c6d561379de9a5e0a596f4f4dca4b7c6b35ac23d13caad768c71c3507a53c3",
           "approved": "a3c6d561379de9a5e0a596f4f4dca4b7c6b35ac23d13caad768c71c3507a53c3",
           "changed": false,
-          "changed_since_approval": false
+          "changed_since_approval": true
         }
       ],
       "sources": [
@@ -6952,7 +7023,7 @@
       "id": "0032",
       "title": "Spratly Islands, Paracel Islands and Scarborough Shoal",
       "heading": "Spratly Islands, Paracel Islands and Scarborough Shoal",
-      "status": "approved",
+      "status": "expired",
       "recorded_status": "approved",
       "file": "decisions/0032-south-china-sea-islands.pkl",
       "sandbox": "http://127.0.0.1:8771/#decision=0032",
@@ -7077,8 +7148,12 @@
         "fingerprint": "fb68527d3de4ff625b8809cfb1c994c7e9f23a8c90df73fe6d1a02470e02fc9b"
       },
       "expiry": {
-        "expired": false,
-        "reasons": []
+        "expired": true,
+        "reasons": [
+          "dataset datasets/worldviews/areas.json changed since approval (approved 4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080, now 04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf)",
+          "dataset datasets/worldviews/maritime.json changed since approval (approved 97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f, now 7f654899632f95867cb2098a8c62fb919743a47dc9d849075ef0bec90b399739)",
+          "decision 0029 is expired"
+        ]
       },
       "depends_on": [
         "0001",
@@ -7143,20 +7218,20 @@
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
           "pinned": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "current": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
+          "current": "04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf",
           "approved": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "changed": false,
-          "changed_since_approval": false
+          "changed": true,
+          "changed_since_approval": true
         },
         {
           "kind": "dataset",
           "key": "dataset datasets/worldviews/maritime.json",
           "ref": "datasets/worldviews/maritime.json",
           "pinned": "97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f",
-          "current": "97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f",
+          "current": "7f654899632f95867cb2098a8c62fb919743a47dc9d849075ef0bec90b399739",
           "approved": "97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f",
-          "changed": false,
-          "changed_since_approval": false
+          "changed": true,
+          "changed_since_approval": true
         },
         {
           "kind": "dataset",
@@ -7193,12 +7268,12 @@
           "kind": "decision",
           "key": "decision 0029",
           "ref": "0029",
-          "status": "approved",
+          "status": "expired",
           "pinned": null,
           "current": "2a1f6fdcab2d1dcc2255ab537e43899e2792333d42bd9c0929cc1a0cd2af1692",
           "approved": "2a1f6fdcab2d1dcc2255ab537e43899e2792333d42bd9c0929cc1a0cd2af1692",
           "changed": false,
-          "changed_since_approval": false
+          "changed_since_approval": true
         },
         {
           "kind": "decision",
@@ -7241,8 +7316,8 @@
       "id": "0033",
       "title": "Sea of Japan / East Sea",
       "heading": "Sea of Japan / East Sea",
-      "status": "approved",
-      "recorded_status": "approved",
+      "status": "proposed",
+      "recorded_status": "proposed",
       "file": "decisions/0033-sea-of-japan.pkl",
       "sandbox": "http://127.0.0.1:8771/#decision=0033",
       "group": "China, SARs, Taiwan and seas",
@@ -7300,11 +7375,7 @@
         }
       ],
       "proposed": "2026-12-15",
-      "approval": {
-        "by": "justin13888",
-        "date": "2026-12-20",
-        "fingerprint": "155cbd673dfbc2f0a5d14e38c901d32c8b4a1392bc1bd2e34bf0e1362ef8ff47"
-      },
+      "approval": null,
       "expiry": {
         "expired": false,
         "reasons": []
@@ -7321,7 +7392,7 @@
           "ref": "naturalearth-physical/marine/ne_10m_geography_marine_polys.zip",
           "pinned": "a2d3395904c41e718e02c3ec5bc988712164c524c236fad32d95d282ca303b2a",
           "current": "a2d3395904c41e718e02c3ec5bc988712164c524c236fad32d95d282ca303b2a",
-          "approved": "a2d3395904c41e718e02c3ec5bc988712164c524c236fad32d95d282ca303b2a",
+          "approved": null,
           "changed": false,
           "changed_since_approval": false
         },
@@ -7331,7 +7402,7 @@
           "ref": "datasets/names/overrides.json",
           "pinned": "d2b2bb6f0d2dcbef251d5ecc5692b5474d50fd3afcb35153eb2aadf7950405b8",
           "current": "d2b2bb6f0d2dcbef251d5ecc5692b5474d50fd3afcb35153eb2aadf7950405b8",
-          "approved": "d2b2bb6f0d2dcbef251d5ecc5692b5474d50fd3afcb35153eb2aadf7950405b8",
+          "approved": null,
           "changed": false,
           "changed_since_approval": false
         },
@@ -7341,7 +7412,7 @@
           "ref": "datasets/worldviews/names.json",
           "pinned": "9c26761cb25f9ad933e65ea33ab08474a1f7201e90bb72c8e02adbe98bb2d5bc",
           "current": "9c26761cb25f9ad933e65ea33ab08474a1f7201e90bb72c8e02adbe98bb2d5bc",
-          "approved": "9c26761cb25f9ad933e65ea33ab08474a1f7201e90bb72c8e02adbe98bb2d5bc",
+          "approved": null,
           "changed": false,
           "changed_since_approval": false
         },
@@ -7352,7 +7423,7 @@
           "status": "approved",
           "pinned": null,
           "current": "43241e067b75ab2cd9d8a41968c90dea6c56cee2c10b953bbf3bb823e9c3fe03",
-          "approved": "43241e067b75ab2cd9d8a41968c90dea6c56cee2c10b953bbf3bb823e9c3fe03",
+          "approved": null,
           "changed": false,
           "changed_since_approval": false
         }
@@ -7397,14 +7468,14 @@
           "archived": null
         }
       ],
-      "markdown": "# 0033: Sea of Japan / East Sea\n\n## Question\n\nWhat is the sea between Japan and the Korean Peninsula called by default and per view?\n\n## Places affected\n\n- `water:Sea of Japan` (Natural Earth marine area). Quick-link: China, SARs, Taiwan and seas.\n\n## Current behaviour\n\n\"Sea of Japan\" under every view (Natural Earth's marine-area name).\n\n## Options considered\n\n1. **\"Sea of Japan (East Sea)\" by default; \"Sea of Japan\" under JP; \"East Sea\" under KO** (chosen at G1; the example the maintainer's policy gives).\n2. **\"Sea of Japan\" alone**: IHO S-23 (1953), the US BGN, Japan's position.\n3. **\"East Sea / Sea of Japan\"** or **\"Sea of Japan / East Sea\"** with a slash: the concurrent-use\n   form Korea advocates; same content as option 1, different typography.\n\n## Sources\n\n- IHO, *Historic Outcomes at 2026 Assembly* (4 May 2026),\n  https://iho.int/en/historic-outcomes-at-2026-assembly-new-leadership-new-structures-and-global-standards\n  (retrieved 2026-12-15): the Assembly adopted S-130, \"a system of unique numerical identifiers for\n  oceans and seas, instead of names\", which \"will enable countries to then use their name of choice\n  in their national products and services\". S-23 (1953, \"Sea of Japan\") is no longer the standard\n  that names seas; S-130 names none.\n- UNGEGN resolution III/20 (see [0001](0001-default-english-labels.pkl#sources)): where countries\n  sharing a feature do not agree, \"the name used by each of the countries concerned will be\n  accepted\".\n- Congressional Research Service, IF12881 (version of 2026-09-15),\n  https://www.everycrsreport.com/files/2026-09-15_IF12881_33a0b7107aae44ec76d668b3de4a39b87d5227a4.html\n  (retrieved 2026-12-15; secondary): \"Sea of Japan\" is the BGN's standard name; the Republic of\n  Korea calls it the \"East Sea\".\n- Ministry of Foreign Affairs of the Republic of Korea, *East Sea*,\n  https://www.mofa.go.kr/eng/wpge/m_5435/contents.do (retrieved 2026-12-15): \"Korea is of the view\n  that both \"East Sea\" and \"Sea of Japan\" should be used concurrently following the established\n  general rule of international cartography.\"\n- Government of Japan, *We Are Tomodachi* (Spring 2019), *\"Sea of Japan,\" The One and Only\n  Internationally Established Name*, https://japan.go.jp/tomodachi/2019/spring2019/sea_of_japan.html\n  (retrieved 2026-12-15; MOFA's own page refused automated fetches): \"The name \"Sea of Japan\" is the\n  only internationally established name for the sea area concerned.\"\n\n## Rule chosen\n\n[0001](0001-default-english-labels.pkl) rule 6: a dual name for a water body whose coastal states\nhave long disagreed on its name, the most widely used English name first; each view's\ngovernment's name alone under its view. G1 answer 4: \"Sea of Japan (East Sea)\" is dual by\ndefault.\nIn the view's own language (its government's first, `datasets/languages/world.json`), the view's\nname is its government's: JP \"日本海\" (ja), KO \"동해\" (ko); in other languages the view's English name.\n\n## Rationale\n\nThe maintainer's locked policy uses this sea as its example of a dual name. \"Sea of Japan\" comes\nfirst as the name of the 1953 IHO limits, the US BGN and most English atlases; \"East Sea\" follows,\nas UNGEGN III/20 asks when the states concerned do not agree. With S-130, the IHO itself leaves the\nname to each country, so neither name has an international standard behind it any more. North\nKorea's name (\"East Sea of Korea\") would apply under a KP view, which Natural Earth does not have.\n\n## Per-view answers\n\n| View | Country | Admin-1 | Name shown | `disputed` |\n|---|---|---|---|---|\n| `de_facto` | n/a (water) | n/a | Sea of Japan (East Sea) | not set |\n| `JP` | n/a | n/a | Sea of Japan | not set |\n| `KO` | n/a | n/a | East Sea | not set |\n\nViews not listed answer as `de_facto`. Both names are aliases everywhere.\n\n## Questions the approval settled\n\nThe proposed answers stand.\n\n- None. (Settled at G1: dual by default, written with parentheses as the maintainer's answer\n  writes it.)\n\n## History\n\n- **2026-12-16** (audit): Every per-view water name checked against a primary source; both fetched again and found\n  right. KO \"East Sea\": the Republic of Korea's Ministry of Foreign Affairs calls the sea \"East\n  Sea\" (its stated position is that both names be used concurrently, which the dual default\n  follows). JP \"Sea of Japan\": the Government of Japan calls it \"the only internationally\n  established name\". Nothing changed. Status unchanged (proposed).\n  - Ministry of Foreign Affairs of the Republic of Korea, *East Sea*,\n    https://www.mofa.go.kr/eng/wpge/m_5435/contents.do (retrieved 2026-12-16): \"Korea is of the\n    view that both \"East Sea\" and \"Sea of Japan\" should be used concurrently\".\n  - Government of Japan, https://japan.go.jp/tomodachi/2019/spring2019/sea_of_japan.html\n    (retrieved 2026-12-16): \"The name \"Sea of Japan\" is the only internationally established name\n    for the sea area concerned.\"\n- **2026-12-17** (audit): The view's name in its government's language added (placewise G3: the names packs showed the\n  English view name in every language): JP \"日本海\" (ja), KO \"동해\" (ko), in\n  `datasets/worldviews/names.json` `languages`, each from the government's own usage. Under the view,\n  a query in that language gets it; in other languages the view's English name stays. Status\n  unchanged (proposed).\n  - Japan Coast Guard Hydrographic and Oceanographic Department, 日本海呼称について: 日本海 (Sea of Japan), https://www1.kaiho.mlit.go.jp/nihonkai/index.html (retrieved 2026-12-17): \"日本海（Japan Sea）という呼称は、国際的に確立された唯一の呼称です。\".\n  - Republic of Korea Ministry of Oceans and Fisheries, press release of 8 October 2024 on korea.kr: 동해 (East Sea), https://m.korea.kr/briefing/actuallyView.do?newsId=148934836 (retrieved 2026-12-17): \"국제사회에서 동해 표기가 확산될 수 있도록\".\n"
+      "markdown": "# 0033: Sea of Japan / East Sea\n\n## Question\n\nWhat is the sea between Japan and the Korean Peninsula called by default and per view?\n\n## Places affected\n\n- `water:Sea of Japan` (Natural Earth marine area). Quick-link: China, SARs, Taiwan and seas.\n\n## Current behaviour\n\n\"Sea of Japan\" under every view (Natural Earth's marine-area name).\n\n## Options considered\n\n1. **\"Sea of Japan (East Sea)\" by default; \"Sea of Japan\" under JP; \"East Sea\" under KO** (chosen at G1; the example the maintainer's policy gives).\n2. **\"Sea of Japan\" alone**: IHO S-23 (1953), the US BGN, Japan's position.\n3. **\"East Sea / Sea of Japan\"** or **\"Sea of Japan / East Sea\"** with a slash: the concurrent-use\n   form Korea advocates; same content as option 1, different typography.\n\n## Sources\n\n- IHO, *Historic Outcomes at 2026 Assembly* (4 May 2026),\n  https://iho.int/en/historic-outcomes-at-2026-assembly-new-leadership-new-structures-and-global-standards\n  (retrieved 2026-12-15): the Assembly adopted S-130, \"a system of unique numerical identifiers for\n  oceans and seas, instead of names\", which \"will enable countries to then use their name of choice\n  in their national products and services\". S-23 (1953, \"Sea of Japan\") is no longer the standard\n  that names seas; S-130 names none.\n- UNGEGN resolution III/20 (see [0001](0001-default-english-labels.pkl#sources)): where countries\n  sharing a feature do not agree, \"the name used by each of the countries concerned will be\n  accepted\".\n- Congressional Research Service, IF12881 (version of 2026-09-15),\n  https://www.everycrsreport.com/files/2026-09-15_IF12881_33a0b7107aae44ec76d668b3de4a39b87d5227a4.html\n  (retrieved 2026-12-15; secondary): \"Sea of Japan\" is the BGN's standard name; the Republic of\n  Korea calls it the \"East Sea\".\n- Ministry of Foreign Affairs of the Republic of Korea, *East Sea*,\n  https://www.mofa.go.kr/eng/wpge/m_5435/contents.do (retrieved 2026-12-15): \"Korea is of the view\n  that both \"East Sea\" and \"Sea of Japan\" should be used concurrently following the established\n  general rule of international cartography.\"\n- Government of Japan, *We Are Tomodachi* (Spring 2019), *\"Sea of Japan,\" The One and Only\n  Internationally Established Name*, https://japan.go.jp/tomodachi/2019/spring2019/sea_of_japan.html\n  (retrieved 2026-12-15; MOFA's own page refused automated fetches): \"The name \"Sea of Japan\" is the\n  only internationally established name for the sea area concerned.\"\n\n## Rule chosen\n\n[0001](0001-default-english-labels.pkl) rule 6: a dual name for a water body whose coastal states\nhave long disagreed on its name, the most widely used English name first; each view's\ngovernment's name alone under its view. G1 answer 4: \"Sea of Japan (East Sea)\" is dual by\ndefault.\nIn the view's own language (its government's first, `datasets/languages/world.json`), the view's\nname is its government's: JP \"日本海\" (ja), KO \"동해\" (ko); in other languages the view's English name.\n\nBy default each language uses its own name for the water, as the names table has it: \"日本海\" in Japanese, \"동해\" in Korean, \"mer du Japon\" in French.\n`Sea of Japan (East Sea)` is English's default only.\n\n## Rationale\n\nThe maintainer's locked policy uses this sea as its example of a dual name. \"Sea of Japan\" comes\nfirst as the name of the 1953 IHO limits, the US BGN and most English atlases; \"East Sea\" follows,\nas UNGEGN III/20 asks when the states concerned do not agree. With S-130, the IHO itself leaves the\nname to each country, so neither name has an international standard behind it any more. North\nKorea's name (\"East Sea of Korea\") would apply under a KP view, which Natural Earth does not have.\n\n## Per-view answers\n\n| View | Country | Admin-1 | Name shown | `disputed` |\n|---|---|---|---|---|\n| `de_facto` | n/a (water) | n/a | Sea of Japan (East Sea) | not set |\n| `JP` | n/a | n/a | Sea of Japan | not set |\n| `KO` | n/a | n/a | East Sea | not set |\n\nViews not listed answer as `de_facto`. Both names are aliases everywhere.\n\n## Open questions\n\n- None. (Settled at G1: dual by default, written with parentheses as the maintainer's answer\n  writes it.)\n\n## History\n\n- **2026-12-20** (revision): The rule now says what a language other than English answers by default. Data 2026.12 gave every\n  language the English name, which was a fault in the engine and not a decision: the names were in\n  the packs. Fixed in placewise 0.3.0-rc.4.\n  - Wikidata, item Q27092: its labels, as data 2026.12's names table holds them.\n- **2026-12-16** (audit): Every per-view water name checked against a primary source; both fetched again and found\n  right. KO \"East Sea\": the Republic of Korea's Ministry of Foreign Affairs calls the sea \"East\n  Sea\" (its stated position is that both names be used concurrently, which the dual default\n  follows). JP \"Sea of Japan\": the Government of Japan calls it \"the only internationally\n  established name\". Nothing changed. Status unchanged (proposed).\n  - Ministry of Foreign Affairs of the Republic of Korea, *East Sea*,\n    https://www.mofa.go.kr/eng/wpge/m_5435/contents.do (retrieved 2026-12-16): \"Korea is of the\n    view that both \"East Sea\" and \"Sea of Japan\" should be used concurrently\".\n  - Government of Japan, https://japan.go.jp/tomodachi/2019/spring2019/sea_of_japan.html\n    (retrieved 2026-12-16): \"The name \"Sea of Japan\" is the only internationally established name\n    for the sea area concerned.\"\n- **2026-12-17** (audit): The view's name in its government's language added (placewise G3: the names packs showed the\n  English view name in every language): JP \"日本海\" (ja), KO \"동해\" (ko), in\n  `datasets/worldviews/names.json` `languages`, each from the government's own usage. Under the view,\n  a query in that language gets it; in other languages the view's English name stays. Status\n  unchanged (proposed).\n  - Japan Coast Guard Hydrographic and Oceanographic Department, 日本海呼称について: 日本海 (Sea of Japan), https://www1.kaiho.mlit.go.jp/nihonkai/index.html (retrieved 2026-12-17): \"日本海（Japan Sea）という呼称は、国際的に確立された唯一の呼称です。\".\n  - Republic of Korea Ministry of Oceans and Fisheries, press release of 8 October 2024 on korea.kr: 동해 (East Sea), https://m.korea.kr/briefing/actuallyView.do?newsId=148934836 (retrieved 2026-12-17): \"국제사회에서 동해 표기가 확산될 수 있도록\".\n"
     },
     {
       "id": "0034",
       "title": "Persian Gulf / Arabian Gulf",
       "heading": "Persian Gulf / Arabian Gulf",
-      "status": "approved",
-      "recorded_status": "approved",
+      "status": "proposed",
+      "recorded_status": "proposed",
       "file": "decisions/0034-persian-gulf.pkl",
       "sandbox": "http://127.0.0.1:8771/#decision=0034",
       "group": "Europe, Middle East, Africa",
@@ -7453,11 +7524,7 @@
         }
       ],
       "proposed": "2026-12-15",
-      "approval": {
-        "by": "justin13888",
-        "date": "2026-12-20",
-        "fingerprint": "155cbd673dfbc2f0a5d14e38c901d32c8b4a1392bc1bd2e34bf0e1362ef8ff47"
-      },
+      "approval": null,
       "expiry": {
         "expired": false,
         "reasons": []
@@ -7474,7 +7541,7 @@
           "ref": "naturalearth-physical/marine/ne_10m_geography_marine_polys.zip",
           "pinned": "a2d3395904c41e718e02c3ec5bc988712164c524c236fad32d95d282ca303b2a",
           "current": "a2d3395904c41e718e02c3ec5bc988712164c524c236fad32d95d282ca303b2a",
-          "approved": "a2d3395904c41e718e02c3ec5bc988712164c524c236fad32d95d282ca303b2a",
+          "approved": null,
           "changed": false,
           "changed_since_approval": false
         },
@@ -7484,7 +7551,7 @@
           "ref": "datasets/names/overrides.json",
           "pinned": "d2b2bb6f0d2dcbef251d5ecc5692b5474d50fd3afcb35153eb2aadf7950405b8",
           "current": "d2b2bb6f0d2dcbef251d5ecc5692b5474d50fd3afcb35153eb2aadf7950405b8",
-          "approved": "d2b2bb6f0d2dcbef251d5ecc5692b5474d50fd3afcb35153eb2aadf7950405b8",
+          "approved": null,
           "changed": false,
           "changed_since_approval": false
         },
@@ -7494,7 +7561,7 @@
           "ref": "datasets/worldviews/names.json",
           "pinned": "9c26761cb25f9ad933e65ea33ab08474a1f7201e90bb72c8e02adbe98bb2d5bc",
           "current": "9c26761cb25f9ad933e65ea33ab08474a1f7201e90bb72c8e02adbe98bb2d5bc",
-          "approved": "9c26761cb25f9ad933e65ea33ab08474a1f7201e90bb72c8e02adbe98bb2d5bc",
+          "approved": null,
           "changed": false,
           "changed_since_approval": false
         },
@@ -7505,7 +7572,7 @@
           "status": "approved",
           "pinned": null,
           "current": "43241e067b75ab2cd9d8a41968c90dea6c56cee2c10b953bbf3bb823e9c3fe03",
-          "approved": "43241e067b75ab2cd9d8a41968c90dea6c56cee2c10b953bbf3bb823e9c3fe03",
+          "approved": null,
           "changed": false,
           "changed_since_approval": false
         }
@@ -7548,14 +7615,14 @@
           "archived": null
         }
       ],
-      "markdown": "# 0034: Persian Gulf / Arabian Gulf\n\n## Question\n\nWhat is the gulf between the Arabian Peninsula and Iran called by default and per view?\n\n## Places affected\n\n- `water:Persian Gulf` (Natural Earth marine area). Quick-link: Europe, Middle East, Africa,\n  Persian/Arabian Gulf.\n\n## Current behaviour\n\n\"Persian Gulf\" under every view (Natural Earth's marine-area name).\n\n## Options considered\n\n1. **Dual name by default, \"Persian Gulf (Arabian Gulf)\"; \"Arabian Gulf\" under the Arab views** (chosen at G1).\n2. **\"Persian Gulf\" alone by default**: UN editorial practice, IHO S-23 (1953) and the US BGN; the\n   name Arab coastal states reject.\n3. **\"The Gulf\"**: the short form some governments and organisations use to avoid the dispute;\n   ambiguous on a map (the Gulf of Oman, the Gulf of Aden, the Gulf of Mexico).\n\n## Sources\n\n- UN Secretariat editorial directive ST/CS/SER.A/29, *Use of the terms \"Persian Gulf\" and\n  \"Shatt al-Arab\"* (10 January 1990),\n  https://documents.un.org/api/symbol/access?s=ST/CS/SER.A/29&l=en&t=pdf (retrieved 2026-12-15):\n  \"The term 'Persian Gulf' is used ... as the standard geographical designation for the body of\n  water lying between the Arabian Peninsula and the Islamic Republic of Iran\".\n- UN Secretariat editorial directive ST/CS/SER.A/29/Add.2, *Use of the term \"Persian Gulf\" -\n  Addendum* (18 August 1994),\n  https://documents.un.org/api/symbol/access?s=ST/CS/SER.A/29/Add.2&l=en&t=pdf (retrieved\n  2026-12-15): \"The full term 'Persian Gulf' should be used in every case instead of the shorter\n  term 'Gulf'\".\n- UNGEGN resolution III/20 (see [0001](0001-default-english-labels.pkl#sources)): where countries\n  sharing a feature do not agree, \"the name used by each of the countries concerned will be\n  accepted\".\n- IHO, *Historic Outcomes at 2026 Assembly* (4 May 2026), https://iho.int/en/historic-outcomes-at-2026-assembly-new-leadership-new-structures-and-global-standards\n  (retrieved 2026-12-15): S-130 identifies sea areas by number, leaving names to each country.\n- Natural Earth's views (see 0001): the Arab governments with a view are SA, EG, MA and PS.\n\n## Rule chosen\n\n[0001](0001-default-english-labels.pkl) rule 6 (dual names for water bodies whose coastal states\nhave long disagreed on the name, the most widely used English name first) and rule 7 (a view's\ngovernment's official geographic name under its view). G1 answer 4: \"Persian Gulf (Arabian Gulf)\"\nis dual by default.\nIn the view's own language (its government's first, `datasets/languages/world.json`), the view's\nname is its government's: PS \"الخليج العربي\" (ar), SA \"الخليج العربي\" (ar), EG \"الخليج العربي\" (ar), MA \"الخليج العربي\" (ar); in other languages the view's English name.\n\n## Rationale\n\nThe name is contested between the coastal states on each side. \"Persian Gulf\" is the name of the\nUN Secretariat, the 1953 IHO limits and most English references, so it comes first; the Arab\nstates' \"Arabian Gulf\" follows in parentheses, as UNGEGN III/20 asks when the states concerned do\nnot agree. Under the Arab governments' views the Arabian name alone is shown. There is no IR view in\nNatural Earth; if one is added it shows \"Persian Gulf\".\n\n## Per-view answers\n\n| View | Country | Admin-1 | Name shown | `disputed` |\n|---|---|---|---|---|\n| `de_facto` | n/a (water) | n/a | Persian Gulf (Arabian Gulf) | not set |\n| `SA`, `EG`, `MA`, `PS` | n/a | n/a | Arabian Gulf | not set |\n\nViews not listed answer as `de_facto`. Both names are aliases everywhere.\n\n## Questions the approval settled\n\nThe proposed answers stand.\n\n- Default name: settled at G1 (dual, \"Persian Gulf (Arabian Gulf)\").\n- Which views count as \"Arab views\": SA, EG, MA, PS (proposed: Natural Earth's views whose\n  government is a member of the Arab League). Each now has a government source using \"Arabian\n  Gulf\" (History, 2026-12-16).\n- Egypt's official usage is mixed (SIS writes both \"Arabian Gulf\" and \"Persian Gulf\"), and\n  Morocco's source names the Gulf region in Arabic, not the water in English. Keep \"Arabian Gulf\"\n  for EG and MA, or give them the dual default?\n\n## History\n\n- **2026-12-16** (audit): Every per-view water name checked against a primary source. This record cited none for the\n  four views (only Natural Earth's list of views); a government source using \"Arabian Gulf\" was\n  found and fetched for each: SA (Saudi Press Agency), EG (State Information Service, with a\n  contrary use on another SIS page), MA (Office of the Head of Government, Arabic, the region),\n  PS (Ministry of Foreign Affairs statement through WAFA, Arabic). The dataset keeps all four;\n  the EG and MA caveats are an open question. Status unchanged (proposed).\n  - Saudi Press Agency (the official news agency), *Foreign Minister Participates in GCC-US\n    Ministerial Meeting in Manama* (June 25, 2026), https://www.spa.gov.sa/en/N2620969\n    (retrieved 2026-12-16): \"to promote peace and stability in the Arabian Gulf and the Middle\n    East\" (the agency's own words; \"Persian Gulf\" does not appear).\n  - State Information Service of Egypt, *Petroleum Min.: SUMED pipeline remains key route for Gulf\n    crude exports to global markets* (2026-03-08),\n    https://sis.gov.eg/en/media-center/news/petroleum-min-sumed-pipeline-remains-key-route-for-gulf-crude-exports-to-global-markets/\n    (retrieved 2026-12-16): the minister: \"transporting crude oil from the Arabian Gulf to the\n    Mediterranean\". Mixed usage: SIS's *Egypt and United Arab Emirates* page (modified\n    2025-12-12) has both \"the Persian Gulf to the north\" and \"islands in the Arabian Gulf\".\n  - Office of the Head of Government of Morocco, talks with the GCC Secretary-General (12 December\n    2024), https://www.cg.gov.ma/ar/node/12082 (retrieved 2026-12-16), in Arabic: \"بحفظ أمن واستقرار\n    منطقة الخليج العربي\" (\"to preserve the security and stability of the Arabian Gulf region\"). No\n    English Moroccan government text naming the water was found (they say \"Arab Gulf\" or \"Gulf\n    region\"); mapnews.ma and diplomatie.ma refused automated fetches.\n  - WAFA (the official Palestinian news agency), statement of the Ministry of Foreign Affairs and\n    Expatriates on the attack on a Qatari gas tanker (1 November 2026),\n    https://www.wafa.ps/news/2026/11/1/الخارجية-تدين-استهداف-ناقلة-غاز-قطرية-في (retrieved 2026-12-16),\n    in Arabic: \"في مياه الخليج العربي\" (\"in the waters of the Arabian Gulf\").\n- **2026-12-17** (audit): The view's name in its government's language added (placewise G3: the names packs showed the\n  English view name in every language): PS \"الخليج العربي\" (ar), SA \"الخليج العربي\" (ar), EG \"الخليج العربي\" (ar), MA \"الخليج العربي\" (ar), in\n  `datasets/worldviews/names.json` `languages`, each from the government's own usage. Under the view,\n  a query in that language gets it; in other languages the view's English name stays. Status\n  unchanged (proposed).\n  - Office of the Head of Government of Morocco (12 December 2024), in Arabic: الخليج العربي (the Arabian Gulf), https://www.cg.gov.ma/ar/node/12082 (retrieved 2026-12-17): \"منطقة الخليج العربي\".\n- **2026-12-20** (audit): An English text of the Moroccan government using \"Arabian Gulf\" was found; it names the region.\n  - Moroccan Ministry of Foreign Affairs, 5 December 2020, archived copy,\n    http://web.archive.org/web/20250211083616/https://diplomatie.ma/en/morocco-notes-immense-optimism-great-satisfaction-positive-developments-underway-overcome-disagreements-between-brothers-gcc\n    (retrieved 2026-12-20): \"all the countries of the Arabian Gulf\".\n"
+      "markdown": "# 0034: Persian Gulf / Arabian Gulf\n\n## Question\n\nWhat is the gulf between the Arabian Peninsula and Iran called by default and per view?\n\n## Places affected\n\n- `water:Persian Gulf` (Natural Earth marine area). Quick-link: Europe, Middle East, Africa,\n  Persian/Arabian Gulf.\n\n## Current behaviour\n\n\"Persian Gulf\" under every view (Natural Earth's marine-area name).\n\n## Options considered\n\n1. **Dual name by default, \"Persian Gulf (Arabian Gulf)\"; \"Arabian Gulf\" under the Arab views** (chosen at G1).\n2. **\"Persian Gulf\" alone by default**: UN editorial practice, IHO S-23 (1953) and the US BGN; the\n   name Arab coastal states reject.\n3. **\"The Gulf\"**: the short form some governments and organisations use to avoid the dispute;\n   ambiguous on a map (the Gulf of Oman, the Gulf of Aden, the Gulf of Mexico).\n\n## Sources\n\n- UN Secretariat editorial directive ST/CS/SER.A/29, *Use of the terms \"Persian Gulf\" and\n  \"Shatt al-Arab\"* (10 January 1990),\n  https://documents.un.org/api/symbol/access?s=ST/CS/SER.A/29&l=en&t=pdf (retrieved 2026-12-15):\n  \"The term 'Persian Gulf' is used ... as the standard geographical designation for the body of\n  water lying between the Arabian Peninsula and the Islamic Republic of Iran\".\n- UN Secretariat editorial directive ST/CS/SER.A/29/Add.2, *Use of the term \"Persian Gulf\" -\n  Addendum* (18 August 1994),\n  https://documents.un.org/api/symbol/access?s=ST/CS/SER.A/29/Add.2&l=en&t=pdf (retrieved\n  2026-12-15): \"The full term 'Persian Gulf' should be used in every case instead of the shorter\n  term 'Gulf'\".\n- UNGEGN resolution III/20 (see [0001](0001-default-english-labels.pkl#sources)): where countries\n  sharing a feature do not agree, \"the name used by each of the countries concerned will be\n  accepted\".\n- IHO, *Historic Outcomes at 2026 Assembly* (4 May 2026), https://iho.int/en/historic-outcomes-at-2026-assembly-new-leadership-new-structures-and-global-standards\n  (retrieved 2026-12-15): S-130 identifies sea areas by number, leaving names to each country.\n- Natural Earth's views (see 0001): the Arab governments with a view are SA, EG, MA and PS.\n\n## Rule chosen\n\n[0001](0001-default-english-labels.pkl) rule 6 (dual names for water bodies whose coastal states\nhave long disagreed on the name, the most widely used English name first) and rule 7 (a view's\ngovernment's official geographic name under its view). G1 answer 4: \"Persian Gulf (Arabian Gulf)\"\nis dual by default.\nIn the view's own language (its government's first, `datasets/languages/world.json`), the view's\nname is its government's: PS \"الخليج العربي\" (ar), SA \"الخليج العربي\" (ar), EG \"الخليج العربي\" (ar), MA \"الخليج العربي\" (ar); in other languages the view's English name.\n\nBy default each language uses its own name for the water, as the names table has it: \"خلیج فارس\" in Persian, \"الخليج العربي\" in Arabic, \"golfe Persique\" in French.\n`Persian Gulf (Arabian Gulf)` is English's default only.\n\n## Rationale\n\nThe name is contested between the coastal states on each side. \"Persian Gulf\" is the name of the\nUN Secretariat, the 1953 IHO limits and most English references, so it comes first; the Arab\nstates' \"Arabian Gulf\" follows in parentheses, as UNGEGN III/20 asks when the states concerned do\nnot agree. Under the Arab governments' views the Arabian name alone is shown. There is no IR view in\nNatural Earth; if one is added it shows \"Persian Gulf\".\n\n## Per-view answers\n\n| View | Country | Admin-1 | Name shown | `disputed` |\n|---|---|---|---|---|\n| `de_facto` | n/a (water) | n/a | Persian Gulf (Arabian Gulf) | not set |\n| `SA`, `EG`, `MA`, `PS` | n/a | n/a | Arabian Gulf | not set |\n\nViews not listed answer as `de_facto`. Both names are aliases everywhere.\n\n## Open questions\n\n- Default name: settled at G1 (dual, \"Persian Gulf (Arabian Gulf)\").\n- Which views count as \"Arab views\": SA, EG, MA, PS (proposed: Natural Earth's views whose\n  government is a member of the Arab League). Each now has a government source using \"Arabian\n  Gulf\" (History, 2026-12-16).\n- Egypt's official usage is mixed (SIS writes both \"Arabian Gulf\" and \"Persian Gulf\"), and\n  Morocco's source names the Gulf region in Arabic, not the water in English. Keep \"Arabian Gulf\"\n  for EG and MA, or give them the dual default?\n\n## History\n\n- **2026-12-20** (revision): The rule now says what a language other than English answers by default. Data 2026.12 gave every\n  language the English name, which was a fault in the engine and not a decision: the names were in\n  the packs. Fixed in placewise 0.3.0-rc.4.\n  - Wikidata, item Q34675: its labels, as data 2026.12's names table holds them.\n- **2026-12-16** (audit): Every per-view water name checked against a primary source. This record cited none for the\n  four views (only Natural Earth's list of views); a government source using \"Arabian Gulf\" was\n  found and fetched for each: SA (Saudi Press Agency), EG (State Information Service, with a\n  contrary use on another SIS page), MA (Office of the Head of Government, Arabic, the region),\n  PS (Ministry of Foreign Affairs statement through WAFA, Arabic). The dataset keeps all four;\n  the EG and MA caveats are an open question. Status unchanged (proposed).\n  - Saudi Press Agency (the official news agency), *Foreign Minister Participates in GCC-US\n    Ministerial Meeting in Manama* (June 25, 2026), https://www.spa.gov.sa/en/N2620969\n    (retrieved 2026-12-16): \"to promote peace and stability in the Arabian Gulf and the Middle\n    East\" (the agency's own words; \"Persian Gulf\" does not appear).\n  - State Information Service of Egypt, *Petroleum Min.: SUMED pipeline remains key route for Gulf\n    crude exports to global markets* (2026-03-08),\n    https://sis.gov.eg/en/media-center/news/petroleum-min-sumed-pipeline-remains-key-route-for-gulf-crude-exports-to-global-markets/\n    (retrieved 2026-12-16): the minister: \"transporting crude oil from the Arabian Gulf to the\n    Mediterranean\". Mixed usage: SIS's *Egypt and United Arab Emirates* page (modified\n    2025-12-12) has both \"the Persian Gulf to the north\" and \"islands in the Arabian Gulf\".\n  - Office of the Head of Government of Morocco, talks with the GCC Secretary-General (12 December\n    2024), https://www.cg.gov.ma/ar/node/12082 (retrieved 2026-12-16), in Arabic: \"بحفظ أمن واستقرار\n    منطقة الخليج العربي\" (\"to preserve the security and stability of the Arabian Gulf region\"). No\n    English Moroccan government text naming the water was found (they say \"Arab Gulf\" or \"Gulf\n    region\"); mapnews.ma and diplomatie.ma refused automated fetches.\n  - WAFA (the official Palestinian news agency), statement of the Ministry of Foreign Affairs and\n    Expatriates on the attack on a Qatari gas tanker (1 November 2026),\n    https://www.wafa.ps/news/2026/11/1/الخارجية-تدين-استهداف-ناقلة-غاز-قطرية-في (retrieved 2026-12-16),\n    in Arabic: \"في مياه الخليج العربي\" (\"in the waters of the Arabian Gulf\").\n- **2026-12-17** (audit): The view's name in its government's language added (placewise G3: the names packs showed the\n  English view name in every language): PS \"الخليج العربي\" (ar), SA \"الخليج العربي\" (ar), EG \"الخليج العربي\" (ar), MA \"الخليج العربي\" (ar), in\n  `datasets/worldviews/names.json` `languages`, each from the government's own usage. Under the view,\n  a query in that language gets it; in other languages the view's English name stays. Status\n  unchanged (proposed).\n  - Office of the Head of Government of Morocco (12 December 2024), in Arabic: الخليج العربي (the Arabian Gulf), https://www.cg.gov.ma/ar/node/12082 (retrieved 2026-12-17): \"منطقة الخليج العربي\".\n- **2026-12-20** (audit): An English text of the Moroccan government using \"Arabian Gulf\" was found; it names the region.\n  - Moroccan Ministry of Foreign Affairs, 5 December 2020, archived copy,\n    http://web.archive.org/web/20250211083616/https://diplomatie.ma/en/morocco-notes-immense-optimism-great-satisfaction-positive-developments-underway-overcome-disagreements-between-brothers-gcc\n    (retrieved 2026-12-20): \"all the countries of the Arabian Gulf\".\n"
     },
     {
       "id": "0035",
       "title": "Gulf of Mexico / Gulf of America",
       "heading": "Gulf of Mexico / Gulf of America",
-      "status": "approved",
-      "recorded_status": "approved",
+      "status": "proposed",
+      "recorded_status": "proposed",
       "file": "decisions/0035-gulf-of-mexico.pkl",
       "sandbox": "http://127.0.0.1:8771/#decision=0035",
       "group": "Americas",
@@ -7604,11 +7671,7 @@
         }
       ],
       "proposed": "2026-12-15",
-      "approval": {
-        "by": "justin13888",
-        "date": "2026-12-20",
-        "fingerprint": "133d00a40e2e95d0dd8d23fe5c6eebd7c8ca996d6af17618fc9b3cb10f724ef3"
-      },
+      "approval": null,
       "expiry": {
         "expired": false,
         "reasons": []
@@ -7625,7 +7688,7 @@
           "ref": "naturalearth-physical/marine/ne_10m_geography_marine_polys.zip",
           "pinned": "a2d3395904c41e718e02c3ec5bc988712164c524c236fad32d95d282ca303b2a",
           "current": "a2d3395904c41e718e02c3ec5bc988712164c524c236fad32d95d282ca303b2a",
-          "approved": "a2d3395904c41e718e02c3ec5bc988712164c524c236fad32d95d282ca303b2a",
+          "approved": null,
           "changed": false,
           "changed_since_approval": false
         },
@@ -7635,7 +7698,7 @@
           "ref": "datasets/worldviews/names.json",
           "pinned": "9c26761cb25f9ad933e65ea33ab08474a1f7201e90bb72c8e02adbe98bb2d5bc",
           "current": "9c26761cb25f9ad933e65ea33ab08474a1f7201e90bb72c8e02adbe98bb2d5bc",
-          "approved": "9c26761cb25f9ad933e65ea33ab08474a1f7201e90bb72c8e02adbe98bb2d5bc",
+          "approved": null,
           "changed": false,
           "changed_since_approval": false
         },
@@ -7646,7 +7709,7 @@
           "status": "approved",
           "pinned": null,
           "current": "43241e067b75ab2cd9d8a41968c90dea6c56cee2c10b953bbf3bb823e9c3fe03",
-          "approved": "43241e067b75ab2cd9d8a41968c90dea6c56cee2c10b953bbf3bb823e9c3fe03",
+          "approved": null,
           "changed": false,
           "changed_since_approval": false
         }
@@ -7701,14 +7764,14 @@
           "archived": null
         }
       ],
-      "markdown": "# 0035: Gulf of Mexico / Gulf of America\n\n## Question\n\nWhat is the gulf bounded by the United States, Mexico and Cuba called by default, and under the\nUS view?\n\n## Places affected\n\n- `water:Gulf of Mexico`: the whole gulf (Natural Earth marine area). Quick-link: waters around\n  the mainland US.\n\n## Current behaviour\n\n\"Gulf of Mexico\" under every view (Natural Earth's marine-area name).\n\n## Options considered\n\n1. **\"Gulf of Mexico\" by default, \"Gulf of America\" under the US view** (chosen at G1).\n2. **Dual name by default, \"Gulf of Mexico (Gulf of America)\"**, as for the long-standing water\n   disputes ([0033](0033-sea-of-japan.pkl), [0034](0034-persian-gulf.pkl)).\n3. **\"Gulf of America\" by default**: the name only one of the three coastal states uses, and\n   that one only for its federal government.\n4. **US view renames only the US continental-shelf part**: what the executive order literally\n   describes, but no federal repository splits the feature (both GNIS and the foreign-names GNS\n   carry the new name), and placewise would have to invent a boundary.\n\n## Sources\n\n- Executive Order 14172 of January 20, 2025, *Restoring Names That Honor American Greatness*,\n  Federal Register vol. 90 no. 20 (January 31, 2025), pp. 8629-8631, FR Doc. 2025-02096,\n  https://www.federalregister.gov/documents/full_text/text/2025/01/31/2025-02096.txt (retrieved\n  2026-12-15). Sec. 4: the Secretary of the Interior \"shall ... rename as the ``Gulf of America''\n  the U.S. Continental Shelf area bounded on the northeast, north, and northwest by the States of\n  Texas, Louisiana, Mississippi, Alabama and Florida and extending to the seaward boundary with\n  Mexico and Cuba in the area formerly named as the Gulf of Mexico\", update GNIS and have the BGN\n  issue guidance for federal use.\n- US Department of the Interior, press release of January 24, 2025,\n  https://www.doi.gov/pressreleases/interior-department-advances-restoration-historic-names-honoring-american-greatness\n  (retrieved 2026-12-15): the name is changed \"effective immediately for federal use\"; the BGN \"is\n  working expeditiously to update the official federal nomenclature in the Geographic Names\n  Information System\".\n- Secretary's Order 3423 (February 7, 2025),\n  https://doi.gov/sites/default/files/document_secretarys_orders/so-3423-gulf-of-america_final508.pdf\n  (cited by CRS IF12881; not re-fetched).\n- National Geospatial-Intelligence Agency, release No. 2025-04 of February 11, 2025, *NGA\n  implements renaming of Gulf of America in GNS*,\n  https://www.nga.mil/assets/files/25-04_Gulf_of_America_Final.pdf (retrieved 2026-12-15): NGA\n  \"implemented the presidentially-directed name change from the Gulf of Mexico to the Gulf of\n  America in the U.S. Geographic Names Server, the official federal repository for foreign\n  geographic names\". The names in GNS \"are provided for the guidance of and use by the federal\n  government and for the information of the public\".\n- Congressional Research Service, *Trump Administration Actions: Geographic Naming*, IF12881\n  (version of 2026-09-15), https://www.everycrsreport.com/files/2026-09-15_IF12881_33a0b7107aae44ec76d668b3de4a39b87d5227a4.html\n  (retrieved 2026-12-15; secondary): GNIS and GNS \"now list the name as the Gulf of America\"; BGN\n  names bind federal use only; H.R. 276 (to codify the name) passed the House on May 8, 2025, with\n  no Senate action reported; UNGEGN resolution II/25 accepts each country's name where countries\n  do not agree.\n- IHO, *Historic Outcomes at 2026 Assembly* (4 May 2026), https://iho.int/en/historic-outcomes-at-2026-assembly-new-leadership-new-structures-and-global-standards\n  (retrieved 2026-12-15): S-130 identifies seas by number, leaving names to each country.\n\n## Rule chosen\n\n[0001](0001-default-english-labels.pkl) rules 6 and 7: a name one government adopted for its own\nuse applies under that government's view. A dual default name is kept for disputes in which two or\nmore coastal states have long each used their own name internationally (rule 6). G1 answer 4:\n\"Gulf of Mexico\" is single by default, \"Gulf of America\" under the US view.\n\n## Rationale\n\nThe rename is a US federal naming decision: binding on US federal agencies, explicitly not on\nanyone else, and not adopted by Mexico or Cuba, the other two coastal states. The default label\nfollows what the three coastal states together and the international references use; the US view\ngives US federal usage, as the locked policy asks. Option 2 (dual name by default) would put a\nsingle state's federal designation into everyone's default label, which the dual-name rule does not\ndo for other one-sided renames. The US view applies to the whole gulf because both US federal\nrepositories (GNIS for domestic names, GNS for foreign ones) name the whole feature.\n\n## Per-view answers\n\n| View | Country | Admin-1 | Name shown | `disputed` |\n|---|---|---|---|---|\n| `de_facto` | n/a (water) | n/a | Gulf of Mexico | not set |\n| `US` | n/a | n/a | Gulf of America | not set |\n\nViews not listed answer as `de_facto`. \"Gulf of America\" is an alias in every view, and \"Gulf of\nMexico\" in the US view, so search finds both.\n\n## Questions the approval settled\n\nThe proposed answers stand.\n\n- Default name: settled at G1 (single, \"Gulf of Mexico\").\n- Should the US view's name follow later US federal changes automatically (re-check GNIS each data\n  release), or only through a new entry? Proposed: a new entry each time.\n\n## History\n\n- **2026-12-16** (audit): Every per-view water name checked against a primary source; found right. US \"Gulf of\n  America\": EO 14172 (90 FR 8629) Sec. 4, fetched again; Secretary's Order 3423, which this\n  record cited without fetching, now fetched: it directs the BGN to rename the feature and\n  update GNIS. (EO 14172 renames only this gulf among the waters; Lake Ontario's renaming is a\n  separate order of 2026, [0036](0036-lake-ontario.pkl).) Nothing changed. Status unchanged\n  (proposed).\n  - Executive Order 14172 (above), https://www.federalregister.gov/documents/full_text/text/2025/01/31/2025-02096.txt\n    (retrieved 2026-12-16).\n  - US Department of the Interior, Secretary's Order 3423, *The Gulf of America* (February 7,\n    2025), https://doi.gov/sites/default/files/document_secretarys_orders/so-3423-gulf-of-america_final508.pdf\n    (retrieved 2026-12-16): \"This Order directs the Board on Geographic Names (\"BGN\") to\n    immediately rename the Gulf of Mexico to the Gulf of America\".\n"
+      "markdown": "# 0035: Gulf of Mexico / Gulf of America\n\n## Question\n\nWhat is the gulf bounded by the United States, Mexico and Cuba called by default, and under the\nUS view?\n\n## Places affected\n\n- `water:Gulf of Mexico`: the whole gulf (Natural Earth marine area). Quick-link: waters around\n  the mainland US.\n\n## Current behaviour\n\n\"Gulf of Mexico\" under every view (Natural Earth's marine-area name).\n\n## Options considered\n\n1. **\"Gulf of Mexico\" by default, \"Gulf of America\" under the US view** (chosen at G1).\n2. **Dual name by default, \"Gulf of Mexico (Gulf of America)\"**, as for the long-standing water\n   disputes ([0033](0033-sea-of-japan.pkl), [0034](0034-persian-gulf.pkl)).\n3. **\"Gulf of America\" by default**: the name only one of the three coastal states uses, and\n   that one only for its federal government.\n4. **US view renames only the US continental-shelf part**: what the executive order literally\n   describes, but no federal repository splits the feature (both GNIS and the foreign-names GNS\n   carry the new name), and placewise would have to invent a boundary.\n\n## Sources\n\n- Executive Order 14172 of January 20, 2025, *Restoring Names That Honor American Greatness*,\n  Federal Register vol. 90 no. 20 (January 31, 2025), pp. 8629-8631, FR Doc. 2025-02096,\n  https://www.federalregister.gov/documents/full_text/text/2025/01/31/2025-02096.txt (retrieved\n  2026-12-15). Sec. 4: the Secretary of the Interior \"shall ... rename as the ``Gulf of America''\n  the U.S. Continental Shelf area bounded on the northeast, north, and northwest by the States of\n  Texas, Louisiana, Mississippi, Alabama and Florida and extending to the seaward boundary with\n  Mexico and Cuba in the area formerly named as the Gulf of Mexico\", update GNIS and have the BGN\n  issue guidance for federal use.\n- US Department of the Interior, press release of January 24, 2025,\n  https://www.doi.gov/pressreleases/interior-department-advances-restoration-historic-names-honoring-american-greatness\n  (retrieved 2026-12-15): the name is changed \"effective immediately for federal use\"; the BGN \"is\n  working expeditiously to update the official federal nomenclature in the Geographic Names\n  Information System\".\n- Secretary's Order 3423 (February 7, 2025),\n  https://doi.gov/sites/default/files/document_secretarys_orders/so-3423-gulf-of-america_final508.pdf\n  (cited by CRS IF12881; not re-fetched).\n- National Geospatial-Intelligence Agency, release No. 2025-04 of February 11, 2025, *NGA\n  implements renaming of Gulf of America in GNS*,\n  https://www.nga.mil/assets/files/25-04_Gulf_of_America_Final.pdf (retrieved 2026-12-15): NGA\n  \"implemented the presidentially-directed name change from the Gulf of Mexico to the Gulf of\n  America in the U.S. Geographic Names Server, the official federal repository for foreign\n  geographic names\". The names in GNS \"are provided for the guidance of and use by the federal\n  government and for the information of the public\".\n- Congressional Research Service, *Trump Administration Actions: Geographic Naming*, IF12881\n  (version of 2026-09-15), https://www.everycrsreport.com/files/2026-09-15_IF12881_33a0b7107aae44ec76d668b3de4a39b87d5227a4.html\n  (retrieved 2026-12-15; secondary): GNIS and GNS \"now list the name as the Gulf of America\"; BGN\n  names bind federal use only; H.R. 276 (to codify the name) passed the House on May 8, 2025, with\n  no Senate action reported; UNGEGN resolution II/25 accepts each country's name where countries\n  do not agree.\n- IHO, *Historic Outcomes at 2026 Assembly* (4 May 2026), https://iho.int/en/historic-outcomes-at-2026-assembly-new-leadership-new-structures-and-global-standards\n  (retrieved 2026-12-15): S-130 identifies seas by number, leaving names to each country.\n\n## Rule chosen\n\n[0001](0001-default-english-labels.pkl) rules 6 and 7: a name one government adopted for its own\nuse applies under that government's view. A dual default name is kept for disputes in which two or\nmore coastal states have long each used their own name internationally (rule 6). G1 answer 4:\n\"Gulf of Mexico\" is single by default, \"Gulf of America\" under the US view.\n\nBy default each language uses its own name for the water, as the names table has it: \"golfo de México\" in Spanish, \"golfe du Mexique\" in French.\nUnder the US view, \"Gulf of America\" in every language: no official name in another was found.\n\n## Rationale\n\nThe rename is a US federal naming decision: binding on US federal agencies, explicitly not on\nanyone else, and not adopted by Mexico or Cuba, the other two coastal states. The default label\nfollows what the three coastal states together and the international references use; the US view\ngives US federal usage, as the locked policy asks. Option 2 (dual name by default) would put a\nsingle state's federal designation into everyone's default label, which the dual-name rule does not\ndo for other one-sided renames. The US view applies to the whole gulf because both US federal\nrepositories (GNIS for domestic names, GNS for foreign ones) name the whole feature.\n\n## Per-view answers\n\n| View | Country | Admin-1 | Name shown | `disputed` |\n|---|---|---|---|---|\n| `de_facto` | n/a (water) | n/a | Gulf of Mexico | not set |\n| `US` | n/a | n/a | Gulf of America | not set |\n\nViews not listed answer as `de_facto`. \"Gulf of America\" is an alias in every view, and \"Gulf of\nMexico\" in the US view, so search finds both.\n\n## Open questions\n\n- Default name: settled at G1 (single, \"Gulf of Mexico\").\n- Should the US view's name follow later US federal changes automatically (re-check GNIS each data\n  release), or only through a new entry? Proposed: a new entry each time.\n\n## History\n\n- **2026-12-20** (revision): The rule now says what a language other than English answers by default. Data 2026.12 gave every\n  language the English name, which was a fault in the engine and not a decision: the names were in\n  the packs. Fixed in placewise 0.3.0-rc.4.\n  - Wikidata, item Q12630: its labels, as data 2026.12's names table holds them.\n- **2026-12-16** (audit): Every per-view water name checked against a primary source; found right. US \"Gulf of\n  America\": EO 14172 (90 FR 8629) Sec. 4, fetched again; Secretary's Order 3423, which this\n  record cited without fetching, now fetched: it directs the BGN to rename the feature and\n  update GNIS. (EO 14172 renames only this gulf among the waters; Lake Ontario's renaming is a\n  separate order of 2026, [0036](0036-lake-ontario.pkl).) Nothing changed. Status unchanged\n  (proposed).\n  - Executive Order 14172 (above), https://www.federalregister.gov/documents/full_text/text/2025/01/31/2025-02096.txt\n    (retrieved 2026-12-16).\n  - US Department of the Interior, Secretary's Order 3423, *The Gulf of America* (February 7,\n    2025), https://doi.gov/sites/default/files/document_secretarys_orders/so-3423-gulf-of-america_final508.pdf\n    (retrieved 2026-12-16): \"This Order directs the Board on Geographic Names (\"BGN\") to\n    immediately rename the Gulf of Mexico to the Gulf of America\".\n"
     },
     {
       "id": "0036",
       "title": "Lake Ontario / Lake America",
       "heading": "Lake Ontario / Lake America",
-      "status": "approved",
-      "recorded_status": "approved",
+      "status": "proposed",
+      "recorded_status": "proposed",
       "file": "decisions/0036-lake-ontario.pkl",
       "sandbox": "http://127.0.0.1:8771/#decision=0036",
       "group": "Americas",
@@ -7768,11 +7831,7 @@
         }
       ],
       "proposed": "2026-12-15",
-      "approval": {
-        "by": "justin13888",
-        "date": "2026-12-20",
-        "fingerprint": "06b7fbf5607cdec3a19814684dddf13e8a6277fa1511d2c7da9284030d051a34"
-      },
+      "approval": null,
       "expiry": {
         "expired": false,
         "reasons": []
@@ -7790,7 +7849,7 @@
           "ref": "naturalearth-physical/lakes/ne_10m_lakes.zip",
           "pinned": "0803a06f9c3cb4671d89b68c48b142aad9366ba40f665245e12a913fbc61722a",
           "current": "0803a06f9c3cb4671d89b68c48b142aad9366ba40f665245e12a913fbc61722a",
-          "approved": "0803a06f9c3cb4671d89b68c48b142aad9366ba40f665245e12a913fbc61722a",
+          "approved": null,
           "changed": false,
           "changed_since_approval": false
         },
@@ -7800,7 +7859,7 @@
           "ref": "naturalearth-physical/lakes_north_america/ne_10m_lakes_north_america.zip",
           "pinned": "96c824a2f2646ea8b16fe6711f7906ba690788a547f51e391654c8e94271ffba",
           "current": "96c824a2f2646ea8b16fe6711f7906ba690788a547f51e391654c8e94271ffba",
-          "approved": "96c824a2f2646ea8b16fe6711f7906ba690788a547f51e391654c8e94271ffba",
+          "approved": null,
           "changed": false,
           "changed_since_approval": false
         },
@@ -7810,7 +7869,7 @@
           "ref": "hydrolakes/polygons/HydroLAKES_polys_v10_shp.zip",
           "pinned": "9ef63498569dd7ccd0b8d8852da026e009a75f42d293f00e483f3b9fcfe8e1f9",
           "current": "9ef63498569dd7ccd0b8d8852da026e009a75f42d293f00e483f3b9fcfe8e1f9",
-          "approved": "9ef63498569dd7ccd0b8d8852da026e009a75f42d293f00e483f3b9fcfe8e1f9",
+          "approved": null,
           "changed": false,
           "changed_since_approval": false
         },
@@ -7820,7 +7879,7 @@
           "ref": "datasets/worldviews/names.json",
           "pinned": "9c26761cb25f9ad933e65ea33ab08474a1f7201e90bb72c8e02adbe98bb2d5bc",
           "current": "9c26761cb25f9ad933e65ea33ab08474a1f7201e90bb72c8e02adbe98bb2d5bc",
-          "approved": "9c26761cb25f9ad933e65ea33ab08474a1f7201e90bb72c8e02adbe98bb2d5bc",
+          "approved": null,
           "changed": false,
           "changed_since_approval": false
         },
@@ -7831,7 +7890,7 @@
           "status": "approved",
           "pinned": null,
           "current": "43241e067b75ab2cd9d8a41968c90dea6c56cee2c10b953bbf3bb823e9c3fe03",
-          "approved": "43241e067b75ab2cd9d8a41968c90dea6c56cee2c10b953bbf3bb823e9c3fe03",
+          "approved": null,
           "changed": false,
           "changed_since_approval": false
         },
@@ -7839,10 +7898,10 @@
           "kind": "decision",
           "key": "decision 0035",
           "ref": "0035",
-          "status": "approved",
+          "status": "proposed",
           "pinned": null,
-          "current": "133d00a40e2e95d0dd8d23fe5c6eebd7c8ca996d6af17618fc9b3cb10f724ef3",
-          "approved": "133d00a40e2e95d0dd8d23fe5c6eebd7c8ca996d6af17618fc9b3cb10f724ef3",
+          "current": null,
+          "approved": null,
           "changed": false,
           "changed_since_approval": false
         }
@@ -7881,7 +7940,7 @@
           "archived": null
         }
       ],
-      "markdown": "# 0036: Lake Ontario / Lake America\n\n## Question\n\nThe US federal government renamed Lake Ontario \"Lake America\" in 2026. What does placewise call\nthe lake by default and under the US view? (Not in the brief's list; added because the Great Lakes\nare a Sandbox quick-link and the case is the same as [0035](0035-gulf-of-mexico.pkl).)\n\n## Places affected\n\n- `water:Lake Ontario`: the whole lake (HydroLAKES / Natural Earth lake). Quick-link: the Great\n  Lakes (Lake Ontario's US-Canada line).\n\n## Current behaviour\n\n\"Lake Ontario\" under every view.\n\n## Options considered\n\n1. **\"Lake Ontario\" by default, \"Lake America\" under the US view** (chosen at G1), as for the Gulf.\n2. **Dual name by default**, \"Lake Ontario (Lake America)\".\n3. **US view renames only the US side of the boundary**: the order names \"the body of water\n   currently named as Lake Ontario\", i.e. the whole lake.\n\n## Sources\n\n- Executive Order 14422 of August 27, 2026, *Honoring the American History of the Great Lakes and\n  Renaming Lake Ontario as Lake America*, Federal Register vol. 91 no. 169 (September 2, 2026),\n  pp. 56543-56544, FR Doc. 2026-18020 (91 FR 56543),\n  https://www.federalregister.gov/documents/full_text/text/2026/09/02/2026-18020.txt (retrieved\n  2026-12-15, again 2026-12-16). Sec. 2(b): \"to rename as \"Lake America\" the body of water\n  currently named as Lake Ontario, bounded on the south and east by the State of New York, and on\n  the north, west, and southwest by the Canadian province of Ontario.\"\n- US Department of the Interior, Secretary's Order 3453, *Lake America* (signed August 27, 2026),\n  https://www.doi.gov/sites/default/files/document_secretarys_orders/so-3453-lake-america-2026-08-27-signed-508.pdf\n  (retrieved 2026-12-16): directs the BGN \"to immediately rename the body of water known as Lake\n  Ontario to Lake America and to update the Geographic Names Information System\", implementing\n  EO 14422; Sec. 5: \"This Order renames \"Lake Ontario\" to \"Lake America.\"\"\n- National Geospatial-Intelligence Agency, release No. 2026-03 of August 28, 2026, *NGA updates\n  Lake Ontario to Lake America in official Geographic Names Server*,\n  https://www.nga.mil/assets/files/26-03_Lake_America.pdf (retrieved 2026-12-16): NGA \"implemented\n  the presidentially-directed name change from Lake Ontario to Lake America in the U.S. Geographic\n  Names Server\"; the change \"accompanies the Department of Interior's update to the Geographic\n  Names Information System\".\n- Congressional Research Service, IF12881 (version of 2026-09-15),\n  https://www.everycrsreport.com/files/2026-09-15_IF12881_33a0b7107aae44ec76d668b3de4a39b87d5227a4.html\n  (retrieved 2026-12-15; secondary): GNIS and GNS reflect \"Lake America\"; the Canadian naming\n  authority has not adopted it; H.R. 10196 was introduced to codify it.\n\n## Rule chosen\n\n[0001](0001-default-english-labels.pkl) rules 6 and 7, as in [0035](0035-gulf-of-mexico.pkl). G1\nanswers 3 and 4: \"Lake Ontario\" is single by default, \"Lake America\" under the US view.\n\n## Rationale\n\nSame as the Gulf: a US federal designation, not adopted by Canada, the other riparian state, nor by\nthe province or the international boundary commissions. It applies under the US view to the whole\nlake because the order and the federal repositories name the whole lake.\n\n## Per-view answers\n\n| View | Country | Admin-1 | Name shown | `disputed` |\n|---|---|---|---|---|\n| `de_facto` | n/a (water) | n/a | Lake Ontario | not set |\n| `US` | n/a | n/a | Lake America | not set |\n\nViews not listed answer as `de_facto`. Both names are aliases everywhere.\n\n## Questions the approval settled\n\nThe proposed answers stand.\n\n- None. (Settled at G1: the entry is wanted; the maintainer's answers name Lake America.)\n\n## History\n\n- **2026-12-16** (correction): Re-verified against the primary sources, because the name was thought not to exist (only the\n  Gulf of Mexico was renamed by the order of January 2025). Found: the order of January 20, 2025\n  (EO 14172, 90 FR 8629) renames the Gulf of Mexico and Mount McKinley and does not mention Lake\n  Ontario; Lake Ontario was renamed by a later order, EO 14422 of August 27, 2026 (91 FR 56543,\n  fetched, text quoted above), implemented by Interior's Secretary's Order 3453 the same day and\n  by NGA's Geographic Names Server on August 28. \"Lake America\" under the US view stays: the\n  primary sources support it. Corrected: this record said Secretary's Order 3453 cites the order\n  as \"EO 14420\"; the signed order, now fetched, cites \"EO 14422\" throughout. GNIS itself could\n  not be queried (its search is a login-gated application); the Interior order directs the GNIS\n  change and NGA's release says it was made. No BGN decision list entry was found separately.\n  Status unchanged (proposed).\n  - Executive Order 14172 of January 20, 2025, *Restoring Names That Honor American Greatness*,\n    90 FR 8629, FR Doc. 2025-02096,\n    https://www.federalregister.gov/documents/full_text/text/2025/01/31/2025-02096.txt\n    (retrieved 2026-12-16): Sec. 4 renames the Gulf of Mexico; the text has no \"Ontario\".\n  - Executive Order 14422 (above), Federal Register API,\n    https://www.federalregister.gov/api/v1/documents/2026-18020.json (retrieved 2026-12-16):\n    `\"executive_order_number\":\"14422\"`, `\"signing_date\":\"2026-08-27\"`, `\"citation\":\"91 FR 56543\"`.\n  - Secretary's Order 3453 (above), retrieved 2026-12-16: \"This Order implements President\n    Trump's direction in Executive Order (EO) 14422\".\n"
+      "markdown": "# 0036: Lake Ontario / Lake America\n\n## Question\n\nThe US federal government renamed Lake Ontario \"Lake America\" in 2026. What does placewise call\nthe lake by default and under the US view? (Not in the brief's list; added because the Great Lakes\nare a Sandbox quick-link and the case is the same as [0035](0035-gulf-of-mexico.pkl).)\n\n## Places affected\n\n- `water:Lake Ontario`: the whole lake (HydroLAKES / Natural Earth lake). Quick-link: the Great\n  Lakes (Lake Ontario's US-Canada line).\n\n## Current behaviour\n\n\"Lake Ontario\" under every view.\n\n## Options considered\n\n1. **\"Lake Ontario\" by default, \"Lake America\" under the US view** (chosen at G1), as for the Gulf.\n2. **Dual name by default**, \"Lake Ontario (Lake America)\".\n3. **US view renames only the US side of the boundary**: the order names \"the body of water\n   currently named as Lake Ontario\", i.e. the whole lake.\n\n## Sources\n\n- Executive Order 14422 of August 27, 2026, *Honoring the American History of the Great Lakes and\n  Renaming Lake Ontario as Lake America*, Federal Register vol. 91 no. 169 (September 2, 2026),\n  pp. 56543-56544, FR Doc. 2026-18020 (91 FR 56543),\n  https://www.federalregister.gov/documents/full_text/text/2026/09/02/2026-18020.txt (retrieved\n  2026-12-15, again 2026-12-16). Sec. 2(b): \"to rename as \"Lake America\" the body of water\n  currently named as Lake Ontario, bounded on the south and east by the State of New York, and on\n  the north, west, and southwest by the Canadian province of Ontario.\"\n- US Department of the Interior, Secretary's Order 3453, *Lake America* (signed August 27, 2026),\n  https://www.doi.gov/sites/default/files/document_secretarys_orders/so-3453-lake-america-2026-08-27-signed-508.pdf\n  (retrieved 2026-12-16): directs the BGN \"to immediately rename the body of water known as Lake\n  Ontario to Lake America and to update the Geographic Names Information System\", implementing\n  EO 14422; Sec. 5: \"This Order renames \"Lake Ontario\" to \"Lake America.\"\"\n- National Geospatial-Intelligence Agency, release No. 2026-03 of August 28, 2026, *NGA updates\n  Lake Ontario to Lake America in official Geographic Names Server*,\n  https://www.nga.mil/assets/files/26-03_Lake_America.pdf (retrieved 2026-12-16): NGA \"implemented\n  the presidentially-directed name change from Lake Ontario to Lake America in the U.S. Geographic\n  Names Server\"; the change \"accompanies the Department of Interior's update to the Geographic\n  Names Information System\".\n- Congressional Research Service, IF12881 (version of 2026-09-15),\n  https://www.everycrsreport.com/files/2026-09-15_IF12881_33a0b7107aae44ec76d668b3de4a39b87d5227a4.html\n  (retrieved 2026-12-15; secondary): GNIS and GNS reflect \"Lake America\"; the Canadian naming\n  authority has not adopted it; H.R. 10196 was introduced to codify it.\n\n## Rule chosen\n\n[0001](0001-default-english-labels.pkl) rules 6 and 7, as in [0035](0035-gulf-of-mexico.pkl). G1\nanswers 3 and 4: \"Lake Ontario\" is single by default, \"Lake America\" under the US view.\n\nBy default each language uses its own name for the water, as the names table has it: \"lac Ontario\" in French, \"安大略湖\" in Chinese.\nUnder the US view, \"Lake America\" in every language: no official name in another was found.\n\n## Rationale\n\nSame as the Gulf: a US federal designation, not adopted by Canada, the other riparian state, nor by\nthe province or the international boundary commissions. It applies under the US view to the whole\nlake because the order and the federal repositories name the whole lake.\n\n## Per-view answers\n\n| View | Country | Admin-1 | Name shown | `disputed` |\n|---|---|---|---|---|\n| `de_facto` | n/a (water) | n/a | Lake Ontario | not set |\n| `US` | n/a | n/a | Lake America | not set |\n\nViews not listed answer as `de_facto`. Both names are aliases everywhere.\n\n## Open questions\n\n- None. (Settled at G1: the entry is wanted; the maintainer's answers name Lake America.)\n\n## History\n\n- **2026-12-20** (revision): The rule now says what a language other than English answers by default. Data 2026.12 gave every\n  language the English name, which was a fault in the engine and not a decision: the names were in\n  the packs. Fixed in placewise 0.3.0-rc.4.\n  - Wikidata, item Q1062: its labels, as data 2026.12's names table holds them.\n- **2026-12-16** (correction): Re-verified against the primary sources, because the name was thought not to exist (only the\n  Gulf of Mexico was renamed by the order of January 2025). Found: the order of January 20, 2025\n  (EO 14172, 90 FR 8629) renames the Gulf of Mexico and Mount McKinley and does not mention Lake\n  Ontario; Lake Ontario was renamed by a later order, EO 14422 of August 27, 2026 (91 FR 56543,\n  fetched, text quoted above), implemented by Interior's Secretary's Order 3453 the same day and\n  by NGA's Geographic Names Server on August 28. \"Lake America\" under the US view stays: the\n  primary sources support it. Corrected: this record said Secretary's Order 3453 cites the order\n  as \"EO 14420\"; the signed order, now fetched, cites \"EO 14422\" throughout. GNIS itself could\n  not be queried (its search is a login-gated application); the Interior order directs the GNIS\n  change and NGA's release says it was made. No BGN decision list entry was found separately.\n  Status unchanged (proposed).\n  - Executive Order 14172 of January 20, 2025, *Restoring Names That Honor American Greatness*,\n    90 FR 8629, FR Doc. 2025-02096,\n    https://www.federalregister.gov/documents/full_text/text/2025/01/31/2025-02096.txt\n    (retrieved 2026-12-16): Sec. 4 renames the Gulf of Mexico; the text has no \"Ontario\".\n  - Executive Order 14422 (above), Federal Register API,\n    https://www.federalregister.gov/api/v1/documents/2026-18020.json (retrieved 2026-12-16):\n    `\"executive_order_number\":\"14422\"`, `\"signing_date\":\"2026-08-27\"`, `\"citation\":\"91 FR 56543\"`.\n  - Secretary's Order 3453 (above), retrieved 2026-12-16: \"This Order implements President\n    Trump's direction in Executive Order (EO) 14422\".\n"
     },
     {
       "id": "0037",
@@ -8837,7 +8896,7 @@
           "archived": null
         }
       ],
-      "markdown": "# 0043: Who a disputed area belongs to by default\n\n## Question\n\nWhen two states claim an area, which one does placewise's default view (`de_facto`) answer? Until\nnow the register said \"who holds the ground\" ([0011](0011-siachen-glacier.pkl),\n[0014](0014-crimea.pkl)), which gives no answer where the ground is changing hands or nobody\nadministers it in an ordinary way. This entry states the rule every assignment entry applies, as\nthe maintainer set it at gate G1.\n\n## Places affected\n\n- `area:*`: every Natural Earth disputed area, and any area an entry here adds.\n- Worked examples: `area:Crimea` (Crimea and Sevastopol) and the parts of Donetsk (`iso:UA-14`),\n  Luhansk (`iso:UA-09`), Zaporizhzhia (`iso:UA-23`) and Kherson (`iso:UA-65`) oblasts occupied by\n  Russia since 2022, including Natural Earth's 2014-era areas \"Donetsk People's Republic\" and\n  \"Luhansk People's Republic\". Quick-link: Crimea and occupied Ukraine.\n\n## Current behaviour\n\n- placewise's de facto view is Natural Earth's `ADM0_A3` column, with `DE_FACTO_UNITS` filling\n  units Natural Earth leaves without a country ([0011](0011-siachen-glacier.pkl)). Neither says\n  what to do where the line of control is still moving: Natural Earth 5.1.1 (2022) draws none for\n  Ukraine after February 2022, so Donetsk city answers Ukraine, unflagged.\n- The register's first draft (G1 batch) answered such cases one by one: Abyei with no country\n  ([0027](0027-abyei.pkl)), Scarborough Shoal with no country ([0032](0032-south-china-sea-islands.pkl)),\n  occupied Ukraine as an open question ([0014](0014-crimea.pkl)).\n\n## Options considered\n\n1. **Whoever holds the ground, always**: needs a maintained line of control under a licence\n   placewise accepts wherever fighting moves it; none is in the lockfile (amolvenkataraman/placewise-data#9).\n   Where nobody administers the area in an ordinary way it gives no answer at all.\n2. **Who is involved / who is in the right**: a judgement on the merits that a neutral library\n   cannot make, and the opposite of [0003](0003-disputed-flag.pkl)'s principle that the flag is a\n   fact about the ground.\n3. **Stable de facto control; the longer claim where the dispute is fragile** (the maintainer's\n   rule, G1): as option 1 wherever control is settled, and where it is not, the claimant whose\n   claim to the area is older, independent of who is fighting over it now.\n\n## Sources\n\n- Maintainer's answers to gate G1 (2026-12-15), answer 5: \"Ongoing, fragile disputes lean to the\n  entity with the longer claim, not to who is involved.\"\n- UN General Assembly resolution 68/262, *Territorial integrity of Ukraine* (Distr. 1 April 2014),\n  https://documents.un.org/api/symbol/access?s=A/RES/68/262&l=en&t=pdf (retrieved 2026-12-15).\n- UN General Assembly resolution ES-11/4, *Territorial integrity of Ukraine: defending the\n  principles of the Charter of the United Nations* (adopted 12 October 2022),\n  https://documents.un.org/api/symbol/access?s=A/RES/ES-11/4&l=en&t=pdf (retrieved 2026-12-15,\n  SHA-256 `5e4b62e23e16664cd3fef53772fdff452ab705aa7c0be6d0203c81250f92f1d6`): \"the Donetsk,\n  Kherson, Luhansk and Zaporizhzhia regions of Ukraine are areas that, in part, are or have been\n  under the temporary military control of the Russian Federation\"; the \"attempted illegal\n  annexation of these regions\" has \"no validity under international law\".\n- Natural Earth 1:10m disputed areas, archived (SHA-256 in\n  [0001](0001-default-english-labels.pkl#sources)): Crimea `ADM0_A3` RUS, \"Admin. by Russia; Claimed\n  by Ukraine\"; \"Donetsk People's Republic\", \"Luhansk People's Republic\" `ADM0_A3` UKR.\n\n## Rule chosen\n\n**Stable de facto control; the longer claim for fragile disputes.**\n\n1. **Stable dispute**: one claimant has administered the area continuously and the line of control\n   around it is not moving. De facto answers that claimant, however recent or contested its title\n   (Crimea, administered by Russia since 2014; Northern Cyprus since 1974; Kosovo since 1999).\n   Control means control of the land itself: people stationed or living there, an installation the\n   claimant maintains there, or a binding judgment awarding it title. Patrolling or closing the\n   surrounding water, and laws or declarations about the area, are not enough on their own.\n2. **Fragile dispute**: the line of control is still moving (an active front), or no claimant\n   administers the area in an ordinary, continuous way (an interim or contested administration,\n   an international force). De facto answers the claimant with the **longer claim**: the state\n   that claimed the area first and has kept claiming it, usually the one that held it before the\n   current dispute began. Who is fighting, who holds most of it this month, and who is in the right\n   do not enter.\n3. **No answer**: de facto answers no country where nobody claims the area; where the claims cannot\n   be ordered from the sources; where the area is uninhabited and no claimant controls the land\n   itself; or where the claimants have agreed an interim status that leaves sovereignty open and\n   none of them administers the whole area. This point applies before point 2. The uninhabited\n   places of [0049](0049-other-disputed-areas.pkl) keep Natural Earth's holder until each has\n   been checked against it (the list is in this record's questions).\n4. **In every case** the area is flagged ([0003](0003-disputed-flag.pkl)) with its claimants and its\n   administrator(s), and the views answer as Natural Earth's columns say\n   ([0002](0002-views-and-admin1-under-a-view.pkl)), except where an entry here corrects a column;\n   a view whose government claims an area Natural Earth does not draw answers its claim under that\n   view.\n5. A dispute moves from fragile to stable (or back) only through a new entry superseding the\n   place's entry, not silently with the data.\n\nWorked examples:\n\n- **Crimea and Sevastopol** (stable): Russia has administered the peninsula since 2014 and the\n  front has not reached it. De facto: Russia / Crimea or Sevastopol, flagged. `RU`: the same. `UA`\n  and every other view: Ukraine, as Natural Earth's columns say ([0014](0014-crimea.pkl)).\n- **Areas of Donetsk, Luhansk, Zaporizhzhia and Kherson occupied since 2022** (fragile): the\n  front still moves. Ukraine's claim is the longer one (the oblasts were Ukraine's before 2022;\n  Russia's claim dates from its 2022 annexation, which UNGA ES-11/4 declares invalid, a point the\n  rule does not need). De facto: Ukraine / the oblast, flagged, claimant Russia, administered in\n  part by Russia. `RU`: Russia. Every other view: Ukraine.\n\n## Rationale\n\nAnswering the current holder where control is moving makes placewise's default change with each\nweek's front line, which no source placewise can licence keeps up with, and turns the default into\na report on a war. Leaning to the longer claim keeps the default where it was before the dispute\nuntil the dispute settles, without judging the merits. Once control is stable, the de facto view\ndoes what its name says, as it always has (Crimea, Northern Cyprus, Kashmir).\n\nThe rule changes one outcome in the G1 batch (0014); points 1 and 3, sharpened on 2026-12-20, give\nAbyei and Scarborough Shoal the answers of the first draft again. The other assignment entries keep\ntheir answers:\n\n| Entry | Branch | Outcome |\n|---|---|---|\n| [0014](0014-crimea.pkl) Crimea and occupied Ukraine | Crimea stable; post-2022 areas fragile | **Changed**: post-2022 areas Ukraine de facto, flagged; RU view Russia (was an open question) |\n| [0027](0027-abyei.pkl) Abyei | agreed interim status that leaves sovereignty open; nobody administers the whole area (point 3) | No country, flagged |\n| [0032](0032-south-china-sea-islands.pkl) Scarborough Shoal | uninhabited rocks; China controls the water, nobody the land (point 3) | No country, flagged |\n| 0032 Spratly Islands | control divided feature by feature; claims not orderable | Unchanged: no country (point 3) |\n| 0032 Paracel Islands | stable (China since 1974) | Unchanged: China |\n| [0019](0019-west-bank-east-jerusalem-gaza.pkl) Gaza | fragile since 2023; Palestine the only sovereignty claimant | Unchanged: Palestine |\n| [0026](0026-halaib-and-bir-tawil.pkl) Bir Tawil | no claimant | Unchanged: no country (point 3) |\n| 0004, 0007-0013, 0015-0018, 0019 (West Bank, East Jerusalem), 0021-0025, 0026 (Hala'ib), 0028-0031 | stable | Unchanged |\n\n## Per-view answers\n\nEach entry gives its own; for the worked examples:\n\n| View | Country | Admin-1 | Name shown | `disputed` |\n|---|---|---|---|---|\n| `de_facto` | Crimea: Russia; four oblasts: Ukraine | Crimea / Sevastopol; the oblast | Crimea; Donetsk / Luhansk / Zaporizhzhia / Kherson | set |\n| `RU` | Russia | Crimea / Sevastopol; none for the four oblasts | as `de_facto` | set |\n| `UA` and every other view | Ukraine | Crimea / Sevastopol; the oblast | as `de_facto` | set |\n\n## Questions the approval settled\n\nThe proposed answers stand.\n\n- Is the line between \"stable\" and \"fragile\" drawn where the maintainer wants it? The nearest case is\n  Western Sahara (stable here: the berm has not moved since the 1991 ceasefire, though the Polisario\n  Front declared it over in 2020).\n- Uninhabited places of [0049](0049-other-disputed-areas.pkl) that might answer no country under\n  point 3 and have not been checked one by one: Rockall, Bassas da India, Navassa, Swains, Matthew\n  and Hunter, Perejil, Bird Island, Brazilian Island and Hans Island. They keep Natural Earth's\n  holder, flagged, until a record settles each.\n\n## History\n\n- **2026-12-20** (revision): Points 1 and 3 now say what control is: control of the land, not of the water around it, and no\n  country where nobody controls the land or the claimants agreed to leave the status open. Scarborough\n  Shoal ([0032](0032-south-china-sea-islands.pkl)) and Abyei ([0027](0027-abyei.pkl)) answer no country\n  again. Dokdo, the Senkakus, the Paracels, Serranilla and Bajo Nuevo keep their answers.\n  - The maintainer's approval of the register, 2026-12-20, with Scarborough Shoal and Abyei re-checked against\n    primary sources at the maintainer's request.\n  - Permanent Court of Arbitration, *The South China Sea Arbitration*, Award of 12 July 2016, https://docs.pca-cpa.org/2016/07/PH-CN-20160712-Award.pdf\n    (retrieved 2026-12-20): paragraph 333 quotes sailing directions giving two rocks a \"surface area of approximately 10 sq.\n    meters\"; paragraph 334 calls the shoal \"encumbered by a number of rocks that remain exposed at high tide\"; paragraph\n    1108: the findings on fishing \"do not involve any finding of sovereignty over Scarborough Shoal\".\n  - Agreement on temporary arrangements for the administration and security of the Abyei Area, 20 June 2011\n    (S/2011/384), https://documents.un.org/api/symbol/access?s=S/2011/384&l=en&t=pdf (retrieved 2026-12-20): the arrangements \"shall not prejudge the final status of the Abyei Area\".\n"
+      "markdown": "# 0043: Who a disputed area belongs to by default\n\n## Question\n\nWhen two states claim an area, which one does placewise's default view (`de_facto`) answer? Until\nnow the register said \"who holds the ground\" ([0011](0011-siachen-glacier.pkl),\n[0014](0014-crimea.pkl)), which gives no answer where the ground is changing hands or nobody\nadministers it in an ordinary way. This entry states the rule every assignment entry applies, as\nthe maintainer set it at gate G1.\n\n## Places affected\n\n- `area:*`: every Natural Earth disputed area, and any area an entry here adds.\n- Worked examples: `area:Crimea` (Crimea and Sevastopol) and the parts of Donetsk (`iso:UA-14`),\n  Luhansk (`iso:UA-09`), Zaporizhzhia (`iso:UA-23`) and Kherson (`iso:UA-65`) oblasts occupied by\n  Russia since 2022, including Natural Earth's 2014-era areas \"Donetsk People's Republic\" and\n  \"Luhansk People's Republic\". Quick-link: Crimea and occupied Ukraine.\n\n## Current behaviour\n\n- placewise's de facto view is Natural Earth's `ADM0_A3` column, with `DE_FACTO_UNITS` filling\n  units Natural Earth leaves without a country ([0011](0011-siachen-glacier.pkl)). Neither says\n  what to do where the line of control is still moving: Natural Earth 5.1.1 (2022) draws none for\n  Ukraine after February 2022, so Donetsk city answers Ukraine, unflagged.\n- The register's first draft (G1 batch) answered such cases one by one: Abyei with no country\n  ([0027](0027-abyei.pkl)), Scarborough Shoal with no country ([0032](0032-south-china-sea-islands.pkl)),\n  occupied Ukraine as an open question ([0014](0014-crimea.pkl)).\n\n## Options considered\n\n1. **Whoever holds the ground, always**: needs a maintained line of control under a licence\n   placewise accepts wherever fighting moves it; none is in the lockfile (amolvenkataraman/placewise-data#9).\n   Where nobody administers the area in an ordinary way it gives no answer at all.\n2. **Who is involved / who is in the right**: a judgement on the merits that a neutral library\n   cannot make, and the opposite of [0003](0003-disputed-flag.pkl)'s principle that the flag is a\n   fact about the ground.\n3. **Stable de facto control; the longer claim where the dispute is fragile** (the maintainer's\n   rule, G1): as option 1 wherever control is settled, and where it is not, the claimant whose\n   claim to the area is older, independent of who is fighting over it now.\n\n## Sources\n\n- Maintainer's answers to gate G1 (2026-12-15), answer 5: \"Ongoing, fragile disputes lean to the\n  entity with the longer claim, not to who is involved.\"\n- UN General Assembly resolution 68/262, *Territorial integrity of Ukraine* (Distr. 1 April 2014),\n  https://documents.un.org/api/symbol/access?s=A/RES/68/262&l=en&t=pdf (retrieved 2026-12-15).\n- UN General Assembly resolution ES-11/4, *Territorial integrity of Ukraine: defending the\n  principles of the Charter of the United Nations* (adopted 12 October 2022),\n  https://documents.un.org/api/symbol/access?s=A/RES/ES-11/4&l=en&t=pdf (retrieved 2026-12-15,\n  SHA-256 `5e4b62e23e16664cd3fef53772fdff452ab705aa7c0be6d0203c81250f92f1d6`): \"the Donetsk,\n  Kherson, Luhansk and Zaporizhzhia regions of Ukraine are areas that, in part, are or have been\n  under the temporary military control of the Russian Federation\"; the \"attempted illegal\n  annexation of these regions\" has \"no validity under international law\".\n- Natural Earth 1:10m disputed areas, archived (SHA-256 in\n  [0001](0001-default-english-labels.pkl#sources)): Crimea `ADM0_A3` RUS, \"Admin. by Russia; Claimed\n  by Ukraine\"; \"Donetsk People's Republic\", \"Luhansk People's Republic\" `ADM0_A3` UKR.\n\n## Rule chosen\n\n**Stable de facto control; the longer claim for fragile disputes.**\n\n1. **Stable dispute**: one claimant has administered the area continuously and the line of control\n   around it is not moving. De facto answers that claimant, however recent or contested its title\n   (Crimea, administered by Russia since 2014; Northern Cyprus since 1974; Kosovo since 1999).\n   Control means control of the land itself: people stationed or living there, an installation the\n   claimant maintains there, or a binding judgment awarding it title. Patrolling or closing the\n   surrounding water, and laws or declarations about the area, are not enough on their own.\n2. **Fragile dispute**: the line of control is still moving (an active front), or no claimant\n   administers the area in an ordinary, continuous way (an interim or contested administration,\n   an international force). De facto answers the claimant with the **longer claim**: the state\n   that claimed the area first and has kept claiming it, usually the one that held it before the\n   current dispute began. Who is fighting, who holds most of it this month, and who is in the right\n   do not enter.\n3. **No answer**: de facto answers no country where nobody claims the area; where the claims cannot\n   be ordered from the sources; where the area is uninhabited and no claimant controls the land\n   itself; or where the claimants have agreed an interim status that leaves sovereignty open and\n   none of them administers the whole area. This point applies before point 2. The uninhabited\n   places of [0049](0049-other-disputed-areas.pkl) keep Natural Earth's holder until each has\n   been checked against it ([0069](0069-nine-uninhabited-islands.pkl) has nine).\n4. **In every case** the area is flagged ([0003](0003-disputed-flag.pkl)) with its claimants and its\n   administrator(s), and the views answer as Natural Earth's columns say\n   ([0002](0002-views-and-admin1-under-a-view.pkl)), except where an entry here corrects a column;\n   a view whose government claims an area Natural Earth does not draw answers its claim under that\n   view.\n5. A dispute moves from fragile to stable (or back) only through a new entry superseding the\n   place's entry, not silently with the data.\n\nWorked examples:\n\n- **Crimea and Sevastopol** (stable): Russia has administered the peninsula since 2014 and the\n  front has not reached it. De facto: Russia / Crimea or Sevastopol, flagged. `RU`: the same. `UA`\n  and every other view: Ukraine, as Natural Earth's columns say ([0014](0014-crimea.pkl)).\n- **Areas of Donetsk, Luhansk, Zaporizhzhia and Kherson occupied since 2022** (fragile): the\n  front still moves. Ukraine's claim is the longer one (the oblasts were Ukraine's before 2022;\n  Russia's claim dates from its 2022 annexation, which UNGA ES-11/4 declares invalid, a point the\n  rule does not need). De facto: Ukraine / the oblast, flagged, claimant Russia, administered in\n  part by Russia. `RU`: Russia. Every other view: Ukraine.\n\n## Rationale\n\nAnswering the current holder where control is moving makes placewise's default change with each\nweek's front line, which no source placewise can licence keeps up with, and turns the default into\na report on a war. Leaning to the longer claim keeps the default where it was before the dispute\nuntil the dispute settles, without judging the merits. Once control is stable, the de facto view\ndoes what its name says, as it always has (Crimea, Northern Cyprus, Kashmir).\n\nThe rule changes one outcome in the G1 batch (0014); points 1 and 3, sharpened on 2026-12-20, give\nAbyei and Scarborough Shoal the answers of the first draft again. The other assignment entries keep\ntheir answers:\n\n| Entry | Branch | Outcome |\n|---|---|---|\n| [0014](0014-crimea.pkl) Crimea and occupied Ukraine | Crimea stable; post-2022 areas fragile | **Changed**: post-2022 areas Ukraine de facto, flagged; RU view Russia (was an open question) |\n| [0027](0027-abyei.pkl) Abyei | agreed interim status that leaves sovereignty open; nobody administers the whole area (point 3) | No country, flagged |\n| [0032](0032-south-china-sea-islands.pkl) Scarborough Shoal | uninhabited rocks; China controls the water, nobody the land (point 3) | No country, flagged |\n| 0032 Spratly Islands | control divided feature by feature; claims not orderable | Unchanged: no country (point 3) |\n| 0032 Paracel Islands | stable (China since 1974) | Unchanged: China |\n| [0019](0019-west-bank-east-jerusalem-gaza.pkl) Gaza | fragile since 2023; Palestine the only sovereignty claimant | Unchanged: Palestine |\n| [0026](0026-halaib-and-bir-tawil.pkl) Bir Tawil | no claimant | Unchanged: no country (point 3) |\n| 0004, 0007-0013, 0015-0018, 0019 (West Bank, East Jerusalem), 0021-0025, 0026 (Hala'ib), 0028-0031 | stable | Unchanged |\n\n## Per-view answers\n\nEach entry gives its own; for the worked examples:\n\n| View | Country | Admin-1 | Name shown | `disputed` |\n|---|---|---|---|---|\n| `de_facto` | Crimea: Russia; four oblasts: Ukraine | Crimea / Sevastopol; the oblast | Crimea; Donetsk / Luhansk / Zaporizhzhia / Kherson | set |\n| `RU` | Russia | Crimea / Sevastopol; none for the four oblasts | as `de_facto` | set |\n| `UA` and every other view | Ukraine | Crimea / Sevastopol; the oblast | as `de_facto` | set |\n\n## Questions the approval settled\n\nThe proposed answers stand.\n\n- Is the line between \"stable\" and \"fragile\" drawn where the maintainer wants it? The nearest case is\n  Western Sahara (stable here: the berm has not moved since the 1991 ceasefire, though the Polisario\n  Front declared it over in 2020).\n- Nine uninhabited places of [0049](0049-other-disputed-areas.pkl) were checked one by one in\n  [0069](0069-nine-uninhabited-islands.pkl). The rest are listed in `known-gaps.pkl`. They keep Natural\n  Earth's holder, flagged, until a record settles each.\n\n## History\n\n- **2026-12-20** (revision): Points 1 and 3 now say what control is: control of the land, not of the water around it, and no\n  country where nobody controls the land or the claimants agreed to leave the status open. Scarborough\n  Shoal ([0032](0032-south-china-sea-islands.pkl)) and Abyei ([0027](0027-abyei.pkl)) answer no country\n  again. Dokdo, the Senkakus, the Paracels, Serranilla and Bajo Nuevo keep their answers.\n  - The maintainer's approval of the register, 2026-12-20, with Scarborough Shoal and Abyei re-checked against\n    primary sources at the maintainer's request.\n  - Permanent Court of Arbitration, *The South China Sea Arbitration*, Award of 12 July 2016, https://docs.pca-cpa.org/2016/07/PH-CN-20160712-Award.pdf\n    (retrieved 2026-12-20): paragraph 333 quotes sailing directions giving two rocks a \"surface area of approximately 10 sq.\n    meters\"; paragraph 334 calls the shoal \"encumbered by a number of rocks that remain exposed at high tide\"; paragraph\n    1108: the findings on fishing \"do not involve any finding of sovereignty over Scarborough Shoal\".\n  - Agreement on temporary arrangements for the administration and security of the Abyei Area, 20 June 2011\n    (S/2011/384), https://documents.un.org/api/symbol/access?s=S/2011/384&l=en&t=pdf (retrieved 2026-12-20): the arrangements \"shall not prejudge the final status of the Abyei Area\".\n"
     },
     {
       "id": "0044",
@@ -9991,7 +10050,7 @@
       "id": "0049",
       "title": "The other Natural Earth disputed areas (no entry of their own)",
       "heading": "The Natural Earth disputed areas no other entry covers, and Natural Earth's indeterminate codes",
-      "status": "approved",
+      "status": "expired",
       "recorded_status": "approved",
       "file": "decisions/0049-other-disputed-areas.pkl",
       "sandbox": "http://127.0.0.1:8771/#decision=0049",
@@ -10163,11 +10222,6 @@
           "name": "Artsakh"
         },
         {
-          "id": "area:Hans Island",
-          "kind": "disputed_area",
-          "name": "Hans Island"
-        },
-        {
           "id": "area:Br. Indian Ocean Ter.",
           "kind": "disputed_area",
           "name": "Br. Indian Ocean Ter."
@@ -10210,8 +10264,11 @@
         "fingerprint": "d1845f7bba27ac883b51b76da0f7eb5bc888aab71eb263a8ffdbbb255361eb91"
       },
       "expiry": {
-        "expired": false,
-        "reasons": []
+        "expired": true,
+        "reasons": [
+          "dataset datasets/worldviews/areas.json changed since approval (approved 4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080, now 04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf)",
+          "dataset datasets/worldviews/maritime.json changed since approval (approved 97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f, now 7f654899632f95867cb2098a8c62fb919743a47dc9d849075ef0bec90b399739)"
+        ]
       },
       "depends_on": [
         "0001",
@@ -10257,20 +10314,20 @@
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
           "pinned": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "current": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
+          "current": "04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf",
           "approved": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "changed": false,
-          "changed_since_approval": false
+          "changed": true,
+          "changed_since_approval": true
         },
         {
           "kind": "dataset",
           "key": "dataset datasets/worldviews/maritime.json",
           "ref": "datasets/worldviews/maritime.json",
           "pinned": "97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f",
-          "current": "97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f",
+          "current": "7f654899632f95867cb2098a8c62fb919743a47dc9d849075ef0bec90b399739",
           "approved": "97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f",
-          "changed": false,
-          "changed_since_approval": false
+          "changed": true,
+          "changed_since_approval": true
         },
         {
           "kind": "dataset",
@@ -10359,13 +10416,13 @@
           "archived": null
         }
       ],
-      "markdown": "# 0049: The Natural Earth disputed areas no other entry covers, and Natural Earth's indeterminate codes\n\n## Question\n\nNatural Earth draws 99 disputed areas; the other entries cover 53 of them. What do the remaining\n46 answer by default and per view, what does a Natural Earth view code that names no country\n(`B16`, `UUU`, `-99` ...) answer, and how are the six disputed pseudo-units without an entry\nanswered?\n\n## Places affected\n\n- `*`: every area of `datasets/worldviews/areas.json` whose `decision` is 0049, 46 in all: the\n  Spanish towns and islands Morocco claims (Ceuta, Melilla, the Peñón de Vélez de la Gomera, the\n  Peñón de Alhucemas, the Chafarinas, Perejil), Olivenza, Gibraltar, Guantánamo, Brazilian Island,\n  the Corner of Artigas, Baikonur, the Southern Patagonian Ice Field, Bajo Nuevo and Serranilla,\n  Artsakh, Hans Island, the British Indian Ocean Territory and Diego Garcia, the French Scattered\n  Islands, Mayotte, Tiran and Sanafir, Abu Musa, the Korean DMZ and Northern Limit Line islands,\n  and the small border and island disputes Natural Earth draws (Dragonja, Vukovar and Šarengrad\n  islands, Lawa and Courantyne headwaters, Belize, Sapodilla Cayes, Rockall, Swains, Navassa,\n  Wake, Bird Island, Mbane, Matthew and Hunter, Doumeira, North Borneo).\n- The six pseudo-units of the countries layer with a disputed area and no entry: `ne:USG`,\n  `ne:BRI`, `ne:KAB`, `ne:SPI`, `ne:BJN`, `ne:SER` (`datasets/worldviews/units.json`).\n- Quick-links: none of their own (Americas and oddities for Guantánamo and the banks).\n\n## Current behaviour\n\n- Each area answers Natural Earth's `ADM0_A3_XX` for the view, and `disputed` is set (except where\n  India holds the area, `UNFLAGGED_HOLDERS`, retired by 0003).\n- A view code Natural Earth uses for \"indeterminate\" (`B13`, `B16`, `B17`, `B21`, `B38`, `B45`,\n  `B74`, `B88`, `B92`, `UUU`, `KOD`, `PFA`, `C02`, `C03`, `DEN`, `-99`) is no unit of the countries\n  layer, so the engine skips the view and answers de facto (`docs/worldviews.md`).\n- Pseudo-units answer as themselves: country \"Guantanamo Bay Naval Base\", \"Brazilian Island\",\n  \"Baikonur\", \"Southern Patagonian Ice Field\", \"Bajo Nuevo Bank\", \"Serranilla Bank\".\n\n## Options considered\n\n1. **Natural Earth's answers, indeterminate codes falling back to de facto, pseudo-units answered by who holds the ground** (proposed): what the engine does today for the views, with 0043's rule for the units.\n2. **As option 1, but no country for every pseudo-unit**: honest where the claims cannot be ordered, but wrong where one state plainly holds the ground (Guantánamo, Baikonur).\n3. **Correct Natural Earth where it is out of date**: split Hans Island, drop Artsakh, move the Chagos and Tiran and Sanafir. Needs geometry\n   and sources not in the lockfile; proposed as open questions instead.\n\n## Sources\n\n- Natural Earth 1:10m disputed areas and countries, archived (SHA-256 in the inputs): per area\n  `TYPE`, `NOTE_BRK` and the 31 `ADM0_A3_XX` columns, as `datasets/worldviews/areas.json` records\n  them (`ne_type`, `ne_note`); e.g. Guantanamo \"Leased to U.S.A. by Cuba; Claimed by Cuba\", `CUB`\n  under CN and RU; Bajo Nuevo \"Claimed by Colombia, Jamaica, Nicaragua and the United States\",\n  `COL` in 30 views, `USA` under US; Southern Patagonian Ice Field \"Claimed by Chile and\n  Argentina; under survey\", `ARG` under AR and `-99` elsewhere.\n- International Court of Justice, *Territorial and Maritime Dispute (Nicaragua v. Colombia)*,\n  judgment of 19 November 2012, case page https://www.icj-cij.org/case/124 (retrieved\n  2026-12-15): \"The Court concluded that Colombia, and not Nicaragua, had sovereignty over the\n  islands at Alburquerque, Bajo Nuevo\", East-Southeast Cays, Quitasueño, Roncador, Serrana and\n  Serranilla.\n- Global Affairs Canada, *Canada and the Kingdom of Denmark, together with Greenland, reach\n  historic agreement on long-standing boundary disputes* (14 June 2022),\n  https://www.canada.ca/en/global-affairs/news/2022/06/canada-and-the-kingdom-of-denmark-together-with-greenland-reach-historic-agreement-on-long-standing-boundary-disputes.html\n  (retrieved 2026-12-15): the agreement divides Tartupaluk / Hans Island by a land boundary.\n- UK Government, *UK/Mauritius: Agreement concerning the Chagos Archipelago including Diego\n  Garcia* (CS Mauritius No.1/2025, signed 22 May 2025),\n  https://www.gov.uk/government/publications/ukmauritius-agreement-concerning-the-chagos-archipelago-including-diego-garcia-cs-mauritius-no12025\n  (retrieved 2026-12-15). No source found shows it in force; reports of April 2026 say the\n  ratification bill had run out of time in the House of Lords.\n\n## Rule chosen\n\n1. An area no other entry covers answers Natural Earth: de facto its `ADM0_A3`, and under each\n   view its `ADM0_A3_XX`, flagged as [0003](0003-disputed-flag.pkl) says, with no admin-1 under a\n   view that gives another country ([0002](0002-views-and-admin1-under-a-view.pkl)).\n2. A Natural Earth view code that is no unit of the countries layer (its \"indeterminate\" codes)\n   or that is the row's own code answers as de facto: Natural Earth gives no answer for the view.\n3. A pseudo-unit of the countries layer (a Natural Earth unit for a disputed place, not a state)\n   answers the state that holds the ground under\n   [0043](0043-default-assignment-of-disputed-areas.pkl); no country where nobody holds it or the\n   claims cannot be ordered; its views as Natural Earth gives them.\n4. Where Natural Earth is out of date, the area keeps its answer until a licensed source draws the\n   change; the entry says so in `notes`, and the open questions below list them.\n5. Areas take English names by [0001](0001-default-english-labels.pkl) rule 4: Natural Earth's\n   abbreviations written out, and a self-proclaimed state's name replaced by the geographic one\n   (\"Artsakh\" → \"Nagorno-Karabakh\").\n\n## Rationale\n\nNatural Earth's per-view columns are the only licensed, systematic record of the 31 governments'\npositions; where a column says nothing usable the honest answer is the de facto one, which is\nwhat the engine already does. The pseudo-units are drawn as countries only because Natural Earth\nneeds a code for the polygon; answering \"Bajo Nuevo Bank\" as a country is wrong under every view.\n0043's rule decides them: the United States has held Guantánamo since 1903 under a lease whose\nvalidity Cuba contests (stable control); Kazakhstan's sovereignty over Baikonur is not in dispute\nat all, only leased to Russia; Brazil administers Brazilian Island; the ICJ found Bajo Nuevo and\nSerranilla Colombian in 2012, which every Natural Earth view but the US one follows. The\nSouthern Patagonian Ice Field's boundary section is undemarcated under the 1998 agreement, so no\nstate holds a line there and no country is answered, as for the Spratlys.\n\n## Per-view answers\n\n| View | Country | Admin-1 | Name shown | `disputed` |\n|---|---|---|---|---|\n| `de_facto` | Natural Earth's `ADM0_A3`; the pseudo-units as rule 3 | as the polygon | 0001 rule 4 | set |\n| `MA` | Morocco: Ceuta, Melilla, Vélez, Alhucemas, Chafarinas, Perejil | none | as `de_facto` | set |\n| `PT` | Portugal: Olivenza | none | as `de_facto` | set |\n| `SA` | Saudi Arabia: Tiran and Sanafir | none | as `de_facto` | set |\n| `CN`, `RU` | Cuba: Guantánamo | none | as `de_facto` | set |\n| `US` | United States: Bajo Nuevo, Serranilla; United Arab Emirates: Abu Musa | none | as `de_facto` | set |\n| `AR` | Argentina: Southern Patagonian Ice Field | none | as `de_facto` | set |\n\nAbu Musa answers the United Arab Emirates under 16 views (BD GR ID IL IT JP KO MA NL PL PS PT SE\nTR US VN). Every view of every area is in `datasets/worldviews/areas.json`.\n\n## Questions the approval settled\n\nThe proposed answers stand.\n\n- Hans Island: divided between Canada and Greenland since the 2022 agreement, Natural Earth draws\n  all of it as Greenland's, disputed. Keep it (flagged) until a source draws the line, or stop\n  flagging it now?\n- Artsakh / Nagorno-Karabakh: the self-proclaimed republic dissolved after Azerbaijan took\n  control in 2023. Keep the area flagged (Natural Earth still draws it), or stop flagging it?\n- The Chagos (British Indian Ocean Territory, Diego Garcia): the UK-Mauritius treaty of 22 May\n  2025 is not in force. Keep the British Indian Ocean Territory as holder until it is (proposed)?\n- Tiran and Sanafir: Egypt approved their transfer to Saudi Arabia in 2017; Natural Earth still\n  draws them as Egyptian. Keep Egypt until the handover is documented (proposed)?\n- Leases and overlays (Baikonur, Guantánamo, Diego Garcia, the Korean DMZ and Northern Limit Line\n  islands, the UNDOF zone) are flagged because 0003 flags every Natural Earth area. Should rows\n  with no sovereignty claim (Baikonur, the DMZ) be exempt?\n- The Southern Patagonian Ice Field answers no country on land (as the Spratlys and Bir Tawil).\n  Acceptable, or answer the side of the 1998 line each point lies on (needs a source)?\n\n## History\n\n- **2026-12-20** (audit): The places the questions list were re-checked; each keeps its answer, flagged. Entry into force of the\n  Hans Island agreement could not be confirmed. The Chagos treaty is not in force: check again in February\n  2027. No proof of a completed handover of Tiran and Sanafir was found.\n  - The maintainer's approval of the register, 2026-12-20, with Scarborough Shoal and Abyei re-checked against\n    primary sources at the maintainer's request.\n"
+      "markdown": "# 0049: The Natural Earth disputed areas no other entry covers, and Natural Earth's indeterminate codes\n\n## Question\n\nNatural Earth draws 99 disputed areas; the other entries cover 53 of them. What do the remaining\n46 answer by default and per view, what does a Natural Earth view code that names no country\n(`B16`, `UUU`, `-99` ...) answer, and how are the six disputed pseudo-units without an entry\nanswered?\n\n## Places affected\n\n- `*`: every area of `datasets/worldviews/areas.json` whose `decision` is 0049, 37 in all (nine uninhabited islands\n  moved to [0069](0069-nine-uninhabited-islands.pkl) on 2026-12-20): the\n  Spanish towns and islands Morocco claims (Ceuta, Melilla, the Peñón de Vélez de la Gomera, the\n  Peñón de Alhucemas, the Chafarinas), Olivenza, Gibraltar, Guantánamo,\n  the Corner of Artigas, Baikonur, the Southern Patagonian Ice Field, Bajo Nuevo and Serranilla,\n  Artsakh, the British Indian Ocean Territory and Diego Garcia, the French Scattered\n  Islands, Mayotte, Tiran and Sanafir, Abu Musa, the Korean DMZ and Northern Limit Line islands,\n  and the small border and island disputes Natural Earth draws (Dragonja, Vukovar and Šarengrad\n  islands, Lawa and Courantyne headwaters, Belize, Sapodilla Cayes, Wake, Mbane, Doumeira, North Borneo).\n- The six pseudo-units of the countries layer with a disputed area and no entry: `ne:USG`,\n  `ne:BRI`, `ne:KAB`, `ne:SPI`, `ne:BJN`, `ne:SER` (`datasets/worldviews/units.json`).\n- Quick-links: none of their own (Americas and oddities for Guantánamo and the banks).\n\n## Current behaviour\n\n- Each area answers Natural Earth's `ADM0_A3_XX` for the view, and `disputed` is set (except where\n  India holds the area, `UNFLAGGED_HOLDERS`, retired by 0003).\n- A view code Natural Earth uses for \"indeterminate\" (`B13`, `B16`, `B17`, `B21`, `B38`, `B45`,\n  `B74`, `B88`, `B92`, `UUU`, `KOD`, `PFA`, `C02`, `C03`, `DEN`, `-99`) is no unit of the countries\n  layer, so the engine skips the view and answers de facto (`docs/worldviews.md`).\n- Pseudo-units answer as themselves: country \"Guantanamo Bay Naval Base\", \"Brazilian Island\",\n  \"Baikonur\", \"Southern Patagonian Ice Field\", \"Bajo Nuevo Bank\", \"Serranilla Bank\".\n\n## Options considered\n\n1. **Natural Earth's answers, indeterminate codes falling back to de facto, pseudo-units answered by who holds the ground** (proposed): what the engine does today for the views, with 0043's rule for the units.\n2. **As option 1, but no country for every pseudo-unit**: honest where the claims cannot be ordered, but wrong where one state plainly holds the ground (Guantánamo, Baikonur).\n3. **Correct Natural Earth where it is out of date**: split Hans Island, drop Artsakh, move the Chagos and Tiran and Sanafir. Needs geometry\n   and sources not in the lockfile; proposed as open questions instead.\n\n## Sources\n\n- Natural Earth 1:10m disputed areas and countries, archived (SHA-256 in the inputs): per area\n  `TYPE`, `NOTE_BRK` and the 31 `ADM0_A3_XX` columns, as `datasets/worldviews/areas.json` records\n  them (`ne_type`, `ne_note`); e.g. Guantanamo \"Leased to U.S.A. by Cuba; Claimed by Cuba\", `CUB`\n  under CN and RU; Bajo Nuevo \"Claimed by Colombia, Jamaica, Nicaragua and the United States\",\n  `COL` in 30 views, `USA` under US; Southern Patagonian Ice Field \"Claimed by Chile and\n  Argentina; under survey\", `ARG` under AR and `-99` elsewhere.\n- International Court of Justice, *Territorial and Maritime Dispute (Nicaragua v. Colombia)*,\n  judgment of 19 November 2012, case page https://www.icj-cij.org/case/124 (retrieved\n  2026-12-15): \"The Court concluded that Colombia, and not Nicaragua, had sovereignty over the\n  islands at Alburquerque, Bajo Nuevo\", East-Southeast Cays, Quitasueño, Roncador, Serrana and\n  Serranilla.\n- Global Affairs Canada, *Canada and the Kingdom of Denmark, together with Greenland, reach\n  historic agreement on long-standing boundary disputes* (14 June 2022),\n  https://www.canada.ca/en/global-affairs/news/2022/06/canada-and-the-kingdom-of-denmark-together-with-greenland-reach-historic-agreement-on-long-standing-boundary-disputes.html\n  (retrieved 2026-12-15): the agreement divides Tartupaluk / Hans Island by a land boundary.\n- UK Government, *UK/Mauritius: Agreement concerning the Chagos Archipelago including Diego\n  Garcia* (CS Mauritius No.1/2025, signed 22 May 2025),\n  https://www.gov.uk/government/publications/ukmauritius-agreement-concerning-the-chagos-archipelago-including-diego-garcia-cs-mauritius-no12025\n  (retrieved 2026-12-15). No source found shows it in force; reports of April 2026 say the\n  ratification bill had run out of time in the House of Lords.\n\n## Rule chosen\n\n1. An area no other entry covers answers Natural Earth: de facto its `ADM0_A3`, and under each\n   view its `ADM0_A3_XX`, flagged as [0003](0003-disputed-flag.pkl) says, with no admin-1 under a\n   view that gives another country ([0002](0002-views-and-admin1-under-a-view.pkl)).\n2. A Natural Earth view code that is no unit of the countries layer (its \"indeterminate\" codes)\n   or that is the row's own code answers as de facto: Natural Earth gives no answer for the view.\n3. A pseudo-unit of the countries layer (a Natural Earth unit for a disputed place, not a state)\n   answers the state that holds the ground under\n   [0043](0043-default-assignment-of-disputed-areas.pkl); no country where nobody holds it or the\n   claims cannot be ordered; its views as Natural Earth gives them.\n4. Where Natural Earth is out of date, the area keeps its answer until a licensed source draws the\n   change; the entry says so in `notes`, and the open questions below list them.\n5. Areas take English names by [0001](0001-default-english-labels.pkl) rule 4: Natural Earth's\n   abbreviations written out, and a self-proclaimed state's name replaced by the geographic one\n   (\"Artsakh\" → \"Nagorno-Karabakh\").\n\n## Rationale\n\nNatural Earth's per-view columns are the only licensed, systematic record of the 31 governments'\npositions; where a column says nothing usable the honest answer is the de facto one, which is\nwhat the engine already does. The pseudo-units are drawn as countries only because Natural Earth\nneeds a code for the polygon; answering \"Bajo Nuevo Bank\" as a country is wrong under every view.\n0043's rule decides them: the United States has held Guantánamo since 1903 under a lease whose\nvalidity Cuba contests (stable control); Kazakhstan's sovereignty over Baikonur is not in dispute\nat all, only leased to Russia; Brazil administers Brazilian Island; the ICJ found Bajo Nuevo and\nSerranilla Colombian in 2012, which every Natural Earth view but the US one follows. The\nSouthern Patagonian Ice Field's boundary section is undemarcated under the 1998 agreement, so no\nstate holds a line there and no country is answered, as for the Spratlys.\n\n## Per-view answers\n\n| View | Country | Admin-1 | Name shown | `disputed` |\n|---|---|---|---|---|\n| `de_facto` | Natural Earth's `ADM0_A3`; the pseudo-units as rule 3 | as the polygon | 0001 rule 4 | set |\n| `MA` | Morocco: Ceuta, Melilla, Vélez, Alhucemas, Chafarinas, Perejil | none | as `de_facto` | set |\n| `PT` | Portugal: Olivenza | none | as `de_facto` | set |\n| `SA` | Saudi Arabia: Tiran and Sanafir | none | as `de_facto` | set |\n| `CN`, `RU` | Cuba: Guantánamo | none | as `de_facto` | set |\n| `US` | United States: Bajo Nuevo, Serranilla; United Arab Emirates: Abu Musa | none | as `de_facto` | set |\n| `AR` | Argentina: Southern Patagonian Ice Field | none | as `de_facto` | set |\n\nAbu Musa answers the United Arab Emirates under 16 views (BD GR ID IL IT JP KO MA NL PL PS PT SE\nTR US VN). Every view of every area is in `datasets/worldviews/areas.json`.\n\n## Questions the approval settled\n\nThe proposed answers stand.\n\n- Hans Island: divided between Canada and Greenland since the 2022 agreement, Natural Earth draws\n  all of it as Greenland's, disputed. Keep it (flagged) until a source draws the line, or stop\n  flagging it now?\n- Artsakh / Nagorno-Karabakh: the self-proclaimed republic dissolved after Azerbaijan took\n  control in 2023. Keep the area flagged (Natural Earth still draws it), or stop flagging it?\n- The Chagos (British Indian Ocean Territory, Diego Garcia): the UK-Mauritius treaty of 22 May\n  2025 is not in force. Keep the British Indian Ocean Territory as holder until it is (proposed)?\n- Tiran and Sanafir: Egypt approved their transfer to Saudi Arabia in 2017; Natural Earth still\n  draws them as Egyptian. Keep Egypt until the handover is documented (proposed)?\n- Leases and overlays (Baikonur, Guantánamo, Diego Garcia, the Korean DMZ and Northern Limit Line\n  islands, the UNDOF zone) are flagged because 0003 flags every Natural Earth area. Should rows\n  with no sovereignty claim (Baikonur, the DMZ) be exempt?\n- The Southern Patagonian Ice Field answers no country on land (as the Spratlys and Bir Tawil).\n  Acceptable, or answer the side of the 1998 line each point lies on (needs a source)?\n\n## History\n\n- **2026-12-20** (audit): The places the questions list were re-checked; each keeps its answer, flagged. Entry into force of the\n  Hans Island agreement could not be confirmed. The Chagos treaty is not in force: check again in February\n  2027. No proof of a completed handover of Tiran and Sanafir was found.\n  - The maintainer's approval of the register, 2026-12-20, with Scarborough Shoal and Abyei re-checked against\n    primary sources at the maintainer's request.\n"
     },
     {
       "id": "0050",
       "title": "Doklam and Bhutan's other areas China claims",
       "heading": "Doklam (the Chumbi salient) and Bhutan's northwest valleys",
-      "status": "approved",
+      "status": "expired",
       "recorded_status": "approved",
       "file": "decisions/0050-bhutan-doklam.pkl",
       "sandbox": "http://127.0.0.1:8771/#decision=0050",
@@ -10447,8 +10504,11 @@
         "fingerprint": "b8622cc41fcf69701c25aa545d7a335f71987a324f4b536e577026a07bdc18ad"
       },
       "expiry": {
-        "expired": false,
-        "reasons": []
+        "expired": true,
+        "reasons": [
+          "dataset datasets/worldviews/areas.json changed since approval (approved 4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080, now 04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf)",
+          "decision 0051 is expired"
+        ]
       },
       "depends_on": [
         "0001",
@@ -10495,10 +10555,10 @@
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
           "pinned": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "current": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
+          "current": "04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf",
           "approved": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "changed": false,
-          "changed_since_approval": false
+          "changed": true,
+          "changed_since_approval": true
         },
         {
           "kind": "decision",
@@ -10548,12 +10608,12 @@
           "kind": "decision",
           "key": "decision 0051",
           "ref": "0051",
-          "status": "approved",
+          "status": "expired",
           "pinned": null,
           "current": "a3c6d561379de9a5e0a596f4f4dca4b7c6b35ac23d13caad768c71c3507a53c3",
           "approved": "a3c6d561379de9a5e0a596f4f4dca4b7c6b35ac23d13caad768c71c3507a53c3",
           "changed": false,
-          "changed_since_approval": false
+          "changed_since_approval": true
         }
       ],
       "sources": [
@@ -10584,7 +10644,7 @@
       "id": "0051",
       "title": "The TW view outside Taiwan, and whole countries a view gives to another (Barbados under AR)",
       "heading": "The TW view outside Taiwan, and whole countries a view gives to another country",
-      "status": "approved",
+      "status": "expired",
       "recorded_status": "approved",
       "file": "decisions/0051-whole-country-view-claims.pkl",
       "sandbox": "http://127.0.0.1:8771/#decision=0051",
@@ -10700,8 +10760,11 @@
         "fingerprint": "a3c6d561379de9a5e0a596f4f4dca4b7c6b35ac23d13caad768c71c3507a53c3"
       },
       "expiry": {
-        "expired": false,
-        "reasons": []
+        "expired": true,
+        "reasons": [
+          "dataset datasets/worldviews/areas.json changed since approval (approved 4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080, now 04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf)",
+          "dataset datasets/worldviews/maritime.json changed since approval (approved 97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f, now 7f654899632f95867cb2098a8c62fb919743a47dc9d849075ef0bec90b399739)"
+        ]
       },
       "depends_on": [
         "0002",
@@ -10745,20 +10808,20 @@
           "key": "dataset datasets/worldviews/areas.json",
           "ref": "datasets/worldviews/areas.json",
           "pinned": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "current": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
+          "current": "04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf",
           "approved": "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080",
-          "changed": false,
-          "changed_since_approval": false
+          "changed": true,
+          "changed_since_approval": true
         },
         {
           "kind": "dataset",
           "key": "dataset datasets/worldviews/maritime.json",
           "ref": "datasets/worldviews/maritime.json",
           "pinned": "97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f",
-          "current": "97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f",
+          "current": "7f654899632f95867cb2098a8c62fb919743a47dc9d849075ef0bec90b399739",
           "approved": "97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f",
-          "changed": false,
-          "changed_since_approval": false
+          "changed": true,
+          "changed_since_approval": true
         },
         {
           "kind": "dataset",
@@ -10851,7 +10914,7 @@
       "id": "0052",
       "title": "Disputed sea areas: which waters answer which country per view (Marine Regions EEZ)",
       "heading": "Disputed sea areas and the waters of disputed islands",
-      "status": "approved",
+      "status": "expired",
       "recorded_status": "approved",
       "file": "decisions/0052-maritime-claims.pkl",
       "sandbox": "http://127.0.0.1:8771/#decision=0052",
@@ -10980,8 +11043,10 @@
         "fingerprint": "983c9aa31ad228240daaf4040138d7379a57ec8a5e7ccb7a39eb929fbf9aa178"
       },
       "expiry": {
-        "expired": false,
-        "reasons": []
+        "expired": true,
+        "reasons": [
+          "dataset datasets/worldviews/maritime.json changed since approval (approved 97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f, now 7f654899632f95867cb2098a8c62fb919743a47dc9d849075ef0bec90b399739)"
+        ]
       },
       "depends_on": [
         "0002",
@@ -11015,10 +11080,10 @@
           "key": "dataset datasets/worldviews/maritime.json",
           "ref": "datasets/worldviews/maritime.json",
           "pinned": "97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f",
-          "current": "97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f",
+          "current": "7f654899632f95867cb2098a8c62fb919743a47dc9d849075ef0bec90b399739",
           "approved": "97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f",
-          "changed": false,
-          "changed_since_approval": false
+          "changed": true,
+          "changed_since_approval": true
         },
         {
           "kind": "decision",
@@ -13112,7 +13177,7 @@
       "id": "0066",
       "title": "Names and aliases of contested countries in placewise's country table",
       "heading": "Contested countries' names and aliases in placewise's country table",
-      "status": "approved",
+      "status": "expired",
       "recorded_status": "approved",
       "file": "decisions/0066-country-table-aliases.pkl",
       "sandbox": "http://127.0.0.1:8771/#decision=0066",
@@ -13183,8 +13248,11 @@
         "fingerprint": "63bb9d993ea60724d4a19c9cae14310c86c299617095ef7d2f68a5841f562c60"
       },
       "expiry": {
-        "expired": false,
-        "reasons": []
+        "expired": true,
+        "reasons": [
+          "decision 0004 is expired",
+          "decision 0024 is expired"
+        ]
       },
       "depends_on": [
         "0001",
@@ -13222,12 +13290,12 @@
           "kind": "decision",
           "key": "decision 0004",
           "ref": "0004",
-          "status": "approved",
+          "status": "expired",
           "pinned": null,
           "current": "92bb2a6ffa8c0c6fffa8938cc398e479d23a7c267940c8b9223f7863ff4955c0",
           "approved": "92bb2a6ffa8c0c6fffa8938cc398e479d23a7c267940c8b9223f7863ff4955c0",
           "changed": false,
-          "changed_since_approval": false
+          "changed_since_approval": true
         },
         {
           "kind": "decision",
@@ -13255,12 +13323,12 @@
           "kind": "decision",
           "key": "decision 0024",
           "ref": "0024",
-          "status": "approved",
+          "status": "expired",
           "pinned": null,
           "current": "807bf51be817403c90aaa8e5f95955e1a0bc221631ab1f4db74d32d96e4f1bce",
           "approved": "807bf51be817403c90aaa8e5f95955e1a0bc221631ab1f4db74d32d96e4f1bce",
           "changed": false,
-          "changed_since_approval": false
+          "changed_since_approval": true
         },
         {
           "kind": "decision",
@@ -13442,7 +13510,7 @@
       "id": "0068",
       "title": "A point's languages: every part of a label is named in the languages of the point, except on disputed ground",
       "heading": "A point's languages, and disputed ground",
-      "status": "approved",
+      "status": "expired",
       "recorded_status": "approved",
       "file": "decisions/0068-point-languages.pkl",
       "sandbox": "http://127.0.0.1:8771/#decision=0068",
@@ -13509,8 +13577,10 @@
         "fingerprint": "d2779d2b1a0da12aaadeeb3f0c637ff178c9e90003a841a3b19300aff0823cdd"
       },
       "expiry": {
-        "expired": false,
-        "reasons": []
+        "expired": true,
+        "reasons": [
+          "decision 0014 is expired"
+        ]
       },
       "depends_on": [
         "0001",
@@ -13534,12 +13604,12 @@
           "kind": "decision",
           "key": "decision 0014",
           "ref": "0014",
-          "status": "approved",
+          "status": "expired",
           "pinned": null,
           "current": "03ce81532a2d9bca8e09d0f50ff8aa48e93dabe87a4de73fb3652b475043a698",
           "approved": "03ce81532a2d9bca8e09d0f50ff8aa48e93dabe87a4de73fb3652b475043a698",
           "changed": false,
-          "changed_since_approval": false
+          "changed_since_approval": true
         }
       ],
       "sources": [
@@ -13557,6 +13627,358 @@
         }
       ],
       "markdown": "# 0068: A point's languages, and disputed ground\n\n## Question\n\nWhen a label is asked for in the place's own (`local`) languages, whose languages name each part\nof it: the point's (one set of languages for the city, its admin 1 and its country), or each\npart's own (India's languages for \"India\", Karnataka's for \"Karnataka\")? And on disputed ground,\nwhere the point's admin 1 or country is a claimant's, which languages apply?\n\n## Places affected\n\n- `*`: every lookup with `local` names. The parts of a label are Places (city, admin 1, country, water, near); the point is the lookup's\n  anchor: its admin-1 row, else its country row (placewise `results::Point::at`).\n\n## Current behaviour\n\n0.3.0 before this record named each part in its own region's languages, so one label mixed\nscripts: Bengaluru \"ಬೆಂಗಳೂರು, ಕರ್ನಾಟಕ, India\" (the country's own region has no single local\nlanguage), Brussels \"Bruxelles, Région de Bruxelles-Capitale, België\" (Belgium's first\nlanguage). Release 2026.11.1 had no local names.\n\n## Options considered\n\n1. **The point's languages for every part, except on disputed ground (chosen)**: The languages are resolved once, at the point (its admin 1, else its country), and every\n   part is named in that order, each part falling back to its own languages: \"ಬೆಂಗಳೂರು,\n   ಕರ್ನಾಟಕ, ಭಾರತ\"; \"Bruxelles, Région de Bruxelles-Capitale, Belgique\". Where `Result.disputed`\n   reports an entry, each place keeps its own languages, so a claimant's admin 1 renames\n   nothing.\n2. **Each part in its own region's languages**: The behaviour before this record: one label in several scripts (\"ಕರ್ನಾಟಕ, India\"),\n   and a country named in a language that is not the point's. Rejected.\n3. **The point's languages everywhere, disputed ground included**: Consistent, but a claimant's admin 1 then renames the place: Stanley under the AR view\n   becomes \"Puerto Argentino\" (AR's Tierra del Fuego answers the point), and Ukraine is named\n   \"Украина\" in Crimea under UA (Crimea's Russian-first languages). A contested name would\n   change without a decision ([0014](0014-crimea.pkl)). Rejected.\n\n## Sources\n\n- The maintainer's direction, relayed by the coordinator of placewise's 2026.12 dry run, 2026-12-17 (point-level languages) and 2026-12-18 (keep the disputed-ground exception, recorded here).\n- The 2026.12 dry run's golden review, the final corpus against this rule on the same packs:\n  75,653 labels change (67,919 country names, 2,761 city names); with option 3, 35,000\n  records on disputed ground changed, with option 1 7,232 (those from the point's languages\n  off disputed ground only). placewise docs/naming.md \"A point's languages\".\n\n## Rule chosen\n\nA lookup resolves the `local` languages once, at the point: the point's admin-1 row, else its\ncountry row. Every Place of the answer (city, locality, admin 1, country, water, near) is named\nby that order first, then by its own languages. On disputed ground, wherever `Result.disputed`\nreports an entry, no point languages apply: each Place keeps its own, so a claimant's admin 1 or\ncountry renames nothing, and a contested name changes only by a decision. Explicit languages\n(`names=[\"fr\"]`) are unaffected.\n\n## Rationale\n\nA label is read as one phrase, in one language: \"ಬೆಂಗಳೂರು, ಕರ್ನಾಟಕ, ಭಾರತ\", not three scripts.\nThe point is the only place every part shares. On disputed ground the point's languages would be\nthose of whichever claimant's admin 1 the view answers, which renames places through the back\ndoor (Stanley, Crimea); contested names are each settled by their own decision, so there the\nrule steps aside.\n\n## Per-view answers\n\n| View | Country | Admin-1 | Name shown | `disputed` |\n|---|---|---|---|---|\n| `AR` (Stanley) | AR | AR-V | Stanley (its own languages: disputed ground) | Falkland Islands |\n| `UA` (Simferopol) | UA | UA-43 | Україна for the country (its own languages: disputed ground) | Crimea |\n\nViews not listed answer as `de_facto`, off disputed ground.\n\n## Questions the approval settled\n\nThe proposed answers stand.\n\n- Approve point-level languages, with disputed ground left out.\n"
+    },
+    {
+      "id": "0069",
+      "title": "Nine uninhabited islands",
+      "heading": "Nine uninhabited islands",
+      "status": "proposed",
+      "recorded_status": "proposed",
+      "file": "decisions/0069-nine-uninhabited-islands.pkl",
+      "sandbox": "http://127.0.0.1:8771/#decision=0069",
+      "group": "Rules",
+      "summary": {
+        "title": "Nine uninhabited islands",
+        "differences": "GB: Rockall United Kingdom; FR: Bassas da India French Southern Territories; ES: Perejil Spain; MA: Perejil Morocco",
+        "questions": "Is deciding who may land enough control for Navassa? Is Brazil's title enough for Brazilian Island?",
+        "default": "Rockall, Bassas da India, Perejil and Hans Island: **no country**, flagged; Navassa: United States; Swains: American Samoa; Matthew and Hunter: New Caledonia; Bird Island: Venezuela; Brazilian Island: Brazil"
+      },
+      "closer_look": null,
+      "focus": {
+        "lat": 35.9136,
+        "lon": -5.4181,
+        "zoom": 5
+      },
+      "points": [
+        {
+          "name": "Rockall",
+          "lat": 57.5962,
+          "lon": -13.6873
+        },
+        {
+          "name": "Bassas da India",
+          "lat": -21.47,
+          "lon": 39.68
+        },
+        {
+          "name": "Perejil",
+          "lat": 35.9136,
+          "lon": -5.4181
+        },
+        {
+          "name": "Hans Island",
+          "lat": 80.828,
+          "lon": -66.459
+        },
+        {
+          "name": "Navassa Island",
+          "lat": 18.4019,
+          "lon": -75.0117
+        },
+        {
+          "name": "Swains Island",
+          "lat": -11.0556,
+          "lon": -171.0769
+        },
+        {
+          "name": "Matthew Island",
+          "lat": -22.3436,
+          "lon": 171.3553
+        },
+        {
+          "name": "Bird Island",
+          "lat": 15.6722,
+          "lon": -63.6167
+        },
+        {
+          "name": "Brazilian Island",
+          "lat": -30.1825,
+          "lon": -57.6265
+        }
+      ],
+      "views": [
+        "de_facto",
+        "GB",
+        "FR",
+        "ES",
+        "MA"
+      ],
+      "label": "Rockall, Bassas da India, Perejil, Hans Island: no country, flagged; the other five: the holder",
+      "view_labels": {
+        "GB": "Rockall: United Kingdom",
+        "FR": "Bassas da India: French Southern Territories",
+        "ES": "Perejil: Spain",
+        "MA": "Perejil: Morocco"
+      },
+      "answers": {
+        "de_facto": {
+          "label": "Rockall, Bassas da India, Perejil, Hans Island: no country, flagged; the other five: the holder",
+          "country": null,
+          "admin1": null,
+          "name": null,
+          "disputed": null
+        },
+        "GB": {
+          "label": "Rockall: United Kingdom",
+          "country": "United Kingdom",
+          "admin1": "none",
+          "name": null,
+          "disputed": "set"
+        },
+        "FR": {
+          "label": "Bassas da India: French Southern Territories",
+          "country": "French Southern Territories",
+          "admin1": "none",
+          "name": null,
+          "disputed": "set"
+        },
+        "ES": {
+          "label": "Perejil: Spain",
+          "country": "Spain",
+          "admin1": "none",
+          "name": null,
+          "disputed": "set"
+        },
+        "MA": {
+          "label": "Perejil: Morocco",
+          "country": "Morocco",
+          "admin1": "none",
+          "name": null,
+          "disputed": "set"
+        }
+      },
+      "places": [
+        {
+          "id": "area:Rockall I.",
+          "kind": "disputed_area",
+          "name": "Rockall I."
+        },
+        {
+          "id": "area:Bassas da India",
+          "kind": "disputed_area",
+          "name": "Bassas da India"
+        },
+        {
+          "id": "area:Isla del Perejil",
+          "kind": "disputed_area",
+          "name": "Isla del Perejil"
+        },
+        {
+          "id": "area:Hans Island",
+          "kind": "disputed_area",
+          "name": "Hans Island"
+        },
+        {
+          "id": "area:Navassa I.",
+          "kind": "disputed_area",
+          "name": "Navassa I."
+        },
+        {
+          "id": "area:Swains Island",
+          "kind": "disputed_area",
+          "name": "Swains Island"
+        },
+        {
+          "id": "area:Matthew and Hunter Is.",
+          "kind": "disputed_area",
+          "name": "Matthew and Hunter Is."
+        },
+        {
+          "id": "area:Bird Island",
+          "kind": "disputed_area",
+          "name": "Bird Island"
+        },
+        {
+          "id": "area:Brazilian Island",
+          "kind": "disputed_area",
+          "name": "Brazilian Island"
+        }
+      ],
+      "proposed": "2026-12-20",
+      "approval": null,
+      "expiry": {
+        "expired": false,
+        "reasons": []
+      },
+      "depends_on": [
+        "0002",
+        "0003",
+        "0043"
+      ],
+      "supersedes": [],
+      "superseded_by": null,
+      "dependencies": [
+        {
+          "kind": "input",
+          "key": "input naturalearth/disputed_areas/ne_10m_admin_0_disputed_areas.zip",
+          "ref": "naturalearth/disputed_areas/ne_10m_admin_0_disputed_areas.zip",
+          "pinned": "a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438",
+          "current": "a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438",
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        },
+        {
+          "kind": "dataset",
+          "key": "dataset datasets/worldviews/maritime.json",
+          "ref": "datasets/worldviews/maritime.json",
+          "pinned": "7f654899632f95867cb2098a8c62fb919743a47dc9d849075ef0bec90b399739",
+          "current": "7f654899632f95867cb2098a8c62fb919743a47dc9d849075ef0bec90b399739",
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        },
+        {
+          "kind": "dataset",
+          "key": "dataset datasets/worldviews/areas.json",
+          "ref": "datasets/worldviews/areas.json",
+          "pinned": "04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf",
+          "current": "04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf",
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        },
+        {
+          "kind": "decision",
+          "key": "decision 0002",
+          "ref": "0002",
+          "status": "approved",
+          "pinned": null,
+          "current": "47a25a1043fee3e19a83189d1e347157a8e5ddad22408172814765a471d71a92",
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        },
+        {
+          "kind": "decision",
+          "key": "decision 0003",
+          "ref": "0003",
+          "status": "approved",
+          "pinned": null,
+          "current": "21f21b2082990d7b36f24308ac8d4a577a748a4fba0e50e49273a5471f62e06b",
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        },
+        {
+          "kind": "decision",
+          "key": "decision 0043",
+          "ref": "0043",
+          "status": "approved",
+          "pinned": null,
+          "current": "8da9b5a38574c1081cee0699c2acf09aa46894a4b547423f640e6bf844460898",
+          "approved": null,
+          "changed": false,
+          "changed_since_approval": false
+        }
+      ],
+      "sources": [
+        {
+          "urls": [
+            "https://www.legislation.gov.uk/ukpga/1972/2/section/1"
+          ],
+          "retrieved": "2026-12-20",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://www.irishexaminer.com/farming/arid-41950297.html"
+          ],
+          "retrieved": "2026-12-20",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://questions.assemblee-nationale.fr/dyn/14/questions/QANR5L14QE8026.pdf"
+          ],
+          "retrieved": "2026-12-20",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://www.dawn.com/news/48942"
+          ],
+          "retrieved": "2026-12-20",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://elfarodeceuta.es/guardia-civil-acude-isla-perejil-cabras/"
+          ],
+          "retrieved": "2026-12-20",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://www.canada.ca/en/global-affairs/news/2022/06/canada-and-the-kingdom-of-denmark-together-with-greenland-reach-historic-agreement-on-long-standing-boundary-disputes.html"
+          ],
+          "retrieved": "2026-12-20",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://www.doi.gov/oia/islands/navassa"
+          ],
+          "retrieved": "2026-12-20",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://www.govinfo.gov/content/pkg/CRPT-109hrpt320/pdf/CRPT-109hrpt320.pdf"
+          ],
+          "retrieved": "2026-12-20",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://www.law.cornell.edu/uscode/text/48/1662"
+          ],
+          "retrieved": "2026-12-20",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://mer-de-corail.gouv.nc/sites/default/files/atoms/files/2018_rapport_wmh_final.pdf"
+          ],
+          "retrieved": "2026-12-20",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://www.courthousenews.com/wp-content/uploads/2026/09/vanuatu-v-france-icj-pr.pdf"
+          ],
+          "retrieved": "2026-12-20",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "https://www.ipsnews.net/?p=20352"
+          ],
+          "retrieved": "2026-12-20",
+          "sha256": null,
+          "archived": null
+        },
+        {
+          "urls": [
+            "http://info.lncc.br/uilhab.html"
+          ],
+          "retrieved": "2026-12-20",
+          "sha256": null,
+          "archived": null
+        }
+      ],
+      "markdown": "# 0069: Nine uninhabited islands\n\n## Question\n\nWhich country do nine uninhabited disputed islands answer by default? Until now they kept Natural\nEarth's holder, because nobody had checked them against 0043's rule that control means control of the\nland.\n\n## Places affected\n\n- Nine areas of `datasets/worldviews/areas.json`, until now under\n  [0049](0049-other-disputed-areas.pkl). The other uninhabited places of 0049 stay there and are\n  listed in `known-gaps.pkl`.\n\n## Current behaviour\n\nData 2026.12 answers Natural Earth's holder for each, with `disputed` set: United Kingdom, French\nSouthern Territories, Spain, Greenland, United States Minor Outlying Islands, American Samoa, New\nCaledonia, Venezuela and Brazil.\n\n## Options considered\n\n1. **Apply 0043 to each** (proposed): no country for four, the holder for five.\n2. **Keep Natural Earth's holder for all nine**: no answer changes, but Rockall would answer by a law alone while Scarborough Shoal does not.\n3. **As option 1, with no country for Navassa and Brazilian Island too**: the strictest reading: nobody lives on either and neither has a working installation that was found.\n\n## Sources\n\n- Island of Rockall Act 1972 (United Kingdom), section 1: the rock \"shall be incorporated into that part of the United Kingdom known as Scotland\".\n- Irish Examiner, 15 December 2026: Rockall is \"a small uninhabitable rock\", and Ireland and the United Kingdom still dispute its waters.\n- French government, answer to written question 8026 (Assemblée nationale, 14th legislature): soldiers are stationed on the habitable islands, while \"Bassas da India, totalement immergée à marée haute, est inhabitable\".\n- Dawn, July 2002, on the agreement over Perejil: Spain and Morocco would remove \"outposts, flags and or symbols of sovereignty\".\n- El Faro de Ceuta, 5 February 2025: a Guardia Civil boat was sent to Perejil to see whether anyone was there, and found some 20 goats.\n- Global Affairs Canada, 14 June 2022: the agreement divides Tartupaluk / Hans Island by a land boundary (quoted in 0049; the page did not answer on 2026-12-20).\n- U.S. Department of the Interior, *Navassa Island*: effectively uninhabited since 1898; in 1999 the Fish and Wildlife Service \"established the Navassa Island Wildlife Refuge\".\n- U.S. House of Representatives, Report 109-320 (6 December 2005), on a bill to open the refuge to the public.\n- 48 U.S.C. § 1662: American sovereignty \"is extended over Swains Island, which is made a part of American Samoa\".\n- Government of New Caledonia, report of the June 2018 mission to Walpole, Matthew and Hunter: on Matthew, \"Une station météorologique est installée sur un éperon basaltique\".\n- International Court of Justice, press release of 1 September 2026: Vanuatu filed a case against France about \"sovereignty over Umaenupne (Matthew) and Umaeneg/Leka (Hunter) Islands\".\n- Inter Press Service, on Dominica's claim: the island \"has been occupied by the Venezuelan military since the mid-1980s\".\n- W. R. M. Krukoski, *Ilha Brasileira: breve notícia histórica*: the treaty of 1851 gives Brazil \"a ilha ou ilhas que se acham na embocadura do dito rio Quaraí no Uruguai\"; Uruguay reserved its position by a note of 1940.\n\n## Rule chosen\n\n[0043](0043-default-assignment-of-disputed-areas.pkl) points 1 and 3, place by place:\n\n| Place | On the land | Answer |\n|---|---|---|\n| Rockall | nothing found but a law of 1972 | no country |\n| Bassas da India | under water at high tide; France's soldiers are on the other islands | no country |\n| Perejil | since 2002 nobody's outposts, flags or symbols | no country |\n| Hans Island | nobody; the three governments agreed to divide it | no country until the line can be drawn |\n| Navassa | a United States wildlife refuge; landing needs its permission | United States |\n| Swains Island | part of American Samoa by law since 1925 | American Samoa |\n| Matthew and Hunter | a weather station on Matthew; official visits | New Caledonia |\n| Bird Island | a Venezuelan military post | Venezuela |\n| Brazilian Island | given to Brazil by the treaty of 1851; Uruguay has objected since 1940 | Brazil |\n\nAll nine stay flagged. The view of a claimant that Natural Earth has keeps that claimant: GB, FR, ES\nand MA. Every other view answers as the default.\n\n## Rationale\n\nLaws, declarations and patrols are not control under 0043, which leaves Rockall, Bassas da India and\nPerejil without a holder, as Scarborough Shoal is ([0032](0032-south-china-sea-islands.pkl)). Hans\nIsland's governments settled it by dividing it, so naming one of them is wrong for part of the\nisland. A station (Matthew) and a garrison (Bird Island) are control as 0043 names it. Navassa and\nBrazilian Island are the close calls: for Navassa this record reads \"control of the land\" to include\ndeciding who may set foot on it; for Brazilian Island it relies on the boundary treaty.\n\n## Per-view answers\n\n| View | Country | Admin-1 | Name shown | `disputed` |\n|---|---|---|---|---|\n| `de_facto` | none: Rockall, Bassas da India, Perejil, Hans Island; the holder for the rest | as the polygon | 0001 rule 4 | set |\n| `GB` | United Kingdom: Rockall | none | as `de_facto` | set |\n| `FR` | French Southern Territories: Bassas da India | none | as `de_facto` | set |\n| `ES` | Spain: Perejil | none | as `de_facto` | set |\n| `MA` | Morocco: Perejil | none | as `de_facto` | set |\n\n## Open questions\n\n- Navassa: is deciding who may land enough control, though nobody is stationed there? If not, it answers\n  no country.\n- Brazilian Island: no sign of anyone on the land was found, only the treaty. Keep Brazil, or no country?\n- Hans Island: no source was found that says the 2022 agreement is in force. Once it is, and an outline\n  is available, divide it between Nunavut and Greenland.\n"
     }
   ]
 }

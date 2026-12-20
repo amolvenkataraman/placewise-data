@@ -400,8 +400,8 @@
       "sources": ["naturalearth-disputed", "marineregions-eez"]
     },
     "plazas-de-soberania": {
-      "name": "Peñón de Vélez de la Gomera, Peñón de Alhucemas, Chafarinas and Perejil",
-      "areas": ["ne:1159320603", "ne:1159320605", "ne:1159320607", "ne:1159320601"],
+      "name": "Peñón de Vélez de la Gomera, Peñón de Alhucemas and Chafarinas",
+      "areas": ["ne:1159320603", "ne:1159320605", "ne:1159320607"],
       "holder": "ES",
       "claimants": ["ES", "MA"],
       "views": {"MA": "MA"},
@@ -426,7 +426,18 @@
           "pol_type": "Overlapping claim",
           "sovereigns": ["ES", "MA"],
           "decision": "0052"
-        },
+        }
+      ],
+      "decision": "0049",
+      "sources": ["naturalearth-disputed", "marineregions-eez"]
+    },
+    "perejil": {
+      "name": "Perejil",
+      "areas": ["ne:1159320601"],
+      "holder": null,
+      "claimants": ["ES", "MA"],
+      "views": {"ES": "ES", "MA": "MA"},
+      "eez": [
         {
           "mrgid": 48998,
           "name": "Overlapping claim Perejil Island: Spain / Morocco",
@@ -435,7 +446,7 @@
           "decision": "0052"
         }
       ],
-      "decision": "0049",
+      "decision": "0069",
       "sources": ["naturalearth-disputed", "marineregions-eez"]
     },
     "mayotte": {

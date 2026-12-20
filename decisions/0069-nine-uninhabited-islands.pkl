@@ -1,0 +1,314 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0069"
+title = "Nine uninhabited islands"
+heading = "Nine uninhabited islands"
+status = "proposed"
+proposed = "2026-12-20"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn { "0002" "0003" "0043" }
+inputs {
+  new {
+    source = "naturalearth"
+    download = "disputed_areas"
+    file = "disputed_areas/ne_10m_admin_0_disputed_areas.zip"
+    sha256 = "a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438"
+  }
+}
+datasets {
+  new { path = "datasets/worldviews/maritime.json"; sha256 = "7f654899632f95867cb2098a8c62fb919743a47dc9d849075ef0bec90b399739" }
+  new { path = "datasets/worldviews/areas.json"; sha256 = "04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf" }
+}
+
+// ----- index -----
+
+group = "Rules"
+summary {
+  title = "Nine uninhabited islands"
+  defaultAnswer = "Rockall, Bassas da India, Perejil and Hans Island: **no country**, flagged; Navassa: United States; Swains: American Samoa; Matthew and Hunter: New Caledonia; Bird Island: Venezuela; Brazilian Island: Brazil"
+  differences = "GB: Rockall United Kingdom; FR: Bassas da India French Southern Territories; ES: Perejil Spain; MA: Perejil Morocco"
+  questions = "Is deciding who may land enough control for Navassa? Is Brazil's title enough for Brazilian Island?"
+}
+closerLook = null
+
+// ----- where the Sandbox looks -----
+
+focus { lat = 35.9136; lon = -5.4181; zoom = 5 }
+points {
+  new { name = "Rockall"; lat = 57.5962; lon = -13.6873 }
+  new { name = "Bassas da India"; lat = -21.47; lon = 39.68 }
+  new { name = "Perejil"; lat = 35.9136; lon = -5.4181 }
+  new { name = "Hans Island"; lat = 80.828; lon = -66.459 }
+  new { name = "Navassa Island"; lat = 18.4019; lon = -75.0117 }
+  new { name = "Swains Island"; lat = -11.0556; lon = -171.0769 }
+  new { name = "Matthew Island"; lat = -22.3436; lon = 171.3553 }
+  new { name = "Bird Island"; lat = 15.6722; lon = -63.6167 }
+  new { name = "Brazilian Island"; lat = -30.1825; lon = -57.6265 }
+}
+
+// ----- the question -----
+
+question = #"""
+  Which country do nine uninhabited disputed islands answer by default? Until now they kept Natural
+  Earth's holder, because nobody had checked them against 0043's rule that control means control of the
+  land.
+  """#
+
+places {
+  new Places.DisputedArea { name = "Rockall I." }
+  new Places.DisputedArea { name = "Bassas da India" }
+  new Places.DisputedArea { name = "Isla del Perejil" }
+  new Places.DisputedArea { name = "Hans Island" }
+  new Places.DisputedArea { name = "Navassa I." }
+  new Places.DisputedArea { name = "Swains Island" }
+  new Places.DisputedArea { name = "Matthew and Hunter Is." }
+  new Places.DisputedArea { name = "Bird Island" }
+  new Places.DisputedArea { name = "Brazilian Island" }
+}
+
+placesNote = #"""
+  - Nine areas of `datasets/worldviews/areas.json`, until now under
+    [0049](0049-other-disputed-areas.pkl). The other uninhabited places of 0049 stay there and are
+    listed in `known-gaps.pkl`.
+  """#
+
+currentBehaviour = #"""
+  Data 2026.12 answers Natural Earth's holder for each, with `disputed` set: United Kingdom, French
+  Southern Territories, Spain, Greenland, United States Minor Outlying Islands, American Samoa, New
+  Caledonia, Venezuela and Brazil.
+  """#
+
+options {
+  new {
+    number = "1"
+    title = "Apply 0043 to each"
+    colon = false
+    text = "(proposed): no country for four, the holder for five."
+  }
+  new {
+    number = "2"
+    title = "Keep Natural Earth's holder for all nine"
+    text = "no answer changes, but Rockall would answer by a law alone while Scarborough Shoal does not."
+  }
+  new {
+    number = "3"
+    title = "As option 1, with no country for Navassa and Brazilian Island too"
+    text = "the strictest reading: nobody lives on either and neither has a working installation that was found."
+  }
+}
+
+sources {
+  new {
+    text = #"""
+      Island of Rockall Act 1972 (United Kingdom), section 1: the rock "shall be incorporated into that part of the United Kingdom known as Scotland".
+      """#
+    urls { "https://www.legislation.gov.uk/ukpga/1972/2/section/1" }
+    retrieved = "2026-12-20"
+    quotes { "shall be incorporated into that part of the United Kingdom known as Scotland" }
+  }
+  new {
+    text = #"""
+      Irish Examiner, 15 December 2026: Rockall is "a small uninhabitable rock", and Ireland and the United Kingdom still dispute its waters.
+      """#
+    urls { "https://www.irishexaminer.com/farming/arid-41950297.html" }
+    retrieved = "2026-12-20"
+    quotes { "a small uninhabitable rock" }
+  }
+  new {
+    text = #"""
+      French government, answer to written question 8026 (Assemblée nationale, 14th legislature): soldiers are stationed on the habitable islands, while "Bassas da India, totalement immergée à marée haute, est inhabitable".
+      """#
+    urls { "https://questions.assemblee-nationale.fr/dyn/14/questions/QANR5L14QE8026.pdf" }
+    retrieved = "2026-12-20"
+    quotes { "Bassas da India, totalement immergée à marée haute, est inhabitable" }
+  }
+  new {
+    text = #"""
+      Dawn, July 2002, on the agreement over Perejil: Spain and Morocco would remove "outposts, flags and or symbols of sovereignty".
+      """#
+    urls { "https://www.dawn.com/news/48942" }
+    retrieved = "2026-12-20"
+    quotes { "flags and or symbols of sovereignty" }
+  }
+  new {
+    text = #"""
+      El Faro de Ceuta, 5 February 2025: a Guardia Civil boat was sent to Perejil to see whether anyone was there, and found some 20 goats.
+      """#
+    urls { "https://elfarodeceuta.es/guardia-civil-acude-isla-perejil-cabras/" }
+    retrieved = "2026-12-20"
+    quotes { "unas 20 cabras" }
+  }
+  new {
+    text = #"""
+      Global Affairs Canada, 14 June 2022: the agreement divides Tartupaluk / Hans Island by a land boundary (quoted in 0049; the page did not answer on 2026-12-20).
+      """#
+    urls { "https://www.canada.ca/en/global-affairs/news/2022/06/canada-and-the-kingdom-of-denmark-together-with-greenland-reach-historic-agreement-on-long-standing-boundary-disputes.html" }
+    retrieved = "2026-12-20"
+    quotes {}
+  }
+  new {
+    text = #"""
+      U.S. Department of the Interior, *Navassa Island*: effectively uninhabited since 1898; in 1999 the Fish and Wildlife Service "established the Navassa Island Wildlife Refuge".
+      """#
+    urls { "https://www.doi.gov/oia/islands/navassa" }
+    retrieved = "2026-12-20"
+    quotes { "established the Navassa Island Wildlife Refuge" }
+  }
+  new {
+    text = #"""
+      U.S. House of Representatives, Report 109-320 (6 December 2005), on a bill to open the refuge to the public.
+      """#
+    urls { "https://www.govinfo.gov/content/pkg/CRPT-109hrpt320/pdf/CRPT-109hrpt320.pdf" }
+    retrieved = "2026-12-20"
+    quotes { "access to Navassa National Wildlife Refuge" }
+  }
+  new {
+    text = #"""
+      48 U.S.C. § 1662: American sovereignty "is extended over Swains Island, which is made a part of American Samoa".
+      """#
+    urls { "https://www.law.cornell.edu/uscode/text/48/1662" }
+    retrieved = "2026-12-20"
+    quotes { "is extended over Swains Island, which is made a part of American Samoa" }
+  }
+  new {
+    text = #"""
+      Government of New Caledonia, report of the June 2018 mission to Walpole, Matthew and Hunter: on Matthew, "Une station météorologique est installée sur un éperon basaltique".
+      """#
+    urls { "https://mer-de-corail.gouv.nc/sites/default/files/atoms/files/2018_rapport_wmh_final.pdf" }
+    retrieved = "2026-12-20"
+    quotes { "Une station météorologique est installée sur un éperon basaltique" }
+  }
+  new {
+    text = #"""
+      International Court of Justice, press release of 1 September 2026: Vanuatu filed a case against France about "sovereignty over Umaenupne (Matthew) and Umaeneg/Leka (Hunter) Islands".
+      """#
+    urls { "https://www.courthousenews.com/wp-content/uploads/2026/09/vanuatu-v-france-icj-pr.pdf" }
+    retrieved = "2026-12-20"
+    quotes { "sovereignty over Umaenupne (Matthew) and Umaeneg/Leka (Hunter) Islands" }
+  }
+  new {
+    text = #"""
+      Inter Press Service, on Dominica's claim: the island "has been occupied by the Venezuelan military since the mid-1980s".
+      """#
+    urls { "https://www.ipsnews.net/?p=20352" }
+    retrieved = "2026-12-20"
+    quotes { "has been occupied by the Venezuelan military since the mid-1980s" }
+  }
+  new {
+    text = #"""
+      W. R. M. Krukoski, *Ilha Brasileira: breve notícia histórica*: the treaty of 1851 gives Brazil "a ilha ou ilhas que se acham na embocadura do dito rio Quaraí no Uruguai"; Uruguay reserved its position by a note of 1940.
+      """#
+    urls { "http://info.lncc.br/uilhab.html" }
+    retrieved = "2026-12-20"
+    quotes { "a ilha ou ilhas que se acham na embocadura do dito rio Quaraí no Uruguai" }
+  }
+}
+
+rule = #"""
+  [0043](0043-default-assignment-of-disputed-areas.pkl) points 1 and 3, place by place:
+
+  | Place | On the land | Answer |
+  |---|---|---|
+  | Rockall | nothing found but a law of 1972 | no country |
+  | Bassas da India | under water at high tide; France's soldiers are on the other islands | no country |
+  | Perejil | since 2002 nobody's outposts, flags or symbols | no country |
+  | Hans Island | nobody; the three governments agreed to divide it | no country until the line can be drawn |
+  | Navassa | a United States wildlife refuge; landing needs its permission | United States |
+  | Swains Island | part of American Samoa by law since 1925 | American Samoa |
+  | Matthew and Hunter | a weather station on Matthew; official visits | New Caledonia |
+  | Bird Island | a Venezuelan military post | Venezuela |
+  | Brazilian Island | given to Brazil by the treaty of 1851; Uruguay has objected since 1940 | Brazil |
+
+  All nine stay flagged. The view of a claimant that Natural Earth has keeps that claimant: GB, FR, ES
+  and MA. Every other view answers as the default.
+  """#
+
+rationale = #"""
+  Laws, declarations and patrols are not control under 0043, which leaves Rockall, Bassas da India and
+  Perejil without a holder, as Scarborough Shoal is ([0032](0032-south-china-sea-islands.pkl)). Hans
+  Island's governments settled it by dividing it, so naming one of them is wrong for part of the
+  island. A station (Matthew) and a garrison (Bird Island) are control as 0043 names it. Navassa and
+  Brazilian Island are the close calls: for Navassa this record reads "control of the land" to include
+  deciding who may set foot on it; for Brazilian Island it relies on the boundary treaty.
+  """#
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] { label = "Rockall, Bassas da India, Perejil, Hans Island: no country, flagged; the other five: the holder" }
+  ["GB"] { label = "Rockall: United Kingdom"; country = "United Kingdom"; admin1 = "none"; disputed = "set" }
+  ["FR"] { label = "Bassas da India: French Southern Territories"; country = "French Southern Territories"; admin1 = "none"; disputed = "set" }
+  ["ES"] { label = "Perejil: Spain"; country = "Spain"; admin1 = "none"; disputed = "set" }
+  ["MA"] { label = "Perejil: Morocco"; country = "Morocco"; admin1 = "none"; disputed = "set" }
+}
+
+perView {
+  new {
+    rows {
+      new {
+        view = "`de_facto`"
+        views { "de_facto" }
+        country = "none: Rockall, Bassas da India, Perejil, Hans Island; the holder for the rest"
+        admin1 = "as the polygon"
+        name = "0001 rule 4"
+        disputed = "set"
+      }
+      new {
+        view = "`GB`"
+        views { "GB" }
+        country = "United Kingdom: Rockall"
+        admin1 = "none"
+        name = "as `de_facto`"
+        disputed = "set"
+      }
+      new {
+        view = "`FR`"
+        views { "FR" }
+        country = "French Southern Territories: Bassas da India"
+        admin1 = "none"
+        name = "as `de_facto`"
+        disputed = "set"
+      }
+      new {
+        view = "`ES`"
+        views { "ES" }
+        country = "Spain: Perejil"
+        admin1 = "none"
+        name = "as `de_facto`"
+        disputed = "set"
+      }
+      new {
+        view = "`MA`"
+        views { "MA" }
+        country = "Morocco: Perejil"
+        admin1 = "none"
+        name = "as `de_facto`"
+        disputed = "set"
+      }
+    }
+  }
+}
+perViewNote = null
+
+openQuestions {
+  #"""
+    Navassa: is deciding who may land enough control, though nobody is stationed there? If not, it answers
+    no country.
+    """#
+  #"""
+    Brazilian Island: no sign of anyone on the land was found, only the treaty. Keep Brazil, or no country?
+    """#
+  #"""
+    Hans Island: no source was found that says the 2022 agreement is in force. Once it is, and an outline
+    is available, divide it between Nunavut and Greenland.
+    """#
+}
+
+history {}

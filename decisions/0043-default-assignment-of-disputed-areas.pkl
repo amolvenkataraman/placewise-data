@@ -215,7 +215,7 @@ rule = #"""
      itself; or where the claimants have agreed an interim status that leaves sovereignty open and
      none of them administers the whole area. This point applies before point 2. The uninhabited
      places of [0049](0049-other-disputed-areas.pkl) keep Natural Earth's holder until each has
-     been checked against it (the list is in this record's questions).
+     been checked against it ([0069](0069-nine-uninhabited-islands.pkl) has nine).
   4. **In every case** the area is flagged ([0003](0003-disputed-flag.pkl)) with its claimants and its
      administrator(s), and the views answer as Natural Earth's columns say
      ([0002](0002-views-and-admin1-under-a-view.pkl)), except where an entry here corrects a column;
@@ -325,10 +325,9 @@ openQuestions {
     Front declared it over in 2020).
     """#
   #"""
-    Uninhabited places of [0049](0049-other-disputed-areas.pkl) that might answer no country under
-    point 3 and have not been checked one by one: Rockall, Bassas da India, Navassa, Swains, Matthew
-    and Hunter, Perejil, Bird Island, Brazilian Island and Hans Island. They keep Natural Earth's
-    holder, flagged, until a record settles each.
+    Nine uninhabited places of [0049](0049-other-disputed-areas.pkl) were checked one by one in
+    [0069](0069-nine-uninhabited-islands.pkl). The rest are listed in `known-gaps.pkl`. They keep Natural
+    Earth's holder, flagged, until a record settles each.
     """#
 }
 
