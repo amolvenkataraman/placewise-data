@@ -11,8 +11,8 @@ approval {
   by = "justin13888"
   date = "2026-12-20"
   snapshot {
-    ["decision 0001"] = "213f194598f03ead6aa4552b85573b82bfa657805b963633fceaf1a4c4edca5d"
-    ["decision 0056"] = "fac5f7ae473e6e4dda998773371dacf412eb25fcec844675ce7b07b1ac4be4dd"
+    ["decision 0001"] = "43241e067b75ab2cd9d8a41968c90dea6c56cee2c10b953bbf3bb823e9c3fe03"
+    ["decision 0056"] = "d1fdea5fda7293b772b5d549e6232d91cae52ee16e780f56a6b1a9a047394d49"
     ["input moi-place-name-romanization/place_names/download"] = "6e352eaf6a6f2204975a5156d957f9b5803eb95dabce3aba137d53c8a9af4ba4"
   }
 }

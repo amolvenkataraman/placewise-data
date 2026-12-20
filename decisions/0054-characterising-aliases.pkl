@@ -11,8 +11,8 @@ approval {
   by = "justin13888"
   date = "2026-12-20"
   snapshot {
-    ["dataset datasets/names/overrides.json"] = "e673d4e58ebe79dc394674102e8d758db9cec51c446646d44d9c9891a6cd106f"
-    ["decision 0001"] = "213f194598f03ead6aa4552b85573b82bfa657805b963633fceaf1a4c4edca5d"
+    ["dataset datasets/names/overrides.json"] = "d2b2bb6f0d2dcbef251d5ecc5692b5474d50fd3afcb35153eb2aadf7950405b8"
+    ["decision 0001"] = "43241e067b75ab2cd9d8a41968c90dea6c56cee2c10b953bbf3bb823e9c3fe03"
   }
 }
 supersedes {}
@@ -24,7 +24,7 @@ dependsOn { "0001" }
 inputs {
 }
 datasets {
-  new { path = "datasets/names/overrides.json"; sha256 = "e673d4e58ebe79dc394674102e8d758db9cec51c446646d44d9c9891a6cd106f" }
+  new { path = "datasets/names/overrides.json"; sha256 = "d2b2bb6f0d2dcbef251d5ecc5692b5474d50fd3afcb35153eb2aadf7950405b8" }
 }
 
 // ----- index -----

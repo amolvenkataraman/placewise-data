@@ -13,7 +13,7 @@ approval {
   snapshot {
     ["dataset datasets/worldviews/areas.json"] = "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080"
     ["dataset datasets/worldviews/names.json"] = "9c26761cb25f9ad933e65ea33ab08474a1f7201e90bb72c8e02adbe98bb2d5bc"
-    ["decision 0001"] = "213f194598f03ead6aa4552b85573b82bfa657805b963633fceaf1a4c4edca5d"
+    ["decision 0001"] = "43241e067b75ab2cd9d8a41968c90dea6c56cee2c10b953bbf3bb823e9c3fe03"
     ["decision 0043"] = "8da9b5a38574c1081cee0699c2acf09aa46894a4b547423f640e6bf844460898"
     ["input cldr/common/cldr-common-49.zip"] = "78403d8d6fb1fed6e208bf9001bf5be00bb5abfd9f8110dae062bf49309d6a89"
     ["input naturalearth/admin1/ne_10m_admin_1_states_provinces.zip"] = "efc59726337323058f9446210adc96673179cd344e053666ee3d28cb58ba2b05"

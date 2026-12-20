@@ -12,11 +12,11 @@ approval {
   date = "2026-12-20"
   snapshot {
     ["dataset datasets/names/admin1.json"] = "4133f7e759f595bf802c62be03220e6b4d30f8a1c1d60e642856d860505e490e"
-    ["dataset datasets/names/overrides.json"] = "e673d4e58ebe79dc394674102e8d758db9cec51c446646d44d9c9891a6cd106f"
+    ["dataset datasets/names/overrides.json"] = "d2b2bb6f0d2dcbef251d5ecc5692b5474d50fd3afcb35153eb2aadf7950405b8"
     ["dataset datasets/worldviews/subdivisions.json"] = "e13ce543f32f59f42fdfde292864dd229e0e02b10355866aaaf19e9a44fd2d83"
     ["dataset datasets/worldviews/units.json"] = "33f52b9ccc94246c5d3c9a9e1771026ec3177d7208ff52642453a01894f9952f"
-    ["decision 0001"] = "213f194598f03ead6aa4552b85573b82bfa657805b963633fceaf1a4c4edca5d"
-    ["decision 0005"] = "6e59656ad61b3dc2f0c79e5d66572f1f78299aba3d6fdc536f22ddf1eb3dc53a"
+    ["decision 0001"] = "43241e067b75ab2cd9d8a41968c90dea6c56cee2c10b953bbf3bb823e9c3fe03"
+    ["decision 0005"] = "7eff145e5f025fd0cb82e103264520cc58c4021b6a704487559b9aff1c16dfc0"
     ["input cldr/common/cldr-common-49.zip"] = "78403d8d6fb1fed6e208bf9001bf5be00bb5abfd9f8110dae062bf49309d6a89"
     ["input naturalearth/admin1/ne_10m_admin_1_states_provinces.zip"] = "efc59726337323058f9446210adc96673179cd344e053666ee3d28cb58ba2b05"
     ["input naturalearth/countries/ne_10m_admin_0_countries.zip"] = "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6"
@@ -50,7 +50,7 @@ inputs {
 }
 datasets {
   new { path = "datasets/names/admin1.json"; sha256 = "4133f7e759f595bf802c62be03220e6b4d30f8a1c1d60e642856d860505e490e" }
-  new { path = "datasets/names/overrides.json"; sha256 = "e673d4e58ebe79dc394674102e8d758db9cec51c446646d44d9c9891a6cd106f" }
+  new { path = "datasets/names/overrides.json"; sha256 = "d2b2bb6f0d2dcbef251d5ecc5692b5474d50fd3afcb35153eb2aadf7950405b8" }
   new { path = "datasets/worldviews/subdivisions.json"; sha256 = "e13ce543f32f59f42fdfde292864dd229e0e02b10355866aaaf19e9a44fd2d83" }
   new { path = "datasets/worldviews/units.json"; sha256 = "33f52b9ccc94246c5d3c9a9e1771026ec3177d7208ff52642453a01894f9952f" }
 }

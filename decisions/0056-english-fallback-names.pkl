@@ -11,7 +11,7 @@ approval {
   by = "justin13888"
   date = "2026-12-20"
   snapshot {
-    ["decision 0001"] = "213f194598f03ead6aa4552b85573b82bfa657805b963633fceaf1a4c4edca5d"
+    ["decision 0001"] = "43241e067b75ab2cd9d8a41968c90dea6c56cee2c10b953bbf3bb823e9c3fe03"
   }
 }
 supersedes {}

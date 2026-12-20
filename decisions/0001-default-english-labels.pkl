@@ -12,7 +12,7 @@ approval {
   date = "2026-12-20"
   snapshot {
     ["dataset datasets/names/admin1.json"] = "4133f7e759f595bf802c62be03220e6b4d30f8a1c1d60e642856d860505e490e"
-    ["dataset datasets/names/overrides.json"] = "e673d4e58ebe79dc394674102e8d758db9cec51c446646d44d9c9891a6cd106f"
+    ["dataset datasets/names/overrides.json"] = "d2b2bb6f0d2dcbef251d5ecc5692b5474d50fd3afcb35153eb2aadf7950405b8"
     ["input cldr/common/cldr-common-49.zip"] = "78403d8d6fb1fed6e208bf9001bf5be00bb5abfd9f8110dae062bf49309d6a89"
     ["input hydrolakes/polygons/HydroLAKES_polys_v10_shp.zip"] = "9ef63498569dd7ccd0b8d8852da026e009a75f42d293f00e483f3b9fcfe8e1f9"
     ["input naturalearth-physical/lakes/ne_10m_lakes.zip"] = "0803a06f9c3cb4671d89b68c48b142aad9366ba40f665245e12a913fbc61722a"
@@ -81,7 +81,7 @@ inputs {
 }
 datasets {
   new { path = "datasets/names/admin1.json"; sha256 = "4133f7e759f595bf802c62be03220e6b4d30f8a1c1d60e642856d860505e490e" }
-  new { path = "datasets/names/overrides.json"; sha256 = "e673d4e58ebe79dc394674102e8d758db9cec51c446646d44d9c9891a6cd106f" }
+  new { path = "datasets/names/overrides.json"; sha256 = "d2b2bb6f0d2dcbef251d5ecc5692b5474d50fd3afcb35153eb2aadf7950405b8" }
 }
 
 // ----- index -----

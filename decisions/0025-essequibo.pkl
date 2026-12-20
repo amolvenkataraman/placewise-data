@@ -11,9 +11,9 @@ approval {
   by = "justin13888"
   date = "2026-12-20"
   snapshot {
-    ["dataset datasets/names/overrides.json"] = "e673d4e58ebe79dc394674102e8d758db9cec51c446646d44d9c9891a6cd106f"
+    ["dataset datasets/names/overrides.json"] = "d2b2bb6f0d2dcbef251d5ecc5692b5474d50fd3afcb35153eb2aadf7950405b8"
     ["dataset datasets/worldviews/areas.json"] = "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080"
-    ["decision 0001"] = "213f194598f03ead6aa4552b85573b82bfa657805b963633fceaf1a4c4edca5d"
+    ["decision 0001"] = "43241e067b75ab2cd9d8a41968c90dea6c56cee2c10b953bbf3bb823e9c3fe03"
     ["decision 0003"] = "21f21b2082990d7b36f24308ac8d4a577a748a4fba0e50e49273a5471f62e06b"
     ["decision 0043"] = "8da9b5a38574c1081cee0699c2acf09aa46894a4b547423f640e6bf844460898"
     ["input naturalearth/countries/ne_10m_admin_0_countries.zip"] = "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6"
@@ -41,7 +41,7 @@ inputs {
   }
 }
 datasets {
-  new { path = "datasets/names/overrides.json"; sha256 = "e673d4e58ebe79dc394674102e8d758db9cec51c446646d44d9c9891a6cd106f" }
+  new { path = "datasets/names/overrides.json"; sha256 = "d2b2bb6f0d2dcbef251d5ecc5692b5474d50fd3afcb35153eb2aadf7950405b8" }
   new { path = "datasets/worldviews/areas.json"; sha256 = "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080" }
 }
 

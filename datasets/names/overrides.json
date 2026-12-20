@@ -509,6 +509,36 @@
       "rule": "2c",
       "decision": "0001",
       "rationale": "The linked Wikidata item is a subdistrict of Banan, not the city: a data error."
+    },
+    {
+      "id": "geonames:1821274",
+      "lang": "en",
+      "name": "Macao",
+      "replaces": "Macau",
+      "source": "geonames",
+      "rule": "2c",
+      "decision": "0006",
+      "rationale": "One spelling for the city, its region and the country label: 0006 says Macao, Wikidata's city item Macau. Macau stays an alias."
+    },
+    {
+      "id": "geonames:1259385",
+      "lang": "en",
+      "name": "Sri Vijaya Puram",
+      "replaces": "Srivijayapuram",
+      "source": "geonames",
+      "rule": "2c",
+      "decision": "0001",
+      "rationale": "Port Blair's official name since 2024 is written in three words; Wikidata's label runs them together."
+    },
+    {
+      "id": "geonames:3170305",
+      "lang": "en",
+      "name": "Ponte a Ema",
+      "replaces": "Grassina",
+      "source": "geonames",
+      "rule": "2c",
+      "decision": "0001",
+      "rationale": "The linked Wikidata item covers this village and its neighbour Grassina: a data error."
     }
   ],
   "excluded_aliases": [
@@ -634,6 +664,51 @@
       "id": "iso:TW",
       "lang": "en",
       "name": "Taiwan Province",
+      "source": "geonames",
+      "action": "exclude",
+      "decision": "0054",
+      "reason": "takes one side's position on the place's status"
+    },
+    {
+      "id": "iso:EH",
+      "lang": "en",
+      "name": "Moroccan Sahara",
+      "source": "geonames",
+      "action": "exclude",
+      "decision": "0054",
+      "reason": "takes one side's position on the place's status"
+    },
+    {
+      "id": "iso:EH",
+      "lang": "en",
+      "name": "Southern Provinces",
+      "source": "wikidata",
+      "action": "exclude",
+      "decision": "0054",
+      "reason": "takes one side's position on the place's status"
+    },
+    {
+      "id": "iso:PS",
+      "lang": "en",
+      "name": "oPT",
+      "source": "geonames",
+      "action": "exclude",
+      "decision": "0054",
+      "reason": "short for the excluded \"occupied Palestinian Territory\""
+    },
+    {
+      "id": "iso:PS",
+      "lang": "en",
+      "name": "Land of Israel",
+      "source": "wikidata",
+      "action": "exclude",
+      "decision": "0054",
+      "reason": "the English of the name already excluded in Hebrew"
+    },
+    {
+      "id": "iso:TW",
+      "lang": "en",
+      "name": "Chinese Taiwan",
       "source": "geonames",
       "action": "exclude",
       "decision": "0054",
