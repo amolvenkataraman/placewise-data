@@ -175,8 +175,8 @@ offered) to recipients, so it cannot enter attribution-only packs.
   the OpenStreetMap study (data#10, `../osm-sa-study.md`), which sets out how a `-sa` pack meets
   each clause above.
 
-Other candidates: geoBoundaries layers released under ODbL (India ADM2, per packbuild/README.md),
-and Overture themes that include OSM-derived data.
+Other candidates: geoBoundaries layers released under ODbL (India ADM2, per
+packbuild/docs/packs.md), and Overture themes that include OSM-derived data.
 
 ## How ODbL applies to placewise
 

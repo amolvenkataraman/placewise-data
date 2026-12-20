@@ -106,9 +106,8 @@ Clauses that differ from the generic CC BY 2.5, read on their merits:
   condition on reuse of the licensed Work.
 - 8(d) and 8(e) are duplicated (waiver wording); harmless.
 
-None of these is a condition beyond attribution. placewise's earlier refusal (packbuild/README.md:
-"geoBoundaries' India ADM1 is CC BY 2.5 India (not an accepted licence)") was a fixed-list refusal,
-not a finding about the terms.
+None of these is a condition beyond attribution. placewise first refused it only because it was not
+on a fixed list, not for its terms.
 
 ## Required notice
 

@@ -12,7 +12,7 @@ DATA.GOV.HK (Digital Policy Office) and the Common Spatial Data Infrastructure (
 boundaries, Census and Statistics Department census boundaries, Electoral Affairs Commission
 constituency areas, Planning Department tertiary planning units) is offered under them. This
 analysis covers both; the two texts differ only in naming the portal. It is recorded as a refused
-licence, pending the maintainer's decision below.
+licence (decided below).
 
 ## Text
 
@@ -115,9 +115,9 @@ attribution, notices or non-endorsement. These terms add an indemnity as a condi
 and they grant no right to adapt. Read strictly, that is "any other condition" (research/README.md),
 so the gate refuses it.
 
-**Decision for the maintainer.** Hong Kong has no other source of its districts (see
-`research/china-family.md`: COD-AB, GAUL 2024 and geoBoundaries have nothing below the territory).
-The options are:
+**Decided 2026-12-20: the refusal stays** (option 1), because the terms add an indemnity. COD-AB,
+GAUL 2024 and geoBoundaries have nothing below the territory (`research/china-family.md`). The
+options were:
 
 1. Keep the refusal. HKG answers only at territory level from Natural Earth, plus the 18 districts
    in an OSM `-sa` pack if D10 decides for OSM.

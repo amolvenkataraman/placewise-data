@@ -39,8 +39,8 @@ state property. A code list of administrative units contains none of those. MOLI
 government ministry.
 
 This basis (a non-US statute plus a portal's no-restriction label) is not one of the two that
-`licences/LicenseRef-public-domain.md` lists; that analysis is extended to name it, for the
-maintainer to confirm.
+`licences/LicenseRef-public-domain.md` lists; that analysis names it as its third, accepted by the
+maintainer on 2026-12-20.
 
 ## Coverage
 

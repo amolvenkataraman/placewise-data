@@ -121,7 +121,7 @@ The ids are the world pack's, so data and decisions join on them. Each is a type
 | `ne:XXX` | `Places.NaturalEarthUnit` | A Natural Earth admin-0 unit without its own ISO code (`ADM0_A3`) | `ne:CYN` (Northern Cyprus), `ne:PGA` (Spratly Islands) |
 | `iso:XX-YY` | `Places.Subdivision` | An admin-1 by ISO 3166-2 code | `iso:IN-LA`, `iso:UA-43` |
 | `area:<name>` | `Places.DisputedArea` | A Natural Earth disputed area, by its name in the world pack's `worldviews` layer (`BRK_NAME`, with `AREA_NAMES` corrections) | `area:Gilgit-Baltistan` |
-| `water:<name>` | `Places.WaterBody` | A sea, gulf or lake, by its de facto English name until amolvenkataraman/placewise-data#8 assigns stable ids | `water:Sea of Japan` |
+| `water:<name>` | `Places.WaterBody` | A sea, gulf or lake, by its de facto English name | `water:Sea of Japan` |
 | `*` | `Places.Everywhere` | Every place a rule covers | 0001, 0002, 0044 |
 
 `area:` and `water:` ids are provisional. [`datasets/worldviews/`](../datasets/worldviews/README.md)
@@ -227,12 +227,9 @@ superseding it, if the answer changes).
 
 ## How data cites a record
 
-- Every entry in `datasets/worldviews/` (amolvenkataraman/placewise-data#8) and every override in
+- Every entry in `datasets/worldviews/` and every override in
   the English names override file (`datasets/names/`) carries `"decision": "NNNN"`; so does every
   contested list of `datasets/languages/`.
-- Every entry of the curated worldview tables in placewise (`DE_FACTO_UNITS`, `UNFLAGGED_HOLDERS`,
-  `VIEW_UNITS`, `VIEW_ADMIN1`, `VIEW_AREA_NAMES` in `src/placewise/constants/worldviews.py`) has
-  a record here; when the tables move to data (#8), the rows cite those ids.
 - A commit that changes a contested string or assignment names the decision id in its message.
 
 ## How builds and releases check it

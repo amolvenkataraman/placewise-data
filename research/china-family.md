@@ -86,7 +86,7 @@ CC BY-SA 2.0), and its ADM0 carries a Pixabay licence. COD-AB and GAUL 2024 have
   the dataset was created on HDX on 2018-01-11, and its current version (v01, 2024-02-22) was
   contributed by FAO, citing "HDX COD-AB (OCHA)". If the geometry descends from NGCC data, NGCC's
   terms (no redistribution, no provision abroad) would apply to it whatever OCHA's label says.
-  **Decision for the maintainer**: (a) rely on OCHA's licence statement, as an IGO's published
+  The options were: (a) rely on OCHA's licence statement, as an IGO's published
   licence for a dataset it maintains, and ship `chn` prefectures with the provenance caveat in the
   source record; or (b) ask OCHA FISS (ocha-fis-data@un.org) for the upstream first; or (c) ship
   provinces only.
@@ -149,12 +149,11 @@ refused. Nothing is registered or archived.
 The alternatives: COD-AB, GAUL 2024 ("China, Hong Kong SAR: Administrative boundaries not
 available") and geoBoundaries have no Hong Kong subdivisions. OSM has the 18 districts (ODbL).
 
-**Decision for the maintainer** (detailed in the licence analysis): keep the refusal (HK at territory
-level, districts only in `hkg-sa`); accept an infringement-only indemnity as an amendment to the
-policy; or ask the Digital Policy Office for permission. The preferred level when a source is
-cleared: the 18 districts (HAD) as admin 1, and the 2021 census DCCAs as admin 2. Census DCCAs carry
-population, which the coverage metrics (#6) can use. The 2019 DCCAs were abolished for elections in
-2023, but the 2021 census still reports by them.
+**Decided 2026-12-20: the terms stay refused** (options in the licence analysis). Hong Kong's
+districts are Natural Earth's in the attribution-only packs and OpenStreetMap's in the `-sa` packs.
+The preferred level if a source is cleared: the 18 districts (HAD) as admin 1, and the 2021 census
+DCCAs as admin 2. Census DCCAs carry population, which the coverage metrics (#6) can use. The 2019
+DCCAs were abolished for elections in 2023, but the 2021 census still reports by them.
 
 ## Macao (`mac`)
 

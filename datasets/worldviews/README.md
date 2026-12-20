@@ -1,11 +1,10 @@
 # Worldviews
 
 Per worldview, what placewise answers for contested places: the country, admin-1 and admin-2 of
-disputed areas, units and subdivisions; the names that differ by view; and disputed islands and
-sea areas with the Marine Regions polygons that draw their waters. placewise's worldview 2.0
-(amolvenkataraman/placewise#20) reads it; until then the engine still answers from
-`placewise.constants.worldviews`. A curated dataset under CC BY 4.0
-([`../LICENSE.md`](../LICENSE.md)). Nothing here is an official determination of any territory's
+disputed areas, units and subdivisions; the names that differ by view; and disputed islands and sea
+areas with the Marine Regions polygons that draw their waters. placewise compiles it into the
+worldview tables it answers from (placewise's `docs/worldviews.md`). A curated dataset under CC BY
+4.0 ([`../LICENSE.md`](../LICENSE.md)). Nothing here is an official determination of any territory's
 status ([`DISCLAIMER.md`](../../DISCLAIMER.md)).
 
 Every entry names the decision register record that governs it (`"decision": "NNNN"`,

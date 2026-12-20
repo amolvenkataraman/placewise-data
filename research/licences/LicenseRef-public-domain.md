@@ -28,9 +28,9 @@ There is no canonical text. The two accepted bases, with the texts behind the cu
      (snapshot 2026-12-13).
    - OurAirports: https://ourairports.com/data/ (retrieved 2026-12-15).
 
-3. **Other statutes and statements** (proposed with the names sources, placewise#14; for the
-   maintainer to confirm): a non-US statute that makes a government's published works free to use
-   without permission, together with the publisher's own statement that its use is unrestricted:
+3. **Other statutes and statements** (accepted by the maintainer, 2026-12-20): a non-US statute that
+   makes a government's published works free to use without permission, together with the
+   publisher's own statement that its use is unrestricted:
    - Republic of Korea Copyright Act, article 24-2 (free use of public works), with data.go.kr's
      "이용허락범위 제한 없음" (`molit-legal-dong`).
    - A publisher that states it claims no copyright and lets anyone distribute the data freely
