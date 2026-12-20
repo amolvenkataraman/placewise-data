@@ -11,9 +11,9 @@ approval {
   by = "justin13888"
   date = "2026-12-20"
   snapshot {
-    ["dataset datasets/names/overrides.json"] = "0b7d64a3a866ffdf0a38193b7dab0893cc01914e86d293b1d4d87a22967f1ed0"
+    ["dataset datasets/names/overrides.json"] = "e673d4e58ebe79dc394674102e8d758db9cec51c446646d44d9c9891a6cd106f"
     ["dataset datasets/worldviews/names.json"] = "9c26761cb25f9ad933e65ea33ab08474a1f7201e90bb72c8e02adbe98bb2d5bc"
-    ["decision 0001"] = "ae9162534dce3186e077daa94bac0757077fcbb38eb8fad80f2cfc2764b7b7e2"
+    ["decision 0001"] = "213f194598f03ead6aa4552b85573b82bfa657805b963633fceaf1a4c4edca5d"
     ["input naturalearth-physical/marine/ne_10m_geography_marine_polys.zip"] = "a2d3395904c41e718e02c3ec5bc988712164c524c236fad32d95d282ca303b2a"
   }
 }
@@ -32,7 +32,7 @@ inputs {
   }
 }
 datasets {
-  new { path = "datasets/names/overrides.json"; sha256 = "0b7d64a3a866ffdf0a38193b7dab0893cc01914e86d293b1d4d87a22967f1ed0" }
+  new { path = "datasets/names/overrides.json"; sha256 = "e673d4e58ebe79dc394674102e8d758db9cec51c446646d44d9c9891a6cd106f" }
   new { path = "datasets/worldviews/names.json"; sha256 = "9c26761cb25f9ad933e65ea33ab08474a1f7201e90bb72c8e02adbe98bb2d5bc" }
 }
 

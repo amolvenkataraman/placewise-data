@@ -12,8 +12,8 @@ approval {
   date = "2026-12-20"
   snapshot {
     ["dataset datasets/worldviews/names.json"] = "9c26761cb25f9ad933e65ea33ab08474a1f7201e90bb72c8e02adbe98bb2d5bc"
-    ["decision 0001"] = "ae9162534dce3186e077daa94bac0757077fcbb38eb8fad80f2cfc2764b7b7e2"
-    ["decision 0035"] = "0ac7edcb70b99b576826924a8cfd2270d330c1b416fae943ca9858f7827e0966"
+    ["decision 0001"] = "213f194598f03ead6aa4552b85573b82bfa657805b963633fceaf1a4c4edca5d"
+    ["decision 0035"] = "02632dfea019615a0e687cde976c368e2c41c94838fdf9762a15c028e97d977d"
     ["input hydrolakes/polygons/HydroLAKES_polys_v10_shp.zip"] = "9ef63498569dd7ccd0b8d8852da026e009a75f42d293f00e483f3b9fcfe8e1f9"
     ["input naturalearth-physical/lakes/ne_10m_lakes.zip"] = "0803a06f9c3cb4671d89b68c48b142aad9366ba40f665245e12a913fbc61722a"
     ["input naturalearth-physical/lakes_north_america/ne_10m_lakes_north_america.zip"] = "96c824a2f2646ea8b16fe6711f7906ba690788a547f51e391654c8e94271ffba"

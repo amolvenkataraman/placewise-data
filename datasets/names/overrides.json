@@ -620,6 +620,24 @@
       "action": "exclude",
       "decision": "0066",
       "reason": "ISO 3166's contested form: read by the country table, never shown"
+    },
+    {
+      "id": "iso:TW",
+      "lang": "en",
+      "name": "Taiwan, China",
+      "source": "geonames",
+      "action": "exclude",
+      "decision": "0054",
+      "reason": "takes one side's position on the place's status"
+    },
+    {
+      "id": "iso:TW",
+      "lang": "en",
+      "name": "Taiwan Province",
+      "source": "geonames",
+      "action": "exclude",
+      "decision": "0054",
+      "reason": "takes one side's position on the place's status"
     }
   ]
 }
