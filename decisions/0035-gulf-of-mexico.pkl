@@ -5,9 +5,17 @@ import "schema/Places.pkl"
 id = "0035"
 title = "Gulf of Mexico / Gulf of America"
 heading = "Gulf of Mexico / Gulf of America"
-status = "proposed"
+status = "approved"
 proposed = "2026-12-15"
-approval = null
+approval {
+  by = "justin13888"
+  date = "2026-12-20"
+  snapshot {
+    ["dataset datasets/worldviews/names.json"] = "9c26761cb25f9ad933e65ea33ab08474a1f7201e90bb72c8e02adbe98bb2d5bc"
+    ["decision 0001"] = "43241e067b75ab2cd9d8a41968c90dea6c56cee2c10b953bbf3bb823e9c3fe03"
+    ["input naturalearth-physical/marine/ne_10m_geography_marine_polys.zip"] = "a2d3395904c41e718e02c3ec5bc988712164c524c236fad32d95d282ca303b2a"
+  }
+}
 supersedes {}
 supersededBy = null
 

@@ -5,9 +5,20 @@ import "schema/Places.pkl"
 id = "0069"
 title = "Nine uninhabited islands"
 heading = "Nine uninhabited islands"
-status = "proposed"
+status = "approved"
 proposed = "2026-12-20"
-approval = null
+approval {
+  by = "justin13888"
+  date = "2026-12-20"
+  snapshot {
+    ["dataset datasets/worldviews/areas.json"] = "04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf"
+    ["dataset datasets/worldviews/maritime.json"] = "7f654899632f95867cb2098a8c62fb919743a47dc9d849075ef0bec90b399739"
+    ["decision 0002"] = "47a25a1043fee3e19a83189d1e347157a8e5ddad22408172814765a471d71a92"
+    ["decision 0003"] = "21f21b2082990d7b36f24308ac8d4a577a748a4fba0e50e49273a5471f62e06b"
+    ["decision 0043"] = "8da9b5a38574c1081cee0699c2acf09aa46894a4b547423f640e6bf844460898"
+    ["input naturalearth/disputed_areas/ne_10m_admin_0_disputed_areas.zip"] = "a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438"
+  }
+}
 supersedes {}
 supersededBy = null
 

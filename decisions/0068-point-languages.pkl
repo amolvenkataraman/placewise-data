@@ -12,7 +12,7 @@ approval {
   date = "2026-12-20"
   snapshot {
     ["decision 0001"] = "43241e067b75ab2cd9d8a41968c90dea6c56cee2c10b953bbf3bb823e9c3fe03"
-    ["decision 0014"] = "03ce81532a2d9bca8e09d0f50ff8aa48e93dabe87a4de73fb3652b475043a698"
+    ["decision 0014"] = "6468f439c978ab76061b641d88c98778281a2191b944bf333107f55571c82a51"
   }
 }
 supersedes {}

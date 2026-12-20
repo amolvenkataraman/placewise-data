@@ -12,8 +12,8 @@ approval {
   date = "2026-12-20"
   snapshot {
     ["dataset datasets/names/overrides.json"] = "d2b2bb6f0d2dcbef251d5ecc5692b5474d50fd3afcb35153eb2aadf7950405b8"
-    ["dataset datasets/worldviews/areas.json"] = "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080"
-    ["dataset datasets/worldviews/maritime.json"] = "97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f"
+    ["dataset datasets/worldviews/areas.json"] = "04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf"
+    ["dataset datasets/worldviews/maritime.json"] = "7f654899632f95867cb2098a8c62fb919743a47dc9d849075ef0bec90b399739"
     ["dataset datasets/worldviews/units.json"] = "33f52b9ccc94246c5d3c9a9e1771026ec3177d7208ff52642453a01894f9952f"
     ["decision 0001"] = "43241e067b75ab2cd9d8a41968c90dea6c56cee2c10b953bbf3bb823e9c3fe03"
     ["decision 0003"] = "21f21b2082990d7b36f24308ac8d4a577a748a4fba0e50e49273a5471f62e06b"
@@ -51,8 +51,8 @@ inputs {
 }
 datasets {
   new { path = "datasets/names/overrides.json"; sha256 = "d2b2bb6f0d2dcbef251d5ecc5692b5474d50fd3afcb35153eb2aadf7950405b8" }
-  new { path = "datasets/worldviews/areas.json"; sha256 = "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080" }
-  new { path = "datasets/worldviews/maritime.json"; sha256 = "97c597a31cb3e2602b6352fd23eb7b7aecf7a81738f5047281f4c2654a1dc18f" }
+  new { path = "datasets/worldviews/areas.json"; sha256 = "04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf" }
+  new { path = "datasets/worldviews/maritime.json"; sha256 = "7f654899632f95867cb2098a8c62fb919743a47dc9d849075ef0bec90b399739" }
   new { path = "datasets/worldviews/units.json"; sha256 = "33f52b9ccc94246c5d3c9a9e1771026ec3177d7208ff52642453a01894f9952f" }
 }
 

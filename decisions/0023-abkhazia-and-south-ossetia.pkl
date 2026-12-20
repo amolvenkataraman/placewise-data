@@ -11,7 +11,7 @@ approval {
   by = "justin13888"
   date = "2026-12-20"
   snapshot {
-    ["dataset datasets/worldviews/areas.json"] = "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080"
+    ["dataset datasets/worldviews/areas.json"] = "04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf"
     ["decision 0003"] = "21f21b2082990d7b36f24308ac8d4a577a748a4fba0e50e49273a5471f62e06b"
     ["decision 0043"] = "8da9b5a38574c1081cee0699c2acf09aa46894a4b547423f640e6bf844460898"
     ["input cldr/common/cldr-common-49.zip"] = "78403d8d6fb1fed6e208bf9001bf5be00bb5abfd9f8110dae062bf49309d6a89"
@@ -46,7 +46,7 @@ inputs {
   }
 }
 datasets {
-  new { path = "datasets/worldviews/areas.json"; sha256 = "4842dd6ea4b983aaf9bb841fdff4571889fbd2242f84e7e0d1211497c83bc080" }
+  new { path = "datasets/worldviews/areas.json"; sha256 = "04bfc82ee7483b883fd1e6480e3c39e932ba5ca2052e4922960864de318686cf" }
 }
 
 // ----- index -----
