@@ -9,15 +9,15 @@ The map in the README colours each country by what a placewise lookup answers th
 | Most extras | `#1d6b37` | accurate, with 4 or more of the 6 extras | 2 | 4.8% |
 | Some extras | `#7fc466` | accurate, with 2 or 3 of the 6 extras | 0 | 0.0% |
 | Accurate | `#2a5fb8` | official state and city boundaries: every point answers accurately | 0 | 0.0% |
-| Mostly accurate | `#8cc3ee` | the city, town or village from municipal boundaries for 70% or more of people | 7 | 7.9% |
-| Approximate | `#f3c234` | a city, but with known limits: the nearest point, Natural Earth state lines | 190 | 78.2% |
+| Mostly accurate | `#8cc3ee` | the city, town or village from municipal boundaries for 70% or more of people | 28 | 9.7% |
+| Approximate | `#f3c234` | a city, but with known limits: the nearest point, Natural Earth state lines | 169 | 76.3% |
 | Region only | `#ef8628` | country and state or province; no city for most people | 36 | 9.2% |
 | No data | `#d1352b` | not measured, or nothing below the country | 22 | 0.0% |
 
 How a country's level is decided, in order (the first rule that holds wins):
 
 1. **No data**: the report has no number for it (no population cell falls in it), or admin 1 answers for under 90% of its people.
-2. **Accurate**: a city answers for 90% or more, and every point answers from official boundaries, the state or province (`usa/states`, `can/provinces`) and the city (`usa/places`, `can/csd`, `ind/cities`). **Some extras** with 2 or 3 of the 6 extras below, **Most extras** with 4 or more.
+2. **Accurate**: a city answers for 90% or more, and every point answers from official boundaries, the state or province (`usa/states`, `can/provinces`) and the city (`usa/places`, `can/csd`). **Some extras** with 2 or 3 of the 6 extras below, **Most extras** with 4 or more.
 3. **Mostly accurate**: the country's admin 2 units are municipalities, the city, town or village a person would name, and they answer for 70% or more of its people. A nearest-point geocoder names the wrong one near their edges; these boundaries don't. State lines can still be Natural Earth's.
 4. **Region only**: a city answers for under 90% of its people.
 5. **Approximate**: a city answers for 90% or more, but with the known limits placewise's README lists: the city is the nearest GeoNames point rather than a municipal boundary, state lines are Natural Earth's 1:10m outlines, or (India) states and districts are unions of PIN-code areas.
@@ -33,6 +33,27 @@ The countries whose admin 2 units are municipalities (from each source's record 
 | AU | `aus/admin2` | local government areas (ABS) |
 | TW | `twn/admin2` | townships, cities and districts (NLSC) |
 | KR | `asia/admin2` | si, gun and gu (COD-AB) |
+| NL | `western-europe/admin2` | gemeenten (COD-AB) |
+| LU | `western-europe/admin2` | communes (COD-AB) |
+| NO | `northern-europe/admin2` | kommuner (COD-AB) |
+| SE | `northern-europe/admin2` | kommuner (COD-AB) |
+| FI | `northern-europe/admin2` | kunnat (COD-AB) |
+| DK | `northern-europe/admin2` | kommuner (COD-AB) |
+| LT | `northern-europe/admin2` | savivaldybės (COD-AB) |
+| LV | `northern-europe/admin2` | pagasti and towns (COD-AB) |
+| EE | `northern-europe/admin2` | omavalitsused (COD-AB) |
+| IS | `northern-europe/admin2` | sveitarfélög (COD-AB) |
+| PT | `southern-europe/admin2` | concelhos (COD-AB) |
+| HR | `southern-europe/admin2` | gradovi and općine (COD-AB) |
+| RS | `southern-europe/admin2` | gradovi and opštine (COD-AB) |
+| SI | `southern-europe/admin2` | naselja, the settlements (COD-AB) |
+| BG | `eastern-europe/admin2` | obshtini (COD-AB) |
+| GT | `world-country/admin2` | municipios (COD-AB) |
+| CR | `world-country/admin2` | cantones (COD-AB) |
+| PA | `world-country/admin2` | distritos (COD-AB) |
+| HN | `world-country/admin2` | municipios (COD-AB) |
+| EC | `south-america/admin2` | cantones (COD-AB) |
+| PY | `south-america/admin2` | distritos (COD-AB) |
 
 The extras: counties and districts, postcode areas, metro areas, curated regions, park outlines, city and county parks. Counties and districts count when they answer for 90% of people; metro areas and curated regions for 5% (less is a neighbour's metro area reaching over a border); postcode areas and parks when the packs hold any in the country. Below the greens, a country's extras show as stripes over its colour: light green for 2 or 3, dark green for 4 or more.
 
@@ -71,10 +92,31 @@ Best first. Local names: the share of people whose admin 1, admin 2 and city com
 | United States of America | US | Most extras | admin 2 | 100% | 100% / 99% / 100% | counties and districts, postcode areas, metro areas, curated regions, park outlines, city and county parks |
 | Australia | AU | Mostly accurate | admin 2 | 99% | 100% / 97% / 99% | counties and districts |
 | Brazil | BR | Mostly accurate | admin 2 | 99% | 0% / 99% / 0% | counties and districts |
+| Bulgaria | BG | Mostly accurate | admin 2 | 100% | 0% / 1% / 0% | counties and districts |
 | Colombia | CO | Mostly accurate | admin 2 | 99% | 0% / 99% / 0% | counties and districts |
+| Costa Rica | CR | Mostly accurate | admin 2 | 99% | 0% / 99% / 0% | counties and districts |
+| Croatia | HR | Mostly accurate | admin 2 | 100% | 0% / 96% / 0% | counties and districts |
+| Denmark | DK | Mostly accurate | admin 2 | 100% | 0% / 96% / 0% | counties and districts |
+| Ecuador | EC | Mostly accurate | admin 2 | 99% | 0% / 99% / 0% | counties and districts |
+| Estonia | EE | Mostly accurate | admin 2 | 100% | 0% / 97% / 0% | counties and districts |
+| Finland | FI | Mostly accurate | admin 2 | 100% | 0% / 97% / 0% | counties and districts |
+| Guatemala | GT | Mostly accurate | admin 2 | 99% | 0% / 100% / 0% | counties and districts |
+| Honduras | HN | Mostly accurate | admin 2 | 99% | 0% / 99% / 0% | counties and districts |
+| Iceland | IS | Mostly accurate | admin 1 | 96% | 0% / 0% / 0% | none |
 | Japan | JP | Mostly accurate | admin 2 | 100% | 0% / 98% / 0% | counties and districts |
+| Latvia | LV | Mostly accurate | admin 2 | 100% | 0% / 99% / 0% | counties and districts |
+| Lithuania | LT | Mostly accurate | admin 2 | 100% | 0% / 99% / 0% | counties and districts |
+| Luxembourg | LU | Mostly accurate | admin 2 | 100% | 0% / 100% / 0% | counties and districts |
 | Mexico | MX | Mostly accurate | admin 2 | 100% | 0% / 100% / 1% | counties and districts |
+| Netherlands | NL | Mostly accurate | admin 2 | 100% | 0% / 99% / 0% | counties and districts |
+| Norway | NO | Mostly accurate | admin 1 | 100% | 0% / 89% / 0% | none |
+| Panama | PA | Mostly accurate | admin 2 | 100% | 0% / 0% / 0% | counties and districts |
+| Paraguay | PY | Mostly accurate | admin 2 | 95% | 0% / 100% / 0% | counties and districts |
+| Portugal | PT | Mostly accurate | admin 2 | 100% | 0% / 98% / 0% | counties and districts |
+| Serbia | RS | Mostly accurate | admin 2 | 100% | 0% / 100% / 0% | counties and districts |
+| Slovenia | SI | Mostly accurate | admin 2 | 100% | 0% / 100% / 0% | counties and districts |
 | South Korea | KR | Mostly accurate | admin 2 | 100% | 0% / 0% / 0% | counties and districts |
+| Sweden | SE | Mostly accurate | admin 2 | 99% | 0% / 96% / 0% | counties and districts |
 | Taiwan | TW | Mostly accurate | admin 3 | 100% | 0% / 99% / 0% | counties and districts |
 | Afghanistan | AF | Approximate | admin 2 | 95% | 0% / 0% / 0% | counties and districts |
 | Akrotiri Sovereign Base Area | WSB | Approximate | admin 1 | 100% | 0% / 7% / 0% | none |
@@ -103,7 +145,6 @@ Best first. Local names: the share of people whose admin 1, admin 2 and city com
 | Botswana | BW | Approximate | admin 2 | 94% | 100% / 100% / 94% | counties and districts |
 | British Virgin Islands | VG | Approximate | admin 1 | 99% | 100% / 0% / 99% | none |
 | Brunei | BN | Approximate | admin 1 | 100% | 0% / 0% / 0% | none |
-| Bulgaria | BG | Approximate | admin 2 | 100% | 0% / 1% / 0% | counties and districts |
 | Burundi | BI | Approximate | admin 2 | 99% | 100% / 100% / 99% | counties and districts |
 | Cambodia | KH | Approximate | admin 2 | 99% | 0% / 1% / 0% | counties and districts |
 | Cameroon | CM | Approximate | admin 2 | 91% | 100% / 100% / 91% | counties and districts |
@@ -111,27 +152,21 @@ Best first. Local names: the share of people whose admin 1, admin 2 and city com
 | Cayman Islands | KY | Approximate | admin 1 | 100% | 100% / 0% / 100% | none |
 | Chile | CL | Approximate | admin 2 | 99% | 0% / 98% / 0% | counties and districts |
 | Comoros | KM | Approximate | admin 1 | 100% | 0% / 84% / 0% | none |
-| Costa Rica | CR | Approximate | admin 2 | 99% | 0% / 99% / 0% | counties and districts |
-| Croatia | HR | Approximate | admin 2 | 100% | 0% / 96% / 0% | counties and districts |
 | Cuba | CU | Approximate | admin 2 | 99% | 0% / 0% / 0% | counties and districts |
 | Curaçao | CW | Approximate | admin 1 | 100% | 0% / 0% / 0% | none |
 | Cyprus | CY | Approximate | admin 2 | 100% | 0% / 96% / 0% | counties and districts |
 | Czech Republic | CZ | Approximate | admin 2 | 100% | 0% / 100% / 0% | counties and districts |
-| Denmark | DK | Approximate | admin 2 | 100% | 0% / 96% / 0% | counties and districts |
 | Dhekelia Cantonment | ESB | Approximate | admin 1 | 100% | 0% / 57% / 6% | none |
 | Djibouti | DJ | Approximate | admin 2 | 100% | 0% / 0% / 0% | counties and districts |
 | Dominica | DM | Approximate | admin 1 | 100% | 100% / 0% / 100% | none |
 | Dominican Republic | DO | Approximate | admin 2 | 100% | 0% / 98% / 0% | counties and districts |
 | East Timor | TL | Approximate | admin 2 | 100% | 0% / 95% / 0% | counties and districts |
-| Ecuador | EC | Approximate | admin 2 | 99% | 0% / 99% / 0% | counties and districts |
 | Egypt | EG | Approximate | admin 2 | 100% | 0% / 0% / 0% | counties and districts |
 | El Salvador | SV | Approximate | admin 1 | 100% | 0% / 0% / 0% | none |
 | Equatorial Guinea | GQ | Approximate | admin 2 | 100% | 0% / 0% / 0% | counties and districts |
-| Estonia | EE | Approximate | admin 2 | 100% | 0% / 97% / 0% | counties and districts |
 | Eswatini | SZ | Approximate | admin 2 | 99% | 100% / 100% / 97% | counties and districts |
 | Faroe Islands | FO | Approximate | admin 1 | 100% | 0% / 85% / 0% | none |
 | Federated States of Micronesia | FM | Approximate | admin 1 | 99% | 100% / 66% / 99% | none |
-| Finland | FI | Approximate | admin 2 | 100% | 0% / 97% / 0% | counties and districts |
 | France | FR | Approximate | admin 2 | 100% | 0% / 99% / 0% | counties and districts |
 | French Polynesia | PF | Approximate | admin 1 | 93% | 0% / 0% / 0% | none |
 | Gabon | GA | Approximate | admin 2 | 95% | 0% / 1% / 0% | counties and districts |
@@ -141,14 +176,11 @@ Best first. Local names: the share of people whose admin 1, admin 2 and city com
 | Greece | GR | Approximate | admin 2 | 100% | 0% / 95% / 0% | counties and districts |
 | Grenada | GD | Approximate | admin 1 | 100% | 100% / 0% / 100% | none |
 | Guam | GU | Approximate | admin 2 | 100% | 100% / 96% / 100% | counties and districts |
-| Guatemala | GT | Approximate | admin 2 | 99% | 0% / 100% / 0% | counties and districts |
 | Guernsey | GG | Approximate | admin 1 | 100% | 100% / 0% / 100% | none |
 | Guinea-Bissau | GW | Approximate | admin 1 | 99% | 0% / 0% / 0% | none |
 | Haiti | HT | Approximate | admin 2 | 100% | 0% / 95% / 0% | counties and districts |
-| Honduras | HN | Approximate | admin 2 | 99% | 0% / 99% / 0% | counties and districts |
 | Hong Kong | HK | Approximate | admin 2 | 100% | 100% / 98% / 99% | counties and districts |
 | Hungary | HU | Approximate | admin 2 | 100% | 0% / 100% / 0% | counties and districts |
-| Iceland | IS | Approximate | admin 1 | 96% | 0% / 0% / 0% | none |
 | India | IN | Approximate | admin 3 | 99% | 100% / 100% / 99% | counties and districts, postcode areas, curated regions |
 | Indonesia | ID | Approximate | admin 2 | 97% | 0% / 0% / 0% | counties and districts |
 | Iran | IR | Approximate | admin 3 | 99% | 0% / 0% / 0% | counties and districts |
@@ -166,13 +198,10 @@ Best first. Local names: the share of people whose admin 1, admin 2 and city com
 | Kosovo | XK | Approximate | admin 2 | 100% | 0% / 100% / 0% | counties and districts |
 | Kuwait | KW | Approximate | admin 2 | 99% | 0% / 0% / 0% | counties and districts |
 | Kyrgyzstan | KG | Approximate | admin 2 | 97% | 0% / 98% / 0% | counties and districts |
-| Latvia | LV | Approximate | admin 2 | 100% | 0% / 99% / 0% | counties and districts |
 | Lebanon | LB | Approximate | admin 2 | 100% | 0% / 96% / 0% | counties and districts |
 | Lesotho | LS | Approximate | admin 2 | 100% | 100% / 100% / 100% | counties and districts |
 | Libya | LY | Approximate | admin 2 | 98% | 0% / 98% / 0% | counties and districts |
 | Liechtenstein | LI | Approximate | admin 1 | 100% | 0% / 13% / 0% | none |
-| Lithuania | LT | Approximate | admin 2 | 100% | 0% / 99% / 0% | counties and districts |
-| Luxembourg | LU | Approximate | admin 2 | 100% | 0% / 100% / 0% | counties and districts |
 | Macau | MO | Approximate | admin 1 | 100% | 0% / 0% / 0% | none |
 | Malaysia | MY | Approximate | admin 2 | 98% | 0% / 0% / 0% | counties and districts |
 | Maldives | MV | Approximate | admin 1 | 95% | 0% / 0% / 0% | none |
@@ -186,7 +215,6 @@ Best first. Local names: the share of people whose admin 1, admin 2 and city com
 | Montserrat | MS | Approximate | admin 1 | 100% | 100% / 0% / 100% | none |
 | Morocco | MA | Approximate | admin 3 | 99% | 0% / 0% / 0% | counties and districts |
 | Nauru | NR | Approximate | admin 1 | 100% | 100% / 0% / 100% | none |
-| Netherlands | NL | Approximate | admin 2 | 100% | 0% / 99% / 0% | counties and districts |
 | New Caledonia | NC | Approximate | admin 1 | 100% | 0% / 0% / 0% | none |
 | New Zealand | NZ | Approximate | admin 2 | 99% | 100% / 0% / 99% | counties and districts |
 | Nicaragua | NI | Approximate | admin 2 | 96% | 0% / 0% / 0% | counties and districts |
@@ -196,19 +224,15 @@ Best first. Local names: the share of people whose admin 1, admin 2 and city com
 | North Korea | KP | Approximate | admin 2 | 94% | 0% / 0% / 0% | counties and districts |
 | North Macedonia | MK | Approximate | admin 2 | 100% | 0% / 100% / 0% | counties and districts |
 | Northern Mariana Islands | MP | Approximate | admin 1 | 98% | 100% / 83% / 98% | none |
-| Norway | NO | Approximate | admin 1 | 100% | 0% / 89% / 0% | none |
 | Oman | OM | Approximate | admin 2 | 90% | 0% / 95% / 0% | counties and districts |
 | Pakistan | PK | Approximate | admin 2 | 98% | 100% / 98% / 97% | counties and districts |
 | Palau | PW | Approximate | admin 1 | 100% | 100% / 62% / 100% | none |
 | Palestine | PS | Approximate | admin 2 | 100% | 0% / 0% / 0% | counties and districts |
-| Panama | PA | Approximate | admin 2 | 100% | 0% / 0% / 0% | counties and districts |
-| Paraguay | PY | Approximate | admin 2 | 95% | 0% / 100% / 0% | counties and districts |
 | People's Republic of China | CN | Approximate | admin 3 | 93% | 0% / 0% / 0% | counties and districts |
 | Peru | PE | Approximate | admin 2 | 99% | 0% / 98% / 0% | counties and districts |
 | Philippines | PH | Approximate | admin 2 | 100% | 100% / 93% / 100% | counties and districts |
 | Pitcairn Islands | PN | Approximate | admin 1 | 100% | 100% / 0% / 100% | none |
 | Poland | PL | Approximate | admin 2 | 100% | 0% / 100% / 0% | counties and districts |
-| Portugal | PT | Approximate | admin 2 | 100% | 0% / 98% / 0% | counties and districts |
 | Puerto Rico | PR | Approximate | admin 2 | 100% | 100% / 98% / 100% | counties and districts, metro areas |
 | Qatar | QA | Approximate | admin 2 | 100% | 0% / 99% / 0% | counties and districts |
 | Republic of the Congo | CG | Approximate | admin 2 | 92% | 0% / 1% / 0% | counties and districts |
@@ -226,18 +250,15 @@ Best first. Local names: the share of people whose admin 1, admin 2 and city com
 | San Marino | SM | Approximate | admin 1 | 100% | 0% / 13% / 0% | none |
 | Saudi Arabia | SA | Approximate | admin 2 | 90% | 0% / 0% / 0% | counties and districts |
 | Senegal | SN | Approximate | admin 2 | 96% | 0% / 98% / 3% | counties and districts |
-| Serbia | RS | Approximate | admin 2 | 100% | 0% / 100% / 0% | counties and districts |
 | Seychelles | SC | Approximate | admin 1 | 100% | 100% / 78% / 100% | none |
 | Sierra Leone | SL | Approximate | admin 2 | 96% | 100% / 97% / 96% | counties and districts |
 | Singapore | SG | Approximate | admin 2 | 100% | 100% / 99% / 100% | counties and districts |
 | Sint Maarten | SX | Approximate | admin 1 | 100% | 100% / 0% / 96% | none |
 | Slovakia | SK | Approximate | admin 2 | 100% | 0% / 100% / 0% | counties and districts |
-| Slovenia | SI | Approximate | admin 2 | 100% | 0% / 100% / 0% | counties and districts |
 | South Africa | ZA | Approximate | admin 2 | 98% | 100% / 100% / 98% | counties and districts |
 | Spain | ES | Approximate | admin 2 | 100% | 0% / 97% / 0% | counties and districts |
 | Sri Lanka | LK | Approximate | admin 2 | 95% | 0% / 97% / 0% | counties and districts |
 | Suriname | SR | Approximate | admin 1 | 94% | 0% / 0% / 0% | none |
-| Sweden | SE | Approximate | admin 2 | 99% | 0% / 96% / 0% | counties and districts |
 | Switzerland | CH | Approximate | admin 2 | 100% | 0% / 100% / 0% | counties and districts |
 | Syria | SY | Approximate | admin 2 | 100% | 0% / 99% / 0% | counties and districts |
 | São Tomé and Príncipe | ST | Approximate | admin 1 | 100% | 0% / 0% / 0% | none |

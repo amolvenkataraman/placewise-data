@@ -22,8 +22,8 @@ A country's colour is what a lookup answers there (de facto) for at least 90% of
 | Most extras | accurate, with 4 or more of the 6 extras | 2 | 4.8% |
 | Some extras | accurate, with 2 or 3 of the 6 extras | 0 | 0.0% |
 | Accurate | official state and city boundaries: every point answers accurately | 0 | 0.0% |
-| Mostly accurate | the city, town or village from municipal boundaries for 70% or more of people | 7 | 7.9% |
-| Approximate | a city, but with known limits: the nearest point, Natural Earth state lines | 190 | 78.2% |
+| Mostly accurate | the city, town or village from municipal boundaries for 70% or more of people | 28 | 9.7% |
+| Approximate | a city, but with known limits: the nearest point, Natural Earth state lines | 169 | 76.3% |
 | Region only | country and state or province; no city for most people | 36 | 9.2% |
 | No data | not measured, or nothing below the country | 22 | 0.0% |
 
@@ -38,8 +38,8 @@ What `reverse_geocoder` and libraries like it (the nearest GeoNames point in a k
 | Most extras | 2 · 4.8% | none |
 | Some extras | none | none |
 | Accurate | none | none |
-| Mostly accurate | 7 · 7.9% | none |
-| Approximate | 190 · 78.2% | 199 · 90.8% |
+| Mostly accurate | 28 · 9.7% | none |
+| Approximate | 169 · 76.3% | 199 · 90.8% |
 | Region only | 36 · 9.2% | 36 · 9.2% |
 | No data | 22 · 0.0% | 22 · 0.0% |
 <!-- map:end -->
