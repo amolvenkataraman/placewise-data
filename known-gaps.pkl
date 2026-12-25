@@ -9,7 +9,7 @@ typealias Id = String(matches(Regex("[a-z0-9]+(-[a-z0-9]+)*")))
 typealias Topic = "Missing data" | "Names" | "Disputed places" | "Boundaries"
 
 /// The checks of packbuild/quality.py.
-typealias Check = "names" | "local-name" | "borrowed-name" | "uninhabited" | "label" | "missing" | "fewer"
+typealias Check = "names" | "local-name" | "borrowed-name" | "uninhabited" | "label" | "missing" | "fewer" | "garbled"
 
 class Gap {
   id: Id
@@ -32,15 +32,15 @@ gaps: Listing<Gap>(isDistinctBy((g) -> g.id)) = new {
   new {
     id = "eur-parks"
     topic = "Missing data"
-    title = "European parks"
-    effect = "No park outlines in about 37 European countries; the largest parks are still points."
+    title = "Parks in Türkiye, Estonia and Ireland"
+    effect = "Cappadocia and Türkiye's other national parks are points, not areas; some Estonian and Irish parks are missing."
     reason = """
-      The European Environment Agency's server, sdi.eea.europa.eu, has answered 503 since 2026-12-15, \
-      from Germany too (checked 2026-12-20), and the file was never archived. Left out of 2026.12.x.
+      These countries haven't let the European Environment Agency publish some or all of their sites. The rest of \
+      Europe's outlines are carried over from 2026.11.1 (decision 0071), because the agency's server has \
+      answered 503 since 2026-12-15.
       """
-    closes = "The server's return, or the 2026.11.1 pack carried over."
+    closes = "The countries' own files under an open licence."
     issue = 13
-    excuses { ["missing"] { "eur-parks" } }
   }
   new {
     id = "uk-parks"
@@ -445,6 +445,15 @@ gaps: Listing<Gap>(isDistinctBy((g) -> g.id)) = new {
     reason = "Linking them takes thousands of queries to a shared public server, at its pace."
     closes = "The rest of the lookup, and a check of its results by country."
     issue = 11
+  }
+  new {
+    id = "garbled-post-office"
+    topic = "Names"
+    title = "A garbled post office name in India"
+    effect = "PIN 826011, in Dhanbad, answers \"NDC DHANBADÃ¡\"."
+    reason = "One name out of about 19,000 PIN codes; whether the source or the build garbled it is still to be checked."
+    closes = "The same repair the European park names get, when the pack is built."
+    excuses { ["garbled"] { "pin:826011" } }
   }
   new {
     id = "disputed-area-names"

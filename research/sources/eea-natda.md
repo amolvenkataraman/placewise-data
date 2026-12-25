@@ -27,6 +27,11 @@ download link could not be checked. The host was still down later on 2026-12-15,
 outage page for the GeoPackage URL, the share page (`/datashare/s/8ribwpg4cZNkC3T`) and the
 catalogue. That is an outage, not a browser check: the file is a plain Nextcloud WebDAV GET, so it
 needs no browser recipe, only `python -m packbuild.sources fetch eea-natda` once the host is back.
+On 2026-12-25 it still answered 503 with the same page.
+
+While it is down, packbuild reads the outlines from placewise's own 2026.11.1 pack, which was built from
+this file (`published_pack`, https://github.com/amolvenkataraman/placewise-data/releases/tag/2026.11.1;
+[0071](../../decisions/0071-eur-parks-carried-over.pkl), proposed).
 
 ## Terms
 
@@ -75,6 +80,10 @@ Points to note:
   holder and the EEA withholds from the public version the sites it has no permission to
   distribute, so the third-party paragraph does not bite on the public version.
 
+- **Checked again on 2026-12-25** in the European data portal's copy of the record (the address above): the dataset and each
+  download have the same licence line, which names the EEA alone as copyright holder, and no limitations on public access.
+  The May 2024 edition's record, seen in a search engine's copy, also names national agencies; the July 2026 one doesn't.
+
 ## Coverage
 
 The 38 Eionet countries (EU 27 plus Iceland, Liechtenstein, Norway, Switzerland, Türkiye and the
@@ -102,6 +111,9 @@ From the registry (`sources/parks.json`):
 - Natura 2000 is not used: it repeats these sites under habitat names.
 - WDPA itself is in `DENIED_SOURCES`; this is the EEA's own release, under its own licence.
 
+- `published_pack` is read by `packbuild.parks eur --from-pack`: the same rows, with nine names whose
+  accents were garbled repaired. Its English names are Wikidata's (CC0).
+
 ## Archived inputs
 
 <!-- lock:begin -->
@@ -109,5 +121,6 @@ Generated from `sources.lock.json` by `python -m packbuild.sources lock`; do not
 
 | File | Retrieved | Size (bytes) | SHA-256 | Archived |
 |---|---|---|---|---|
+| `published_pack/eur-parks-2026.11.1.tar.xz` | 2026-12-25 | 19,756,500 | `7f4ee0df405eddfd39a2c03c303674de77d54f2fd63a1ecfd6bbf94362bbca4d` | yes |
 | `sites/NatDA_2026_v01_public_EuropeEPSG3035.gpkg` | - | - | - | no |
 <!-- lock:end -->

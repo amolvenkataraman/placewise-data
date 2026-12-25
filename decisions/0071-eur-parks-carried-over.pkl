@@ -1,0 +1,151 @@
+amends "schema/Decision.pkl"
+
+import "schema/Places.pkl"
+
+id = "0071"
+title = "European park outlines: the 2026.11.1 pack is carried over while the EEA's server is down"
+heading = "European park outlines while the EEA's server is down"
+status = "proposed"
+proposed = "2026-12-25"
+approval = null
+supersedes {}
+supersededBy = null
+
+// ----- dependencies -----
+
+dependsOn {}
+inputs {
+  new {
+    source = "eea-natda"
+    download = "published_pack"
+    file = "published_pack/eur-parks-2026.11.1.tar.xz"
+    sha256 = "7f4ee0df405eddfd39a2c03c303674de77d54f2fd63a1ecfd6bbf94362bbca4d"
+  }
+}
+datasets {}
+
+// ----- index -----
+
+group = "Rules"
+summary {
+  title = "European park outlines carried over from 2026.11.1"
+  defaultAnswer = #""Plitvice Lakes National Park" at the waterfalls, not "Korenica, Zadar, Croatia""#
+  differences = "None"
+  questions = "Carry the pack over?"
+}
+closerLook = null
+
+// ----- where the Sandbox looks -----
+
+focus { lat = 50.0; lon = 12.0; zoom = 4 }
+points {
+  new { name = "Plitvice Lakes, Croatia"; lat = 44.9025; lon = 15.6105 }
+  new { name = "Il Fuorn, Swiss National Park"; lat = 46.6640; lon = 10.2100 }
+}
+
+// ----- the question -----
+
+question = #"""
+  Releases 2026.12 and 2026.12.1 have no park outlines in 36 European countries: the European
+  Environment Agency's server has answered 503 since 2026-12-15 and its file was never archived. May a
+  release read the outlines back from placewise's own 2026.11.1 pack until the server returns?
+  """#
+
+places {
+  new Places.Everywhere {}
+}
+
+placesNote = #"""
+  - `*`: the 36 countries the pack covers. Not the United Kingdom or Türkiye, whose sites the EEA doesn't
+    publish; Estonia and Ireland in part.
+  """#
+
+currentBehaviour = #"""
+  Without the pack, Europe's best-known parks are Wikidata points: `within` is empty in all of them, and
+  the label names the nearest town.
+  """#
+
+options {
+  new {
+    number = "1"
+    title = "Carry the 2026.11.1 pack over (proposed)"
+    text = #"""
+      The release asset is locked by its SHA-256 like any other input, and every row is read from it
+      (`packbuild.parks eur --from-pack`). Outlines, ids and tiers stay the same; nine names whose accents
+      were garbled are repaired. The data is the July 2026 edition, the newest one known.
+      """#
+  }
+  new {
+    number = "2"
+    title = "Wait for the server"
+    text = "The 1.7 GB source is read again and archived. Nobody knows when; the gap stays until then."
+  }
+  new {
+    number = "3"
+    title = "Another source"
+    text = #"""
+      The World Database on Protected Areas has the same sites but forbids commercial use and
+      redistribution, so placewise refuses it. Reading 36 national files is far more work.
+      """#
+  }
+}
+
+sources {
+  new {
+    text = #"""
+      placewise-data release 2026.11.1, `eur-parks-2026.11.1.tar.xz`,
+      https://github.com/amolvenkataraman/placewise-data/releases/tag/2026.11.1 (retrieved 2026-12-25):
+      the file's SHA-256 is the one GitHub shows and the one `packbuild/frozen.py` has pinned.
+      """#
+    urls { "https://github.com/amolvenkataraman/placewise-data/releases/tag/2026.11.1" }
+    retrieved = "2026-12-25"
+    quotes {}
+  }
+  new {
+    text = #"""
+      European Environment Agency, *Nationally designated areas for public access (vector data) - July
+      2026*, read on 2026-12-15 and 2026-12-25 from the European data portal's copy of the record. It names the EEA
+      alone as copyright holder. The EEA's own page
+      could not be opened on 2026-12-15 or 2026-12-25 (research/sources/eea-natda.md).
+      """#
+    urls { "https://data.europa.eu/api/hub/repo/datasets/028003e7-7585-4d69-92fc-7f81e0cc2340.ttl" }
+    retrieved = "2026-12-15"
+    quotes {
+      "License CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Copyright holder: European Environment Agency (EEA)."
+    }
+  }
+}
+
+rule = #"""
+  A published pack may stand in for a source that can't be reached when the source's licence allows
+  redistribution, the pack was built from the edition that would be read now, and its bytes are locked.
+  The source is read again, and this record superseded, once it is back.
+  """#
+
+rationale = #"""
+  479 million people live in the 36 countries (GHS-POP 2020), and about 12% of their land is inside an
+  outline.
+  The bytes are already public and checked by hash, so carrying them over adds no new data and no new
+  licence.
+  """#
+
+// ----- the answer -----
+
+answers {
+  ["de_facto"] {
+    label = "Plitvice Lakes National Park"
+    country = "HR"
+    admin1 = "as without the pack"
+    name = "Plitvice Lakes National Park"
+    disputed = "not set"
+  }
+}
+
+perView {}
+perViewNote = "Every view answers the same: a park says nothing about who holds the land."
+
+openQuestions {
+  "Carry the pack over, or wait for the EEA's server?"
+}
+
+history {}
