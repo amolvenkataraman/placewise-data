@@ -55,7 +55,7 @@ has no OpenStreetMap data; packbuild also refuses any row whose dataset or licen
 
 ## Coverage
 
-Worldwide and uneven. Which countries have enough points to draw from is measured in packbuild/docs/drawn.md.
+Worldwide and uneven. Which countries have enough points to draw from is on the page about drawn borders in placewise.
 
 ## Quirks and how packbuild uses it
 
