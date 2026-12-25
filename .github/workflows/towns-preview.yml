@@ -1,0 +1,57 @@
+name: towns-preview
+
+# Puts the preview of the town borders (placewise's pull request 62) in a DRAFT pre-release: the
+# packs of one commit of the branch claude/affectionate-volta-lcjmmo, which is never merged. Run it
+# by hand, once. It publishes nothing: clients can't see a draft, and only people who can push to
+# this repository can. Once the draft is there, delete that branch and this file.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write # create the draft release
+
+concurrency:
+  group: towns-preview
+
+env:
+  TAG: 2026.12.2-towns-preview
+  PACKS_COMMIT: 82a435613748e2ab9c95d03e4d04b6d9da4715ff
+
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ env.PACKS_COMMIT }}
+          persist-credentials: false
+
+      - name: Check the packs against SHA256SUMS
+        working-directory: towns-preview
+        run: |
+          set -euo pipefail
+          sha256sum --check --strict SHA256SUMS
+          # nothing that SHA256SUMS doesn't list, but itself and the notes
+          listed=$( { awk '{print $2}' SHA256SUMS; echo SHA256SUMS; echo release-notes.md; } | sort)
+          diff <(echo "$listed") <(find . -maxdepth 1 -type f -printf '%f\n' | sort)
+
+      - name: Create the draft release
+        working-directory: towns-preview
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          releases="repos/$GITHUB_REPOSITORY/releases?per_page=100"
+          if [[ -n "$(gh api "$releases" --jq ".[] | select(.tag_name == \"$TAG\") | .id")" ]]; then
+            echo "::error::there is already a release $TAG: delete it first to make it again"
+            exit 1
+          fi
+          gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --target main --draft --prerelease \
+            --title "Town borders of 15 countries and Europe's parks (preview)" \
+            --notes-file release-notes.md ./*.pw ATTRIBUTION.md SHA256SUMS
+          # GitHub holds the very files: its own SHA-256 of each
+          gh api "$releases" --jq ".[] | select(.tag_name == \"$TAG\") | .assets[]
+            | select(.name != \"SHA256SUMS\") | \"\(.digest | ltrimstr(\"sha256:\"))  \(.name)\"" |
+            sort -k2 | diff <(sort -k2 SHA256SUMS) -
+          echo "The draft holds all $(wc -l < SHA256SUMS) files and SHA256SUMS." >> "$GITHUB_STEP_SUMMARY"
