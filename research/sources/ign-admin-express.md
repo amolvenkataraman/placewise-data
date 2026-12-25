@@ -27,7 +27,7 @@ the use constraint:
 
 with access constraints "Pas de restriction d'accès public" and use limitation "Aucune contrainte".
 https://data.geopf.fr/csw?service=CSW&version=2.0.2&request=GetRecordById&id=IGNF_ADMIN-EXPRESS&outputSchema=http://www.isotc211.org/2005/gmd&elementSetName=full
-(retrieved 2026-12-15). The linked PDF is Etalab's Licence Ouverte; that URL is dated 2018, which
+(retrieved 2026-12-15, read again 2026-12-25). The linked PDF is Etalab's Licence Ouverte; that URL is dated 2018, which
 is version 2.0 (2017). The archive's own `LISEZ-MOI.pdf` (IGN, revised February 2022) says only
 that "La plupart des produits sont gratuits et disponibles en licence ouverte". Its delivery
 metadata (`LISEZ_MOI.txt`) has no licence text. Etalab 2.0 asks for the producer, the dataset and
@@ -43,8 +43,9 @@ generalised CARTO scale. Names are French.
 
 ## Quirks and how packbuild uses it
 
-- Not built yet (placewise#25). Départements are the admin 2 (their codes include 2A and 2B for
-  Corsica). Communes are the admin 3.
+- Départements are the admin 2 (their codes include 2A and 2B for Corsica).
+- `fra-municipal` shows the communes (34,877) as towns, and `fra-states` joins them into départements. Read again on
+  2026-12-25: IGN's licence statement is unchanged, and its file has the locked SHA-256.
 - A 7z archive holding a GeoPackage. packbuild already reads 7z for LGD.
 - Overseas collectivités (Saint-Pierre-et-Miquelon, Saint-Barthélemy, Saint-Martin, French
   Polynesia, New Caledonia, Wallis and Futuna) are not in ADMIN EXPRESS.

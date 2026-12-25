@@ -5,16 +5,12 @@
     {
       "id": "eur-parks",
       "topic": "Missing data",
-      "title": "European parks",
-      "effect": "No park outlines in about 37 European countries; the largest parks are still points.",
-      "reason": "The European Environment Agency's server, sdi.eea.europa.eu, has answered 503 since 2026-12-15, from Germany too (checked 2026-12-20), and the file was never archived. Left out of 2026.12.x.",
-      "closes": "The server's return, or the 2026.11.1 pack carried over.",
+      "title": "Parks in Türkiye, Estonia and Ireland",
+      "effect": "Cappadocia and Türkiye's other national parks are points, not areas; some Estonian and Irish parks are missing.",
+      "reason": "These countries haven't let the European Environment Agency publish some or all of their sites. The rest of Europe's outlines are carried over from 2026.11.1 (decision 0071), because the agency's server has answered 503 since 2026-12-15.",
+      "closes": "The countries' own files under an open licence.",
       "issue": 13,
-      "excuses": {
-        "missing": [
-          "eur-parks"
-        ]
-      }
+      "excuses": {}
     },
     {
       "id": "uk-parks",
@@ -346,6 +342,39 @@
       }
     },
     {
+      "id": "borrowed-names",
+      "topic": "Names",
+      "title": "Towns shown under a neighbour's name",
+      "effect": "21 towns are shown under the name of a place next to them, such as Motril in Spain (\"Salobreña\") and Miraflores in Lima (\"san borja\").",
+      "reason": "GeoNames files the name under the wrong place. A few of the 21 are right, because the place was renamed or has a second name (Papaya is now General Tinio; Victoria on Gozo is also Rabat). Which are which has not been decided.",
+      "closes": "Corrections at GeoNames, or a maintainer's decision on each name to leave out.",
+      "excuses": {
+        "borrowed-name": [
+          "geonames:3461478",
+          "geonames:3934876",
+          "geonames:3523412",
+          "geonames:8858386",
+          "geonames:8859648",
+          "geonames:4009366",
+          "geonames:6324376",
+          "geonames:2513477",
+          "geonames:4151162",
+          "geonames:9613285",
+          "geonames:3666363",
+          "geonames:2562619",
+          "geonames:3225774",
+          "geonames:6534719",
+          "geonames:3109871",
+          "geonames:6534472",
+          "geonames:6534482",
+          "geonames:644326",
+          "geonames:1694826",
+          "geonames:9972543",
+          "geonames:145777"
+        ]
+      }
+    },
+    {
       "id": "english-names-linked",
       "topic": "Names",
       "title": "English names still to be linked",
@@ -354,6 +383,19 @@
       "closes": "The rest of the lookup, and a check of its results by country.",
       "issue": 11,
       "excuses": {}
+    },
+    {
+      "id": "garbled-post-office",
+      "topic": "Names",
+      "title": "A garbled post office name in India",
+      "effect": "PIN 826011, in Dhanbad, answers \"NDC DHANBADÃ¡\".",
+      "reason": "One name out of about 19,000 PIN codes; whether the source or the build garbled it is still to be checked.",
+      "closes": "The same repair the European park names get, when the pack is built.",
+      "excuses": {
+        "garbled": [
+          "pin:826011"
+        ]
+      }
     },
     {
       "id": "disputed-area-names",

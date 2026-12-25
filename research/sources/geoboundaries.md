@@ -22,6 +22,13 @@ the download URLs, which point into a content-addressed snapshot
 | `nzl_adm2` | New Zealand ADM2, 88 units (Stats NZ), CC BY 4.0 |
 | `gnq_adm2` | Equatorial Guinea ADM2 (WRI Congo Basin Forest Atlas), CC BY 4.0 |
 | `tuv_adm2` | Tuvalu ADM2 (Pacific Data Hub), CC BY 4.0 |
+| `lva_adm2` | Latvia ADM2, 589 pagasti and towns of 2021 (State Land Service, VZD), CC BY 4.0 |
+| `lva_adm1` | Latvia ADM1, 43 municipalities of 2021 (Geoportal of Latvia), CC BY 4.0 |
+
+Latvia's two files (2026-12-25; the maintainer has not approved them) are read from geoBoundaries' GitHub repository at
+commit `8ce2700661a28ee944350e2b329bbabb58d2ff83`. VZD publishes its address register,
+these borders included, under CC BY 4.0 (https://data.gov.lv/dati/lv/dataset/varis-atvertie-dati, read 2026-12-25). Compared
+with its file of that day, 562 of 587 names have the same borders; 25 changed since 2021.
 
 ## Terms
 
@@ -61,7 +68,7 @@ See `research/admin2-sources.md`. geoBoundaries is the best licensable admin 2 f
 
 ## Quirks and how packbuild uses it
 
-- Not built yet (placewise#25).
+- `lva-municipal` and `lva-states` read Latvia; the rest is not built yet (placewise#25).
 - Snapshot URLs change with each build. The lockfile pins the bytes, and the metadata answer records
   which snapshot the URLs pointed to.
 - `-all.zip` holds GeoJSON, TopoJSON, Shapefile, a simplified GeoJSON, the metadata and the citation
@@ -77,6 +84,8 @@ Generated from `sources.lock.json` by `python -m packbuild.sources lock`; do not
 |---|---|---|---|---|
 | `gha_adm2/geoBoundaries-GHA-ADM2-all.zip` | 2026-12-15 | 23,686,439 | `97e4473daebb98eca1f08876c063c27fe843838fc7204bb2ce3c64ad3779c1f3` | yes |
 | `gnq_adm2/geoBoundaries-GNQ-ADM2-all.zip` | 2026-12-15 | 607,367 | `b7918bca293c796e7479b83819d45340953be445897a8cc65518a08da985cf29` | yes |
+| `lva_adm1/geoBoundaries-LVA-ADM1.geojson` | 2026-12-25 | 11,543,719 | `2966ba92efbac546c8a4135a02c8b471b4de5a3fd24310cf41c18e8fecf3c9c1` | no |
+| `lva_adm2/geoBoundaries-LVA-ADM2.geojson` | 2026-12-25 | 35,169,981 | `1233852cf0893311357e7fae5da3092aec10e68f60f575f969d9e62b562dc825` | no |
 | `metadata/ALL` | 2026-12-15 | 1,572,432 | `adf31baa79c62f575097cf5d42c5b66e3aea9de1af1fd3e71f3080efb2c7ce5b` | yes |
 | `nzl_adm2/geoBoundaries-NZL-ADM2-all.zip` | 2026-12-15 | 37,419,795 | `d7b03a4202c5941095947fb2775be09d24a6246a9e805c17bd2f010d6b9b25fd` | yes |
 | `tuv_adm2/geoBoundaries-TUV-ADM2-all.zip` | 2026-12-15 | 127,606 | `9733eed3fe90911bbc5d3c6b6fd2c36223b16606519ceb8c8c95ce5ea29f8efc` | yes |

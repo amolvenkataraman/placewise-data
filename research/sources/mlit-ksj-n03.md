@@ -23,7 +23,7 @@ Registry licence id: `CC-BY-4.0`. The dataset page states:
 
 > このデータの使用許諾条件 オープンデータ（CC_BY_4.0）
 
-https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html (retrieved 2026-12-15). The same
+https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html (retrieved 2026-12-15, read again 2026-12-25). The same
 statement is on the 2025 page.
 
 The credit follows MLIT's usual form for processed data: 「国土数値情報（行政区域データ）」（国土交通省）
