@@ -41,7 +41,11 @@ Germany, complete, at 1:250,000. The ARS joins to Destatis tables. Names are Ger
 
 ## Quirks and how packbuild uses it
 
-- Not built yet (placewise#25). Kreise are the admin 2, Gemeinden the admin 3. The `GF` attribute
+- `deu-municipal` shows the Gemeinden as towns, and `deu-states` joins them into Länder. Read on 2026-12-25: the
+  zip's own `nutzungsbedingungen_vg250.pdf` (19.08.2025) gives the same licence and source note, and
+  `datenquellen_vg_nuts.pdf` names only Destatis and Eurostat, for codes. The note allows OpenStreetMap to use
+  the data; nothing says the data comes from it.
+- Kreise are the admin 2, Gemeinden the admin 3. The `GF` attribute
   separates land areas (GF 4) from water areas such as the Bodensee and the coastal waters (GF 2):
   use GF 4 for land lookups.
 - The `aktuell` folder is overwritten by each new edition. The lockfile pins the bytes.

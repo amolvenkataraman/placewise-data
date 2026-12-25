@@ -26,6 +26,27 @@
       "archived": true
     },
     {
+      "source": "bag-woonplaats",
+      "download": "woonplaats",
+      "file": "woonplaats/bag-woonplaats-2026-12-25.json",
+      "kind": "extract",
+      "url": "https://service.pdok.nl/lv/bag/wfs/v2_0?service=WFS&version=2.0.0&request=GetFeature&typeNames=bag:woonplaats&outputFormat=application/json&srsName=EPSG:4326&sortBy=identificatie&count=1000&startIndex=0",
+      "sha256": "f66ccd4a2ffcb8dc40d4bd7ccdcaf1e90946c8d009629376412eb6db624d59cc",
+      "size": 83810124,
+      "retrieved": "2026-12-25",
+      "licence": "CC0-1.0",
+      "archived": true,
+      "fetch": {
+        "method": "wfs-pages",
+        "urls": [
+          "https://service.pdok.nl/lv/bag/wfs/v2_0?service=WFS&version=2.0.0&request=GetFeature&typeNames=bag:woonplaats&outputFormat=application/json&srsName=EPSG:4326&sortBy=identificatie&count=1000&startIndex=0",
+          "https://service.pdok.nl/lv/bag/wfs/v2_0?service=WFS&version=2.0.0&request=GetFeature&typeNames=bag:woonplaats&outputFormat=application/json&srsName=EPSG:4326&sortBy=identificatie&count=1000&startIndex=1000",
+          "https://service.pdok.nl/lv/bag/wfs/v2_0?service=WFS&version=2.0.0&request=GetFeature&typeNames=bag:woonplaats&outputFormat=application/json&srsName=EPSG:4326&sortBy=identificatie&count=1000&startIndex=2000"
+        ]
+      },
+      "note": "Three answers of a live service, one after another. The service's data changes daily: keep this file."
+    },
+    {
       "source": "bkg-vg250",
       "download": "vg250",
       "file": "vg250/vg250_01-01.utm32s.gpkg.ebenen.zip",
@@ -3308,6 +3329,18 @@
       "archived": true
     },
     {
+      "source": "kadaster-bestuurlijke-gebieden",
+      "download": "gebieden",
+      "file": "gebieden/BestuurlijkeGebieden_2026.gpkg",
+      "kind": "file",
+      "url": "https://service.pdok.nl/kadaster/brk-bestuurlijke-gebieden/atom/downloads/BestuurlijkeGebieden_2026.gpkg",
+      "sha256": "1efa5bbed78bb5aa9d918d48bcabcd9a3c0e816671545e42cd68be057b8423e6",
+      "size": 14495744,
+      "retrieved": "2026-12-25",
+      "licence": "CC-BY-4.0",
+      "archived": true
+    },
+    {
       "source": "lgd-directory",
       "download": "districts",
       "file": "districts/districts.Oct2026.7z",
@@ -3719,6 +3752,20 @@
     },
     {
       "source": "nlsc-taiwan-boundaries",
+      "download": "county_gml",
+      "file": "county_gml/COUNTY_MOI_1140318_.zip",
+      "kind": "file",
+      "url": "https://www.tgos.tw/tgos/VirtualDir/Product/85bc9c19-a076-4d83-8955-eeecf2ebdae8/COUNTY_MOI_1140318_.zip",
+      "sha256": "f4589a7c65bbb905e40b1eaee332df71f4000a366f2a6f2221a64f64ef314d61",
+      "size": 4014969,
+      "retrieved": "2026-12-15",
+      "licence": "OGDL-Taiwan-1.0",
+      "archived": true,
+      "manual": true,
+      "note": "Downloaded by hand in a browser by the maintainer on 2026-12-15 from data.gov.tw's link over a network in Taiwan (www.tgos.tw answers HTTP 403 to the build machine's network), then archived with python -m packbuild.sources add. Reference copy in GML of the same county edition; not read by the build."
+    },
+    {
+      "source": "nlsc-taiwan-boundaries",
       "download": "town",
       "file": "town/鄉(鎮、市、區)界線1140318.zip",
       "kind": "file",
@@ -3754,20 +3801,6 @@
       },
       "manual": true,
       "note": "Downloaded by hand in a browser by the maintainer on 2026-12-15 from data.gov.tw's link over a network in Taiwan (www.tgos.tw answers HTTP 403 to the build machine's network), then archived with python -m packbuild.sources add."
-    },
-    {
-      "source": "nlsc-taiwan-boundaries",
-      "download": "county_gml",
-      "file": "county_gml/COUNTY_MOI_1140318_.zip",
-      "kind": "file",
-      "url": "https://www.tgos.tw/tgos/VirtualDir/Product/85bc9c19-a076-4d83-8955-eeecf2ebdae8/COUNTY_MOI_1140318_.zip",
-      "sha256": "f4589a7c65bbb905e40b1eaee332df71f4000a366f2a6f2221a64f64ef314d61",
-      "size": 4014969,
-      "retrieved": "2026-12-15",
-      "licence": "OGDL-Taiwan-1.0",
-      "archived": true,
-      "manual": true,
-      "note": "Downloaded by hand in a browser by the maintainer on 2026-12-15 from data.gov.tw's link over a network in Taiwan (www.tgos.tw answers HTTP 403 to the build machine's network), then archived with python -m packbuild.sources add. Reference copy in GML of the same county edition; not read by the build."
     },
     {
       "source": "nps-boundaries",
@@ -4366,6 +4399,18 @@
       "size": 126315394,
       "retrieved": "2026-12-15",
       "licence": "CC0-1.0",
+      "archived": true
+    },
+    {
+      "source": "statbel-statistical-sectors",
+      "download": "sectors",
+      "file": "sectors/sh_statbel_statistical_sectors_3812_20260101.sqlite.zip",
+      "kind": "file",
+      "url": "https://statbel.fgov.be/sites/default/files/files/opendata/Statistische%20sectoren/sh_statbel_statistical_sectors_3812_20260101.sqlite.zip",
+      "sha256": "0c5998f4df9408fb22ab4748983c1551e5db6e934395309d73cf1d088e3527a9",
+      "size": 38213276,
+      "retrieved": "2026-12-25",
+      "licence": "CC-BY-4.0",
       "archived": true
     },
     {

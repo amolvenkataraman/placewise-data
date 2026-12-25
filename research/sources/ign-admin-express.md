@@ -43,8 +43,9 @@ generalised CARTO scale. Names are French.
 
 ## Quirks and how packbuild uses it
 
-- Not built yet (placewise#25). Départements are the admin 2 (their codes include 2A and 2B for
-  Corsica). Communes are the admin 3.
+- Départements are the admin 2 (their codes include 2A and 2B for Corsica).
+- `fra-municipal` shows the communes (34,877) as towns, and `fra-states` joins them into départements. Read again on
+  2026-12-25: IGN's licence statement is unchanged, and its file has the locked SHA-256.
 - A 7z archive holding a GeoPackage. packbuild already reads 7z for LGD.
 - Overseas collectivités (Saint-Pierre-et-Miquelon, Saint-Barthélemy, Saint-Martin, French
   Polynesia, New Caledonia, Wallis and Futuna) are not in ADMIN EXPRESS.
