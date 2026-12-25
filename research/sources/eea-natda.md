@@ -27,6 +27,11 @@ download link could not be checked. The host was still down later on 2026-12-15,
 outage page for the GeoPackage URL, the share page (`/datashare/s/8ribwpg4cZNkC3T`) and the
 catalogue. That is an outage, not a browser check: the file is a plain Nextcloud WebDAV GET, so it
 needs no browser recipe, only `python -m packbuild.sources fetch eea-natda` once the host is back.
+On 2026-12-25 it still answered 503 with the same page.
+
+While it is down, packbuild reads the outlines from placewise's own 2026.11.1 pack, which was built from
+this file (`published_pack`, https://github.com/amolvenkataraman/placewise-data/releases/tag/2026.11.1;
+[0070](../../decisions/0070-eur-parks-carried-over.pkl), proposed).
 
 ## Terms
 
@@ -75,6 +80,14 @@ Points to note:
   holder and the EEA withholds from the public version the sites it has no permission to
   distribute, so the third-party paragraph does not bite on the public version.
 
+- **Checked again on 2026-12-25, not first hand.** The EEA's pages, the European data portal and the
+  Internet Archive could not be opened from the build machine. A search engine's copy of the SDI record
+  gives the same licence line for the July 2026 edition, and its copy of the legal notice the same CC-BY
+  policy. It also shows the May 2024 edition's record
+  (https://sdi.eea.europa.eu/catalogue/datahub/api/records/616ef48f-7196-4e30-b201-6c97808fa68a)
+  naming several national agencies as copyright holders beside the EEA. Someone should open the July
+  2026 record once and see whether it does too.
+
 ## Coverage
 
 The 38 Eionet countries (EU 27 plus Iceland, Liechtenstein, Norway, Switzerland, Türkiye and the
@@ -102,6 +115,9 @@ From the registry (`sources/parks.json`):
 - Natura 2000 is not used: it repeats these sites under habitat names.
 - WDPA itself is in `DENIED_SOURCES`; this is the EEA's own release, under its own licence.
 
+- `published_pack` is read by `packbuild.parks eur --from-pack`: the same rows, with nine names whose
+  accents were garbled repaired. Its English names are Wikidata's (CC0).
+
 ## Archived inputs
 
 <!-- lock:begin -->
@@ -109,5 +125,6 @@ Generated from `sources.lock.json` by `python -m packbuild.sources lock`; do not
 
 | File | Retrieved | Size (bytes) | SHA-256 | Archived |
 |---|---|---|---|---|
+| `published_pack/eur-parks-2026.11.1.tar.xz` | 2026-12-25 | 19,756,500 | `7f4ee0df405eddfd39a2c03c303674de77d54f2fd63a1ecfd6bbf94362bbca4d` | yes |
 | `sites/NatDA_2026_v01_public_EuropeEPSG3035.gpkg` | - | - | - | no |
 <!-- lock:end -->

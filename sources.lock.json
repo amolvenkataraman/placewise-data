@@ -2955,6 +2955,19 @@
     },
     {
       "source": "eea-natda",
+      "download": "published_pack",
+      "file": "published_pack/eur-parks-2026.11.1.tar.xz",
+      "kind": "file",
+      "url": "https://github.com/amolvenkataraman/placewise-data/releases/download/2026.11.1/eur-parks-2026.11.1.tar.xz",
+      "sha256": "7f4ee0df405eddfd39a2c03c303674de77d54f2fd63a1ecfd6bbf94362bbca4d",
+      "size": 19756500,
+      "retrieved": "2026-12-25",
+      "licence": "CC-BY-4.0",
+      "archived": true,
+      "note": "DRAFT, waiting for the maintainer (decision 0070): placewise's own release asset, built in November 2026 from the EEA file below and Wikidata's English names (CC0), read by packbuild.parks eur --from-pack while sdi.eea.europa.eu is down."
+    },
+    {
+      "source": "eea-natda",
       "download": "sites",
       "file": "sites/NatDA_2026_v01_public_EuropeEPSG3035.gpkg",
       "kind": "file",

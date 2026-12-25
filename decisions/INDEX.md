@@ -51,6 +51,7 @@ View codes are Natural Earth's (`KO` is South Korea). "Flag" means `Result.dispu
 | [0067](0067-ocean-halves.pkl) | Open-ocean names (IHO S-23) | **approved** | "On the South Pacific Ocean": the Atlantic and Pacific split at the equator, as IHO S-23 and Natural Earth have them | None | settled | [Sandbox](http://127.0.0.1:8771/#decision=0067) |
 | [0068](0068-point-languages.pkl) | A point's languages; disputed ground keeps each place's own | **approved** | "Bengaluru, ಕರ್ನಾಟಕ, ಭಾರತ" under `local`; Stanley under AR stays "Stanley" | On disputed ground (what `Result.disputed` reports) each place keeps its own languages | settled | [Sandbox](http://127.0.0.1:8771/#decision=0068) |
 | [0069](0069-nine-uninhabited-islands.pkl) | Nine uninhabited islands | **approved** | Rockall, Bassas da India, Perejil and Hans Island: **no country**, flagged; Navassa: United States; Swains: American Samoa; Matthew and Hunter: New Caledonia; Bird Island: Venezuela; Brazilian Island: Brazil | GB: Rockall United Kingdom; FR: Bassas da India French Southern Territories; ES: Perejil Spain; MA: Perejil Morocco | settled | [Sandbox](http://127.0.0.1:8771/#decision=0069) |
+| [0070](0070-eur-parks-carried-over.pkl) | European park outlines carried over from 2026.11.1 | proposed | "Plitvice Lakes National Park" at the waterfalls, not "Korenica, Zadar, Croatia" | None | Carry the pack over? Is the EEA's licence confirmed? | [Sandbox](http://127.0.0.1:8771/#decision=0070) |
 
 ## South Asia
 

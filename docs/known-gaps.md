@@ -11,7 +11,7 @@ wrong? [Report it](data-bugs.md).
 
 | Gap | What you see | Why it stays | What would close it |
 |---|---|---|---|
-| European parks | No park outlines in about 37 European countries; the largest parks are still points. | The European Environment Agency's server, sdi.eea.europa.eu, has answered 503 since 2026-12-15, from Germany too (checked 2026-12-20), and the file was never archived. Left out of 2026.12.x. | The server's return, or the 2026.11.1 pack carried over. ([#13](https://github.com/amolvenkataraman/placewise-data/issues/13)) |
+| Parks in Türkiye, Estonia and Ireland | Cappadocia and Türkiye's other national parks are points, not areas; some Estonian and Irish parks are missing. | These countries haven't let the European Environment Agency publish some or all of their sites. The rest of Europe's outlines are carried over from 2026.11.1 (decision 0070), because the agency's server has answered 503 since 2026-12-15. | The countries' own files under an open licence. ([#13](https://github.com/amolvenkataraman/placewise-data/issues/13)) |
 | United Kingdom park outlines | The Lake District, the Peak District and the others are points, not areas. | The European file no longer covers the UK, and the UK agencies' files aren't read yet. | Reading the UK agencies' files (Open Government Licence). ([#18](https://github.com/amolvenkataraman/placewise-data/issues/18)) |
 | Canada's city parks | Queen Victoria Park in Niagara Falls, and almost every city park, is missing. | Canada's protected areas database (CPCAD) doesn't list them. | A national source of city parks under an open licence. |
 
@@ -21,6 +21,7 @@ wrong? [Report it](data-bugs.md).
 |---|---|---|---|
 | Large cities without a name in their own script | 298 places of 100,000 people or more, or capitals of a first-level division, answer in Latin letters where people write another script. Many are districts of a larger city, such as Shanghai's Minhang. | The sources have no name marked as the local one: only Latin spellings, or a name in the right script that is untagged or a search alias. Such a name may be an old one or another place's, so it is used for search and not shown. | A name with its language at the source (GeoNames or Wikidata), or a rule that tells good aliases from bad. |
 | English names still to be linked | Some places outside the largest show the local spelling where Wikidata has an English name. | Linking them takes thousands of queries to a shared public server, at its pace. | The rest of the lookup, and a check of its results by country. ([#11](https://github.com/amolvenkataraman/placewise-data/issues/11)) |
+| A garbled post office name in India | PIN 826011, in Dhanbad, answers "NDC DHANBADÃ¡". | One name out of about 19,000 PIN codes; whether the source or the build garbled it is still to be checked. | The same repair the European park names get, when the pack is built. |
 | Disputed areas are named in English | `disputed.name` is English in every language, unless the view has its own name. | Natural Earth names its disputed areas in English only, and a translation can take a side. | Names with a source, language by language, each in a decision record. |
 
 ## Disputed places
