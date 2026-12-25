@@ -31,7 +31,7 @@ On 2026-12-25 it still answered 503 with the same page.
 
 While it is down, packbuild reads the outlines from placewise's own 2026.11.1 pack, which was built from
 this file (`published_pack`, https://github.com/amolvenkataraman/placewise-data/releases/tag/2026.11.1;
-[0070](../../decisions/0070-eur-parks-carried-over.pkl), proposed).
+[0071](../../decisions/0071-eur-parks-carried-over.pkl), proposed).
 
 ## Terms
 

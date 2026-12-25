@@ -7,7 +7,7 @@
       "topic": "Missing data",
       "title": "Parks in Türkiye, Estonia and Ireland",
       "effect": "Cappadocia and Türkiye's other national parks are points, not areas; some Estonian and Irish parks are missing.",
-      "reason": "These countries haven't let the European Environment Agency publish some or all of their sites. The rest of Europe's outlines are carried over from 2026.11.1 (decision 0070), because the agency's server has answered 503 since 2026-12-15.",
+      "reason": "These countries haven't let the European Environment Agency publish some or all of their sites. The rest of Europe's outlines are carried over from 2026.11.1 (decision 0071), because the agency's server has answered 503 since 2026-12-15.",
       "closes": "The countries' own files under an open licence.",
       "issue": 13,
       "excuses": {}

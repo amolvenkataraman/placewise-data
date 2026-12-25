@@ -11,7 +11,7 @@ wrong? [Report it](data-bugs.md).
 
 | Gap | What you see | Why it stays | What would close it |
 |---|---|---|---|
-| Parks in Türkiye, Estonia and Ireland | Cappadocia and Türkiye's other national parks are points, not areas; some Estonian and Irish parks are missing. | These countries haven't let the European Environment Agency publish some or all of their sites. The rest of Europe's outlines are carried over from 2026.11.1 (decision 0070), because the agency's server has answered 503 since 2026-12-15. | The countries' own files under an open licence. ([#13](https://github.com/amolvenkataraman/placewise-data/issues/13)) |
+| Parks in Türkiye, Estonia and Ireland | Cappadocia and Türkiye's other national parks are points, not areas; some Estonian and Irish parks are missing. | These countries haven't let the European Environment Agency publish some or all of their sites. The rest of Europe's outlines are carried over from 2026.11.1 (decision 0071), because the agency's server has answered 503 since 2026-12-15. | The countries' own files under an open licence. ([#13](https://github.com/amolvenkataraman/placewise-data/issues/13)) |
 | United Kingdom park outlines | The Lake District, the Peak District and the others are points, not areas. | The European file no longer covers the UK, and the UK agencies' files aren't read yet. | Reading the UK agencies' files (Open Government Licence). ([#18](https://github.com/amolvenkataraman/placewise-data/issues/18)) |
 | Canada's city parks | Queen Victoria Park in Niagara Falls, and almost every city park, is missing. | Canada's protected areas database (CPCAD) doesn't list them. | A national source of city parks under an open licence. |
 

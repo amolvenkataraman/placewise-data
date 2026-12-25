@@ -2964,7 +2964,7 @@
       "retrieved": "2026-12-25",
       "licence": "CC-BY-4.0",
       "archived": true,
-      "note": "DRAFT, waiting for the maintainer (decision 0070): placewise's own release asset, built in November 2026 from the EEA file below and Wikidata's English names (CC0), read by packbuild.parks eur --from-pack while sdi.eea.europa.eu is down."
+      "note": "DRAFT, waiting for the maintainer (decision 0071): placewise's own release asset, built in November 2026 from the EEA file below and Wikidata's English names (CC0), read by packbuild.parks eur --from-pack while sdi.eea.europa.eu is down."
     },
     {
       "source": "eea-natda",

@@ -2,7 +2,7 @@ amends "schema/Decision.pkl"
 
 import "schema/Places.pkl"
 
-id = "0070"
+id = "0071"
 title = "European park outlines: the 2026.11.1 pack is carried over while the EEA's server is down"
 heading = "European park outlines while the EEA's server is down"
 status = "proposed"
