@@ -15,11 +15,12 @@ Publisher: ČÚZK, the Czech land survey and land registry. The register's areas
 
 ## Terms
 
-Registry licence id: `CC-BY-4.0` ([analysis](../licences/CC-BY-4.0.md)). **To open once by the maintainer:**
+Registry licence id: `CC-BY-4.0` ([analysis](../licences/CC-BY-4.0.md)). ČÚZK's terms,
 https://cuzk.gov.cz/Predpisy/Podminky-poskytovani-prostor-dat-a-sitovych-sluzeb/Podminky-poskytovani-prostorovych-dat-CUZK.aspx
-(the network here refuses cuzk.gov.cz). Its words were read second hand only (2026-12-25):
+(read 2026-12-25), which name "data vedená v Registru územní identifikace, adres a nemovitostí (RÚIAN)":
 
-> ČÚZK poskytuje prostorová data ... bezúplatně na základě licence Creative Commons CC-BY 4.0
+> Český úřad zeměměřický a katastrální (dále jen „ČÚZK“) poskytuje prostorová data spadající do kategorie otevřený dat
+> (včetně metadat) bezúplatně na základě licence Creative Commons CC-BY 4.0.
 
 ## Upstream
 

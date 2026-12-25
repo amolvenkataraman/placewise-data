@@ -4,32 +4,27 @@ Draft of 2026-12-25; the maintainer has not approved it.
 
 ## What it is
 
-Publisher: Istat, Italy's statistical office. The borders of the 7,896 comuni on 1 January 2026, in the edition Istat
-itself generalises for statistics, each with its province and region.
+Publisher: Istat, Italy's statistical office. The borders of the 7,896 comuni on 1 January 2026, in Istat's
+detailed edition, each with its province and region.
 
 ## Where it comes from
 
-- Istat's page: https://www.istat.it/it/archivio/222527 (not opened: www.istat.it reset the connection, tried once)
-- The file read is a copy on GitHub, guglielmo/geojson-italy at commit
-  `ba3347df3a53352891109f8198c597a0273684c0` (2026-08-17), `geojson/limits_IT_municipalities.geojson`. Its README says
-  "GeoJSON — unsimplified", made from "the generalised boundary editions" of Istat, 1 January 2026.
+- Istat's page: https://www.istat.it/it/archivio/222527
+- The file, straight from the publisher (EPSG:32632, `Com01012026/Com01012026_WGS84.shp` in it):
+  https://www.istat.it/storage/cartografia/confini_amministrativi/non_generalizzati/2026/Limiti01012026.zip
 
 ## Terms
 
-Registry licence id: `CC-BY-4.0` ([analysis](../licences/CC-BY-4.0.md)). **To open once by the maintainer:** https://www.istat.it/note-legali/. Its words were
-read second hand only (2026-12-25):
+Registry licence id: `CC-BY-4.0` ([analysis](../licences/CC-BY-4.0.md)). Istat's legal notes,
+https://www.istat.it/note-legali/ (read 2026-12-25):
 
-> salvo diversa indicazione, tutti i contenuti ... sono soggetti alla licenza Creative Commons - Attribuzione - versione 4.0
-
-The copy's README (read at that commit):
-
-> The administrative limits are copyrighted by ISTAT and released under CC-BY (4.0)
+> Salvo diversa indicazione, tutti i contenuti pubblicati su questo sito sono soggetti alla licenza Creative Commons –
+> Attribuzione – versione 4.0.
 
 ## Upstream
 
-Istat, from the comuni and the land registry. That the copy is Istat's data was checked: 7,896 comuni and 110 units of the
-second level; the Sardinian units have the codes 112 to 119 of the reform of 2026; every cadastral code is there once;
-and at 99.4% of 39,903 places it names the same comune as geoBoundaries' file of 2023 (7,901 comuni).
+Istat, from the comuni and the land registry. Checked: 7,896 comuni and 110 units of the
+second level; the Sardinian units have the codes 112 to 119 of the reform of 2026; and at 99.4% of 39,903 places it names the same comune as geoBoundaries' file of 2023 (7,901 comuni).
 
 ## Coverage
 
@@ -38,9 +33,12 @@ All of Italy. San Marino and Vatican City are not in it.
 ## Quirks and how packbuild uses it
 
 - `ita-municipal` shows the comuni as towns; `ita-states` joins them into the 110 units of the second level.
-- Generalised: borders lie about 26 m (median) from geoBoundaries' of 2023.
+- Istat has a generalised edition too (`Limiti01012026_g.zip`), with 767,761 vertices against 6,968,904: a typical comune's
+  border is up to 324 m off in it. At 399,997 Italian places it names the right comune for 94.8%, the detailed one for
+  95.1%; within 100 m of a border, 81.0% and 86.1%. The first trial packs read a copy of it on GitHub
+  (guglielmo/geojson-italy, commit ba3347d), which has the same outline for every comune, vertex for vertex.
 - South Tyrol's names come as "Merano/Meran"; packbuild splits them into Italian and German.
-- One comune is called None (cadastral code F931).
+- One comune is called None (code 001168).
 
 ## Archived inputs
 
@@ -49,5 +47,5 @@ Generated from `sources.lock.json` by `python -m packbuild.sources lock`; do not
 
 | File | Retrieved | Size (bytes) | SHA-256 | Archived |
 |---|---|---|---|---|
-| `comuni/limits_IT_municipalities.geojson` | 2026-12-25 | 35,850,728 | `b06bfb6f55ec268309df7761d611db77b097dc141804c1a9ae26e87a48ab7363` | yes |
+| `comuni/Limiti01012026.zip` | 2026-12-25 | 98,536,297 | `a9075f8d839dcb2b409099703da7bdd37cc214f8967fa7372b32305875ad046f` | no |
 <!-- lock:end -->

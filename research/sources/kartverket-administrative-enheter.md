@@ -15,8 +15,12 @@ Publisher: Kartverket, the Norwegian Mapping Authority. The borders of the 357 k
 
 ## Terms
 
-Registry licence id: `CC-BY-4.0` ([analysis](../licences/CC-BY-4.0.md)). **To open once by the maintainer:** Kartverket's terms, https://www.kartverket.no
-(refused here). The copy's README (read at that commit):
+Registry licence id: `CC-BY-4.0` ([analysis](../licences/CC-BY-4.0.md)). Kartverket's terms,
+https://www.kartverket.no/api-og-data/vilkar-for-bruk (read 2026-12-25), which ask for "© Kartverket" and a link to its site:
+
+> Kartverkets gratisprodukt er lisensierte etter Creative Commons Navngivelse 4.0 international (CC BY 4.0).
+
+The copy's README (read at that commit):
 
 > Basert på Kartverkets data under CC BY 4.0
 >

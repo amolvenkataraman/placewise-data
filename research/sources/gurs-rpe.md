@@ -17,7 +17,8 @@ settlements and smaller units.
 
 Registry licence id: `CC-BY-4.0` ([analysis](../licences/CC-BY-4.0.md)). GURS's own general terms of 11 November 2026, `docs/Preberi_me.docx` in the
 copy, read there on 2026-12-25 (the original is
-https://www.e-prostor.gov.si/fileadmin/struktura/Preberi_me.docx, which the maintainer may open once to compare):
+https://www.e-prostor.gov.si/fileadmin/struktura/Preberi_me.docx, which the maintainer may open once to compare; the site
+drops our connections):
 
 > Podatki Geodetske uprave Republike Slovenije (GURS) imajo status informacij javnega značaja in so na voljo pod pogoji
 > mednarodne licence Creative Commons 4.0. (priznanje avtorstva).
