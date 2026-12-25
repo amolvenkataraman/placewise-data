@@ -9,16 +9,15 @@ settlements and smaller units.
 
 ## Where it comes from
 
-- GURS's portal: https://www.e-prostor.gov.si (not opened: the network here refuses it)
+- GURS's portal: https://www.e-prostor.gov.si
+- GURS's own service, layer `SI.GURS.RPE:OBCINE`: https://ipi.eprostor.gov.si/wfs-si-gurs-rpe/wfs
 - The file read is a copy on GitHub, stefanb/gurs-rpe at commit `8e3f906d072182e7e87222d912f3511b45262d63`
   (2026-12-20), `data/OBCINE.geojson`. The project takes GURS's shapefiles every week and converts them.
 
 ## Terms
 
-Registry licence id: `CC-BY-4.0` ([analysis](../licences/CC-BY-4.0.md)). GURS's own general terms of 11 November 2026, `docs/Preberi_me.docx` in the
-copy, read there on 2026-12-25 (the original is
-https://www.e-prostor.gov.si/fileadmin/struktura/Preberi_me.docx, which the maintainer may open once to compare; the site
-drops our connections):
+Registry licence id: `CC-BY-4.0` ([analysis](../licences/CC-BY-4.0.md)). GURS's own general terms,
+https://www.e-prostor.gov.si/fileadmin/struktura/Preberi_me.docx (read 2026-12-25):
 
 > Podatki Geodetske uprave Republike Slovenije (GURS) imajo status informacij javnega značaja in so na voljo pod pogoji
 > mednarodne licence Creative Commons 4.0. (priznanje avtorstva).
@@ -29,6 +28,7 @@ does so.
 
 ## Upstream
 
+The copy is GURS's data: compared on 2026-12-25 with the answer of GURS's own service, all 212 občine have the same borders.
 GURS keeps the register. 212 občine with the numbers 1 to 213 (145 is not used), the ISO 3166-2 codes of Slovenia.
 
 ## Coverage
@@ -49,5 +49,5 @@ Generated from `sources.lock.json` by `python -m packbuild.sources lock`; do not
 
 | File | Retrieved | Size (bytes) | SHA-256 | Archived |
 |---|---|---|---|---|
-| `obcine/OBCINE.geojson` | 2026-12-25 | 14,034,960 | `0c71e5e5a0c922d3e1f3c98fc2f8d4f5b6fc1218718fe11d12104ab0e6193b0e` | yes |
+| `obcine/OBCINE.geojson` | 2026-12-25 | 14,034,960 | `0c71e5e5a0c922d3e1f3c98fc2f8d4f5b6fc1218718fe11d12104ab0e6193b0e` | no |
 <!-- lock:end -->

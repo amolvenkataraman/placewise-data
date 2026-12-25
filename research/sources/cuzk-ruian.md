@@ -42,5 +42,5 @@ Generated from `sources.lock.json` by `python -m packbuild.sources lock`; do not
 
 | File | Retrieved | Size (bytes) | SHA-256 | Archived |
 |---|---|---|---|---|
-| `stat/1.zip` | 2026-12-25 | 252,713,220 | `38386bc3d9a303c93c81cf1b341581ffea45c7bf479b45a1e33584d678ca2578` | yes |
+| `stat/1.zip` | 2026-12-25 | 252,713,220 | `38386bc3d9a303c93c81cf1b341581ffea45c7bf479b45a1e33584d678ca2578` | no |
 <!-- lock:end -->

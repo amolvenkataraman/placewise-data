@@ -27,7 +27,7 @@ the use constraint:
 
 with access constraints "Pas de restriction d'accès public" and use limitation "Aucune contrainte".
 https://data.geopf.fr/csw?service=CSW&version=2.0.2&request=GetRecordById&id=IGNF_ADMIN-EXPRESS&outputSchema=http://www.isotc211.org/2005/gmd&elementSetName=full
-(retrieved 2026-12-15). The linked PDF is Etalab's Licence Ouverte; that URL is dated 2018, which
+(retrieved 2026-12-15, read again 2026-12-25). The linked PDF is Etalab's Licence Ouverte; that URL is dated 2018, which
 is version 2.0 (2017). The archive's own `LISEZ-MOI.pdf` (IGN, revised February 2022) says only
 that "La plupart des produits sont gratuits et disponibles en licence ouverte". Its delivery
 metadata (`LISEZ_MOI.txt`) has no licence text. Etalab 2.0 asks for the producer, the dataset and

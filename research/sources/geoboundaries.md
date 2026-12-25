@@ -26,8 +26,9 @@ the download URLs, which point into a content-addressed snapshot
 | `lva_adm1` | Latvia ADM1, 43 municipalities of 2021 (Geoportal of Latvia), CC BY 4.0 |
 
 Latvia's two files (2026-12-25; the maintainer has not approved them) are read from geoBoundaries' GitHub repository at
-commit `8ce2700661a28ee944350e2b329bbabb58d2ff83`. The licence is geoBoundaries' label; data.gov.lv, where VZD
-publishes, could not be opened.
+commit `8ce2700661a28ee944350e2b329bbabb58d2ff83`. VZD publishes its address register,
+these borders included, under CC BY 4.0 (https://data.gov.lv/dati/lv/dataset/varis-atvertie-dati, read 2026-12-25). Compared
+with its file of that day, 562 of 587 names have the same borders; 25 changed since 2021.
 
 ## Terms
 
@@ -83,8 +84,8 @@ Generated from `sources.lock.json` by `python -m packbuild.sources lock`; do not
 |---|---|---|---|---|
 | `gha_adm2/geoBoundaries-GHA-ADM2-all.zip` | 2026-12-15 | 23,686,439 | `97e4473daebb98eca1f08876c063c27fe843838fc7204bb2ce3c64ad3779c1f3` | yes |
 | `gnq_adm2/geoBoundaries-GNQ-ADM2-all.zip` | 2026-12-15 | 607,367 | `b7918bca293c796e7479b83819d45340953be445897a8cc65518a08da985cf29` | yes |
-| `lva_adm1/geoBoundaries-LVA-ADM1.geojson` | 2026-12-25 | 11,543,719 | `2966ba92efbac546c8a4135a02c8b471b4de5a3fd24310cf41c18e8fecf3c9c1` | yes |
-| `lva_adm2/geoBoundaries-LVA-ADM2.geojson` | 2026-12-25 | 35,169,981 | `1233852cf0893311357e7fae5da3092aec10e68f60f575f969d9e62b562dc825` | yes |
+| `lva_adm1/geoBoundaries-LVA-ADM1.geojson` | 2026-12-25 | 11,543,719 | `2966ba92efbac546c8a4135a02c8b471b4de5a3fd24310cf41c18e8fecf3c9c1` | no |
+| `lva_adm2/geoBoundaries-LVA-ADM2.geojson` | 2026-12-25 | 35,169,981 | `1233852cf0893311357e7fae5da3092aec10e68f60f575f969d9e62b562dc825` | no |
 | `metadata/ALL` | 2026-12-15 | 1,572,432 | `adf31baa79c62f575097cf5d42c5b66e3aea9de1af1fd3e71f3080efb2c7ce5b` | yes |
 | `nzl_adm2/geoBoundaries-NZL-ADM2-all.zip` | 2026-12-15 | 37,419,795 | `d7b03a4202c5941095947fb2775be09d24a6246a9e805c17bd2f010d6b9b25fd` | yes |
 | `tuv_adm2/geoBoundaries-TUV-ADM2-all.zip` | 2026-12-15 | 127,606 | `9733eed3fe90911bbc5d3c6b6fd2c36223b16606519ceb8c8c95ce5ea29f8efc` | yes |
