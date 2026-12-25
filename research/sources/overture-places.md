@@ -17,9 +17,11 @@ majority of place records", then BrightQuery, Microsoft and Foursquare. Release 
   dataset and licence.
 
 docs.overturemaps.org could not be opened from the build machine. The quotes below are from the same two pages'
-sources in Overture's own repository, github.com/OvertureMaps/docs, branch `main`:
-`docs/guides/places/index.mdx`, `docs/attribution.mdx` and `docs/_generated_attribution.mdx`
-(read 2026-12-25).
+sources in Overture's own repository (read 2026-12-25):
+
+- https://github.com/OvertureMaps/docs/blob/main/docs/guides/places/index.mdx
+- https://github.com/OvertureMaps/docs/blob/main/docs/attribution.mdx
+- https://github.com/OvertureMaps/docs/blob/main/docs/_generated_attribution.mdx
 
 ## Terms
 
