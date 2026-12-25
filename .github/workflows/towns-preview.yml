@@ -15,7 +15,7 @@ concurrency:
 
 env:
   TAG: 2026.12.2-towns-preview
-  PACKS_COMMIT: 82a435613748e2ab9c95d03e4d04b6d9da4715ff
+  PACKS_COMMIT: ad693241c1d83a069a60595dfab35052e75840f9
 
 jobs:
   draft:
