@@ -35,6 +35,10 @@ it, then `uv run python -m packbuild.sources add <source-id> <download> <file>` 
 A change to an input that a decision rests on expires its approval
 ([decisions/README.md](../decisions/README.md)).
 
+Each source is due for review some months after its newest download, by how often its upstream
+publishes; a release with a source past that day is refused until it is refreshed, its review is
+recorded, or it is listed as a known gap ([stale data](stale-data.md)).
+
 ## Checking a source
 
 1. Read the diff of `sources.lock.json`. Each changed entry's URL and licence should be the

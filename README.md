@@ -60,7 +60,7 @@ they are never committed here. What git holds is what they are built from and de
 | [`decisions/`](decisions/) | one written record per contested name, boundary or choice of source, approved by the maintainer before anything citing it ships ([index](decisions/INDEX.md), [how it works](decisions/README.md)) |
 | [`research/`](research/) | a record of every source and an analysis of every licence |
 | [`coverage/`](coverage/) | how much of the world each release answers ([how to read it](docs/coverage.md)) |
-| [`sources.lock.json`](sources.lock.json) | every raw input with its URL, SHA-256 and licence ([how it works](docs/sources.md)) |
+| [`sources.lock.json`](sources.lock.json) | every raw input with its URL, SHA-256 and licence ([how it works](docs/sources.md); [when data is stale](docs/stale-data.md)) |
 
 | Dataset | What it is |
 |---|---|
