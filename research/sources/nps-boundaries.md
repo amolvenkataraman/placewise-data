@@ -1,3 +1,7 @@
+---
+updates: continuous
+---
+
 # nps-boundaries: National Park Service administrative boundaries
 
 ## What it is

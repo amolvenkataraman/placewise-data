@@ -1,3 +1,7 @@
+---
+updates: annual
+---
+
 # statistik-austria-gemeinden: Gliederung Österreichs in Gemeinden 2026, Statistik Austria
 
 Draft of 2026-12-25; the maintainer has not approved it.

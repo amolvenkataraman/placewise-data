@@ -1,3 +1,7 @@
+---
+updates: annual
+---
+
 # abs-asgs: Australian Statistical Geography Standard (ASGS) Edition 3 boundaries, ABS
 
 ## What it is

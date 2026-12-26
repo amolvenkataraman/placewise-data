@@ -1,3 +1,7 @@
+---
+updates: curated
+---
+
 # placewise-country-groups: placewise curated datasets, country groups
 
 ## What it is
@@ -21,6 +25,11 @@ Files (in `datasets/country_groups/`): `geographic.json` and `legal.json`.
 package's copy is the placewise-data commit `packbuild.country_groups` was run against (at the time
 of writing, `3037bfa`, 2026-12-15, on `main`). They have no entry in `sources.lock.json`, so the
 archived-inputs table below stays empty.
+
+**Date.** Having no download, this source has no retrieval date. It reaches no pack; were it in one,
+a release would date it `edited`: the day, in UTC, of the last commit of this repository that
+changed its folders, computed from git when the release is prepared, and it would be due for review
+12 months later ([stale data](../../docs/stale-data.md)).
 
 ## Terms
 

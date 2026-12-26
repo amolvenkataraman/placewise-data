@@ -1,3 +1,7 @@
+---
+updates: daily
+---
+
 # geonames: GeoNames
 
 ## What it is

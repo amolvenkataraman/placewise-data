@@ -1,3 +1,7 @@
+---
+updates: irregular
+---
+
 # geoboundaries-igo: geoBoundaries gbOpen, boundaries under CC BY 3.0 IGO
 
 ## What it is

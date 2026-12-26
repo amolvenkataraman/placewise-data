@@ -1,3 +1,7 @@
+---
+updates: unknown
+---
+
 # gurs-rpe: Register prostorskih enot, GURS
 
 Draft of 2026-12-25; the maintainer has not approved it.

@@ -1,3 +1,7 @@
+---
+updates: monthly
+---
+
 # overture-places: Overture Maps Foundation, Places theme
 
 Draft of 2026-12-25; the maintainer has not approved it.

@@ -1,3 +1,7 @@
+---
+updates: annual
+---
+
 # dgt-caop: Carta Administrativa Oficial de Portugal 2025, Direção-Geral do Território
 
 Draft of 2026-12-25; the maintainer has not approved it.

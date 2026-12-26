@@ -1,3 +1,7 @@
+---
+updates: annual
+---
+
 # nlsc-taiwan-boundaries: Taiwan county, township and village boundaries, NLSC (MOI)
 
 ## What it is

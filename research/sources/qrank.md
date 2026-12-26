@@ -1,3 +1,7 @@
+---
+updates: irregular
+---
+
 # qrank: QRank
 
 ## What it is

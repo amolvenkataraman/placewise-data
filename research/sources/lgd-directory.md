@@ -1,3 +1,7 @@
+---
+updates: daily
+---
+
 # lgd-directory: Local Government Directory (LGD), Ministry of Panchayati Raj
 
 ## What it is

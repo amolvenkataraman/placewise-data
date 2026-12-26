@@ -1,3 +1,7 @@
+---
+updates: unknown
+---
+
 # act-limites-administratives: Limites administratives du Grand-Duché de Luxembourg, ACT
 
 Draft of 2026-12-25; the maintainer has not approved it.

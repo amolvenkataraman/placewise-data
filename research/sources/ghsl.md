@@ -1,3 +1,7 @@
+---
+updates: multiyear
+---
+
 # ghsl: GHSL Settlement Model grid (GHS-SMOD R2023A)
 
 ## What it is

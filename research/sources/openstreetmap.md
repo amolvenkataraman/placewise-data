@@ -1,3 +1,7 @@
+---
+updates: continuous
+---
+
 # openstreetmap: OpenStreetMap (country extracts by OpenStreetMap France and Geofabrik)
 
 ## What it is

@@ -1,3 +1,7 @@
+---
+updates: unknown
+---
+
 # indiapost-pincode-boundary: All India Pincode Boundary (Department of Posts)
 
 ## What it is

@@ -1,3 +1,7 @@
+---
+updates: irregular
+---
+
 # gdw: Global Dam Watch (GDW) database v1.0
 
 ## What it is

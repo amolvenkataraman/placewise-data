@@ -1,3 +1,7 @@
+---
+updates: unknown
+---
+
 # geoboundaries-chn: geoBoundaries gbOpen China ADM2 (county level, stated PDDL)
 
 ## What it is

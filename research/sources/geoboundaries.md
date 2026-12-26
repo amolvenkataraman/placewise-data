@@ -1,3 +1,7 @@
+---
+updates: irregular
+---
+
 # geoboundaries: geoBoundaries gbOpen (William & Mary geoLab)
 
 ## What it is

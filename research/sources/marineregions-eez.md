@@ -1,3 +1,7 @@
+---
+updates: irregular
+---
+
 # marineregions-eez: Maritime Boundaries Geodatabase, Flanders Marine Institute (VLIZ)
 
 ## What it is

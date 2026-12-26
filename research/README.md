@@ -42,6 +42,22 @@ attribution-only packs and with `-sa` packs), **Verdict and reasoning**, **Sourc
 
 ## A source record (`sources/<source-id>.md`)
 
+Starts with front matter saying how often its upstream publishes, as the record's text supports it,
+and, once a maintainer has checked the upstream and found nothing newer to take, the day of that
+review:
+
+```
+---
+updates: annual
+reviewed: 2027-11-20
+---
+```
+
+`updates` is one of `continuous`, `daily`, `weekly`, `monthly`, `quarterly`, `semiannual`, `annual`,
+`multiyear`, `irregular`, `unknown` (the record gives no basis) and `curated` (placewise's own data,
+and only it); `reviewed` is optional. They set the source's review day
+([docs/stale-data.md](../docs/stale-data.md)); `packbuild sources check` checks them.
+
 Sections: **What it is** (publisher, dataset, edition), **Where it comes from** (landing page and
 the download URLs packbuild uses), **Terms** (the licence id, and the terms quoted with a link and
 retrieval date), **Coverage** (countries, levels, languages, vintage), **Quirks and how packbuild

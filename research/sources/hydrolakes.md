@@ -1,3 +1,7 @@
+---
+updates: irregular
+---
+
 # hydrolakes: HydroLAKES v1.0
 
 ## What it is

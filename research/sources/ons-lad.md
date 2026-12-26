@@ -1,3 +1,7 @@
+---
+updates: annual
+---
+
 # ons-lad: Local Authority Districts (December 2025) Boundaries UK BGC, ONS
 
 ## What it is

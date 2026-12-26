@@ -1,3 +1,7 @@
+---
+updates: annual
+---
+
 # kadaster-bestuurlijke-gebieden: Bestuurlijke Gebieden 2026, Kadaster
 
 Draft of 2026-12-25; the maintainer has not approved it.

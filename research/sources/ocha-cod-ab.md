@@ -1,3 +1,7 @@
+---
+updates: irregular
+---
+
 # ocha-cod-ab: OCHA Common Operational Datasets - Administrative Boundaries (COD-AB)
 
 ## What it is

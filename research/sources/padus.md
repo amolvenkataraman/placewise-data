@@ -1,3 +1,7 @@
+---
+updates: irregular
+---
+
 # padus: Protected Areas Database of the United States (PAD-US) 4.1
 
 ## What it is

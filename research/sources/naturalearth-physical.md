@@ -1,3 +1,7 @@
+---
+updates: irregular
+---
+
 # naturalearth-physical: Natural Earth 1:10m Physical Vectors
 
 ## What it is

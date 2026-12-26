@@ -1,3 +1,7 @@
+---
+updates: unknown
+---
+
 # nga-gns: GEOnet Names Server (GNS), US National Geospatial-Intelligence Agency
 
 ## What it is

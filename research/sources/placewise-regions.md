@@ -1,3 +1,7 @@
+---
+updates: curated
+---
+
 # placewise-regions: placewise curated datasets, regions
 
 ## What it is
@@ -21,6 +25,11 @@ Files (in `datasets/regions/`): `usa.json`, `can.json`, `ind.json`, and `gbr.jso
 pack's provenance for this source is the placewise-data commit it was built from (at the time of
 writing, `bc2fa30`, 2026-11-19, on `main`). They have no entry in `sources.lock.json`, so the
 archived-inputs table below stays empty.
+
+**Date.** Having no download, this source has no retrieval date. A release dates it `edited`: the
+day, in UTC, of the last commit of this repository that changed its folders, computed from git when
+the release is prepared, and due for review 12 months later ([stale
+data](../../docs/stale-data.md)).
 
 ## Terms
 

@@ -1,3 +1,7 @@
+---
+updates: multiyear
+---
+
 # statcan-boundaries-2021: Statistics Canada 2021 Census cartographic boundary files
 
 ## What it is

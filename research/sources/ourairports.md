@@ -1,3 +1,7 @@
+---
+updates: daily
+---
+
 # ourairports: OurAirports
 
 ## What it is

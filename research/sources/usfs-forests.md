@@ -1,3 +1,7 @@
+---
+updates: continuous
+---
+
 # usfs-forests: USDA Forest Service administrative forest boundaries
 
 ## What it is

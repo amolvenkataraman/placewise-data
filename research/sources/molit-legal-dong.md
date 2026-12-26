@@ -1,3 +1,7 @@
+---
+updates: unknown
+---
+
 # molit-legal-dong: nationwide legal-dong code list, Ministry of Land, Infrastructure and Transport (Korea)
 
 ## What it is

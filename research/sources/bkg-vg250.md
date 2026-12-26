@@ -1,3 +1,7 @@
+---
+updates: annual
+---
+
 # bkg-vg250: Verwaltungsgebiete 1:250 000 (VG250), BKG
 
 ## What it is

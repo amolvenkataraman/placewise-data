@@ -1,3 +1,7 @@
+---
+updates: irregular
+---
+
 # cpcad: Canadian Protected and Conserved Areas Database (CPCAD), December 2025
 
 ## What it is

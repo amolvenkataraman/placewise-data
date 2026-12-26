@@ -1,3 +1,7 @@
+---
+updates: annual
+---
+
 # statbel-statistical-sectors: Statistical sectors of Belgium 2026, Statbel
 
 Draft of 2026-12-25; the maintainer has not approved it.

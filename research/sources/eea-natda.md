@@ -1,3 +1,7 @@
+---
+updates: irregular
+---
+
 # eea-natda: Nationally designated areas for public access (vector data), July 2026
 
 ## What it is

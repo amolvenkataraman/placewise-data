@@ -1,3 +1,7 @@
+---
+updates: irregular
+---
+
 # lsib: Large Scale International Boundaries (LSIB), U.S. Department of State
 
 ## What it is

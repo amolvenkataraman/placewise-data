@@ -1,3 +1,7 @@
+---
+updates: annual
+---
+
 # uscensus: US Census Bureau boundaries, gazetteer, population and metro delineations
 
 ## What it is

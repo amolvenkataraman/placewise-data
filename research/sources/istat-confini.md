@@ -1,3 +1,7 @@
+---
+updates: annual
+---
+
 # istat-confini: Confini delle unità amministrative 2026, Istat
 
 Draft of 2026-12-25; the maintainer has not approved it.

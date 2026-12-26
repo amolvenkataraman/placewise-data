@@ -1,3 +1,7 @@
+---
+updates: annual
+---
+
 # mlit-ksj-n03: National Land Numerical Information, Administrative Areas (N03), MLIT Japan
 
 ## What it is

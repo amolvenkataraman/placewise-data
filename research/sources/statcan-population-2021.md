@@ -1,3 +1,7 @@
+---
+updates: multiyear
+---
+
 # statcan-population-2021: Statistics Canada 2021 Census population and dwelling counts
 
 ## What it is

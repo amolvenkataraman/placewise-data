@@ -1,3 +1,7 @@
+---
+updates: multiyear
+---
+
 # ghsl-pop: GHSL population grid (GHS-POP R2023A)
 
 ## What it is

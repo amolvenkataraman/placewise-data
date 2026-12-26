@@ -1,3 +1,7 @@
+---
+updates: annual
+---
+
 # japanpost-ken-all-rome: Postal code data in romaji (KEN_ALL_ROME), Japan Post
 
 ## What it is

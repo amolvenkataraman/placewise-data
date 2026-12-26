@@ -1,3 +1,7 @@
+---
+updates: annual
+---
+
 # ign-admin-express: ADMIN EXPRESS COG CARTO, IGN
 
 ## What it is

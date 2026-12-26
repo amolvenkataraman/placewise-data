@@ -1,3 +1,7 @@
+---
+updates: weekly
+---
+
 # nrcan-cgndb: Canadian Geographical Names Database (CGNDB)
 
 ## What it is

@@ -1,3 +1,7 @@
+---
+updates: irregular
+---
+
 # cldr: Unicode CLDR (cldr-json 49.0.0)
 
 ## What it is

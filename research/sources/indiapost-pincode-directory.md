@@ -1,3 +1,7 @@
+---
+updates: monthly
+---
+
 # indiapost-pincode-directory: All India Pincode Directory (Department of Posts)
 
 ## What it is

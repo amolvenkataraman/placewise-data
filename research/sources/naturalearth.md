@@ -1,3 +1,7 @@
+---
+updates: irregular
+---
+
 # naturalearth: Natural Earth 1:10m Cultural Vectors
 
 ## What it is

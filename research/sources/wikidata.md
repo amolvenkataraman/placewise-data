@@ -1,3 +1,7 @@
+---
+updates: continuous
+---
+
 # wikidata: Wikidata
 
 ## What it is

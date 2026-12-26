@@ -1,3 +1,7 @@
+---
+updates: irregular
+---
+
 # geoboundaries-pd: geoBoundaries gbOpen, boundaries stated to be in the public domain
 
 ## What it is

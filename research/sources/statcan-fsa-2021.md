@@ -1,3 +1,7 @@
+---
+updates: multiyear
+---
+
 # statcan-fsa-2021: Statistics Canada 2021 Census Forward Sortation Area boundary file
 
 ## What it is
